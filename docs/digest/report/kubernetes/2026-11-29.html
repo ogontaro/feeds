@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kubernetes 日次レポート 2026-11-29</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Kubernetes 日次レポート 2026-11-29</h1>
+<article class="report"><h2>今日の 2 本</h2>
+<section class="item">
+<h3>GPU の費用を Pod 単位で押さえる CloudBolt の可視化</h3>
+<p>請求書からは「GPU にいくら使ったか」は分かっても、「どのワークロードがその費用を押し上げたか」は見えてこない、というコスト配賦の詰まりどころに踏み込んだ製品の話。GPU ノードを複数の推論・学習ジョブで共有していると、namespace や Pod 単位の按分がコスト最適化の出発点になるので、GPU を扱うクラスタの費用配分を設計するときの観点として読める。ツール自体はベンダー製品なので、仕組みの妥当性は自分たちの按分方針と突き合わせて判断したい。</p>
+<p class="links"><a href="https://thenewstack.io/cloudbolt-gpu-cost-kubernetes/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Fcloudbolt-gpu-cost-kubernetes%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>自前の scale-to-zero を捨てて KEDA HTTP Add-on に寄せた実測例</h3>
+<p>自前の Node.js 製 scale-to-zero ゲートウェイ(6 Pod・約 850 MiB)を削除し、KEDA と HTTP Add-on に置き換えたところ、コールド起動が約 16 秒から約 2.4 秒、アイドル時のメモリが 80% 減、削除できたコードは 4,500 行超だったという報告。自前実装を OSS に寄せる判断の根拠が数字で示されていて、KEDA の採用や既存のスケール制御の見直しを検討しているときに効く一次情報になる。</p>
+<ul>
+<li><a href="https://x.com/jkondo/status/2126673105863241937">@jkondo のポスト（原文）</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fx.com%2Fjkondo%2Fstatus%2F2126673105863241937">Google 翻訳で読む</a></li>
+</ul>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

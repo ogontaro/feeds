@@ -4,11 +4,29 @@
         <title>ゲーム環境 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>ゲーム環境 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Sat, 28 Nov 2026 04:06:16 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 03:43:58 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[ゲーム環境 日次レポート 2026-11-29]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-29.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-29.html</guid>
+            <pubDate>Sun, 29 Nov 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 2 本</h2>
+<section class="item">
+<h3>OpenNOW v1.0.6、Wayland の HDR と WebRTC の再接続を修正</h3>
+<p>GeForce NOW のオープンソースクライアント OpenNOW の v1.0.6 は、Linux の Wayland 環境で HDR が出ない問題とスペイン語キーボード入力の修正が入った。WebRTC セッションを再試行するときに再接続シグナリングを使う変更や、互換性のないリモートセッションの衝突から復帰する修正も含まれ、Linux デスクトップから GeForce NOW を使う人ほど影響が大きい。ゲームパッドの A/B 入れ替えを任意で有効にする切替も加わっており、バージョン付きのリリースとして更新判断ができる。</p>
+<p class="links"><a href="https://github.com/OpenCloudGaming/OpenNOW/releases/tag/v1.0.6">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FOpenCloudGaming%2FOpenNOW%2Freleases%2Ftag%2Fv1.0.6">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Sunshine の新ビルド v2026.1128.53041、変更履歴は前日報じた分と同一</h3>
+<p>自宅ゲームストリーミングの配信側 Sunshine に新しいビルドが 2 本（40447 と 53041）出たが、変更履歴は 11/28 に報じたビルドと同じで、Web UI のシングルページアプリケーション化、Flatpak 版でコマンドの接頭辞を不要にする修正、ペアリング時に重複したクライアント証明書を置き換える修正が並ぶ。目新しいのは Boost を CPM 管理へ移して 1.92 に上げる依存更新程度なので、すでに最新へ上げている環境では急ぐ理由がないという判断材料になる。</p>
+<p class="links"><a href="https://github.com/SunshineStream/Sunshine/releases/tag/v2026.1128.53041">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FSunshineStream%2FSunshine%2Freleases%2Ftag%2Fv2026.1128.53041">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[ゲーム環境 日次レポート 2026-11-28]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-28.html</link>
