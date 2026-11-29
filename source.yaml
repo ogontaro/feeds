@@ -33,10 +33,14 @@ feeds:
     name: AI - DMM Developers Blog
     domain: claude
     kind: content
+  # ブログ全体の個人フィードで、Web パフォーマンス・JavaScript など汎用の話題が中心。claude ドメインの
+  # 関心（Claude / Anthropic・コーディングエージェント・MCP）にタグで絞られておらず、直近8週間の
+  # 採用実績もゼロのため無効化。AI 支援開発の記事だけを拾いたくなったらタグ付きフィードで再追加する。
   - url: https://addyosmani.com/rss.xml
     name: AddyOsmani.com
     domain: claude
     kind: content
+    enabled: false
   - url: https://blog.3-shake.com/feed.xml
     name: 3-shake Engineers' Blogs
     domain: claude
