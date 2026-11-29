@@ -4,11 +4,25 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Sat, 28 Nov 2026 23:44:41 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 07:39:47 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[監視] D-Link R15 のアップロード処理でリモートから OS コマンドを実行される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-138165.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-138165.html#2026-11-29T07:39:47.879Z</guid>
+            <pubDate>Sun, 29 Nov 2026 07:39:47 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>D-Link R15 のアップロード処理でリモートから OS コマンドを実行される</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.3 で Critical のネットワーク機器の脆弱性だが、CISA KEV 未登録で EPSS も不明のため悪用の確認はない。自宅インフラの構成に D-Link 製品は含まれず、該当は断定できないため「監視」とする。</p>
+<p>D-Link R15 の 1.22 以前で、アップロード処理 (/flupl/nodered) の filename 引数を操作すると OS コマンドインジェクションが成立する。攻撃はリモートから実行でき、公開済みのエクスプロイトが存在するとされている。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> D-Link のアドバイザリで修正版ファームウェアを確認する。該当機種を使っている場合は、更新までの間 管理画面を外部に公開しない。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138165">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[監視] Drupal コアの露出したインストーラ経由で未認証のサイト乗っ取りが可能]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-136716.html</link>
@@ -832,20 +846,6 @@
 <p>UnrealIRCd の区切り文字の処理不備により、2つ以上のリンクされたサーバーがあるネットワーク上の任意のユーザーが、サーバー間コマンドを注入できる。注入したコマンドはサーバー権限で実行される。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、適用する。該当する IRC サーバーを運用している場合は、リンク構成と外部公開範囲を見直す。</p>
 <p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-114713">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Linksys EA8100 の SMB サービスで設定を外部から操作され、初期化が不適切になる]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-127277.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-127277.html#2026-11-13T11:12:26.799Z</guid>
-            <pubDate>Fri, 13 Nov 2026 11:12:26 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Linksys EA8100 の SMB サービスで設定を外部から操作され、初期化が不適切になる</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.3 の Critical で、広く使われるネットワーク機器（家庭用ルーター）の脆弱性のため「監視」に該当。CISA KEV 未登録、EPSS は不明で、悪用の確認はまだない。自宅インフラの構成リストに対象機種の記載は無く、該当するかは不明。</p>
-<p>Linksys EA8100 1.0.3.216940 の SMB サービス（etc/init.d/service_smbd.sh）で、ANON_ACCESS 引数の操作により初期化が不適切に行われる。攻撃はリモートから開始でき、実証コードが公開されている。ベンダーには早期に連絡されたが応答がない。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> 自宅のルーターが EA8100 か確認する。該当する場合、ベンダーの修正ファームウェア提供状況を確認し、修正が無い間は SMB サービスを無効化して外部公開しない。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-127277">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>
