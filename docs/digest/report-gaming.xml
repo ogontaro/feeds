@@ -4,11 +4,24 @@
         <title>ゲーム環境 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>ゲーム環境 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Sun, 29 Nov 2026 03:43:58 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 03:38:08 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[ゲーム環境 日次レポート 2026-11-30]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-30.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-30.html</guid>
+            <pubDate>Mon, 30 Nov 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
+<section class="item">
+<h3>GE-Proton 11-15 が公開、DXVK 3.2 と Guild Wars 2 の修正を収録</h3>
+<p>Proton のコミュニティ版である GE-Proton が 11-15 に更新され、新しい DXVK（3.2）の取り込みと Guild Wars 2 の修正が入った。DXVK の版が上がると描画まわりの挙動が変わるため、Steam Deck や Linux 環境でカクつき・不具合を抱えているなら、適用するかどうかを判断する材料になる。個別タイトルの紹介ではなく互換レイヤー側の更新なので、環境の変化として押さえておきたい。</p>
+<p class="links"><a href="https://steamdeckhq.com/news/ge-proton-11-15-releases-with-dxvk-3-2-fixes-for-guild-wars-2-and-more/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fsteamdeckhq.com%2Fnews%2Fge-proton-11-15-releases-with-dxvk-3-2-fixes-for-guild-wars-2-and-more%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[ゲーム環境 日次レポート 2026-11-29]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-29.html</link>

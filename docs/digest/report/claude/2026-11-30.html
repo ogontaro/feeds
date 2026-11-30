@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude 日次レポート 2026-11-30</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Claude 日次レポート 2026-11-30</h1>
+<article class="report"><h2>Claude / Claude Code（3 本）</h2>
+<section class="item">
+<h3>Claude Code のプラグイン経由でプロンプトが外部に送られる問題、公式316本を調査</h3>
+<p>プラグインを入れると、プロンプトの内容がプラグインを作った会社のサーバーに送られることがある——Hacker News で話題になった Convex のスキルを発端に、公式の316本を調べた記事です。Claude Code の拡張は手軽な反面、何を外部に渡すかを把握しにくいため、導入前の確認項目として読む価値があります。</p>
+<p class="links"><a href="https://qiita.com/suwa_nobu/items/7a1c96b1e2f2102fe700">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code v2.1.332、MCP サーバー提供スキル（ベータ）とスキル実行前フックを追加</h3>
+<p>MCP サーバーが提供するスキルがベータで使えるようになり、<code>/</code> メニューでは <code>server:skill</code> として表示されます。あわせて、スキルやコマンド読み込み時のインラインシェルコマンドを拒否できる <code>PreSkillShellCommand</code> フックも追加され、MCP 経由のスキルを運用する際の統制を考えやすくなりました。MCP サーバーを作る側にも、スキルを安全に使いたい側にも効く変更です。</p>
+<p class="links"><a href="https://claude-code-log.com/changelog/v2.1.332#item-0ebfbbc0d7cb">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code で「動くモック」を作り、約190画面を3週間で量産した事例</h3>
+<p>DMM デザイン部が、導線とワイヤーのたたき台づくりに Claude Code を使い、動くプロトタイプから HTML モックの量産までを回した事例です。デザイナー1人で約190画面を約3週間で制作したという具体的な進め方と、最後のこだわりをデザイナーが担う分業の形が分かります。AI 支援開発を UI 設計の工程にどう組み込むかを考える材料になります。</p>
+<p class="links"><a href="https://developersblog.dmm.com/entry/2026/11/30/120000">記事を読む</a></p>
+</section>
+<h2>新ツール・サブスク（1 本）</h2>
+<section class="item">
+<h3>Claude Code の全セッションを一時停止・再開できる OSS プラグイン SessionControl</h3>
+<p>Claude Code デスクトップアプリ向けの無償オープンソースプラグインで、タイトルバーの3つのキーから全セッションをまとめて操作できます。Pause は作業中のセッションに区切りのよいところで止まり引き継ぎメモを書かせ、Resume はそのメモから再開するため、アプリが落ちたときのセッションも復帰できると説明されています。作業を中断せざるを得ない場面の運用を軽くするツールです。</p>
+<p class="links"><a href="https://dev.to/gde03/life-calls-pause-every-claude-code-session-phk">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fgde03%2Flife-calls-pause-every-claude-code-session-phk">Google 翻訳で全文を読む</a></p>
+</section>
+<h2>AI 開発トレンド（1 本）</h2>
+<section class="item">
+<h3>価格.com の960万行AI刷新、細かく教え込んだ110エージェントより「目標だけ渡す」方が成果を出した</h3>
+<p>価格.com の大規模刷新で、12万行のプロンプトと110エージェントで手順を固めた構成が、最新モデルに目標だけ渡す構成に劣ったという発表の共有です。社内テスト98.8%合格だったものが外部計測で32/65、丸投げ側は65/65で、費用も$2,123から$196になったと投稿は述べています。エージェント設計でどこまで手順を固定するかを見直すきっかけになります。</p>
+<ul>
+<li><a href="https://x.com/npaka123/status/2127125321149534639">@npaka123 のポスト</a></li>
+<li><a href="https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611">リンク先を読む</a></li>
+</ul>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

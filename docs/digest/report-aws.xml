@@ -4,11 +4,44 @@
         <title>AWS 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>AWS 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Sun, 29 Nov 2026 03:34:00 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 03:26:05 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[AWS 日次レポート 2026-11-30]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-30.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-30.html</guid>
+            <pubDate>Mon, 30 Nov 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 5 本</h2>
+<section class="item">
+<h3>Bedrock で Moonshot AI の Kimi K3.1 Pro が利用可能に、東京リージョンから global 推論プロファイルで呼び出せる</h3>
+<p>東京リージョンから <code>global.moonshotai.kimi-k3.1</code> を指定し、4 つの API で呼び出せたことが確認されています。モデル追加とグローバル推論プロファイルがセットで来るため、リージョン固定で使えるモデルを諦めていた構成でも選択肢に入ります。Responses API では明示的プロンプトキャッシュの書き込み・読み取りも確認されており、長い文脈を繰り返し渡すエージェント用途のコスト感を測る材料になります。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/amazon-bedrock-kimi-k3-1-pro/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>CloudWatch Observability EKS アドオンがカスタム OpenTelemetry / Prometheus テレメトリに対応</h3>
+<p>EKS アドオン経由で、独自の OpenTelemetry・Prometheus テレメトリを扱えるようになりました。アドオンが標準で集める項目に縛られないぶん、EKS 上の可観測性をアドオンに寄せるか自前の収集基盤を立てるかの判断材料になります。OpenTelemetry 前提で収集を一本化している環境ほど、差分を確認しておく価値があります。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/cloudwatch-observability-eks-addon-custom-otel-and-prometheus-telemetry/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Bedrock AgentCore Gateway が MCP の Tasks 拡張に対応</h3>
+<p>AgentCore Gateway が MCP の Tasks 拡張に対応していたとのことです(対応は 2026 年 10 月)。Tasks は時間のかかる処理をタスクとして切り出して扱う拡張で、Gateway 経由のツール呼び出しでも非同期のタスクとして扱う道が開けます。MCP サーバーを自作するときのタイムアウト設計や、Gateway にどこまで委ねるかの判断に効きます。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/agentcore-gateway-mcp-tasks/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Amazon OpenSearch Service、単一ドメインで兆単位のベクトル検索に対応</h3>
+<p>1 つのドメインで兆規模のベクトルを保持・検索でき、ホットデータの p90 レイテンシ 25ms 未満・再現率 90% 超(OpenSearch 3.9 以降)という数字が示されています。コスト最適化したベクトルストレージでは、既定設定に比べてベクトルあたり 40 倍以上安く運用できるとされ、RAG やエージェントのメモリを抱える構成の選択肢として現実味が増します。既存クラスタのインデックス設計を見直すきっかけになります。</p>
+<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/opensearch-trillion-scale-vectors/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Fopensearch-trillion-scale-vectors%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Amazon S3 Files、VPC 外のエージェントからマウント可能に</h3>
+<p>VPC に接続していない AgentCore Runtime や Lambda MicroVMs 上のエージェントから、S3 Files をファイルとしてマウントできるようになりました。これまで必要だった VPC アクセスの設定が不要になり、エージェントに S3 のデータをファイルとして渡すための配線が一段減ります。エージェントの実行基盤を VPC の内側に置くか外に置くかという設計判断に直結します。</p>
+<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Famazon-s3-files-mount-agents-outside-vpc%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[AWS 日次レポート 2026-11-29]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-29.html</link>
