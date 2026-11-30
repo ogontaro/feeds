@@ -4,11 +4,139 @@
         <title>Kubernetes リリースレポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Kubernetes 系ツールの週次リリースまとめ（Claude が注目リリースを選定）</description>
-        <lastBuildDate>Mon, 23 Nov 2026 03:05:13 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 03:46:38 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各リリースノートの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Kubernetes リリースレポート 2026-11-30]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/release/kubernetes/2026-11-30.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/release/kubernetes/2026-11-30.html</guid>
+            <pubDate>Mon, 30 Nov 2026 22:30:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今週のリリース</h2>
+<section class="item">
+<h3>Argo CD v3.4.15 / v3.5.9 / v3.6.3</h3>
+<p><strong>破壊的変更</strong>: <code>spec.source.helm.releaseName</code>（<code>.argocd-source.yaml</code> 由来も含む）がテンプレート評価されず、そのまま Helm に渡るようになった。小文字英数字と <code>-</code> <code>.</code> のみ、先頭末尾は英数字、53文字以内という Helm の命名規則に合わない Application は manifest 生成に失敗する。<code>{{ ... }}</code> を releaseName に使っていた場合は書き換えが必要。<br>3系すべてに同じ7件のセキュリティ修正がバックポートされた。HIGH 4件は、upsert 付きリポジトリ作成が更新権限なしで既存設定を上書きできる件、未認証の1リクエストで API サーバーを落とせる件、Helm chart の home link による stored XSS、ApplicationSet 削除 API が許可 namespace を無視する件。MODERATE は Bitbucket Cloud webhook がペイロード由来のホストへ保存済み資格情報を送る件、releaseName のテンプレート評価で repo-server の環境変数が漏れる件、Dex 設定（SSO シークレット入り）が world-readable で書かれる件。<br>修正は GitHub App installation 探索のグローバル直列化の解消とタイムアウト設定、管理下 CRD 変更時のアプリ更新、Kyverno ポリシーの health 判定、削除フックの AlreadyExists 完了、terminate 要求が古い running 状態で上書きされる問題など。GitOps で自宅クラスタを同期している以上、今週中に上げたい。</p>
+<p class="links"><a href="https://github.com/argoproj/argo-cd/releases/tag/v3.6.3">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fargoproj%2Fargo-cd%2Freleases%2Ftag%2Fv3.6.3">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Grafana v12.4.16 / v13.0.14 / v13.1.11 / v13.2.7 / v13.3.2</h3>
+<p><strong>破壊的変更</strong>: なし。<br>CVE-2026-107561 / CVE-2026-88943 / CVE-2026-88960 の修正が各系列に配られた。13.3.2 では子フォルダ作成時に既存フォルダの identity を保つ provisioning の修正も入っている。LGTM スタックの可視化側なので、載せている系列に合わせて追随する。</p>
+<p class="links"><a href="https://github.com/grafana/grafana/releases/tag/v13.3.2">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fgrafana%2Fgrafana%2Freleases%2Ftag%2Fv13.3.2">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Crossplane v2.5.0（+ v2.4.4 / v2.3.8 / v1.20.15）</h3>
+<p><strong>破壊的変更</strong>: モダン XR の <code>status.crossplane</code> が <code>spec.crossplane</code> と同様に予約領域となり、Crossplane が <code>status.crossplane.deletionPolicy</code> 等の自分の状態を書き込む。XRD がこの配下に独自フィールドを宣言している場合は別の status フィールドへ移すこと（レガシー XR は影響なし）。v2.4 から1マイナーずつ順に上げる必要があり、v1.20 は EOL で v1.20.15 が最終リリース。<br>目玉は alpha の function 主導削除（<code>spec.deletionPolicy</code> に <code>Background</code> / <code>Foreground</code> / <code>Pipeline</code>、<code>--enable-function-controlled-deletion</code>）、function を OCI digest で参照して CompositionRevision ごとにバージョンを固定する仕組み（<code>--enable-pipeline-oci-references</code>）、未使用 CompositionRevision の GC（<code>--enable-composition-revision-gc</code>）。CRD の OpenAPI スキーマをキャッシュしなくなり、CRD 791個のクラスタでヒープ 338→190MiB、RSS 415→250MiB に減った。<br>同時に出たパッチは、namespaced XR が <code>metadata.namespace</code> を設定して cluster-scoped リソースを合成できてしまうスコープ検査漏れ（セキュリティ）、RBAC manager の ServiceAccount バインドを package runtime namespace に限定、生成ロールを実際に存在して所有される CRD のみから構築する修正を含む。kro と並んで Kubernetes API でのリソース合成を担う基盤なので、v2.4 系は早めに当てたい。</p>
+<p class="links"><a href="https://github.com/crossplane/crossplane/releases/tag/v2.5.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fcrossplane%2Fcrossplane%2Freleases%2Ftag%2Fv2.5.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>CloudNativePG v1.31.0-rc1</h3>
+<p><strong>破壊的変更</strong>: 大きい。新規クラスタ・新規 Database で <code>PUBLIC</code> からの CONNECT を剥奪（<code>cnpg_metrics_exporter</code> は維持、<code>streaming_replica</code> は <code>postgres</code> のみ許可）。instance Pod に <code>automountServiceAccountToken: false</code> を常時設定（既存クラスタは一度 rolling update）。<code>smartShutdownTimeout</code> の既定が 180→0 秒になり、終了時に smart shutdown を待たず CHECKPOINT 付きの fast shutdown になる。bootstrap が Job から instance Pod の init container に変わり、bootstrap Job を監視するツールは修正が要る。<code>.spec.walStorage</code> を使う online volume snapshot backup は WAL ボリュームを含まなくなり、復元には WAL アーカイブが必須。<code>minSyncReplicas</code> 系の旧同期レプリケーション設定は非推奨（1.33 で削除）。<br>いずれも「Upgrading to 1.31.0」に節があり、既存 DB の権限は変更されない。RC なので自宅で検証してから追随する。</p>
+<p class="links"><a href="https://github.com/cloudnative-pg/cloudnative-pg/releases/tag/v1.31.0-rc1">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fcloudnative-pg%2Fcloudnative-pg%2Freleases%2Ftag%2Fv1.31.0-rc1">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>external-dns v0.24.0 / Helm chart 1.24.0</h3>
+<p><strong>破壊的変更</strong>: <code>--namespace</code> が複数値（<code>--namespace=a,b</code>）を受け付け、<code>Config.Namespace</code> は <code>Namespaces []string</code> に変わった。<code>gateway-tcproute</code> は TCPRoute v1 を watch するため Gateway API CRD v1.6.0 以上が必須。<code>skipper-routegroup</code> は informer 化され RouteGroup CRD の導入が前提。DNSEndpoint / DNSRecord CRD が admission で検証されるようになり、CRD の再適用と、新ルールに違反する既存オブジェクトの修正が必要。ldflags のパス移動で、古いパスでビルドしたパッケージは version が <code>unknown</code> になる。<br>挙動変更も多い。<code>gateway-httproute</code> では annotation か FQDN テンプレートのホスト名が listener のフォールバックを抑止するため、<code>--policy=sync</code> だと同経路で作られた wildcard / listener レコードが消え得る。scaleway は ALIAS を読み戻し apex CNAME を ALIAS で作る。<code>$KUBECONFIG</code> を尊重し in-cluster でも <code>--server</code> が効く。coredns はレコード削除時に TXT レジストリも消す（旧版の孤児 TXT は手動削除）。chart 側は <code>fqdnTemplates</code> / <code>eventsEmit</code> / <code>hostUsers</code> の追加と、webhook の securityContext を restricted PSS 準拠にした。</p>
+<p class="links"><a href="https://github.com/kubernetes-sigs/external-dns/releases/tag/v0.24.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fkubernetes-sigs%2Fexternal-dns%2Freleases%2Ftag%2Fv0.24.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Velero v1.19.0（+ v1.18.5-rc.1）</h3>
+<p><strong>破壊的変更</strong>: リリースノートに明示的な記載はなし（アップグレードガイド参照）。<br>block data mover（<code>velero-block</code>）が入り、CSI Changed Block Tracking API と組んで増分バックアップ・復元で変更ブロックだけを転送する。ファイルシステム走査が不要になり、対応 CSI ドライバでは速度が大きく変わる。volume data in-place restore は既存ボリュームへ直接戻せて、フル/増分と clone-and-restore の組み合わせに対応。ResourcePolicy ConfigMap による fine-grained filters（namespace・kind 単位のラベルセレクタと名前パターン）、namespace ラベルの動的選択、全バックアップ共通の global volume policy、volume policy の custom action、既定の restore resource modifier も追加された。ランタイムは Go 1.27.3 / kopia 0.23.1。<br>バックアップと DR の土台なので、まず <code>--dry-run</code> 相当の検証をしてから 1.19 に上げたい。v1.18.5-rc.1 は VGS のクリーンアップを backup 完了まで遅延し、VolumeGroupSnapshot の API バージョンを実行時に判定する修正。</p>
+<p class="links"><a href="https://github.com/velero-io/velero/releases/tag/v1.19.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fvelero-io%2Fvelero%2Freleases%2Ftag%2Fv1.19.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Talos Linux v1.13.13 / v1.14.7（+ v1.15.0-beta.1）</h3>
+<p><strong>破壊的変更</strong>: パッチ2件はなし。v1.15.0-beta.1 は containerd 設定が v4 になるなどの変更を含むプレリリースで、本番不可。<br>v1.14.7 は Linux 6.18.65、etcd 3.7.4、Flannel 0.28.11 へ更新し、logind の D-Bus ブローカーをクライアントごとに独立させた。同梱 Kubernetes は v1.37.1。v1.13.13 は Linux 6.18.65 と Go 1.26.11 で、cpufreq sysfs の不正読み取りでの machined panic、SideroLink join token のマスク漏れ、xfs のファイルを O_CLOEXEC で開く修正、platform と metadata volume の競合、HTTP/1.1 でのイメージ pull、一時 growfs での project quota 保持を直した。同梱 Kubernetes は v1.36.3。<br>v1.15.0-beta.1 では宛先 IP とリンクで受信パケットを絞る <code>NetworkLinkIngressConfig</code>、BGP の graceful restart（RFC 4724/8538）・TCP MD5 認証・学習ルートの metric 20 統一、起動パーティション検出待ちが入る。Cilium の kube-proxy replacement や MetalLB と併用すると <code>NetworkLinkIngressConfig</code> は使えない点に注意。</p>
+<p class="links"><a href="https://github.com/siderolabs/talos/releases/tag/v1.14.7">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fsiderolabs%2Ftalos%2Freleases%2Ftag%2Fv1.14.7">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Kubernetes v1.35.11 / v1.36.7 / v1.37.3</h3>
+<p><strong>破壊的変更</strong>: なし（パッチリリース）。<br>リリースノートは kubernetes-announce と CHANGELOG の参照のみで個別の記載はない。Talos 1.13 系が 1.36.3、1.14 系が 1.37.1 を積んでいるので、追随するならこの3つが対象。</p>
+<p class="links"><a href="https://github.com/kubernetes/kubernetes/releases/tag/v1.37.3">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fkubernetes%2Fkubernetes%2Freleases%2Ftag%2Fv1.37.3">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Loki v3.7.11 / v3.6.23 / v4.0.0-rc.5–rc.6</h3>
+<p><strong>破壊的変更</strong>: なし（v4.0 は RC）。<br>v3.7.11 は部分的な compaction 失敗時の FD リーク、pattern 書き込みの 429/5xx リトライと Stop 時のバッファ drain、1970 以前・int64 ナノ秒上限超の時刻拒否、キャンセル後の query worker 即時再接続を修正し、containerd v2.2.10 への HIGH セキュリティ更新を含む。v3.6.23 は同じ修正の一部のみ。<br>v4.0.0-rc.5 は S3 の GLACIER_IR / INTELLIGENT_TIERING ストレージクラス対応、<code>multi_tenant</code> ラベル、Go 1.27.4。rc.6 はエンコードできないリクエストで scheduler stream を閉じる修正。LGTM のログ側なので 3.7 系で追随し、4.0 は GA を待つ。</p>
+<p class="links"><a href="https://github.com/grafana/loki/releases/tag/v3.7.11">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fgrafana%2Floki%2Freleases%2Ftag%2Fv3.7.11">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Longhorn v1.10.5</h3>
+<p><strong>破壊的変更</strong>: なし。Kubernetes 1.25 以上が前提。<br>存在しない <code>longhornio/support-bundle-kit:v0.0.99</code> による support bundle manager Pod の ImagePullBackOff と、ボリューム拡張の失敗を修正。Helm chart に HIP-0015 のイメージアノテーションを追加した。1.13.1-rc 系と 1.14.0-dev のタグは開発版なので追わない。</p>
+<p class="links"><a href="https://github.com/longhorn/longhorn/releases/tag/v1.10.5">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Flonghorn%2Flonghorn%2Freleases%2Ftag%2Fv1.10.5">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Backstage v1.57.4（+ v1.56.7 / v1.54.13 / v1.57.2–v1.57.3）</h3>
+<p><strong>破壊的変更</strong>: catalog location の更新に <code>catalog.location.create</code> に加えて <code>catalog.location.delete</code> が必要になった（location が抱える entity を再登録するため）。権限ポリシーを更新しないと更新操作が弾かれる。GitHub / Azure DevOps モジュールが作る location URL と refresh key はパスとブランチ名を percent-encode するようになり、azure-discovery が出す location はアップグレード時に一度変わり得る。<br>URL reader と SCM URL ヘルパーが owner / repository / reference を検証し、path traversal や query・fragment の区切り文字を含む URL を拒否する。リクエストの base URL は生文字列ではなくパース済み URL から導出。OIDC の redirect URI と client ID パターンは URL パスの大文字小文字を区別し、ホスト部は従来どおり区別しない。Auth0 のプロファイルキャッシュはドメイン単位、Cloudflare Access の identity キャッシュはアクセストークン単位（最大1分）。scaffolder は配列値の action input を権限ポリシーで照合し、template / fetch / rename が <code>.git</code> 配下に出力しなくなった。v1.57.2 と v1.57.3 はルーティングの小修正、v1.58.0-next.0 は次期版。</p>
+<p class="links"><a href="https://github.com/backstage/backstage/releases/tag/v1.57.4">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fbackstage%2Fbackstage%2Freleases%2Ftag%2Fv1.57.4">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Pomerium v0.34.2</h3>
+<p><strong>破壊的変更</strong>: なし。<br>Envoy readiness チェックなど内部接続のメモリ・ソケットリークを修正し、Envoy admin 接続をリクエストごとに閉じ、内部 HTTP クライアントが既定の <code>http.Transport</code> 設定を継承するようにした。設定変更ごとに作られて解放されない MCP tracer provider、raft クラスタモードで readiness が永久に成功しない問題も修正。hosted authenticate 用クライアントは <code>certificate_authority</code> とシステムルートの併用、プロキシ環境変数、ドメインの大文字小文字・末尾ドット無視に対応した。<code>.well-known/pomerium</code>・ユーザー情報・エラーページに暗号化したビルド情報を載せ、analytics が利用ライセンスと公式ビルドかを送るようになった。</p>
+<p class="links"><a href="https://github.com/pomerium/pomerium/releases/tag/v0.34.2">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fpomerium%2Fpomerium%2Freleases%2Ftag%2Fv0.34.2">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>cert-manager v1.22.0-alpha.0</h3>
+<p><strong>破壊的変更</strong>: なし（アルファ版、テスト専用）。<br>DNS01 solver ごとに <code>nameservers</code> を指定できるようになり、グローバルの <code>--dns01-recursive-nameservers</code> を上書きできる（plain DNS と DoH に対応）。ACME HTTP01 solver Pod の <code>runtimeClassName</code>、Issuer 単位の ARI 有効化、動的 serving 証明書の期限・更新失敗を警告するメトリクス、Venafi NGTS の <code>workspaceID</code> が入った。DNS キャッシュの無制限な増加、ACME レスポンス本文の 16MiB 上限、CNAME Follow の lookup 失敗時に黙って元名で作ってしまう問題、Server-Side Apply で Certificate のフィールドが落ちる問題、1.21.0 で入った非 cert-manager Secret の informer 取りこぼしを修正。</p>
+<p class="links"><a href="https://github.com/cert-manager/cert-manager/releases/tag/v1.22.0-alpha.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fcert-manager%2Fcert-manager%2Freleases%2Ftag%2Fv1.22.0-alpha.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Argo Workflows v4.1.7 / v4.0.16</h3>
+<p><strong>破壊的変更</strong>: リリースノートに記載なし（upgrading guide 参照）。個別の変更内容も記載がなく、バグ修正と依存更新のみ。</p>
+<p class="links"><a href="https://github.com/argoproj/argo-workflows/releases/tag/v4.1.7">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fargoproj%2Fargo-workflows%2Freleases%2Ftag%2Fv4.1.7">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Helmfile v1.8.6</h3>
+<p><strong>破壊的変更</strong>: なし。<br>同梱 kubectl を v1.35.10、Ubuntu ベースイメージを 26.04 LTS に更新。<code>write-values</code> に <code>--set</code> の上書きが効くようになり、<code>get</code> が <code>map[string]string</code> のキー以降のパスも辿る。キャンセル時の <code>helmexec.Output</code> の nil panic、post-sync のバージョン確認を <code>helm list</code> から <code>helm history</code> に変えて高速化。</p>
+<p class="links"><a href="https://github.com/helmfile/helmfile/releases/tag/v1.8.6">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fhelmfile%2Fhelmfile%2Freleases%2Ftag%2Fv1.8.6">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>HolmesGPT 0.48.0</h3>
+<p><strong>破壊的変更</strong>: なし。<br>macOS のリリースバイナリを macos-15 でビルドするよう変更し、Supabase DAL がログインに使ったキーで realtime に接続する修正、internet toolset の fetch 処理の更新。AI SRE として自宅クラスタの一次調査に使っているので、追随して挙動を見ておく。</p>
+<p class="links"><a href="https://github.com/HolmesGPT/holmesgpt/releases/tag/0.48.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FHolmesGPT%2Fholmesgpt%2Freleases%2Ftag%2F0.48.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Tailscale v1.106.0 / v1.106.1</h3>
+<p><strong>破壊的変更</strong>: なし。<br>リリースノートはバージョン表記のみで個別の記載なし。v1.107.0-pre は開発版。</p>
+<p class="links"><a href="https://github.com/tailscale/tailscale/releases/tag/v1.106.1">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Ftailscale%2Ftailscale%2Freleases%2Ftag%2Fv1.106.1">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>SeaweedFS 4.55 / 4.56</h3>
+<p><strong>破壊的変更</strong>: 明示的な記載はないが、S3 の認可・条件評価まわりに挙動変更が多い。<br>4.56 は S3 Vectors の indexed-only 検索へのオプトイン、S3 Tables / Iceberg のタグ条件キーと削除済みテーブル・ビューのファイル保護、S3 API の既存オブジェクトタグ条件の再評価、ACL grant の Permission 検証、SigV4 ヘッダ値の SDK ごとの Trimall、If-None-Match の弱比較、アップロードのメモリ上限（サイズ admission・503/SlowDown バックプレッシャ・body deadline）、アクセス剥奪時の in-flight リクエスト中断が入った。mount は NFS 再エクスポートのファイルハンドル、<code>-idmap</code> による ID-mapped bind mount、sparse file のマージ修正など。4.55 は S3 Vectors のメタデータ・キー・フィルタ上限の強制、ベクトルエンジンのインデックス付きメタデータキー、S3 API の IAM 条件処理の完成が中心。</p>
+<p class="links"><a href="https://github.com/seaweedfs/seaweedfs/releases/tag/4.56">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fseaweedfs%2Fseaweedfs%2Freleases%2Ftag%2F4.56">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>n8n 2.50.3 / 3.4.1 / 2.50.2 / 2.49.8</h3>
+<p><strong>破壊的変更</strong>: なし。<br>2.50.3 はエージェントチャットの thinking と tool call を1つの activity trace にまとめ、停止した実行をステータス行として表示する。2.50 系では MCP の <code>get_workflow_execution</code> に実行データサイズ上限を適用し、isolate 式エンジンの <code>base64</code> / <code>urlEncode</code> / <code>format</code> / <code>extractUrlPath</code> を旧エンジンと一致させ、アウトバウンド禁止 IP 範囲を拡大した。3.4.1 は core の修正が中心で、失敗したエージェント実行の tool call キャンセル、MCP tool スキーマのキャッシュ、親停止時のサブワークフロー停止、SSH トンネル交代時の維持など。</p>
+<p class="links"><a href="https://github.com/n8n-io/n8n/releases/tag/n8n@2.50.3">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fn8n-io%2Fn8n%2Freleases%2Ftag%2Fn8n%402.50.3">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Open WebUI v0.13.5</h3>
+<p><strong>破壊的変更</strong>: なし。<br>フォルダワークスペースが入り、チャットの横でターミナルのテストとブラウザのアプリ確認ができる（旧 Computer アプリの機能を内蔵）。<code>AGENTS.md</code> / <code>CLAUDE.md</code> をプロジェクト指示として読み、Open Terminal 0.18.0 以降と繋ぐと skills も使える。130MB の PostgreSQL チャットで送信が 34 倍速くなり（10.9→0.32 秒、書き込み 533MB→2KB/メッセージ）、変更したメッセージだけを保存するようになった。モデルルーター、回答横の引用プレビュー、実行中コーディングエージェントへのテキストでの軌道修正、定期タスクが前回以降の返信を読む機能、SSH 越しのリモートコンピュータ、ComfyUI による動画生成も追加。</p>
+<p class="links"><a href="https://github.com/open-webui/open-webui/releases/tag/v0.13.5">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fopen-webui%2Fopen-webui%2Freleases%2Ftag%2Fv0.13.5">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Reloader chart 2.2.21 / 3.0.0-beta.6</h3>
+<p><strong>破壊的変更</strong>: なし（3.0.0 系はベータ）。<br>pod template に付けた exclude アノテーションを尊重し、ServiceMonitor の <code>namespaceSelector</code> を chart の namespace 値に向け、scoped モードの <code>reloadOnCreate</code> で初期リストの追加をスキップする修正。3.0.0-beta.6 は suspend 中の CronJob で Job を作らない修正。</p>
+<p class="links"><a href="https://github.com/stakater/Reloader/releases/tag/chart-v2.2.21">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fstakater%2FReloader%2Freleases%2Ftag%2Fchart-v2.2.21">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Goldilocks v4.16.5</h3>
+<p><strong>破壊的変更</strong>: なし。controller-runtime v0.25.3 への更新と非メジャー依存の更新のみ（バグ修正と依存更新）。</p>
+<p class="links"><a href="https://github.com/FairwindsOps/goldilocks/releases/tag/v4.16.5">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FFairwindsOps%2Fgoldilocks%2Freleases%2Ftag%2Fv4.16.5">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>browserless v2.64.3 / v2.64.4</h3>
+<p><strong>破壊的変更</strong>: なし。BrowserQL ネットワークフィルタの JavaScript 正規表現互換の復帰、URL の先頭・末尾 globstar 対応、puppeteer-core の更新（バグ修正と依存更新）。</p>
+<p class="links"><a href="https://github.com/browserless/browserless/releases/tag/v2.64.4">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fbrowserless%2Fbrowserless%2Freleases%2Ftag%2Fv2.64.4">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Mimir（mimir-distributed Helm chart 6.3.0-weekly.422）</h3>
+<p><strong>破壊的変更</strong>: なし。自動生成の週次チャートリリースで、内容の記載はなし。</p>
+<p class="links"><a href="https://github.com/grafana/mimir/releases/tag/mimir-distributed-6.3.0-weekly.422">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fgrafana%2Fmimir%2Freleases%2Ftag%2Fmimir-distributed-6.3.0-weekly.422">Google 翻訳で読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Kubernetes リリースレポート 2026-11-23]]></title>
             <link>https://ogontaro.github.io/feeds/digest/release/kubernetes/2026-11-23.html</link>

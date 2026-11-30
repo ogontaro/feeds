@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude リリースレポート 2026-11-30</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Claude リリースレポート 2026-11-30</h1>
+<article class="report"><h2>今週のリリース</h2>
+<section class="item">
+<h3>Claude Code v2.1.331–v2.1.332</h3>
+<p><strong>破壊的変更</strong>: なし。ただし v2.1.332 で追加された <code>PreSkillShellCommand</code> フックを設定に書くと、v2.1.331 以前の端末では起動時にダイアログが出る。設定を共有している場合は古い側の挙動に注意。<br>MCP サーバーが配る skills を β で読めるようになり、<code>/</code> メニューに <code>server:skill</code> として並ぶ。読み込み時に skill やコマンド内のインライン shell を拒否できる <code>PreSkillShellCommand</code> は、配布物としての skill を権限境界の内側に置く仕組みで、MCP 経由の指示を扱うなら押さえたい。v2.1.331 では Amazon Bedrock・Google Cloud Agent Platform・Microsoft Foundry・Claude Platform on AWS のターミナルで Code Mode が使えるようになり、<code>claude doctor</code> に API 到達性、LLM リクエスト span に <code>gen_ai.usage.*</code> が加わった。<br>修正は長時間セッションと MCP の安定性が中心。フックが大量出力したときのフリーズ、不正な MCP 応答でツール呼び出しが最大30分ハングする問題、SSE MCP がストリーム再接続後に全ツールを拒否する問題、compaction 失敗の連鎖で「Prompt is too long」になる問題、worktree 移動後に CLAUDE.md と rules が二重送信される問題などを直した。</p>
+<p class="links"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.332">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fanthropics%2Fclaude-code%2Freleases%2Ftag%2Fv2.1.332">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>opencode v2.4.0–v2.4.3</h3>
+<p><strong>破壊的変更</strong>: v2.4.0 が多数含む。画像ツール名が <code>experimental_image_generate</code> → <code>generate_image</code> に変わり（権限ルールは自動移行、保存済みの「常に許可」は再確認）、<code>name@latest</code> や範囲指定のプラグインは起動時と24時間ごとに自動更新される（バージョン固定・タグ・コミット指定は対象外）。GitHub Copilot は <code>GITHUB_TOKEN</code> を読まなくなり <code>COPILOT_GITHUB_TOKEN</code> か OAuth が必要、MCP は最新プロトコルを先に試す（壊れるサーバーは <code>protocol: &quot;legacy&quot;</code>）、TUI は新デザインと新テーマが既定、Code Mode のツールパスが <code>tools.opencode.session.*</code> に改名、TUI プラグインは OpenTUI 0.9.4 以上と <code>registerCodeBlockRenderer</code> の引数変更が必須。v2.4.2 では web fetch の「常に許可」がサイト単位に狭まり、失敗した automation は止まらず次回も走る。アーカイブ済みセッションへの送信はアーカイブを解除し、Plan モードのルールは system prompt に入るため既存セッションはアップグレード後にもう一度適用される。<br>v2.4.0 の目玉はデスクトップ内蔵ブラウザ（Chrome / Edge / Firefox / Safari のサインインと履歴を取り込み、チャットのリンクをサインイン済みで開き、エージェントが同じページを読んで操作する）、automations（タイマー / cron / MCP イベントでプロンプト・スクリプト・shell を実行）、<code>generate_video</code>。v2.4.1〜v2.4.3 では MCP の OAuth と接続プール（Entra の付与スコープ、Google の refresh token）、Code Mode の <code>agent()</code> / <code>llm()</code>（JSON Schema 出力、フラグ付き）、MCP サーバーの skill をバージョンごとに承認する仕組み、<code>generate_image</code> / <code>generate_video</code> を Code Mode 内へ移して毎リクエスト約700トークン削減、サービス階層ごとの料金を含むコスト見積もりが入った。<br>CI で OpenCode Go 経由の API 呼び出しに使う立場では、プラグイン自動更新と Copilot / MCP の既定変更の確認が要る。実験フラグ付きだが <code>/speed</code> とモデルピッカーにサービス階層と相対価格が出るようになり、サブスクの料金・上限を追う材料も増えている。</p>
+<p class="links"><a href="https://github.com/anomalyco/opencode/releases/tag/v2.4.3">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fanomalyco%2Fopencode%2Freleases%2Ftag%2Fv2.4.3">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Orca v1.4.274–v1.4.283 / Android 0.0.71–0.0.72</h3>
+<p><strong>破壊的変更</strong>: v1.4.278 で Gemini CLI のサポートが終了（Google が Antigravity へ誘導）。v1.4.280 では agy の一部機能（使用量メーター、ボットのアバター生成、コミットメッセージなどのソース管理テキスト生成）が削除され、Antigravity は agy CLI か Orca チャット経由のみになる。スマホの新機能はペアリング先ホストも同じ版に更新しないと出ない。Orca Bots は引き続きベータ。<br>今週はモバイルとリモート操作に振れている。1.4.282 でネイティブ Windows on Arm と実験的な Activity inbox（未読のエージェント応答・自分待ち・ボットの入力待ちを一列化）、1.4.281 でチャット開始前の <code>/mcp</code> 確認と Droid / Kimi セッションの再開、1.4.283 で PR レビュー画面の圧縮ヘッダーと、再起動・更新をまたいでボットチャットがツールを保持するようになった。Android 0.0.72 はワークスペースのファイル検索・編集・アップロード、ペアリング先での Orca とエージェント CLI の更新、Claude / Codex / OpenCode / Devin / Antigravity のアカウント切替、10言語化を追加した。<br>複数ホストのエージェントを並行して回す前提の機能（グループ rooms、ボットの automations、ワーカー一覧、使用量上限の通知）が揃ってきており、デスクトップ側も遅延読み込みとメモリ削減を続けている。まずは手元の1台で試し、スマホを遠隔操作の入口にする使い方が現実的。</p>
+<p class="links"><a href="https://github.com/stablyai/orca/releases/tag/v1.4.283">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fstablyai%2Forca%2Freleases%2Ftag%2Fv1.4.283">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Codex CLI 0.173.0-alpha.5 / 0.174.0-alpha.1–9</h3>
+<p><strong>破壊的変更</strong>: なし（いずれもアルファ版）。<br>リリースノート未記載のためバグ修正と依存更新のみ。</p>
+<p class="links"><a href="https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.9">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fopenai%2Fcodex%2Freleases%2Ftag%2Frust-v0.174.0-alpha.9">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>GitHub MCP Server v2.3.0</h3>
+<p><strong>破壊的変更</strong>: <code>thread_resolution_reason</code> の機能フラグが削除され、ツールスキーマの締め直しと「自動化の確認は削除時のみ」への変更が入った。フラグや旧スキーマに依存した呼び出しは見直しが要る。<br>Dependabot・code scanning・secret scanning の各アラートを更新するツールが追加され、MCP 経由のエージェントがセキュリティアラートを書き換えられるようになった。読み取り中心だった GitHub MCP の権限境界が広がるため、公開するツールを絞るか書き込み系を分ける整理が要る。実験的な PR アーティファクトツール、Swift のグローバルアドバイザリ対応、Gemini プラグインのマニフェスト追加も入った。</p>
+<p class="links"><a href="https://github.com/github/github-mcp-server/releases/tag/v2.3.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fgithub%2Fgithub-mcp-server%2Freleases%2Ftag%2Fv2.3.0">Google 翻訳で読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

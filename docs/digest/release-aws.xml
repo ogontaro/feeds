@@ -4,11 +4,24 @@
         <title>AWS リリースレポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>AWS 系ツールの週次リリースまとめ（Claude が注目リリースを選定）</description>
-        <lastBuildDate>Mon, 23 Nov 2026 03:01:44 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 03:42:32 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各リリースノートの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[AWS リリースレポート 2026-11-30]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/release/aws/2026-11-30.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/release/aws/2026-11-30.html</guid>
+            <pubDate>Mon, 30 Nov 2026 22:30:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今週のリリース</h2>
+<section class="item">
+<h3>aws-load-balancer-controller v3.7.0</h3>
+<p><strong>破壊的変更</strong>: なし(CRD の再適用と IAM 権限の追加が必須)。Gateway API の卒業は今回も見送られ、内蔵 CRD は v1.6.0 のまま据え置き。アップグレード時は AWS 版 CRD と Gateway API CRD の両方を再適用し、IAM ポリシーに <code>ec2:ValidateSecurityGroupQuotasForInterface</code> を追加する必要がある。この権限がないと、セキュリティグループのクォータ検証が入ったロードバランサ作成・SG 変更が失敗する。<br>Terraform で EKS の IAM を管理している場合は、コントローラのバージョンを上げる前にポリシー差分を先に当てておくと安全。注目機能は NLB の mTLS(クライアント証明書認証)と証明書 identity フィルタで、クライアント認証を LB にオフロードできる。ソース IP リスナールールによる NLB のデュアルスタック振り分け、TargetGroupBinding の GENEVE(Gateway Load Balancer)対応も追加された。修正は IngressGroup の namespace 終了時のブロック解消、gated Pod 除外時の IP モード TGB 再キュー、静的マニフェストへの readinessProbe 追加など。</p>
+<p class="links"><a href="https://github.com/kubernetes-sigs/aws-load-balancer-controller/releases/tag/v3.7.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fkubernetes-sigs%2Faws-load-balancer-controller%2Freleases%2Ftag%2Fv3.7.0">Google 翻訳で読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[AWS リリースレポート 2026-11-23]]></title>
             <link>https://ogontaro.github.io/feeds/digest/release/aws/2026-11-23.html</link>

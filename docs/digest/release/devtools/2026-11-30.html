@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>開発ツール リリースレポート 2026-11-30</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>開発ツール リリースレポート 2026-11-30</h1>
+<article class="report"><h2>今週のリリース</h2>
+<section class="item">
+<h3>mise v2026.11.15（+ 同梱クレート 2026.11.15 / mise-lsp v2026.11.2）</h3>
+<p><strong>破壊的変更</strong>: <code>ubi:</code> バックエンドがセキュリティ上の理由で削除された。<code>github:</code>（または <code>gitlab:</code>）へ書き換えて <code>mise install</code> → <code>mise lock</code> で lock を作り直す必要がある。新しい lockfile は format revision 5 になり、古い mise では読めない（既存の lockfile は <code>mise lock --upgrade</code> まで現行 revision のまま）。<code>npm:</code> の tarball ツールは完全な SHA-256 でバージョン管理されるため、旧 16 桁バージョンで固定していたものは <code>mise up</code> が要る。trust も厳格化され、相対パスの <code>trusted_config_paths</code> は無視、共有ファイルへの symlink な <code>mise.toml</code> はプロジェクトで <code>mise trust</code> が必要、paranoid モードはリンクされた設定を拒否する。<br>今回の大半はセキュリティ強化で、信頼していない checkout・lockfile・ダウンロード先・プラグインができることを絞り、checksum / 署名 / attestation はインストール対象のリリースとの厳密一致を要求する。検証は fail closed なので、以前は黙って進んだ install や <code>mise lock</code> がエラーで止まり得る。CI や共用マシンを上げる前に Breaking Changes を読むこと。ターミナルで自分が打ったコマンドはそのプロジェクトの設定を信頼するようになり、<code>mise trust --worktrees</code>、<code>npm:</code> ツールの node オプション、グローバル Git 設定、bootstrap の LaunchDaemons・ホスト別テンプレート値、FreeBSD バイナリ（ベストエフォート）が入った。同日に出た vfox / mise-util / mise-ui / mise-system 系 / mise-sigstore / mise-settings / mise-oci / mise-lsp はバージョンだけのリリースで、内容は本体に含まれる。開発環境を mise で宣言しているので、まず <code>ubi:</code> を使っていないか確認したい。</p>
+<p class="links"><a href="https://github.com/jdx/mise/releases/tag/v2026.11.15">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fjdx%2Fmise%2Freleases%2Ftag%2Fv2026.11.15">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Docker Engine v29.10.1</h3>
+<p><strong>破壊的変更</strong>: なし。<br>CVE-2026-135844（user / group / ID マッピングファイル解析時の無制限読み取り）と CVE-2026-135124（<code>docker cp</code> でコンテナへコピー中、コンテナ内プロセスが read-only bind mount を書き込み可能にし、ホスト側ディレクトリを変更できる）を修正。<code>Expect: 100-continue</code> 付きビルドコンテキストで &quot;http: invalid Read on closed Body&quot; になる問題、<code>kernel.apparmor_restrict_unprivileged_unconfined=1</code> の新しい Ubuntu で既定 AppArmor プロファイルが同一コンテナ内プロセスの signal / trace を妨げる問題も直した。BuildKit は v0.35.1。Swarm ネットワークの endpoint 削除競合と、存在しない endpoint による <code>docker network rm</code> の &quot;has active endpoints&quot; も修正している。コンテナ開発の土台なので、Ubuntu 新しめのホストは早めに当てたい。</p>
+<p class="links"><a href="https://github.com/moby/moby/releases/tag/docker-v29.10.1">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fmoby%2Fmoby%2Freleases%2Ftag%2Fdocker-v29.10.1">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>GitHub CLI 2.106.0</h3>
+<p><strong>破壊的変更</strong>: <code>gh auth logout</code> が選択中アカウントの OAuth トークンを取り消すようになり、Git の credential helper に保存された HTTPS 資格情報も消す。従来のローカル削除だけにしたいときは <code>--no-revoke</code> を付ける。<br>7 件のセキュリティ修正。C1 制御文字を中和できていなかったため <code>gh repo read-file</code> / <code>gh api</code> などで信頼できない出力が端末に届き得た件、verbose / API デバッグログが制御文字を印字した件、<code>gh codespace ports</code> のラベル、<code>gh agent-task view --log</code> のツール呼び出し名、<code>gh skill install/search</code> のリモート本文、インストール済みと同名のスキルを別リポジトリから入れる <code>gh skill update</code>、悪意ある Codespace へ接続した際に localhost の cookie と開発サービスを晒す <code>gh codespace jupyter</code>。GHES 3.23 未満では有効期限付き資格情報の要求が <code>invalid_scope</code> で失敗せず、警告付きで無期限トークンにフォールバックする。ワークフローで gh を使っているので、このリリースは早めに上げる。</p>
+<p class="links"><a href="https://github.com/cli/cli/releases/tag/v2.106.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fcli%2Fcli%2Freleases%2Ftag%2Fv2.106.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Node.js v27.0.0-alpha.0.2.0（Alpha）</h3>
+<p><strong>破壊的変更</strong>: 次期メジャーのアルファ版で本番不可。<code>util.TextDecoder</code> / <code>util.TextEncoder</code> が非推奨になり、TLS の renegotiation もドキュメント上非推奨（<code>allowRenegotiation</code> でオプトイン）。<br><code>node:sqlite</code> が stable になり、<code>statement.columnCount</code> と SQLite 非対応時の <code>ERR_NO_SQLITE</code> が入った。<code>--process-timeout</code> が卒業して worker も対象になり、http2 に <code>writeProcessing</code>・<code>setHeaders</code>・informational ヘッダのコールバック、<code>os.guessFileDescriptorType</code>、BoringSSL 経由の SLH-DSA が追加された。npm 12.2.3、V8 15.6、zstd 1.6.0 へ更新。mise でバージョンを固定しているなら 27 系へは上げず、LTS のパッチを待つ。</p>
+<p class="links"><a href="https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fnodejs%2Fnode%2Freleases%2Ftag%2Fv27.0.0-alpha.0.2.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Zellij v0.46.1</h3>
+<p><strong>破壊的変更</strong>: なし。<br>0.46.0 で出た問題を直すパッチだが、<code>zellij events</code> CLI コマンドが入り、プラグインと同じようにペイン生成・タブ並べ替え・フォーカス変更などのイベントを構造化 JSON で購読できる。tmux / Zellij の設定を自分で組んでいるので、ステータスバーや外部ツール連携を CLI から組めるのがうれしい。</p>
+<p class="links"><a href="https://github.com/zellij-org/zellij/releases/tag/v0.46.1">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fzellij-org%2Fzellij%2Freleases%2Ftag%2Fv0.46.1">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Devbox 0.23.0</h3>
+<p><strong>破壊的変更</strong>: 明示的な記載はないが、プロジェクトを必要としないコマンドが <code>devbox init</code> なしで動くようになり、空文字を設定するときに存在しないキーを追加しなくなった。<br><code>devbox.json</code> とプラグインの env で <code>${VAR:-default}</code> が使えるようになった。<code>/bin/sh</code> を POSIX シェルとして検出して <code>devbox shell</code> が <code>ENV</code> を設定する修正、死んだ pip ビルトインマッピングの削除も入る。リリースは週次で自動化され、feat コミットがあればマイナーが上がる運用に変わった。mise と併用しているので、env にデフォルト値が書ける点を追っておく。</p>
+<p class="links"><a href="https://github.com/jetify-com/devbox/releases/tag/0.23.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fjetify-com%2Fdevbox%2Freleases%2Ftag%2F0.23.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>uv 0.13.10</h3>
+<p><strong>破壊的変更</strong>: なし（パッチ）。GHSA-vjvj-3m3f-fgmm の修正を含む。<br><code>uv.lock</code> の依存 requirement が固定済みパッケージのバージョンと一致するかを検証し、<code>--locked</code> で弾かれたときに何を更新すべきか説明し、パッケージエントリが欠けた依存を報告するようになった。マネージド CPython を 3.11.18 / 3.12.16 / 3.13.18 / 3.14.10 / 3.15.2 / 3.16.0a2 に更新。プレビューで、プロキシ index を使いつつ lockfile は上流 index へ戻せる可逆な artifact URL が入った。壊れた ZIP の compressed size が一致しない wheel の拒否、libc・macOS バージョン・<code>pyvenv.cfg</code> 変更時のインタプリタ情報の更新も修正。</p>
+<p class="links"><a href="https://github.com/astral-sh/uv/releases/tag/0.13.10">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fastral-sh%2Fuv%2Freleases%2Ftag%2F0.13.10">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Biome CLI v2.6.9</h3>
+<p><strong>破壊的変更</strong>: なし（追加ルールはすべて nursery で既定オフ）。<br>nursery に型情報を使う <code>noArrayDelete</code>（配列要素への <code>delete</code> を <code>splice()</code> に直す unsafe fix 付き）、<code>noImmediateMutation</code>、<code>noUselessDefaultAssignment</code>、<code>noUselessNestedTernary</code>、<code>noUselessSetConstruction</code>、<code>noUselessBind</code> が入った。テスト系では <code>noExpectToHaveBeenCalledOnce</code>、<code>noReturnInTest</code>、<code>noTestHooks</code>、<code>noTestGlobals</code>、<code>noJasmineGlobals</code>、Tailwind では <code>noTailwindConflictingClasses</code>、<code>node:sqlite</code> では <code>noUnsafeSqliteInterpolation</code>。<code>mise run lint</code> の Biome は既定設定のままなので、nursery を有効にしない限り挙動は変わらない。</p>
+<p class="links"><a href="https://github.com/biomejs/biome/releases/tag/%40biomejs%2Fbiome%402.6.9">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fbiomejs%2Fbiome%2Freleases%2Ftag%2F%2540biomejs%252Fbiome%25402.6.9">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Neovim nightly（v0.13.0-dev-2223+gf931bb9bf9）</h3>
+<p><strong>破壊的変更</strong>: なし（開発版）。<br>自動ビルドの nightly で、リリースノートはビルド情報とインストール手順のみ。変更点はリポジトリの changelog / <code>:help news</code> を参照。</p>
+<p class="links"><a href="https://github.com/neovim/neovim/releases/tag/nightly">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fneovim%2Fneovim%2Freleases%2Ftag%2Fnightly">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Yazi nightly</h3>
+<p><strong>破壊的変更</strong>: なし。<br>nightly ビルド（commit a7293f9）で、個別のリリースノートはなく changelog はリポジトリの Unreleased 節。常用しているならタグ付きリリースを待つ。</p>
+<p class="links"><a href="https://github.com/sxyazi/yazi/releases/tag/nightly">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fsxyazi%2Fyazi%2Freleases%2Ftag%2Fnightly">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Ghostty vt-1.0.2 / Tip</h3>
+<p><strong>破壊的変更</strong>: なし。<br><code>libghostty-vt</code> 1.0.2 はバージョン表記のみ。Tip は main のテスト通過ごとに作られる nightly で、内容の記載はビルド手順と Wasm ビルド（<code>ghostty-vt.wasm</code> 推奨）の説明のみ。タグ付きリリースを使う。</p>
+<p class="links"><a href="https://github.com/ghostty-org/ghostty/releases/tag/vt-1.0.2">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fghostty-org%2Fghostty%2Freleases%2Ftag%2Fvt-1.0.2">Google 翻訳で読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>
