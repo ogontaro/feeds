@@ -1513,3 +1513,5 @@
 {"date":"2026-11-29T17:57:40.437Z","id":"CVE-2026-138288","kev":false,"reported":false}
 {"date":"2026-11-29T17:57:40.437Z","id":"CVE-2026-138289","kev":false,"reported":false}
 {"date":"2026-11-29T17:57:40.437Z","id":"CVE-2026-138378","kev":false,"reported":false}
+{"date":"2026-11-30T00:25:53.895Z","id":"CVE-2026-138445","kev":false,"reported":false}
+{"date":"2026-11-30T00:25:53.895Z","id":"CVE-2026-138290","kev":false,"reported":true,"title":"D-Link DSL-2640B の IP フィルタ設定で OS コマンドインジェクションを実行される","urgency":"watch"}

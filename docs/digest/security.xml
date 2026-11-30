@@ -4,11 +4,25 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Sun, 29 Nov 2026 17:57:40 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 00:25:53 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[監視] D-Link DSL-2640B の IP フィルタ設定で OS コマンドインジェクションを実行される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-138290.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-138290.html#2026-11-30T00:25:53.895Z</guid>
+            <pubDate>Mon, 30 Nov 2026 00:25:53 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>D-Link DSL-2640B の IP フィルタ設定で OS コマンドインジェクションを実行される</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.3 の Critical だが CISA KEV には未収載で、実際の悪用は未確認。ネットワーク機器（ルーター）の Critical として「監視」に分類した。自宅インフラの構成リストに本製品は含まれていない。</p>
+<p>D-Link DSL-2640B 3.0.6.0.41 の IP フィルタ機能（scoutflt/scinflt）で、srcAddr 引数を細工すると OS コマンドを注入できる。認証不要のリモートから攻撃可能とされ、エクスプロイトは公開済みで悪用される可能性がある。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> 自宅で D-Link DSL-2640B を稼働させている場合は、ベンダーのアドバイザリで修正版の有無を確認する。修正版が無い場合は外部からの管理画面アクセスを遮断し、代替機器への置き換えを検討する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138290">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[監視] D-Link R15 のアップロード処理でリモートから OS コマンドを実行される]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-138165.html</link>
@@ -832,20 +846,6 @@
 <p>Check Point の Firewall / Security Management Server などで、Gaia OS の DynamicCLI デーモンが root で動作し、接続プロセスを認証しない world-writable なローカルソケットを待ち受けている。認証済みのローカルユーザーがそのソケットにコマンドを送ると、root 権限で実行されてしまう。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、適用する。該当製品を運用している場合は、ローカルログインユーザーの権限を最小化しておく。</p>
 <p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-123039">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] UnrealIRCd でリンクサーバー間コマンドを注入されサーバー権限で実行される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-114713.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-114713.html#2026-11-13T19:51:23.992Z</guid>
-            <pubDate>Fri, 13 Nov 2026 19:51:23 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>UnrealIRCd でリンクサーバー間コマンドを注入されサーバー権限で実行される</h3>
-<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-11-13 追加され、実際の悪用が確認されている。EPSS 0.003。UnrealIRCd は自宅インフラの構成に無いため、KEV だが該当しない項目として「今週中」とする。</p>
-<p>UnrealIRCd の区切り文字の処理不備により、2つ以上のリンクされたサーバーがあるネットワーク上の任意のユーザーが、サーバー間コマンドを注入できる。注入したコマンドはサーバー権限で実行される。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、適用する。該当する IRC サーバーを運用している場合は、リンク構成と外部公開範囲を見直す。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-114713">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>
