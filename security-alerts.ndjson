@@ -1515,3 +1515,25 @@
 {"date":"2026-11-29T17:57:40.437Z","id":"CVE-2026-138378","kev":false,"reported":false}
 {"date":"2026-11-30T00:25:53.895Z","id":"CVE-2026-138445","kev":false,"reported":false}
 {"date":"2026-11-30T00:25:53.895Z","id":"CVE-2026-138290","kev":false,"reported":true,"title":"D-Link DSL-2640B の IP フィルタ設定で OS コマンドインジェクションを実行される","urgency":"watch"}
+{"date":"2026-11-30T13:57:34.597Z","id":"CVE-2026-138417","kev":false,"reported":false}
+{"date":"2026-11-30T13:57:34.597Z","id":"CVE-2026-138366","kev":false,"reported":false}
+{"date":"2026-11-30T13:57:34.597Z","id":"CVE-2026-138392","kev":false,"reported":false}
+{"date":"2026-11-30T13:57:34.597Z","id":"CVE-2026-138355","kev":false,"reported":false}
+{"date":"2026-11-30T13:57:34.597Z","id":"CVE-2026-138361","kev":false,"reported":false}
+{"date":"2026-11-30T13:57:34.597Z","id":"CVE-2026-138362","kev":false,"reported":false}
+{"date":"2026-11-30T13:57:34.597Z","id":"CVE-2026-138365","kev":false,"reported":false}
+{"date":"2026-11-30T13:57:34.597Z","id":"CVE-2026-138391","kev":false,"reported":false}
+{"date":"2026-11-30T13:57:34.597Z","id":"CVE-2026-127148","kev":false,"reported":false}
+{"date":"2026-11-30T13:57:34.597Z","id":"CVE-2026-138407","kev":false,"reported":false}
+{"date":"2026-11-30T13:57:34.597Z","id":"CVE-2026-138424","kev":false,"reported":false}
+{"date":"2026-11-30T13:57:34.597Z","id":"CVE-2026-81068","kev":false,"reported":false}
+{"date":"2026-11-30T13:57:34.597Z","id":"CVE-2026-138354","kev":false,"reported":false}
+{"date":"2026-11-30T13:57:34.597Z","id":"CVE-2026-138357","kev":false,"reported":false}
+{"date":"2026-11-30T13:57:34.597Z","id":"CVE-2026-138358","kev":false,"reported":false}
+{"date":"2026-11-30T13:57:34.597Z","id":"CVE-2026-138416","kev":false,"reported":false}
+{"date":"2026-11-30T13:57:34.597Z","id":"CVE-2026-138356","kev":false,"reported":false}
+{"date":"2026-11-30T13:57:34.597Z","id":"CVE-2026-127071","kev":false,"reported":false}
+{"date":"2026-11-30T13:57:34.597Z","id":"CVE-2026-126628","kev":false,"reported":false}
+{"date":"2026-11-30T13:57:34.597Z","id":"CVE-2026-80278","kev":false,"reported":false}
+{"date":"2026-11-30T13:57:34.597Z","id":"CVE-2026-80279","kev":false,"reported":false}
+{"date":"2026-11-30T13:57:34.597Z","id":"CVE-2026-80304","kev":false,"reported":false}
