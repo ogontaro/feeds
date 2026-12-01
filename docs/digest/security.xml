@@ -4,11 +4,39 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Mon, 30 Nov 2026 13:57:34 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 05:53:54 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[今週中] Rejetto HTTP File Server (HFS) の弱い乱数生成で管理者セッションを偽造され任意コード実行]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-61500.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-61500.html#2026-12-01T05:53:54.887Z</guid>
+            <pubDate>Tue, 01 Dec 2026 05:53:54 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Rejetto HTTP File Server (HFS) の弱い乱数生成で管理者セッションを偽造され任意コード実行</h3>
+<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-11-30 追加され、実際の悪用が確認されている。EPSS は 0.023 と低く、CVSS は不明。Rejetto HFS は自宅インフラの構成に無いため、基準の「KEV だが自宅インフラには該当しない」に該当し今週中とする。</p>
+<p>Rejetto HFS は暗号学的に弱い疑似乱数生成器を使用しており、未認証のリモート攻撃者がログイン応答の予測可能な値からセッションクッキーの署名鍵を復元できる。復元した鍵で管理者のセッションクッキーを偽造し、server_code 設定機能を通じて任意のコードを実行できる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> HFS を使用している場合はベンダーのアドバイザリで修正版を確認し、CISA KEV の推奨に従って緩和策を適用する。使用していない場合は対応不要。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-61500">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[今週中] TYPO3 CMS のエラーメッセージ情報漏えいでアップロード先パスが露出し XSS に発展]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-125160.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-125160.html#2026-12-01T05:53:54.887Z</guid>
+            <pubDate>Tue, 01 Dec 2026 05:53:54 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>TYPO3 CMS のエラーメッセージ情報漏えいでアップロード先パスが露出し XSS に発展</h3>
+<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-11-30 追加され、実際の悪用が確認されている。EPSS は 0.005 と低く、CVSS は不明。TYPO3 は自宅インフラの構成に無いため、基準の「KEV だが自宅インフラには該当しない」に該当し今週中とする。</p>
+<p>TYPO3 CMS が詳細なエラーメッセージを生成するため、未認証のリモート攻撃者がアップロードストレージのパスを特定し、自身がアップロードしたファイルの公開 URL を割り出せる。影響する設定では、これがクロスサイトスクリプティングにつながる可能性がある。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> TYPO3 を使用している場合はベンダーのアドバイザリで修正版を確認する。使用していない場合は対応不要。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-125160">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[監視] D-Link DSL-2640B の IP フィルタ設定で OS コマンドインジェクションを実行される]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-138290.html</link>
@@ -818,34 +846,6 @@
 <p>Zyxel DX3301-T0 / EX3301-T0 のファームウェア 5.50(ABVY.8.3)C0 までに、libclinkc.so の領域外書き込みの脆弱性がある。細工した HTTP リクエストを送る未認証の攻撃者が権限を昇格し、任意のコマンドを実行できる可能性がある。これらの機器では WAN 側からのアクセスが既定で無効になっている。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> 使用中のルーターが DX3301-T0 / EX3301-T0 で、ファームウェアが 5.50(ABVY.8.3)C0 以前か確認する。該当する場合はベンダーのアドバイザリで修正版ファームウェアを確認する。WAN 側を外部公開している場合は優先して確認する。</p>
 <p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-79614">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Cyrus SASL 2.1.28 までの SRP サーバーで認証バイパス]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-129483.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-129483.html#2026-11-15T16:28:01.536Z</guid>
-            <pubDate>Sun, 15 Nov 2026 16:28:01 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Cyrus SASL 2.1.28 までの SRP サーバーで認証バイパス</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.1 の Critical だが、CISA KEV には未追加で EPSS も不明のため、実際の悪用はまだ確認されていない。自宅インフラの構成に Cyrus SASL の記載は無いが、Linux 上で広く使われる認証ライブラリであり、メールや LDAP 系のコンテナ経由で間接的に含まれる可能性があるため「監視」とする。</p>
-<p>Cyrus SASL 2.1.28 までの SRP サーバー実装に認証バイパスの脆弱性がある。SRP を用いた認証を有効にしているサービスでは、正しい資格情報を持たない相手が認証を通過できてしまう可能性がある。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、影響するバージョンであれば更新する。SRP を有効にしているサービスがある場合は、修正版が出るまで SRP の無効化も検討する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-h9fw-9v74-m2cr">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] Check Point 製品の Gaia OS DynamicCLI でローカルユーザーが root 権限を取得される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-123039.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-123039.html#2026-11-13T19:51:23.992Z</guid>
-            <pubDate>Fri, 13 Nov 2026 19:51:23 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Check Point 製品の Gaia OS DynamicCLI でローカルユーザーが root 権限を取得される</h3>
-<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-11-13 追加され、実際の悪用が確認されている。EPSS 0.013。Check Point 製品は自宅インフラの構成に無いため、KEV だが該当しない項目として「今週中」とする。</p>
-<p>Check Point の Firewall / Security Management Server などで、Gaia OS の DynamicCLI デーモンが root で動作し、接続プロセスを認証しない world-writable なローカルソケットを待ち受けている。認証済みのローカルユーザーがそのソケットにコマンドを送ると、root 権限で実行されてしまう。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、適用する。該当製品を運用している場合は、ローカルログインユーザーの権限を最小化しておく。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-123039">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>
