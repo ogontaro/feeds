@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude 日次レポート 2026-12-01</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Claude 日次レポート 2026-12-01</h1>
+<article class="report"><h2>Claude / Claude Code（1 本）</h2>
+<section class="item">
+<h3>Claude Code v2.1.333 — /code-review が REVIEW.md に対応、--allowedTools にも破壊的変更</h3>
+<p><code>/code-review</code> がリポジトリのデフォルトブランチ直下の REVIEW.md を読むようになり、GitHub 上のコードレビューと同じルールをプルリクエスト前に手元で適用できるようになった。あわせて <code>--allowedTools</code> の指定方法が変わる破壊的変更が入っており、CI やスクリプトで許可ツールを固定しているなら先に確認したい。REVIEW.md が実際に使われる条件まで実機で検証しており、レビュー手順をリポジトリ側に寄せていく流れを試す起点になる。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/20261201-cc-updates-v2-1-333/">記事を読む</a></p>
+</section>
+<h2>新ツール・サブスク（1 本）</h2>
+<section class="item">
+<h3>Rust 製のコーディングエージェント jcode — 群れ（swarm）前提の設計を解説</h3>
+<p>Rust で書かれたコーディングエージェント jcode を、複数のエージェントを群れとして動かすという切り口から解説した記事。単体のエージェントをどこで並行に走らせ、どう結果をまとめるかは、Claude Code のサブエージェントやワークフローを組むときの比較材料になる。新しいツールは、何を課題として立てて設計されているかの違いがいちばん参考になる。</p>
+<p class="links"><a href="https://pasqualepillitteri.it/en/news/38116/jcode-explained-rust-coding-agent-swarms">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fpasqualepillitteri.it%2Fen%2Fnews%2F38116%2Fjcode-explained-rust-coding-agent-swarms">Google 翻訳で全文を読む</a></p>
+</section>
+<h2>AI 開発トレンド（3 本）</h2>
+<section class="item">
+<h3>仕様を書けば AI 開発の品質は上がるのか — 研究結果と運用コストから考える</h3>
+<p>仕様を先に書くことが品質に効くという前提を、研究結果と日々の運用コストの両面から検証している。Spec-Driven Development を「書けば良くなる」で終わらせず、どこまで書くか、その維持にどれだけコストをかけるかの判断材料になる。指示ファイルや仕様を開発フローに組み込むときの、現実的な落としどころを探したいときに読む価値がある。</p>
+<ul>
+<li><a href="https://x.com/qiitapoi/status/2127314735490044126">qiitapoi のポスト</a></li>
+<li><a href="https://qiita.com/figueiredoluiz/items/031dd836c33b9fcb1fe9">記事を読む</a></li>
+</ul>
+</section>
+<section class="item">
+<h3>AI コーディングエージェントの 30 日間を監査 — 23 万 6 千アクションを誰が承認したか</h3>
+<p>30 日間で 23 万 6734 件のアクションを、誰がどう承認したかを実際のログから数えた記録。承認が形骸化すれば権限設定は意味を失うという、エージェントの権限境界を運用するうえでの核心を突いている。auto 承認や許可リストを広げる前に、人間が何を確認すべきかを見直す材料になる。</p>
+<p class="links"><a href="https://dev.to/samthebuilder_eth/i-audited-30-days-of-my-ai-coding-agent-here-is-who-approved-236734-actions-2bh8">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fsamthebuilder_eth%2Fi-audited-30-days-of-my-ai-coding-agent-here-is-who-approved-236734-actions-2bh8">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>AI エージェントはあなたのウェブサイトをどう読み、どう操作するのか</h3>
+<p>API や CLI、MCP サーバーを用意していなくても、エージェントは人間向けのウェブサイトを直接読み、操作し始めている。直接取得と Markdown 変換、エッジでの識別（Web Bot Auth や x402）、browser use のコストと脆弱性の壁、ページ自身がツールを公開する WebMCP まで、4 つの経路を整理していて、エージェントに読ませる側の設計を考える出発点になる。今日からできる準備までまとまっている。</p>
+<ul>
+<li><a href="https://x.com/agektmr/status/2127268634963955928">agektmr のポスト</a></li>
+<li><a href="https://blog.agektmr.com/ja/2026/11/ai-agent-web-browsing.html">リンク先を読む</a></li>
+</ul>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

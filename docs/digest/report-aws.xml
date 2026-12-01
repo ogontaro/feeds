@@ -4,11 +4,44 @@
         <title>AWS 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>AWS 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Mon, 30 Nov 2026 03:26:05 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 10:42:59 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[AWS 日次レポート 2026-12-01]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-01.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-01.html</guid>
+            <pubDate>Tue, 01 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 5 本</h2>
+<section class="item">
+<h3>AWS、アイデアからアプリまでを作る開発者向けの新しい道筋を発表</h3>
+<p>re:Invent に合わせて、開発者とコーディングエージェントがアイデアからアプリまで進むための発表がまとまった。モダンな Web アプリのデプロイ向けに刷新した AWS Amplify、チーム向けの Kiro Crew、AWS Emulator、Lambda Web Functions などが含まれる。エージェントを前提にした開発者向けツールがどの方向へ向かうのかを一度に見渡せる。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Faws%2Faws-builds-new-paths-from-idea-to-app-for-developers%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Amazon Bedrock Guardrails、stateful guardrails のプレビュー申請を開始</h3>
+<p>システムプロンプトとセッション履歴を使って各リクエストを評価する stateful guardrails のプレビュー申請が始まった。攻撃に似た通常の指示での誤検知を減らせるほか、複数ターンに分散した攻撃や悪意ありとされた通信先への接続の検出に役立つ。エージェントを外部に公開するときの安全側の設計に直結する機能なので、権限境界の設計と併せて押さえておきたい。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/amazon-bedrock-guardrails-stateful-preview/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Amazon Bedrock AgentCore Runtime が x86_64 アーキテクチャに対応</h3>
+<p>linux/amd64 向けにビルドしたイメージを使い、cpuConfigurations に X86_64 を指定して東京リージョンに Runtime を作成した検証記事。コンテナ内の platform.machine() が x86_64 を返すことまで確認している。これまで ARM 前提だったイメージをそのままエージェント基盤に載せられるため、既存資産からの移行コストを見積もる材料になる。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/agentcore-runtime-x86-support/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Amazon EBS、プロビジョニング容量ではなく実使用量に課金する Adaptive Volumes を発表</h3>
+<p>プロビジョニングしたボリュームサイズではなく、実際に保存しているデータ量に対して課金する Adaptive Volumes が登場した。将来の成長を見越して大きめに取っておいても未使用分を払わずに済み、リサイズや低コスト層へのデータ移動の手間も減る。IaC でストレージを宣言的に管理している場合、サイジングとコスト見積もりの前提が変わるので早めに確認したい。</p>
+<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Febs-adaptive-volumes">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Amazon EBS、マルチ AZ ボリュームをサポート</h3>
+<p>gp3 と io2 で、書き込みを同一リージョン内の 2 つの独立した AZ に同期レプリケーションできるようになった。計画停止や予期しない障害があってもデータが利用可能なまま残り、アプリ側でクロス AZ レプリケーションを自前で組む必要がなくなる。AWS Elastic Disaster Recovery も対応し、フェイルオーバー後は再インストールなしで同じソースサーバーのレプリケーションを続けられる点まで含めて、DR 設計の選択肢として押さえておきたい。</p>
+<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Febs-multi-az-volumes">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[AWS 日次レポート 2026-11-30]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-30.html</link>
@@ -921,39 +954,6 @@
 <h3>Aurora serverless の最大容量が 384 ACU に拡大</h3>
 <p>上限が 256 ACU から 50% 増え、1 つのデータベースで最大 768 GiB までスケールできるようになった。ピークの読めないバッチや一時的な検証環境で、事前にインスタンスクラスを選ばずに済ませる選択肢が広がる。ワークロードが終われば 0 まで戻るため、コスト最適化の観点でも押さえておきたい変更。</p>
 <p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/10/aurora-serverless-supports-384-acu/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F10%2Faurora-serverless-supports-384-acu%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[AWS 日次レポート 2026-10-27]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-10-27.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-10-27.html</guid>
-            <pubDate>Tue, 27 Oct 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 5 本</h2>
-<section class="item">
-<h3>Amazon Bedrock の GPT-6.1 Terra を試す — グローバル推論プロファイルと Sol 比半額の料金</h3>
-<p>新モデルの追加という事実より、グローバル推論プロファイル経由で Converse / Responses / Chat Completions のどこからでも呼べること、そして同ファミリーの Sol に対して Standard 料金が半額であることが実務に効く。日常的な大量処理を Sol から Terra に寄せられるかを、実際のトークン単価で見積もるための一次情報になる。</p>
-<p class="links"><a href="https://dev.classmethod.jp/articles/bedrock-openai-gpt61-terra/">記事を読む</a></p>
-</section>
-<section class="item">
-<h3>Amazon EKS の開発者プラットフォームで DORA 4 指標を自動計測する</h3>
-<p>内部開発者プラットフォームの効果を定量的に示せない、という platform チームの悩みに対して、Argo CD・Argo Rollouts・Apache DevLake・Grafana という既存スタックの組み合わせで DORA 4 指標を自動収集する具体例。IDP への投資を経営層に説明する材料と、計測を運用に埋め込む設計の両方が持ち帰れる。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/containers/measuring-developer-experience-on-an-amazon-eks-developer-platform/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fcontainers%2Fmeasuring-developer-experience-on-an-amazon-eks-developer-platform%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Amazon Bedrock 上の OpenAI モデルでプロンプトキャッシュを効かせるパターン</h3>
-<p>エージェントは 1 ステップごとに文脈全体を読み直すため、入力コストと遅延がターン数に比例して膨らむ。ツール定義・指示・履歴のうち変わらない部分をキャッシュに載せる設計は、Bedrock で OpenAI 系モデルをエージェントに組み込む際のコスト最適化の定石として押さえておきたい。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/groundhog-day-for-ai-agents-prompt-caching-patterns-for-using-openai-models-on-amazon-bedrock/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fgroundhog-day-for-ai-agents-prompt-caching-patterns-for-using-openai-models-on-amazon-bedrock%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>CDK で構築する Bedrock マネージド Knowledge Base 上のエージェント型検索</h3>
-<p>2 つの Knowledge Base をルーティングし、AgentCore Gateway 経由で検索して引用付きで回答する構成を、7 層の可観測性とオンデマンド／継続評価まで含めて 1 つの CDK アプリにまとめている。RAG を PoC から本番に上げるときに必ず問題になる「評価」と「どこで失敗したか見えるか」の設計を、そのまま雛形として参考にできる。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/build-agentic-retrieval-on-a-managed-amazon-bedrock-knowledge-base-with-cdk/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fbuild-agentic-retrieval-on-a-managed-amazon-bedrock-knowledge-base-with-cdk%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>AWS KMS が ML-KEM（耐量子鍵カプセル化）に対応</h3>
-<p>NIST FIPS 203 の ML-KEM が KMS で扱えるようになり、DH/ECDH や RSA ベースの鍵交換に対する「harvest now, decrypt later」への備えを、既存の KMS の運用線の中で検討できるようになった。すぐに切り替える話ではないが、暗号アジリティの観点で移行計画を立てる際の出発点になる。</p>
-<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/10/kms-ml-kem-post-quantum/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F10%2Fkms-ml-kem-post-quantum%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

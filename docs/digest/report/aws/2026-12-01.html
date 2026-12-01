@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AWS 日次レポート 2026-12-01</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>AWS 日次レポート 2026-12-01</h1>
+<article class="report"><h2>今日の 5 本</h2>
+<section class="item">
+<h3>AWS、アイデアからアプリまでを作る開発者向けの新しい道筋を発表</h3>
+<p>re:Invent に合わせて、開発者とコーディングエージェントがアイデアからアプリまで進むための発表がまとまった。モダンな Web アプリのデプロイ向けに刷新した AWS Amplify、チーム向けの Kiro Crew、AWS Emulator、Lambda Web Functions などが含まれる。エージェントを前提にした開発者向けツールがどの方向へ向かうのかを一度に見渡せる。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Faws%2Faws-builds-new-paths-from-idea-to-app-for-developers%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Amazon Bedrock Guardrails、stateful guardrails のプレビュー申請を開始</h3>
+<p>システムプロンプトとセッション履歴を使って各リクエストを評価する stateful guardrails のプレビュー申請が始まった。攻撃に似た通常の指示での誤検知を減らせるほか、複数ターンに分散した攻撃や悪意ありとされた通信先への接続の検出に役立つ。エージェントを外部に公開するときの安全側の設計に直結する機能なので、権限境界の設計と併せて押さえておきたい。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/amazon-bedrock-guardrails-stateful-preview/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Amazon Bedrock AgentCore Runtime が x86_64 アーキテクチャに対応</h3>
+<p>linux/amd64 向けにビルドしたイメージを使い、cpuConfigurations に X86_64 を指定して東京リージョンに Runtime を作成した検証記事。コンテナ内の platform.machine() が x86_64 を返すことまで確認している。これまで ARM 前提だったイメージをそのままエージェント基盤に載せられるため、既存資産からの移行コストを見積もる材料になる。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/agentcore-runtime-x86-support/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Amazon EBS、プロビジョニング容量ではなく実使用量に課金する Adaptive Volumes を発表</h3>
+<p>プロビジョニングしたボリュームサイズではなく、実際に保存しているデータ量に対して課金する Adaptive Volumes が登場した。将来の成長を見越して大きめに取っておいても未使用分を払わずに済み、リサイズや低コスト層へのデータ移動の手間も減る。IaC でストレージを宣言的に管理している場合、サイジングとコスト見積もりの前提が変わるので早めに確認したい。</p>
+<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Febs-adaptive-volumes">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Amazon EBS、マルチ AZ ボリュームをサポート</h3>
+<p>gp3 と io2 で、書き込みを同一リージョン内の 2 つの独立した AZ に同期レプリケーションできるようになった。計画停止や予期しない障害があってもデータが利用可能なまま残り、アプリ側でクロス AZ レプリケーションを自前で組む必要がなくなる。AWS Elastic Disaster Recovery も対応し、フェイルオーバー後は再インストールなしで同じソースサーバーのレプリケーションを続けられる点まで含めて、DR 設計の選択肢として押さえておきたい。</p>
+<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Febs-multi-az-volumes">Google 翻訳で全文を読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>
