@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kubernetes 日次レポート 2026-12-03</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Kubernetes 日次レポート 2026-12-03</h1>
+<article class="report"><h2>今日の 3 本</h2>
+<section class="item">
+<h3>本番運用から学ぶ OpenTelemetry のスケーリングと eBPF オーバーヘッドの計測</h3>
+<p>OTel と LGTM バックエンドを本番規模で回したときにどこが詰まるのか、eBPF による収集が実際どれだけのコストを払うのかを計測した記録。自宅クラスタでも OTel Collector と Cilium の eBPF を使っているので、収集経路(エージェントかゲートウェイか)の設計やリソース見積もりを自分の環境に置き換えて読める。むやみにメトリクスを増やす前に、何をどの層で取るべきかの判断材料になる。</p>
+<p class="links"><a href="https://www.cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F12%2F02%2Flessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>CPU 使用率では見えない競合を PSI で診断する</h3>
+<p>Kubernetes 公式ブログが、CPU 使用率だけでは捉えられない「CPU 待ち」を Linux の Pressure Stall Information (PSI) で可視化する方法を解説している。レイテンシに敏感な推論ワークロードでは、使用率が同じでも競合の有無で挙動が変わるため、遅くなる理由を調べる切り口として有用。Goldilocks で見ている requests/limits の適正化を、実測の競合指標で裏付けるのにも使える。</p>
+<p class="links"><a href="https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fkubernetes.io%2Fblog%2F2026%2F12%2F01%2Fusing-psi-to-diagnose-kubernetes-resource-contention%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>GitHub Actions の pull_request_target が既定でブロックへ</h3>
+<p>2026年12月2日から、影響対象の公開リポジトリでは pull_request_target を使うワークフローが、GitHub Actions のイベントポリシーで明示的に許可されない限り既定でブロックされる。PR へのラベル付けやコメントなどでこのトリガーに頼っている公開リポジトリは、設定を見直さないとワークフローが動かなくなる。サプライチェーン対策としての既定値変更なので、自分のリポジトリの CI への影響を先に確認しておきたい。</p>
+<ul>
+<li><a href="https://x.com/mizchi/status/2128133007873859998">@mizchi のポスト（原文）</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fx.com%2Fmizchi%2Fstatus%2F2128133007873859998">Google 翻訳で読む</a></li>
+<li><a href="https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fblog.github.com%2Fchangelog%2F2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo%2F">Google 翻訳で全文を読む</a></li>
+</ul>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

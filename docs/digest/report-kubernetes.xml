@@ -4,11 +4,37 @@
         <title>Kubernetes 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Kubernetes 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Tue, 01 Dec 2026 10:37:01 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 17:35:44 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Kubernetes 日次レポート 2026-12-03]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-03.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-03.html</guid>
+            <pubDate>Thu, 03 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 3 本</h2>
+<section class="item">
+<h3>本番運用から学ぶ OpenTelemetry のスケーリングと eBPF オーバーヘッドの計測</h3>
+<p>OTel と LGTM バックエンドを本番規模で回したときにどこが詰まるのか、eBPF による収集が実際どれだけのコストを払うのかを計測した記録。自宅クラスタでも OTel Collector と Cilium の eBPF を使っているので、収集経路(エージェントかゲートウェイか)の設計やリソース見積もりを自分の環境に置き換えて読める。むやみにメトリクスを増やす前に、何をどの層で取るべきかの判断材料になる。</p>
+<p class="links"><a href="https://www.cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F12%2F02%2Flessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>CPU 使用率では見えない競合を PSI で診断する</h3>
+<p>Kubernetes 公式ブログが、CPU 使用率だけでは捉えられない「CPU 待ち」を Linux の Pressure Stall Information (PSI) で可視化する方法を解説している。レイテンシに敏感な推論ワークロードでは、使用率が同じでも競合の有無で挙動が変わるため、遅くなる理由を調べる切り口として有用。Goldilocks で見ている requests/limits の適正化を、実測の競合指標で裏付けるのにも使える。</p>
+<p class="links"><a href="https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fkubernetes.io%2Fblog%2F2026%2F12%2F01%2Fusing-psi-to-diagnose-kubernetes-resource-contention%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>GitHub Actions の pull_request_target が既定でブロックへ</h3>
+<p>2026年12月2日から、影響対象の公開リポジトリでは pull_request_target を使うワークフローが、GitHub Actions のイベントポリシーで明示的に許可されない限り既定でブロックされる。PR へのラベル付けやコメントなどでこのトリガーに頼っている公開リポジトリは、設定を見直さないとワークフローが動かなくなる。サプライチェーン対策としての既定値変更なので、自分のリポジトリの CI への影響を先に確認しておきたい。</p>
+<ul>
+<li><a href="https://x.com/mizchi/status/2128133007873859998">@mizchi のポスト（原文）</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fx.com%2Fmizchi%2Fstatus%2F2128133007873859998">Google 翻訳で読む</a></li>
+<li><a href="https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fblog.github.com%2Fchangelog%2F2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo%2F">Google 翻訳で全文を読む</a></li>
+</ul>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Kubernetes 日次レポート 2026-12-01]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-01.html</link>
@@ -691,57 +717,6 @@
 <h3>必要なコンポーネントだけを入れた OpenTelemetry Collector を自分でビルドする</h3>
 <p>配布されている Collector は幅広い用途向けに多くのコンポーネントを含むため、自分の構成で使うものだけを選んでディストリビューションをビルドする利点を解説している。不要な resource detector を落とせばバイナリと依存が小さくなり、更新時に確認すべき範囲も狭まる。Collector を自前で運用しているなら、どのコンポーネントを残すかを決める際の判断材料になる。</p>
 <p class="links"><a href="https://opentelemetry.io/blog/2026/collector-with-less-dependencies/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fopentelemetry.io%2Fblog%2F2026%2Fcollector-with-less-dependencies%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Kubernetes 日次レポート 2026-10-29]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-10-29.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-10-29.html</guid>
-            <pubDate>Thu, 29 Oct 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 3 本</h2>
-<section class="item">
-<h3>Volcano v1.16 リリース — NamespaceQueue と fairshare でマルチテナントの割当を内側から設計できるように</h3>
-<p>CNCF のバッチスケジューラ Volcano が v1.16.0 を公開した。管理者が許可したリソースプールの範囲内で、テナントが自分の namespace に階層キューを持てる NamespaceQueue と、過去の消費履歴を踏まえて配分する fairshare プラグインが入っている。クラスタを複数チームで共有するときの「誰にどれだけ渡すか」を、管理者の静的な割当だけでなくテナント側のキュー階層で表現できるようになる点が、マルチテナント基盤の設計判断に効く。</p>
-<p class="links"><a href="https://www.cncf.io/blog/2026/10/28/volcano-v1-16-released-namespacequeue-fairshare-and-a-broader-hypernode-ecosystem/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F10%2F28%2Fvolcano-v1-16-released-namespacequeue-fairshare-and-a-broader-hypernode-ecosystem%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>OpenTelemetry Collector の File Log レシーバー、チェックポイントを protobuf 化して保存・読み込みが約5倍高速に</h3>
-<p>Collector Contrib v0.164.0 から、File Log レシーバーが storage extension に書くチェックポイントが常に protobuf 形式になった。ベンチマークでは保存が約5倍、読み込みが5倍以上速くなったと報告されている。ログ収集エージェントを各ノードで動かしている構成では、ポーリングのたびに走るこの書き込みが地味な負荷になるため、Collector のバージョンを上げる際に確認しておきたい変更だ。</p>
-<p class="links"><a href="https://opentelemetry.io/blog/2026/filelog-protobuf-checkpoints/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fopentelemetry.io%2Fblog%2F2026%2Ffilelog-protobuf-checkpoints%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>エージェントはもういないのに、そのアクセスキーだけが残る — AI エージェントの認証情報をどう統治するか</h3>
-<p>The New Stack の記事は、資格情報レポートに platform チームの誰も説明できない IAM ユーザーの行が現れる状況から始まる。エージェント用に発行したアクセスキーが、エージェント自体が消えた後も有効なまま残るという、人間の入退社を前提にした棚卸しが通用しない問題を扱っている。AI エージェントを基盤の利用者として扱うなら、キーの所有者・寿命・失効を最初から設計に入れる必要があるという論点は、ゼロトラストと権限境界の運用に直結する。</p>
-<p class="links"><a href="https://thenewstack.io/governing-ai-agent-credentials/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Fgoverning-ai-agent-credentials%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Kubernetes 日次レポート 2026-10-28]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-10-28.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-10-28.html</guid>
-            <pubDate>Wed, 28 Oct 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 4 本</h2>
-<section class="item">
-<h3>CNCF Ingress Nginx の引退で、そのまま使い続けると危うくなる構成</h3>
-<p>CNCF の Ingress Nginx が引退に向かうことで、既存の Ingress マニフェストをそのまま使い続けているクラスタがリスクを抱える、という指摘。Ingress はどのクラスタにも必ず載っている類のコンポーネントなので、引退の告知を「他人事のプロジェクト終了」ではなく自前の移行計画として読み替える必要がある。自宅クラスタでも外部公開の入口は Ingress に依存しているはずで、移行先と移行順をいつ決めるかの判断材料になる。</p>
-<p class="links"><a href="https://www.techtarget.com/news/CNCF-Ingress-Nginx-retirement-could-leave-some-users-at-risk/857205/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.techtarget.com%2Fnews%2FCNCF-Ingress-Nginx-retirement-could-leave-some-users-at-risk%2F857205%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Kubernetes に Workload Conformance ワーキンググループが発足</h3>
-<p>クラスタの適合性を測る Certified Kubernetes や AI Conformance とは別に、ワークロードが実行時にどう振る舞うべきかを共通標準として定める WG が立ち上がった。アプリ側とクラスタ運用側の双方から意見を募っている段階なので、今のうちに関心を持っておくと、後から「標準に合っていない」と言われる前に設計を寄せられる。マルチクラスタや自前クラスタでワークロードを配る立場ほど、初期の議論を追う価値がある。</p>
-<p class="links"><a href="https://kubernetes.io/blog/2026/10/27/announcing-workload-conformance-wg/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fkubernetes.io%2Fblog%2F2026%2F10%2F27%2Fannouncing-workload-conformance-wg%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>OpenTelemetry Transformation Language(OTTL)が v1 に到達</h3>
-<p>Collector Contrib v0.164.0 以降、OTTL が traces・metrics・logs のすべてで stable になり、1.x の間の後方互換が約束された。テレメトリーの加工ルールを OTTL で書いている場合、今後は構文や標準関数が壊れない前提で運用に組み込めるということ。Collector の設定を凝った形で持っているほど、アップグレード時の検証コストが下がるので、移行を先送りしていたなら判断の時期になる。</p>
-<p class="links"><a href="https://opentelemetry.io/blog/2026/ottl-v1/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fopentelemetry.io%2Fblog%2F2026%2Fottl-v1%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>コントロールプレーンの可用性を落とす「見えにくい故障経路」</h3>
-<p>Kubernetes のコントロールプレーンは個々の故障を閉じ込めるよう設計されているが、実際の可用性はクリティカルパス上のコンポーネントの組み合わせに左右される、という整理。単一コンポーネントの冗長化だけを見ていると、障害時に想定外の連鎖が起きる余地が残る。自前でコントロールプレーンを持つ構成では、監視項目と障害訓練のシナリオをどこまで広げるかの判断材料になる。</p>
-<p class="links"><a href="https://thenewstack.io/kubernetes-control-plane-failures/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Fkubernetes-control-plane-failures%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

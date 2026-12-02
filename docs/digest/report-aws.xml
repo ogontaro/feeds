@@ -4,11 +4,47 @@
         <title>AWS 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>AWS 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Tue, 01 Dec 2026 10:42:59 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 17:41:44 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[AWS 日次レポート 2026-12-03]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-03.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-03.html</guid>
+            <pubDate>Thu, 03 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 5 本</h2>
+<section class="item">
+<h3>re:Invent 2026: Amazon Ergo・Greenlight と Bedrock・Graviton5・Trainium の新機能</h3>
+<p>re:Invent の基調発表をまとめた一本。新モデルの Amazon Ergo、エージェントを動かすための AWS Greenlight、Bedrock・Graviton5・Trainium の機能強化が並び、エージェントをどの基盤で・どの推論資源で動かすかの選択肢が一気に増えた。Graviton5 と Trainium の強化はコスト設計に直結するので、まずここで全体像をつかみたい。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Faws%2Faws-builds-for-more-ambitious-agents%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Managed Agents for Amazon Bedrock がプレビューで登場</h3>
+<p>Anthropic のエージェントハーネスを Bedrock 側が運用するプレビュー。東京リージョンのコンソールで実際にエージェントとセッションを作り、SDK の呼び出しコードまで確認しているので、自前でハーネスを持たずに済む構成を検討するときの具体的な出発点になる。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/claude-managed-agents-amazon-bedrock-preview/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Amazon Bedrock Gateway とスマートルーティングが限定プレビューで登場</h3>
+<p>既存の IdP（Entra ID / Okta など）を活かして、ユーザー／グループ単位の支出制限とモデル制限をかけられる Bedrock のゲートウェイが限定プレビューで出た。LLM ゲートウェイを自前で組むか AWS 側に寄せるかの判断材料になる。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/amazon-bedrock-gateway-smart-routing-gated-preview/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>AWS Ops Agent のコード変更リスク分析が一般提供開始</h3>
+<p>デプロイ前にコード変更の本番リスクを、学習済みの依存関係とアプリ構成から評価する機能が GA になった。カスタムエージェント・チャット・Webhook から呼べ、リポジトリごとに PR の自動解析も有効にできる。AI SRE とコードレビューを同じ運用に乗せたい立場では、まず試す価値がある。</p>
+<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F12%2Fops-agent-code-change-analysis%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>GPT-6.2 Cyber が Amazon Bedrock で早期アクセス提供へ</h3>
+<p>OpenAI がサイバーセキュリティ向けの新モデル GPT-6.2 Cyber を発表し、対象顧客向けに Amazon Bedrock での早期アクセスを提供するとした。セキュリティ用途では最大 2,500 万ドル相当の AWS クレジットも用意される。Bedrock で選べるモデルの幅が広がる発表として押さえておきたい。</p>
+<ul>
+<li><a href="https://x.com/npaka123/status/2128117289967141249">@npaka123 のポスト（原文）</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fx.com%2Fnpaka123%2Fstatus%2F2128117289967141249">Google 翻訳で読む</a></li>
+<li><a href="https://openai.com/index/openai-aws-reinvent-2026/">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fopenai.com%2Findex%2Fopenai-aws-reinvent-2026%2F">Google 翻訳で全文を読む</a></li>
+</ul>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[AWS 日次レポート 2026-12-01]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-01.html</link>
@@ -888,72 +924,6 @@
 <h3>BMW グループ、AWS Graviton でコネクテッドカー基盤を高速化</h3>
 <p>コネクテッドカーの基盤を x86 から Graviton へ移行した事例で、Karpenter によるノード管理、マルチアーキテクチャのコンテナビルド、Graviton ベースの CI/CD ランナーまでを一通り扱っている。NGINX ingress の CPU を約 57% 削減し、価格性能比が約 40% 向上したという結果は、Karpenter で ARM ノードを混在させる際の移行順序と落としどころを考える参考になる。</p>
 <p class="links"><a href="https://aws.amazon.com/blogs/architecture/how-bmw-group-accelerated-connected-vehicle-workloads-on-aws-graviton/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Farchitecture%2Fhow-bmw-group-accelerated-connected-vehicle-workloads-on-aws-graviton%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[AWS 日次レポート 2026-10-29]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-10-29.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-10-29.html</guid>
-            <pubDate>Thu, 29 Oct 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 5 本</h2>
-<section class="item">
-<h3>Amazon Bedrock AgentCore CLI 1.0 が一般提供開始</h3>
-<p>エージェント開発用 CLI が 1.0 になり、起動の高速化とコマンド体系の統一に加えて、プロジェクトを作らずに harness・runtime・memory・identity・gateway・payments を直接扱えるようになった。ターミナル中心でエージェントを組み立てる流れは、MCP サーバーの接続や権限の切り分けを試す入口になるので、実運用に乗せる前に一度触っておきたい。</p>
-<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-bedrock-agentcore-cli-version-1-0-available/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F10%2Famazon-bedrock-agentcore-cli-version-1-0-available%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Amazon Bedrock AgentCore でエージェント型 AI 基盤を構築する</h3>
-<p>マルチアカウントで統制されたエージェント基盤を AgentCore で組む構成を、運用モデル、コントロールプレーン、workstream ごとのセル、推論とツールを分けたゲートウェイ、本番前に各エージェントを止める CI/CD 評価パイプラインまで一通り解説し、OSS のリファレンス実装も公開している。エージェントを「利用者」として基盤の権限・ガードレールに組み込む設計を考えるときの叩き台になる。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/building-an-agentic-ai-platform-on-amazon-bedrock-agentcore/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fbuilding-an-agentic-ai-platform-on-amazon-bedrock-agentcore%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>EKS 上の Ray Train DLC と EFA による分散学習</h3>
-<p>CUDA から EFA までを含む Ray Train の Deep Learning Container をそのまま使い、EFA 対応の g6.12xlarge 2 台・8 GPU で Qwen2.5-1.5B を PyTorch FSDP でファインチューニングする再現可能なサンプル。独自イメージをビルドせずに EKS 上で分散学習を回す手順がそのまま辿れるので、EKS を AI 基盤として使う際の現実的な出発点になる。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/distributed-training-with-ray-train-dlcs-and-efa-on-eks/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fdistributed-training-with-ray-train-dlcs-and-efa-on-eks%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>EKS Dashboard でクラスタ横断の CA ローテーション状況を可視化</h3>
-<p>EKS Dashboard がリージョン・アカウントをまたいだクラスタの CA ローテーション状況を一覧できるようになり、個別クラスタを開かずに要対応箇所を把握できる。CA のローテーションは計画的に進めないとクラスタの認証に影響するため、複数のクラスタやアカウントを運用しているなら点検の起点として押さえておきたい。</p>
-<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-eks-dashboard-fleet-wide-visibility-certificate-authority-ca-rotation/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F10%2Famazon-eks-dashboard-fleet-wide-visibility-certificate-authority-ca-rotation%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>AWS Agentic AI Lens のレビューを Claude skill で自動化した事例</h3>
-<p>AWS Well-Architected の Agentic AI Lens がまだコンソールから選べないため、Smarsh は Lens の 150 のベストプラクティスを Claude の skill に落とし込み、対象ワークロードの GitHub リポジトリを読ませて証跡付きのレビュー資料を数日ではなく数時間で作成した。Lens の中身を先に把握したい人にも、Claude Code で定型レビューを自動化する型としても読める。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/architecture/automating-agentic-ai-well-architected-reviews-with-the-aws-agentic-ai-lens/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Farchitecture%2Fautomating-agentic-ai-well-architected-reviews-with-the-aws-agentic-ai-lens%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[AWS 日次レポート 2026-10-28]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-10-28.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-10-28.html</guid>
-            <pubDate>Wed, 28 Oct 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 5 本</h2>
-<section class="item">
-<h3>Amazon Bedrock AgentCore と Amazon S3 Files で文書調査エージェントを組む</h3>
-<p>Lambda 関数と Bedrock AgentCore のエージェントが、S3 Files の共有ファイルシステム越しに同じ文書群を調べる構成。オブジェクトのダウンロード／アップロードのコードを書かず、通常のファイル操作だけで済ませられる点が肝で、エージェントに社内文書を扱わせるときに既存アプリのファイル入出力をそのまま流用できるかは設計判断として効いてくる。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/compute/building-document-investigation-agents-with-amazon-bedrock-agentcore-and-amazon-s3-files/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fcompute%2Fbuilding-document-investigation-agents-with-amazon-bedrock-agentcore-and-amazon-s3-files%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Bedrock のモデル評価に潜むバイアスを正す — Property Finder の事例</h3>
-<p>既存モデルの出力をそのまま教師ラベルにすると精度が実態より高く見え、乗り換えの判断を誤る。ラベルを作り直して評価し直したうえで進化的プロンプト最適化と組み合わせ、11 の画質属性でコストを 86% 削減した。モデル選定の前に評価設計そのものを見直す材料になる。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/fix-evaluation-bias-to-unlock-better-models-on-amazon-bedrock/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Ffix-evaluation-bias-to-unlock-better-models-on-amazon-bedrock%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Amazon ECS が NVIDIA MPS による GPU 共有に対応</h3>
-<p>1 枚の GPU に複数の ECS タスクを相乗りさせられるようになり、GPU を使い切らない小規模推論や埋め込み生成のコストを下げられる。GPU 単価の高い推論基盤では、インスタンスを増やす前に検討する価値がある。AV/ADAS シミュレーションやマルチモデル配信も想定用途に挙がっている。</p>
-<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-ecs-gpu-sharing-nvidia-mps/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F10%2Famazon-ecs-gpu-sharing-nvidia-mps%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>SageMaker AI のジョブ向けに SOCI インデックス済みイメージを提供</h3>
-<p>SOCI インデックスにより、コンテナイメージ全体のダウンロードを起動のクリティカルパスから外せる。ジョブ定義を変えずに起動が分単位から秒単位に縮むので、反復の多い学習・処理ジョブでは待ち時間の短縮がそのまま試行回数に効く。ベンチマークと導入手順が載っている。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/announcing-soci-indexed-images-for-faster-sagemaker-ai-jobs/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fannouncing-soci-indexed-images-for-faster-sagemaker-ai-jobs%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Aurora serverless の最大容量が 384 ACU に拡大</h3>
-<p>上限が 256 ACU から 50% 増え、1 つのデータベースで最大 768 GiB までスケールできるようになった。ピークの読めないバッチや一時的な検証環境で、事前にインスタンスクラスを選ばずに済ませる選択肢が広がる。ワークロードが終われば 0 まで戻るため、コスト最適化の観点でも押さえておきたい変更。</p>
-<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/10/aurora-serverless-supports-384-acu/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F10%2Faurora-serverless-supports-384-acu%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

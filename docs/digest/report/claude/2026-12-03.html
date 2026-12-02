@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude 日次レポート 2026-12-03</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Claude 日次レポート 2026-12-03</h1>
+<article class="report"><h2>Claude / Claude Code（1 本）</h2>
+<section class="item">
+<h3>Claude Code v2.1.334:1M モデルの auto-compact が約 400K に、Bedrock の system prompt キャッシュにも対応</h3>
+<p>1M コンテキストのモデルで auto-compact が約 400K で走るようになり、長いセッションを前提にしたトークン設計を見直す必要がある(段階展開中)。Bedrock では <code>--system-prompt</code> の固定部分を個別にキャッシュでき、コストとレイテンシの両方に効く。運用に影響する変更なので、バージョンを上げる前に設定と挙動の差分を確認しておきたい。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/20261202-cc-updates-v2-1-334/">記事を読む</a></p>
+<ul>
+<li><a href="https://x.com/oikon48/status/2127961452015468773">@oikon48 のポスト</a></li>
+</ul>
+</section>
+<h2>新ツール・サブスク（2 本）</h2>
+<section class="item">
+<h3>e2e 0.23:ACP 経由で Claude Code / Codex の既存サブスクを E2E テストに接続</h3>
+<p>e2e 0.23 は Agent Client Protocol(ACP)に対応し、テスト手順の実行を Claude Code や Codex に任せられる。別途モデルの API キーを用意せず、普段使っているサブスクをそのまま使えるのが実務では大きい。BrowserStack 経由の実機テストや MCP でのテスト実行も加わり、破壊的変更もあるので導入前に互換性の確認を。</p>
+<p class="links"><a href="https://dev.to/guiadeti/e2e-023-integra-agentes-de-codigo-a-testes-automatizados-via-acp-8n1">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fguiadeti%2Fe2e-023-integra-agentes-de-codigo-a-testes-automatizados-via-acp-8n1">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code と MCP で YouTube チャンネルを横断調査する</h3>
+<p>1 本の動画を要約するだけの「動画とチャット」ではなく、チャンネルの最近の投稿・文字起こし・コメントを MCP サーバー経由で Claude Code にまとめて取らせる手順。コピペなしで 1 つの会話の中で横断的な調査ができるのが要点で、MCP サーバーを自分の用途に組み込むときの構成の参考になる。</p>
+<p class="links"><a href="https://dev.to/deepakpant/research-a-youtube-channel-from-claude-code-with-mcp-uploads-transcripts-and-comments-3pbf">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fdeepakpant%2Fresearch-a-youtube-channel-from-claude-code-with-mcp-uploads-transcripts-and-comments-3pbf">Google 翻訳で全文を読む</a></p>
+</section>
+<h2>AI 開発トレンド（2 本）</h2>
+<section class="item">
+<h3>突撃！隣の自律型AIエージェント環境 2026</h3>
+<p>freee のエンジニアが、プライベートや社内で組んでいる自律型エージェント環境を紹介する Advent Calendar の記事。Claude Code の指示ファイル・権限・使うツールの組み合わせは人によってかなり違い、自分のハーネスを相対化できる。チームでエージェント環境を揃える前に、他人の構成との差分を見ておく価値がある。</p>
+<p class="links"><a href="https://developers.freee.co.jp/entry/remote-2026">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>エージェントに「正」を2つ渡さない:pstack と mattpocock/skills が ADR よりコードを優先</h3>
+<p>コードベースに ADR を置かず、コードを唯一の正にする——pstack と mattpocock/skills の <code>/domain-modeling</code> がこの方針に揃ったという整理。エージェントは「正」が 2 つあるとどちらを信じるか決められないため、ドキュメントは Feature map 以外を別リポジトリや Notion に逃がすのがよさそう、というのが投稿者の結論。指示ファイルやスキルの置き場所を見直すきっかけになる。</p>
+<ul>
+<li><a href="https://x.com/cu30rry_/status/2127723382536011848">@cu30rry_ のポスト</a></li>
+</ul>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

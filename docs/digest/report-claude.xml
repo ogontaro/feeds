@@ -4,11 +4,51 @@
         <title>Claude 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Claude 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Tue, 01 Dec 2026 10:31:46 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 17:24:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Claude 日次レポート 2026-12-03]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-03.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-03.html</guid>
+            <pubDate>Thu, 03 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>Claude / Claude Code（1 本）</h2>
+<section class="item">
+<h3>Claude Code v2.1.334:1M モデルの auto-compact が約 400K に、Bedrock の system prompt キャッシュにも対応</h3>
+<p>1M コンテキストのモデルで auto-compact が約 400K で走るようになり、長いセッションを前提にしたトークン設計を見直す必要がある(段階展開中)。Bedrock では <code>--system-prompt</code> の固定部分を個別にキャッシュでき、コストとレイテンシの両方に効く。運用に影響する変更なので、バージョンを上げる前に設定と挙動の差分を確認しておきたい。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/20261202-cc-updates-v2-1-334/">記事を読む</a></p>
+<ul>
+<li><a href="https://x.com/oikon48/status/2127961452015468773">@oikon48 のポスト</a></li>
+</ul>
+</section>
+<h2>新ツール・サブスク（2 本）</h2>
+<section class="item">
+<h3>e2e 0.23:ACP 経由で Claude Code / Codex の既存サブスクを E2E テストに接続</h3>
+<p>e2e 0.23 は Agent Client Protocol(ACP)に対応し、テスト手順の実行を Claude Code や Codex に任せられる。別途モデルの API キーを用意せず、普段使っているサブスクをそのまま使えるのが実務では大きい。BrowserStack 経由の実機テストや MCP でのテスト実行も加わり、破壊的変更もあるので導入前に互換性の確認を。</p>
+<p class="links"><a href="https://dev.to/guiadeti/e2e-023-integra-agentes-de-codigo-a-testes-automatizados-via-acp-8n1">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fguiadeti%2Fe2e-023-integra-agentes-de-codigo-a-testes-automatizados-via-acp-8n1">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code と MCP で YouTube チャンネルを横断調査する</h3>
+<p>1 本の動画を要約するだけの「動画とチャット」ではなく、チャンネルの最近の投稿・文字起こし・コメントを MCP サーバー経由で Claude Code にまとめて取らせる手順。コピペなしで 1 つの会話の中で横断的な調査ができるのが要点で、MCP サーバーを自分の用途に組み込むときの構成の参考になる。</p>
+<p class="links"><a href="https://dev.to/deepakpant/research-a-youtube-channel-from-claude-code-with-mcp-uploads-transcripts-and-comments-3pbf">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fdeepakpant%2Fresearch-a-youtube-channel-from-claude-code-with-mcp-uploads-transcripts-and-comments-3pbf">Google 翻訳で全文を読む</a></p>
+</section>
+<h2>AI 開発トレンド（2 本）</h2>
+<section class="item">
+<h3>突撃！隣の自律型AIエージェント環境 2026</h3>
+<p>freee のエンジニアが、プライベートや社内で組んでいる自律型エージェント環境を紹介する Advent Calendar の記事。Claude Code の指示ファイル・権限・使うツールの組み合わせは人によってかなり違い、自分のハーネスを相対化できる。チームでエージェント環境を揃える前に、他人の構成との差分を見ておく価値がある。</p>
+<p class="links"><a href="https://developers.freee.co.jp/entry/remote-2026">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>エージェントに「正」を2つ渡さない:pstack と mattpocock/skills が ADR よりコードを優先</h3>
+<p>コードベースに ADR を置かず、コードを唯一の正にする——pstack と mattpocock/skills の <code>/domain-modeling</code> がこの方針に揃ったという整理。エージェントは「正」が 2 つあるとどちらを信じるか決められないため、ドキュメントは Feature map 以外を別リポジトリや Notion に逃がすのがよさそう、というのが投稿者の結論。指示ファイルやスキルの置き場所を見直すきっかけになる。</p>
+<ul>
+<li><a href="https://x.com/cu30rry_/status/2127723382536011848">@cu30rry_ のポスト</a></li>
+</ul>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Claude 日次レポート 2026-12-01]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-01.html</link>
@@ -1233,88 +1273,6 @@
 <ul>
 <li><a href="https://x.com/undefinedKi/status/2115891841488867723">@undefinedKi のポスト（原文）</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fx.com%2FundefinedKi%2Fstatus%2F2115891841488867723">Google 翻訳で読む</a></li>
 </ul>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Claude 日次レポート 2026-10-29]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-10-29.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-10-29.html</guid>
-            <pubDate>Thu, 29 Oct 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>Claude / Claude Code（3 本）</h2>
-<section class="item">
-<h3>Claude Code v2.1.312 の主要アップデート — 大規模 CLAUDE.md の上書き修正など39件</h3>
-<p>システムプロンプトや OpenTelemetry、モデル名の認識など、39件の変更を含むリリースです。特に、冒頭だけを読んで巨大な CLAUDE.md や rules、サブディレクトリの @-include ファイルを上書きしてしまう問題と、無効なコマンド名が全コマンドの読み込みを止めて <code>claude -p</code> を無言にする問題は、データ損失や CI 停止につながるため優先して確認したいところです。<code>cd</code> 後にディレクトリ単位のスキルが見つからなくなる修正や、ゲートウェイの <code>oidc.user_id_claim</code> 追加も、チーム運用・認証に関わる変更として押さえておく価値があります。</p>
-<p class="links"><a href="https://dev.classmethod.jp/articles/20261028-cc-updates-v2-1-312/">記事を読む</a></p>
-</section>
-<section class="item">
-<h3>ダウンロードフォルダの AGENTS.md で Claude Code が乗っ取られる攻撃と、その防ぎ方</h3>
-<p>ダウンロードした AGENTS.md（CLAUDE.md）を Claude Code に読ませることで乗っ取られる攻撃手法に対し、設定とフックで防ぐ手順を段階的に解説しています。個人でできる対策から Team プランでの組織一括配置、事後の追跡まで扱っており、指示ファイルを「便利な設定」ではなく「実行される入力」として扱う必要性が分かります。AGENTS.md の共通化を進めるほど、置き場所と読み込み範囲の設計が重要になるという点で、実務に直結します。</p>
-<p class="links"><a href="https://dev.classmethod.jp/articles/claude-code-downloads-agents-md-guard/">記事を読む</a></p>
-</section>
-<section class="item">
-<h3>Claude Code / Codex 時代に「AI のための仕組み」を再発明しない</h3>
-<p>Claude Code や Codex を使った開発で、AI 専用の新しい仕組みを作る前に、エンジニアが長年使ってきた手法をまず検討するという実践知をまとめています。筆者自身の失敗と、論文・先行事例との比較を通じて、なぜ車輪の再発明が起きるのかを掘り下げているのが価値です。エージェント向けの指示ファイルやレビュー工程を増やしすぎていると感じたら、立ち止まるきっかけになります。</p>
-<p class="links"><a href="https://dev.classmethod.jp/articles/ai-coding-agent-no-reinvention/">記事を読む</a></p>
-</section>
-<h2>新ツール・サブスク（1 本）</h2>
-<section class="item">
-<h3>Anthropic が single-agent-loop-kit を公開 — 多エージェント構成を1本に畳む判断を支援</h3>
-<p>Anthropic が、多エージェント構成をいつ主エージェントのループに畳み込むかを判断するための single-agent-loop-kit を公開しました。評価で現状を採点し、常に一緒に動くサブエージェントを統合、残りを主エージェントのスキルやツールへ畳み込む手順を、同じ評価セットで各段階を比較しながら進めます。ルーター+6 サブエージェントの客服例はオフラインの代替モデルで API キーなしに試せ、有料モデル実行前にはトークン見積もりで確認を挟みますが、公式が「保守しない参照実装」と明言し実モデルでの検証も限定的な点は前提として押さえてください。</p>
-<ul>
-<li><a href="https://x.com/Ryrenz/status/2115339284018266362">@Ryrenz のポスト（原文）</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fx.com%2FRyrenz%2Fstatus%2F2115339284018266362">Google 翻訳で読む</a></li>
-<li><a href="https://github.com/anthropics/single-agent-loop-kit">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fanthropics%2Fsingle-agent-loop-kit">Google 翻訳で全文を読む</a></li>
-</ul>
-</section>
-<h2>AI 開発トレンド（1 本）</h2>
-<section class="item">
-<h3>GitHub Copilot Fusion が GA — モデル自動ルーティングでタスク単価を約半減</h3>
-<p>GitHub Copilot Fusion が一般提供され、タスクごとにモデルを選ぶ代わりに、Copilot が Anthropic / OpenAI のモデルを自動でルーティング・編成するようになりました。Artificial Analysis の Coding Agent Index v2.0 では 1 タスク $5.59 と、Claude Code + Opus 5.5（max）の $11.42 の約半分のコストで、スコア差は 2 ポイントにとどまると報告されています。コーディングエージェントの費用対効果を考える際、モデル単体ではなくルーティング層を含めて比較する材料になります。</p>
-<p class="links"><a href="https://github.blog/changelog/2026-10-28-route-and-orchestrate-models-with-github-copilot-fusion">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.blog%2Fchangelog%2F2026-10-28-route-and-orchestrate-models-with-github-copilot-fusion">Google 翻訳で全文を読む</a></p>
-<ul>
-<li><a href="https://x.com/github/status/2115482154314682679">@github のポスト（原文）</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fx.com%2Fgithub%2Fstatus%2F2115482154314682679">Google 翻訳で読む</a></li>
-</ul>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Claude 日次レポート 2026-10-28]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-10-28.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-10-28.html</guid>
-            <pubDate>Wed, 28 Oct 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>Claude / Claude Code（2 本）</h2>
-<section class="item">
-<h3>AGENTS.md 経由の間接プロンプトインジェクションをどう防ぐか</h3>
-<p>ダウンロードした CSV や PDF をそのままエージェントに開かせると、Web から落ちてきた AGENTS.md が初期コンテキストとして読まれ、外部の指示がそのまま実行されうる。記事は 2026 年 10 月 22 日に Forever Security が報告した事案を起点に、エージェントの信頼境界の引き方とローカル環境での多層防御を整理している。AGENTS.md や CLAUDE.md をリポジトリで共通化するほど、置き場所と読み込み範囲の設計が効いてくるので、指示ファイル運用の前提として読む価値がある。</p>
-<p class="links"><a href="https://qiita.com/YushiYamamoto/items/a8c014ce1a3ab755b707">記事を読む</a></p>
-<ul>
-<li><a href="https://x.com/Ryurku_ore/status/2114912845825794472">@Ryurku_ore のポスト</a></li>
-</ul>
-</section>
-<section class="item">
-<h3>Anthropic が Claude 自身で Claude をどう出荷しているか —「脳」と「手」の分離</h3>
-<p>Latent Space が Opus 5.5、Claude Platform、エージェント基盤のエンジニアリングを担当者に聞いた回。モデル本体（脳）とツール実行（手）を分離し、API をスケールさせながら managed agent を安定運用する構成が主題になっている。自前でエージェントを組むときに、判断する層と実行する層をどこで切るかを考える材料になる。</p>
-<p class="links"><a href="https://latent.space/p/opus55/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Flatent.space%2Fp%2Fopus55%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<h2>新ツール・サブスク（1 本）</h2>
-<section class="item">
-<h3>Bito Governor — コンテキストに応じたモデルルーティングでコーディングエージェントのコストを削る</h3>
-<p>Bito が、コンテキストに応じてモデルを振り分ける Governor を発表し、コーディングエージェントのコストを 40〜70% 削減するとしている。何でも単価の高いモデルに投げる運用を、タスクの重さに合わせたルーティングに置き換える発想で、エージェントの利用料が膨らんでいるチームには判断材料になる。ルーティング層を自前で持つか製品に寄せるかを考える出発点としても使える。</p>
-<p class="links"><a href="https://www.unite.ai/bito-governor-context-model-routing-coding-agent-costs/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.unite.ai%2Fbito-governor-context-model-routing-coding-agent-costs%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<h2>AI 開発トレンド（2 本）</h2>
-<section class="item">
-<h3>LayerX が大規模 monorepo 向けに Background Agent「haro」を内製した理由</h3>
-<p>並列開発や自社の開発環境との連携といったバクラク側の課題から生まれた背景エージェントについて、開発を担当したエンジニアが設計意図と活用事例を書いている。複数の作業を同時に走らせ、既存の開発環境にどう接続するかという部分は、エージェントをチームの開発フローに組み込むときの具体的な判断材料になる。</p>
-<p class="links"><a href="https://tech.layerx.co.jp/entry/why-we-built-our-background-agent">記事を読む</a></p>
-<ul>
-<li><a href="https://x.com/nakabonne/status/2114971244009603318">@nakabonne のポスト</a></li>
-</ul>
-</section>
-<section class="item">
-<h3>50 を超える AI スキルを親子エージェントで自律改善する</h3>
-<p>Cursor のルール（スキル）が 50 件を超えたあたりから人手のメンテナンスが回らなくなる問題に対して、親子エージェントでプロンプトを自動チューニングする仕組みを DMM が紹介している。定性・定量の二面評価とチェックリストで改善ループを回す構成は、指示ファイルやスキルをつい増やしてしまう運用の整理にそのまま応用できる。</p>
-<p class="links"><a href="https://developersblog.dmm.com/entry/2026/10/27/110000">記事を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>
