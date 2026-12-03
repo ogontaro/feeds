@@ -4,11 +4,25 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Wed, 02 Dec 2026 02:56:35 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 02:36:48 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[監視] Synology MailPlus Server の認可不備で DSM 上の任意ファイルを読み書きされる]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-13136.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-13136.html#2026-12-03T02:36:48.640Z</guid>
+            <pubDate>Thu, 03 Dec 2026 02:36:48 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Synology MailPlus Server の認可不備で DSM 上の任意ファイルを読み書きされる</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 10.0 だが CISA KEV には未追加で、EPSS も不明のため悪用の兆候は確認されていない。自宅インフラの構成リストに Synology は無く該当は未確認のため、広く使われる NAS 製品の Critical として「監視」に分類した。</p>
+<p>Synology MailPlus Server のリモートサービスに認可の誤りがあり、リモートの攻撃者が DSM 内の任意ファイルを読み書きしたり、サービス妨害を引き起こしたりできる。影響を受けるのは 4.0.1-21663 および 4.0.1-31663 より前のバージョン。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Synology MailPlus Server を 4.0.1-21663 以降（ビルドによっては 4.0.1-31663 以降）へ更新する。MailPlus Server を使っていない場合は導入状況を確認する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-13136">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[今週中] Rejetto HTTP File Server (HFS) の弱い乱数生成で管理者セッションを偽造され任意コード実行]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-61500.html</link>
@@ -832,20 +846,6 @@
 <p>OpenFunction 1.2.0 以前では、Function / Serving リソースの PodSpec テンプレートが制限されていないため、当該 namespace のテナント権限しか持たない攻撃者が privileged・hostNetwork・hostPID・hostPath を指定した Pod を作成できる。ノードのルートファイルシステムをマウントして、ワーカーノードの権限まで昇格できる。</p>
 <p><strong>自宅インフラへの該当:</strong> Kubernetes<br><strong>推奨アクション:</strong> OpenFunction を使用している場合は、ベンダーのアドバイザリで 1.2.0 より新しい修正版を確認して更新する。あわせて Function / Serving の作成権限を持つ利用者を確認し、特権 Pod や hostPath を許可しないポリシーが効いているか点検する。</p>
 <p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-130587">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Zyxel ルーターの未認証の権限昇格・任意コマンド実行につながる領域外書き込み]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-79614.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-79614.html#2026-11-17T03:59:29.866Z</guid>
-            <pubDate>Tue, 17 Nov 2026 03:59:29 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Zyxel ルーターの未認証の権限昇格・任意コマンド実行につながる領域外書き込み</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.8 の Critical でネットワーク機器に該当するが、CISA KEV には未追加、EPSS も不明で悪用の兆候は確認されていないため「監視」とした。固定の自宅インフラ構成に該当製品の記載はなく、利用中の機種・ファームウェアが影響範囲かは未確認。</p>
-<p>Zyxel DX3301-T0 / EX3301-T0 のファームウェア 5.50(ABVY.8.3)C0 までに、libclinkc.so の領域外書き込みの脆弱性がある。細工した HTTP リクエストを送る未認証の攻撃者が権限を昇格し、任意のコマンドを実行できる可能性がある。これらの機器では WAN 側からのアクセスが既定で無効になっている。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> 使用中のルーターが DX3301-T0 / EX3301-T0 で、ファームウェアが 5.50(ABVY.8.3)C0 以前か確認する。該当する場合はベンダーのアドバイザリで修正版ファームウェアを確認する。WAN 側を外部公開している場合は優先して確認する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-79614">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>
