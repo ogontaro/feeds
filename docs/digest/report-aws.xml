@@ -4,11 +4,39 @@
         <title>AWS 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>AWS 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Wed, 02 Dec 2026 17:41:44 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 21:41:14 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[AWS 日次レポート 2026-12-04]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-04.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-04.html</guid>
+            <pubDate>Fri, 04 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 4 本</h2>
+<section class="item">
+<h3>EKS Hybrid Nodes のネットワーク設計で決めるべき4つのこと（re:Invent 2026 CON410）</h3>
+<p>re:Invent 2026 のセッション CON410 のレポート。EKS Hybrid Nodes でオンプレミスをクラスタに接続するときに決めるべき、Pod CIDR のルーティング、Cilium の SNAT とファイアウォール、オンプレミスでのサービス公開、Hybrid Nodes gateway と BGP の使い分けの4点を整理している。Cilium を CNI に使う構成では SNAT とファイアウォールの設計がそのまま効いてくるので、Hybrid Nodes を使う予定がなくても EKS のネットワーク設計の判断材料になる。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/reinvent2026-report-con410/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Backstage・Crossplane・Argo CD で EKS 上に社内開発者プラットフォームを作る（COM323）</h3>
+<p>re:Invent 2026 のセッション COM323 のレポート。FICO が EKS 上に Backstage、Crossplane、Argo CD で構築した社内開発者プラットフォームのライブデモと、うまくいったこと・苦労したことを紹介し、EKS Capabilities を使うマネージド構成にも触れている。同じ組み合わせで IDP を運用しているなら、自前で持つ部分とマネージドに寄せる部分の線引きを考える参考になる。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/reinvent2026-report-com323/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Amazon Bedrock AgentCore Runtime の V2 がデフォルトに</h3>
+<p>コンソールでも AWS CLI でも、Amazon Bedrock AgentCore Runtime の既定が V2 になり、V1 を使うには明示が必要になった。V2 ではセッションが 8 vCPU・約 32 GB まで広がり、9.7 GB のコンテナイメージも東京リージョンで使えることを確認している。AgentCore 上でエージェントを動かしているなら、既定の切り替えが既存の構成やデプロイに与える影響を先に押さえておきたい。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/bedrock-agentcore-runtime-v2-default/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Managed Agents for Amazon Bedrock を東京リージョンで検証（Claude Code v2.1.335）</h3>
+<p>Claude Code v2.1.335 のアップデート記事だが、AWS の読者にとっての見どころは Claude Managed Agents for Amazon Bedrock（プレビュー）を東京リージョンで動かした検証。Bedrock 経由のマネージドエージェントが東京リージョンで実際にどう動くかを、動かした結果として確認できる。Claude Code 側の破壊的変更 8 件と、ファイル消失を防ぐ修正にも触れている。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/20261203-cc-updates-v2-1-335/">記事を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[AWS 日次レポート 2026-12-03]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-03.html</link>
@@ -891,39 +919,6 @@
 <h3>Worldwide Express、Bedrock のマルチエージェントで貨物請求の例外処理を自動化</h3>
 <p>LTL（混載）貨物の請求例外処理を、Bedrock 上のマルチエージェント構成で自動化した事例。6か月でアクティブな例外を 75% 削減し、time-to-cash を 4 週間短縮、$10M のフリーキャッシュフローを生んだとしている。定型外の例外処理をルールベースではなくエージェントに寄せたときに何が変わるかを、コストとキャッシュフローの数字で示しており、自社の非定型業務をどこまで自動化できるかの判断材料になる。</p>
 <p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/how-worldwide-express-automated-freight-exceptions-with-amazon-bedrock/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fhow-worldwide-express-automated-freight-exceptions-with-amazon-bedrock%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[AWS 日次レポート 2026-10-30]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-10-30.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-10-30.html</guid>
-            <pubDate>Fri, 30 Oct 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 5 本</h2>
-<section class="item">
-<h3>Amazon EKS と SageMaker HyperPod EKS で NVIDIA Nemotron モデルによるエージェント AI を加速</h3>
-<p>120B パラメータの MoE モデル Nemotron 3.5 Super VL を、EKS・EKS Auto Mode・SageMaker HyperPod EKS 上に NVIDIA Dynamo と vLLM で配備する具体的な手順まで踏み込んでいる。オープンウェイトモデルを自前の推論基盤で動かしたいときに、モデル選定と配備構成を同時に判断できる材料になる。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/accelerate-agentic-ai-with-nvidia-nemotron-models-on-amazon-eks-and-sagemaker-hyperpod-eks/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Faccelerate-agentic-ai-with-nvidia-nemotron-models-on-amazon-eks-and-sagemaker-hyperpod-eks%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>EKS でスケーラブルな LLM 推論基盤を作る</h3>
-<p>EKS 上で GPU ノードと推論エンジンを 0 台から動的に増減させる推論基盤の実装例。通常の Web API の常識が LLM でどう変わるかを軸に、スケール・トゥ・ゼロを含む構成を実装ベースで解説しており、待機コストを抑えつつ推論基盤を運用したいときの設計判断に直結する。</p>
-<p class="links"><a href="https://dev.classmethod.jp/articles/scalable-llm-inference-eks/">記事を読む</a></p>
-</section>
-<section class="item">
-<h3>MoEngage、400 を超える API を AgentCore Gateway でエージェントツール化</h3>
-<p>7 リージョンに散らばる約 400 本の REST API を、Amazon Bedrock AgentCore Gateway 経由で権限スコープ付きのエージェントツールに変換した事例。サービスごとに MCP サーバーを立てず、公開エンドポイントも増やさずに、OpenAPI 定義・Cedar ポリシー・VPC Lattice の egress 制御でツールを絞り込んでいる点は、エージェントに渡す権限とコンテキスト量をどう抑えるかの実践例として読む価値がある。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/how-moengage-turned-over-400-apis-into-agent-tools-with-agentcore-gateway/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fhow-moengage-turned-over-400-apis-into-agent-tools-with-agentcore-gateway%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>AWS Step Functions のワークフローが AI エージェントのツールとして利用可能に</h3>
-<p>既存の Standard / Express ワークフローを、AgentCore Gateway 経由でそのままエージェントのツールとして公開できるようになった。実行するかどうかと入力はエージェントが決め、各ステップは定義どおりに動くため、220 以上のサービスをまたぐ処理を非決定的な推論から切り離したままエージェントに委ねられる。既存の自動化資産をエージェント化する際の第一候補になる。</p>
-<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/10/step-functions-workflows-ai-agent-tools/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F10%2Fstep-functions-workflows-ai-agent-tools%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>BMW グループ、AWS Graviton でコネクテッドカー基盤を高速化</h3>
-<p>コネクテッドカーの基盤を x86 から Graviton へ移行した事例で、Karpenter によるノード管理、マルチアーキテクチャのコンテナビルド、Graviton ベースの CI/CD ランナーまでを一通り扱っている。NGINX ingress の CPU を約 57% 削減し、価格性能比が約 40% 向上したという結果は、Karpenter で ARM ノードを混在させる際の移行順序と落としどころを考える参考になる。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/architecture/how-bmw-group-accelerated-connected-vehicle-workloads-on-aws-graviton/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Farchitecture%2Fhow-bmw-group-accelerated-connected-vehicle-workloads-on-aws-graviton%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

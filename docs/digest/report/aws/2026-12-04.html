@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AWS 日次レポート 2026-12-04</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>AWS 日次レポート 2026-12-04</h1>
+<article class="report"><h2>今日の 4 本</h2>
+<section class="item">
+<h3>EKS Hybrid Nodes のネットワーク設計で決めるべき4つのこと（re:Invent 2026 CON410）</h3>
+<p>re:Invent 2026 のセッション CON410 のレポート。EKS Hybrid Nodes でオンプレミスをクラスタに接続するときに決めるべき、Pod CIDR のルーティング、Cilium の SNAT とファイアウォール、オンプレミスでのサービス公開、Hybrid Nodes gateway と BGP の使い分けの4点を整理している。Cilium を CNI に使う構成では SNAT とファイアウォールの設計がそのまま効いてくるので、Hybrid Nodes を使う予定がなくても EKS のネットワーク設計の判断材料になる。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/reinvent2026-report-con410/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Backstage・Crossplane・Argo CD で EKS 上に社内開発者プラットフォームを作る（COM323）</h3>
+<p>re:Invent 2026 のセッション COM323 のレポート。FICO が EKS 上に Backstage、Crossplane、Argo CD で構築した社内開発者プラットフォームのライブデモと、うまくいったこと・苦労したことを紹介し、EKS Capabilities を使うマネージド構成にも触れている。同じ組み合わせで IDP を運用しているなら、自前で持つ部分とマネージドに寄せる部分の線引きを考える参考になる。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/reinvent2026-report-com323/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Amazon Bedrock AgentCore Runtime の V2 がデフォルトに</h3>
+<p>コンソールでも AWS CLI でも、Amazon Bedrock AgentCore Runtime の既定が V2 になり、V1 を使うには明示が必要になった。V2 ではセッションが 8 vCPU・約 32 GB まで広がり、9.7 GB のコンテナイメージも東京リージョンで使えることを確認している。AgentCore 上でエージェントを動かしているなら、既定の切り替えが既存の構成やデプロイに与える影響を先に押さえておきたい。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/bedrock-agentcore-runtime-v2-default/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Managed Agents for Amazon Bedrock を東京リージョンで検証（Claude Code v2.1.335）</h3>
+<p>Claude Code v2.1.335 のアップデート記事だが、AWS の読者にとっての見どころは Claude Managed Agents for Amazon Bedrock（プレビュー）を東京リージョンで動かした検証。Bedrock 経由のマネージドエージェントが東京リージョンで実際にどう動くかを、動かした結果として確認できる。Claude Code 側の破壊的変更 8 件と、ファイル消失を防ぐ修正にも触れている。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/20261203-cc-updates-v2-1-335/">記事を読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

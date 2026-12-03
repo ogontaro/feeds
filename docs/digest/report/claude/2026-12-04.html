@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude 日次レポート 2026-12-04</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Claude 日次レポート 2026-12-04</h1>
+<article class="report"><h2>Claude / Claude Code（4 本）</h2>
+<section class="item">
+<h3>Claude Code の Code Mode、有効化前に確認したい権限とフックの変化</h3>
+<p>Claude Code の実験機能「Code Mode」は、Claude がツールを1つずつ呼ぶ代わりに、Bash・Read・Edit などを呼ぶ JavaScript を書いてまとめて実行する仕組みで、ツール呼び出しの単位がスクリプトに変わる。権限設定とフックの効き方も変わるため、常用しているなら有効化の前に影響を確認したい。エージェントの権限境界をどう設計するかという関心に直結する話題。</p>
+<p class="links"><a href="https://qiita.com/sakutto-panda/items/97d20f809d0a13656826">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code v2.1.335、<code>claude mcp add --web</code> と8件の破壊的変更</h3>
+<p>ターミナルから claude.ai にコネクタを追加できる <code>claude mcp add --web</code> が入り、破壊的変更が8件、ファイル消失を防ぐ修正も含まれる。Claude Managed Agents for Amazon Bedrock（プレビュー）を東京リージョンで動かした検証もあり、更新前に影響範囲と新機能をまとめて把握するのに向く。MCP 経由で外部ツールをつないでいるなら特に見ておきたい。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/20261203-cc-updates-v2-1-335/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code と Codex CLI が残す認証情報、13か所を1コマンドで点検</h3>
+<p>API キーが平文で残る場所を13か所まとめて確認するコマンドを作り、実際に11か所で平文が見つかり、purge・delete・logout の後も4か所に残ったという検証。手元の開発機にどの認証情報が残っているかを定期的に見直すきっかけになる。共有端末や CI ランナーでエージェントを動かすなら、一度は点検しておきたい。</p>
+<p class="links"><a href="https://qiita.com/supportapp3/items/a5fbadf7996a54da2ad9">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Cowork の Windows 環境で、拒否ルールがコマンドを止められなかった検証</h3>
+<p>管理画面の Claude Code 設定でも、Windows の managed-settings.json でも、拒否ルールでは対象コマンドを止められなかったという検証結果。権限設定を「書いたから守られる」と前提にすると危ういことを示しており、エージェントを隔離環境で動かす際の前提を見直す材料になる。サンドボックス設計を考えるうえで具体的な落とし穴として読める。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/cowork-windows-local-vm-and-cloud/">記事を読む</a></p>
+</section>
+<h2>新ツール・サブスク（1 本）</h2>
+<section class="item">
+<h3>Grok Build が OpenAI の GPT-6 系モデルに対応、GPT 利用分は追加課金に</h3>
+<p>ターミナル型コーディングエージェントの Grok Build が、OpenAI の GPT-6 系モデルを選べるようになった。The New Stack は、GPT モデルを利用する分は購読者が追加で支払うことになると伝えている。コーディングエージェントのサブスクをモデル横断で選ぶ際、料金体系を比較する材料になる。</p>
+<p class="links"><a href="https://thenewstack.io/openai-spacex-grok-build/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Fopenai-spacex-grok-build%2F">Google 翻訳で全文を読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

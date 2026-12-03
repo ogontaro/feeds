@@ -4,11 +4,45 @@
         <title>Claude 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Claude 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Wed, 02 Dec 2026 17:24:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 21:24:34 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Claude 日次レポート 2026-12-04]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-04.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-04.html</guid>
+            <pubDate>Fri, 04 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>Claude / Claude Code（4 本）</h2>
+<section class="item">
+<h3>Claude Code の Code Mode、有効化前に確認したい権限とフックの変化</h3>
+<p>Claude Code の実験機能「Code Mode」は、Claude がツールを1つずつ呼ぶ代わりに、Bash・Read・Edit などを呼ぶ JavaScript を書いてまとめて実行する仕組みで、ツール呼び出しの単位がスクリプトに変わる。権限設定とフックの効き方も変わるため、常用しているなら有効化の前に影響を確認したい。エージェントの権限境界をどう設計するかという関心に直結する話題。</p>
+<p class="links"><a href="https://qiita.com/sakutto-panda/items/97d20f809d0a13656826">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code v2.1.335、<code>claude mcp add --web</code> と8件の破壊的変更</h3>
+<p>ターミナルから claude.ai にコネクタを追加できる <code>claude mcp add --web</code> が入り、破壊的変更が8件、ファイル消失を防ぐ修正も含まれる。Claude Managed Agents for Amazon Bedrock（プレビュー）を東京リージョンで動かした検証もあり、更新前に影響範囲と新機能をまとめて把握するのに向く。MCP 経由で外部ツールをつないでいるなら特に見ておきたい。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/20261203-cc-updates-v2-1-335/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code と Codex CLI が残す認証情報、13か所を1コマンドで点検</h3>
+<p>API キーが平文で残る場所を13か所まとめて確認するコマンドを作り、実際に11か所で平文が見つかり、purge・delete・logout の後も4か所に残ったという検証。手元の開発機にどの認証情報が残っているかを定期的に見直すきっかけになる。共有端末や CI ランナーでエージェントを動かすなら、一度は点検しておきたい。</p>
+<p class="links"><a href="https://qiita.com/supportapp3/items/a5fbadf7996a54da2ad9">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Cowork の Windows 環境で、拒否ルールがコマンドを止められなかった検証</h3>
+<p>管理画面の Claude Code 設定でも、Windows の managed-settings.json でも、拒否ルールでは対象コマンドを止められなかったという検証結果。権限設定を「書いたから守られる」と前提にすると危ういことを示しており、エージェントを隔離環境で動かす際の前提を見直す材料になる。サンドボックス設計を考えるうえで具体的な落とし穴として読める。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/cowork-windows-local-vm-and-cloud/">記事を読む</a></p>
+</section>
+<h2>新ツール・サブスク（1 本）</h2>
+<section class="item">
+<h3>Grok Build が OpenAI の GPT-6 系モデルに対応、GPT 利用分は追加課金に</h3>
+<p>ターミナル型コーディングエージェントの Grok Build が、OpenAI の GPT-6 系モデルを選べるようになった。The New Stack は、GPT モデルを利用する分は購読者が追加で支払うことになると伝えている。コーディングエージェントのサブスクをモデル横断で選ぶ際、料金体系を比較する材料になる。</p>
+<p class="links"><a href="https://thenewstack.io/openai-spacex-grok-build/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Fopenai-spacex-grok-build%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Claude 日次レポート 2026-12-03]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-03.html</link>
@@ -1235,43 +1269,6 @@
 <li><a href="https://www.marktechpost.com/2026/10/30/microsoft-tokeneconomizer-coding-agent-cost-control/">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.marktechpost.com%2F2026%2F10%2F30%2Fmicrosoft-tokeneconomizer-coding-agent-cost-control%2F">Google 翻訳で全文を読む</a></li>
 <li><a href="https://github.com/microsoft/TokenEconomizer">GitHub リポジトリ</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fmicrosoft%2FTokenEconomizer">Google 翻訳で全文を読む</a></li>
 <li><a href="https://x.com/TiagerBao/status/2116025945769599313">@TiagerBao のポスト（原文）</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fx.com%2FTiagerBao%2Fstatus%2F2116025945769599313">Google 翻訳で読む</a></li>
-</ul>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Claude 日次レポート 2026-10-30]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-10-30.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-10-30.html</guid>
-            <pubDate>Fri, 30 Oct 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>Claude / Claude Code（2 本）</h2>
-<section class="item">
-<h3>Claude Code v2.1.314、作業ディレクトリ外への書き込みを全権限モードで拒否する設定を追加</h3>
-<p><code>permissions.blockWritesOutsideWorkingDirectories</code> が追加され、有効にするとすべての権限モードで Write・Edit・NotebookEdit が作業ディレクトリ外のパスを拒否するようになりました。auto モードでも書き込み範囲をディレクトリ単位で縛れるため、サブエージェントや CI にどこまでファイルを触らせるかを設定として表現できます。一方、作業ディレクトリの外へ出力している既存のワークフローは止まる可能性があるので、適用前に書き込み先を洗い出しておきたい変更です。</p>
-<p class="links"><a href="https://claude-code-log.com/changelog/v2.1.314#item-735ea81528a5">記事を読む</a></p>
-</section>
-<section class="item">
-<h3>Claude Code が各バックグラウンドエージェントのトランスクリプトをモデルへ定期的に送信しているという指摘</h3>
-<p>バックグラウンドエージェントのトランスクリプトを Claude Code が定期的にモデルへ送っている、という指摘が HN で 560 ポイントを集めています。複数のエージェントを並行して走らせる運用では、何がモデルに渡り、それがコストや機密情報の扱いにどう響くかを把握しておく必要があります。話題の大きさに対して一次情報は gist にまとまっているので、内容を確認したうえで自組織での扱いを決めるのがよさそうです。</p>
-<p class="links"><a href="https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgist.github.com%2Fflamerix-ai%2Fc3905705cc4205e5de3011fa2e74efce">Google 翻訳で全文を読む</a></p>
-</section>
-<h2>新ツール・サブスク（1 本）</h2>
-<section class="item">
-<h3>opencode の Go プランに Teams 向けプランと利用上限が追加</h3>
-<p>opencode の /go に Go Teams プランと利用上限を加えるコミットが入りました。OpenCode Go を CI の AI 呼び出しに使っている場合、チームで席を増やしたときの上限や課金の前提がここで決まるため、差分として早めに押さえておきたいところです。個人利用のままでも、プランごとの上限がどう定義されるかは今後の運用判断の材料になります。</p>
-<p class="links"><a href="https://github.com/anomalyco/opencode/commit/3e8e974613209822cad2f661f112018d6bd16617">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fanomalyco%2Fopencode%2Fcommit%2F3e8e974613209822cad2f661f112018d6bd16617">Google 翻訳で全文を読む</a></p>
-</section>
-<h2>AI 開発トレンド（2 本）</h2>
-<section class="item">
-<h3>MCP サーバーはエージェントに「次に何をするか」を伝えるべき — AWS の James Ward 氏</h3>
-<p>多くの MCP サーバーは1つのことだけを行い、エージェントがデータを求めるとそれを返すだけだと指摘し、AWS の James Ward 氏が「次に何をすべきか」をサーバー側から伝える設計を論じています。自前の MCP サーバーを作るとき、ツールの戻り値やエラーに次の一手を含めるかどうかは、エージェントが迷わず進めるかに直結します。MCP プラグインを増やしている人は、ツール定義の書き方を見直す材料になります。</p>
-<p class="links"><a href="https://thenewstack.io/aws-mcp-agent-observability/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Faws-mcp-agent-observability%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Stripe の社内エージェント基盤 — 手順ごとのプロンプトと「監視するエージェント」で決済連携を短縮</h3>
-<p>Stripe が社内の AI エージェント構成を公開し、同じ業務が素の Claude Code で 20 日かかっていたところ 4 日で終わるようになったと投稿されています。125 以上の過去の連携を手順ごとの再利用可能なプロンプト（100 本以上）に分解し、1 体が作る間にもう 1 体がトランスクリプトを読んで詰まった箇所を記録、実行後に別のエージェントがプロンプトの修正案を作る仕組みです。決済連携の期間が最大 6 か月から 2〜6 週間に短縮したという数字は、繰り返し作業を「工場」にする際の具体的な部品として参考になります。</p>
-<ul>
-<li><a href="https://x.com/undefinedKi/status/2115891841488867723">@undefinedKi のポスト（原文）</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fx.com%2FundefinedKi%2Fstatus%2F2115891841488867723">Google 翻訳で読む</a></li>
 </ul>
 </section>
 ]]></content:encoded>

@@ -4,11 +4,39 @@
         <title>Kubernetes 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Kubernetes 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Wed, 02 Dec 2026 17:35:44 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 21:35:25 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Kubernetes 日次レポート 2026-12-04]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-04.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-04.html</guid>
+            <pubDate>Fri, 04 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 4 本</h2>
+<section class="item">
+<h3>Kubernetes 1.38 の新セキュリティ機能</h3>
+<p>cgroups のセキュリティ強化、きめ細かい認可、Pod のネットワーク分離など、1.38 で入るセキュリティ面の変更をまとめた記事。マルチテナント設計や Pod 間通信の境界に直結する内容で、アップグレード前に挙動の差分を押さえておきたい人向け。</p>
+<p class="links"><a href="https://webflow.sysdig.com/blog/kubernetes-1-38-new-security-features">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwebflow.sysdig.com%2Fblog%2Fkubernetes-1-38-new-security-features">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>KubeVirt で 2,500 台の VM テストラボを再構築——IPMI プロビジョニングを KubeVirtBMC で維持</h3>
+<p>Kubernetes を土台に KubeVirt で VM を動かし、Metal3 で IPMI 経由のプロビジョニングを残しつつ、証明書と Helm まで CNCF プロジェクトで組んだ 2,500 台規模の再構築事例。既存のベアメタル運用を捨てずに VM 基盤を Kubernetes へ寄せる際の、構成の分け方と移行の現実的な線引きが参考になる。</p>
+<p class="links"><a href="https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F12%2F03%2Frebuilding-2500-vm-test-lab-on-kubevirt%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Webflow CTO に聞く、プラットフォームをエージェント対応にするために必要なこと</h3>
+<p>AI エージェントに変更を作らせ、その結果を公開してよいかをどう判断するか——Webflow の CTO が、エージェントを利用者に含めたプラットフォームの作り方を語る。エージェントの出力を前提にレビューと検証を基盤側へ組み込む設計は、IDP の次の論点として自宅クラスタの運用にも示唆がある。</p>
+<p class="links"><a href="https://thenewstack.io/webflow-agent-code-review/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Fwebflow-agent-code-review%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>「退屈なソフトウェアが好き」——EKS 歴10年のベテランが Kubernetes を擁護する理由</h3>
+<p>KubeCon に10回近く参加してきた Amazon EKS のベテランが、AI エージェントの時代でも Kubernetes は「退屈」なまま基盤であり続けると論じる。新技術に置き換わるかという問いに対して、運用の継続性と学習コストの観点から実務家がどう答えるかを知る材料になる。</p>
+<p class="links"><a href="https://thenewstack.io/eks-kubernetes-ai-agents/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Feks-kubernetes-ai-agents%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Kubernetes 日次レポート 2026-12-03]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-03.html</link>
@@ -684,39 +712,6 @@
 <h3>GPU が忙しくても AI 推論は遅い — Kubernetes 上の推論を可観測性で捉える</h3>
 <p>クラスタが健全に見えても、その上の AI 推論サービスがユーザーを失望させていることがある、という問題提起。GPU の稼働率が高いことは推論が速いことを意味せず、待ち行列や応答時間など別の指標を見ないと遅さは見えてこない。GPU 利用率を主要な健全性シグナルにしているなら、SLO とアラートの設計を見直すきっかけになる。</p>
 <p class="links"><a href="https://thenewstack.io/ai-inference-kubernetes-observability/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Fai-inference-kubernetes-observability%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Kubernetes 日次レポート 2026-10-30]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-10-30.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-10-30.html</guid>
-            <pubDate>Fri, 30 Oct 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 5 本</h2>
-<section class="item">
-<h3>エージェント AI の境界問題は、プラットフォーム側の問題として扱う</h3>
-<p>自律エージェントは「ツールが許すこと」しかできないという単純な事実が、そのままリスクの全体になる、という整理。ツールと権限の範囲がエージェントの行動範囲を決める以上、どこまで触らせるかはアプリの実装ではなく基盤の設計判断になる。Backstage のポータルや Crossplane の合成 API をエージェントにも開放するなら、どの操作を誰に許すかを先に決める材料になる。</p>
-<p class="links"><a href="https://www.cncf.io/blog/2026/10/29/the-boundary-problem-in-agentic-ai-is-a-platform-problem/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F10%2F29%2Fthe-boundary-problem-in-agentic-ai-is-a-platform-problem%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Kubernetes で AI エージェントを隔離する 5 つの層</h3>
-<p>自律的にコードを走らせるエージェントは、人間がレビューしていないコードを必ず実行するという前提から、Kubernetes 上の隔離を 5 つの層に分けて整理している。1 つのサンドボックス設定に寄せるのではなく、層ごとに権限と到達範囲を絞るという考え方は、エージェントに実行を許す前にどこが抜けやすいかを点検するチェックリストになる。自宅クラスタでエージェントを動かす場合でも、実行環境の影響をどこで止めるかを決める材料だ。</p>
-<p class="links"><a href="https://thenewstack.io/ai-agent-sandboxing-kubernetes/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Fai-agent-sandboxing-kubernetes%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Kubernetes プラットフォームが毎年作り直している「共有できる層」</h3>
-<p>プラットフォームチームがこの 1 年で作ったものとして真っ先に挙がるのが、リソースを作る Kubernetes コントローラだ、という導入から、各社が同じ層を再実装している無駄を指摘する記事。リソース合成を自前のコントローラで抱える代わりに共有できる仕組みに寄せる判断は、保守対象と権限の広がりを抑えることにつながる。kro や Crossplane で合成を組んでいる構成でも、コントローラを足す前にこの層が本当に自前で必要かを問い直す材料になる。</p>
-<p class="links"><a href="https://thenewstack.io/kubernetes-resource-composition-layer/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Fkubernetes-resource-composition-layer%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>AI Conformance がワーキンググループから SIG Architecture のサブプロジェクトになるまで</h3>
-<p>Kubernetes の AI Conformance が、当初のワーキンググループから SIG Architecture 配下のサブプロジェクトへ移るまでの経緯を、担当者へのインタビューで追っている。AI 向けのクラスタや配布物を選ぶときに「何をもって対応とするか」の共通の見方が上流で整っていくシグナルで、独自の運用ルールを固める前に押さえておきたい。今後の適合性の議論を先回りして読むための背景になる。</p>
-<p class="links"><a href="https://kubernetes.io/blog/2026/10/29/sig-arch-ai-conformance-2026/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fkubernetes.io%2Fblog%2F2026%2F10%2F29%2Fsig-arch-ai-conformance-2026%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>必要なコンポーネントだけを入れた OpenTelemetry Collector を自分でビルドする</h3>
-<p>配布されている Collector は幅広い用途向けに多くのコンポーネントを含むため、自分の構成で使うものだけを選んでディストリビューションをビルドする利点を解説している。不要な resource detector を落とせばバイナリと依存が小さくなり、更新時に確認すべき範囲も狭まる。Collector を自前で運用しているなら、どのコンポーネントを残すかを決める際の判断材料になる。</p>
-<p class="links"><a href="https://opentelemetry.io/blog/2026/collector-with-less-dependencies/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fopentelemetry.io%2Fblog%2F2026%2Fcollector-with-less-dependencies%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>
