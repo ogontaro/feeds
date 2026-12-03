@@ -21,13 +21,26 @@ permissions:
   pull-requests: write
   id-token: write
   actions: write
+  issues: write
 
 jobs:
   fix:
     if: github.event.workflow_run.conclusion == 'failure'
     runs-on: ubuntu-latest
+    env:
+      # GITHUB_TOKEN には workflows 権限を付与できず、.github/workflows/ を変更する push は
+      # GitHub に拒否される。workflows 権限を持つ GitHub App の資格情報が設定されていれば
+      # そのトークンで push し、未設定ならワークフロー変更は Issue に差分を提示する。
+      HAS_FIX_APP: ${{ secrets.WORKFLOW_FIX_APP_ID != '' && secrets.WORKFLOW_FIX_APP_PRIVATE_KEY != '' }}
     steps:
       - uses: actions/checkout@v4
+      - name: app token (workflows permission)
+        id: app_token
+        if: env.HAS_FIX_APP == 'true'
+        uses: actions/create-github-app-token@v2
+        with:
+          app-id: ${{ secrets.WORKFLOW_FIX_APP_ID }}
+          private-key: ${{ secrets.WORKFLOW_FIX_APP_PRIVATE_KEY }}
       - uses: jdx/mise-action@v2
       - run: bun install --frozen-lockfile
 
@@ -59,7 +72,7 @@ jobs:
             ${{ github.workspace }}/src/, make that change. Do not modify source.yaml or
             interests.yaml — those are unrelated to workflow failures. If you cannot determine
             a safe fix, do not change any file.
-          claude_args: "--allowedTools Read,Write,Bash(gh run view:*)"
+          claude_args: "--allowedTools Read,Write,Bash(gh run view:*) --model deepseek-v4.1-flash[1m]"
 
       - name: diagnose and fix with claude (qwen fallback)
         if: steps.diagnose.outcome == 'failure'
@@ -93,7 +106,11 @@ jobs:
       - name: open PR for review (no auto-merge)
         id: open_pr
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ steps.app_token.outputs.token || secrets.GITHUB_TOKEN }}
+          ISSUE_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN_NAME: ${{ github.event.workflow_run.name }}
+          RUN_URL: ${{ github.event.workflow_run.html_url }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -104,18 +121,51 @@ jobs:
             exit 0
           fi
           echo "fix_produced=true" >> "$GITHUB_OUTPUT"
-          BRANCH="workflow-failure-fix/${{ github.event.workflow_run.id }}"
+
+          # GITHUB_TOKEN では .github/workflows/ を変更する push が拒否されるため、
+          # App 未設定でワークフロー変更を含む場合は Issue に差分を提示して終える
+          if [ "${HAS_FIX_APP}" != "true" ] && ! git diff --cached --quiet -- .github/workflows; then
+            {
+              echo "失敗したrun: ${RUN_URL}"
+              echo
+              echo "claude-code-action による自動診断で、ワークフロー定義の修正案が出ました。"
+              echo "GITHUB_TOKEN には workflows 権限がなく PR として push できないため、差分をここに示します。"
+              echo "内容を確認してから手動で反映してください（WORKFLOW_FIX_APP_ID / WORKFLOW_FIX_APP_PRIVATE_KEY を設定すると PR で届きます）。"
+              echo
+              echo '```diff'
+              git diff --cached
+              echo '```'
+            } > "${RUNNER_TEMP}/fix-proposal.md"
+            GH_TOKEN="${ISSUE_TOKEN}" gh label create "workflow-fix-proposal" --repo "${GITHUB_REPOSITORY}" \
+              --color fbca04 --description "Workflow fix proposal from workflow-failure-fix (auto-created)" 2>/dev/null || true
+            GH_TOKEN="${ISSUE_TOKEN}" gh issue create --repo "${GITHUB_REPOSITORY}" \
+              --title "fix proposal for ${RUN_NAME} (run ${RUN_ID})" \
+              --label "workflow-fix-proposal" \
+              --body-file "${RUNNER_TEMP}/fix-proposal.md"
+            echo "delivered=issue" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          BRANCH="workflow-failure-fix/${RUN_ID}"
           git checkout -b "${BRANCH}"
-          git commit -m "fix: address failure in ${{ github.event.workflow_run.name }} workflow"
+          git commit -m "fix: address failure in ${RUN_NAME} workflow"
+          # actions/checkout が残す GITHUB_TOKEN の認証ヘッダが URL のトークンより優先されないよう外す
+          git config --local --unset-all 'http.https://github.com/.extraheader' || true
           git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:${BRANCH}"
-          gh pr create --title "fix: ${{ github.event.workflow_run.name }} workflow failure" \
-            --body "失敗したrun: ${{ github.event.workflow_run.html_url }}
-
-          claude-code-action による自動診断・修正案です。**自動マージはしません。内容を確認してからマージしてください。**" \
+          printf '%s\n\n%s\n' "失敗したrun: ${RUN_URL}" \
+            "claude-code-action による自動診断・修正案です。**自動マージはしません。内容を確認してからマージしてください。**" \
+            > "${RUNNER_TEMP}/pr-body.md"
+          gh pr create --title "fix: ${RUN_NAME} workflow failure" \
+            --body-file "${RUNNER_TEMP}/pr-body.md" \
             --base main --head "${BRANCH}"
+          echo "delivered=pr" >> "$GITHUB_OUTPUT"
 
+      # 修正の受け渡し（PR/Issue）が完了しなかった場合も、前段の失敗で飛ばされないよう !cancelled() で実行する
       - name: retry origin workflow (transient failure, scheduled run only)
-        if: steps.open_pr.outputs.fix_produced != 'true' && github.event.workflow_run.event == 'schedule'
+        if: >-
+          !cancelled()
+          && steps.open_pr.outputs.delivered == ''
+          && github.event.workflow_run.event == 'schedule'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: gh workflow run "${{ github.event.workflow_run.name }}.yml" --repo "${GITHUB_REPOSITORY}"
