@@ -334,7 +334,16 @@ PR を作成します（**自動マージしません**。既存の自動マー�
 プロンプトで明示的に「変更しない」よう指示しています — でないと自動マージなしでも
 無意味な PR が積み上がります。
 
-コード修正が出なかった（`no fix produced`）場合、かつ元の失敗が `schedule` トリガーの
+修正がワークフロー定義（`.github/workflows/`）に及ぶ場合、`GITHUB_TOKEN` には `workflows`
+権限を付与できないため push が GitHub に拒否されます（`refusing to allow a GitHub App to create
+or update workflow ... without workflows permission`）。そのため、Secrets
+`WORKFLOW_FIX_APP_ID` / `WORKFLOW_FIX_APP_PRIVATE_KEY`（Contents・Pull requests・Workflows を
+Read and write にした GitHub App を本リポジトリにインストールしたもの）が設定されていれば
+`actions/create-github-app-token` のトークンで push・PR 作成し、未設定なら差分を
+`workflow-fix-proposal` ラベル付き Issue に提示して終えます。`src/` だけの修正は従来どおり
+`GITHUB_TOKEN` で PR にします。
+
+修正の受け渡し（PR/Issue）が完了しなかった場合（`no fix produced`、または PR 作成ステップ自体の失敗）、かつ元の失敗が `schedule` トリガーの
 実行だった場合のみ、`gh workflow run <name>.yml` で元のワークフローを1回だけ即時再実行します
 （一過性の上流障害を6時間待たずに自己修復させます）。無限ループ防止は再帰防止そのものではなく
 イベント種別のガード: 再実行は `workflow_dispatch` として発火するため、それが再度失敗して
@@ -387,6 +396,10 @@ Issue は新しいワークフロー実行をトリガーしない（GitHub の�
   全て `concurrency: { group: docs-write }` で直列化しています。`source.yaml` の同時書き換えを防ぎます。
 - commit ステップは `permissions: contents: write` ＋ `git push "https://x-access-token:${GITHUB_TOKEN}@github.com/..."`。
   `claude-code-action` が git 認証情報を書き換えるため、素の `git push` は認証失敗します。
+- main に push するワークフローは `actions/checkout` に `ref: main` を指定し、push 直前に
+  `git pull --rebase` します。`docs-write` で待機したランは既定ではトリガー時点の SHA を
+  checkout するため、待機中に他のワークフローが main を進めると push が `rejected (fetch first)`
+  で失敗します（2026-12 の trend 失敗の原因）。
 - Secrets: `OPENCODE_API_KEY`（OpenCode Go 経由で DeepSeek を使うための
   APIキーです。`anthropic_api_key`/`ANTHROPIC_CUSTOM_HEADERS` に渡します）。`CLAUDE_CODE_OAUTH_TOKEN`
   は Anthropic 直接に戻す場合の切り戻し用に残置しています（現状未使用です）。`INOREADER_CLIENT_ID` /

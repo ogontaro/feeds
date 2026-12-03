@@ -85,6 +85,8 @@ jobs:
           git add docs
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "events: monthly update"
+          # 待機中に別ワークフローが main を進めていても push が拒否されないよう取り込む
+          git pull --rebase "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" main
           git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:main
 
       - name: close resolved failure issues

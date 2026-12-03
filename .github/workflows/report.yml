@@ -19,6 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: jdx/mise-action@v2
       - run: bun install --frozen-lockfile
 
@@ -318,6 +320,8 @@ jobs:
           git add docs adoption-log.ndjson
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "report: daily update"
+          # 待機中に別ワークフローが main を進めていても push が拒否されないよう取り込む
+          git pull --rebase "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" main
           git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:main
 
       - name: close resolved failure issues
