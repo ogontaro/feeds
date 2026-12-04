@@ -4,11 +4,53 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Fri, 04 Dec 2026 04:31:03 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 15:00:16 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[監視] Linux カーネルの TCP 処理に修正された脆弱性（CVSS 9.8）]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-143152.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-143152.html#2026-12-04T15:00:16.220Z</guid>
+            <pubDate>Fri, 04 Dec 2026 15:00:16 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Linux カーネルの TCP 処理に修正された脆弱性（CVSS 9.8）</h3>
+<p><strong>緊急度: 監視</strong> — Linux カーネルは自宅インフラの構成に含まれる。CVSS 9.8 で 9.0 以上の基準に該当し、CISA KEV への追加は無く悪用は確認されていない。EPSS は 0.011 と低い。</p>
+<p>Linux カーネルの TCP 実装に脆弱性が修正された。入力で分かるのは修正内容の見出し「tcp: do not coalesce...」までで、攻撃条件や具体的な影響は入力からは判明していない。CVSS は 9.8 と高い。</p>
+<p><strong>自宅インフラへの該当:</strong> Linux カーネル<br><strong>推奨アクション:</strong> 利用中のカーネルが影響バージョンか確認し、修正を含むリリース（Talos Linux の更新など）へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-6545-rm8g-rqmv">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Linux カーネルの xprtrdma 処理に修正された脆弱性（CVSS 9.8）]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-143156.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-143156.html#2026-12-04T15:00:16.220Z</guid>
+            <pubDate>Fri, 04 Dec 2026 15:00:16 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Linux カーネルの xprtrdma 処理に修正された脆弱性（CVSS 9.8）</h3>
+<p><strong>緊急度: 監視</strong> — Linux カーネルは自宅インフラの構成に含まれる。CVSS 9.8 で 9.0 以上の基準に該当し、CISA KEV への追加は無く悪用は確認されていない。EPSS は 0.008 と低い。</p>
+<p>Linux カーネルの xprtrdma 実装に脆弱性が修正された。入力で分かるのは修正内容の見出し「xprtrdma: serialize...」までで、攻撃条件や具体的な影響は入力からは判明していない。CVSS は 9.8 と高い。</p>
+<p><strong>自宅インフラへの該当:</strong> Linux カーネル<br><strong>推奨アクション:</strong> 利用中のカーネルが影響バージョンか確認し、修正を含むリリース（Talos Linux の更新など）へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-qxjq-mv76-3vcv">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Linux カーネルの KVM ptp 処理に修正された脆弱性（CVSS 9.3）]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-143211.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-143211.html#2026-12-04T15:00:16.220Z</guid>
+            <pubDate>Fri, 04 Dec 2026 15:00:16 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Linux カーネルの KVM ptp 処理に修正された脆弱性（CVSS 9.3）</h3>
+<p><strong>緊急度: 監視</strong> — Linux カーネルは自宅インフラの構成に含まれる。CVSS 9.3 で 9.0 以上の基準に該当し、CISA KEV への追加は無く悪用は確認されていない。EPSS は 0.002 と低い。</p>
+<p>Linux カーネルの ptp: kvm: x86 に関わる脆弱性が修正された。入力で分かるのは修正内容の見出し「ptp: kvm: x86: Leak...」までで、攻撃条件や具体的な影響は入力からは判明していない。CVSS は 9.3。</p>
+<p><strong>自宅インフラへの該当:</strong> Linux カーネル<br><strong>推奨アクション:</strong> 利用中のカーネルが影響バージョンか確認し、修正を含むリリース（Talos Linux の更新など）へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-vwmw-95v6-gfx7">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[今週中] Acronis Backup の cPanel・Plesk 向け連携に認可の不備、機微情報が漏えい]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-87887.html</link>
@@ -804,48 +846,6 @@
 <p>NGINX Plus / NGINX Open Source をプロキシとして構成している場合に発生する。入力の概要が途中で切れているため、プロキシ先の条件を含む詳細はアドバイザリで確認が必要。</p>
 <p><strong>自宅インフラへの該当:</strong> nginx<br><strong>推奨アクション:</strong> nginx のバージョンを確認し、影響バージョンであればベンダーのアドバイザリに従って修正版へ更新する。</p>
 <p class="links"><a href="https://github.com/advisories/GHSA-qxf8-26hv-4jh5">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] メールプロキシとして構成した nginx に影響する脆弱性]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-113425.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-113425.html#2026-11-18T20:43:33.896Z</guid>
-            <pubDate>Wed, 18 Nov 2026 20:43:33 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>メールプロキシとして構成した nginx に影響する脆弱性</h3>
-<p><strong>緊急度: 監視</strong> — 自宅インフラで nginx を使用している。CVSS 8.1 で CISA KEV への追加はなく、悪用の兆候は確認されていない。影響バージョンかは入力から判断できないため監視として扱う。</p>
-<p>NGINX Plus / NGINX Open Source をメールプロキシとして構成している場合に、想定外のトラフィックが原因となる。入力では概要が途中で切れているため、詳細な影響はアドバイザリで確認が必要。</p>
-<p><strong>自宅インフラへの該当:</strong> nginx<br><strong>推奨アクション:</strong> nginx のバージョンを確認し、影響バージョンであればベンダーのアドバイザリに従って修正版へ更新する。メールプロキシを使っていない場合は影響しない可能性が高い。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-rmpv-v5m5-rr27">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] Puppet Enterprise のレポート処理にデシリアライズ脆弱性、Puppet Server 上で任意コード実行]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-115731.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-115731.html#2026-11-18T01:02:13.931Z</guid>
-            <pubDate>Wed, 18 Nov 2026 01:02:13 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Puppet Enterprise のレポート処理にデシリアライズ脆弱性、Puppet Server 上で任意コード実行</h3>
-<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-11-17 追加され、実際の悪用が確認されている。EPSS は 0.004 と低く、自宅インフラの構成リストに Puppet Enterprise は含まれないため「今週中」と判定した。KEV 追加のため通知対象には含める。</p>
-<p>Puppet Enterprise のレポート処理コードが信頼できないデータをデシリアライズする問題。CA 署名済みのエージェント証明書を持つクライアントが、細工した rich-data 型を含むレポートを PUT リクエストで送ると、Puppet Server 上でサービスユーザーの権限により任意コードを実行できる。CA が強い検証なしに署名要求を自動承認する構成では、証明書を持たないネットワーク上の攻撃者も正規の証明書を取得して悪用できる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認して更新する。KEV の推奨に従い、CISA の BOD 26-04 および Forensics Triage Requirements のガイダンスに沿って対応する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-115731">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Google Chrome の Tint に境界外書き込み（158.0.8127.36 で修正）]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-131077.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-131077.html#2026-11-18T01:02:13.931Z</guid>
-            <pubDate>Wed, 18 Nov 2026 01:02:13 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Google Chrome の Tint に境界外書き込み（158.0.8127.36 で修正）</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical だが、CISA KEV への追加も高い EPSS も無く、入力に悪用の兆候は無い。ブラウザは広く使われる製品であるため「監視」とした。</p>
-<p>Google Chrome の Tint における境界外書き込みの脆弱性。158.0.8127.36 より前のバージョンが対象で、リモートの攻撃者がメモリ破壊を引き起こせる可能性がある。同じ 158.0.8127.36 では、ANGLE・GPU・WebGL などにも複数の Critical なメモリ破壊（境界外読み書き、use after free 等）が修正されている。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Chrome を 158.0.8127.36 以降へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-mw27-mqc6-5xhj">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>

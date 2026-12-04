@@ -1706,3 +1706,11 @@
 {"date":"2026-12-04T04:31:03.634Z","id":"CVE-2026-107670","kev":false,"reported":false}
 {"date":"2026-12-04T04:31:03.634Z","id":"CVE-2026-105479","kev":false,"reported":false}
 {"date":"2026-12-04T04:31:03.634Z","id":"CVE-2026-133343","kev":false,"reported":false}
+{"date":"2026-12-04T15:00:16.220Z","id":"CVE-2026-143152","kev":false,"reported":true,"title":"Linux カーネルの TCP 処理に修正された脆弱性（CVSS 9.8）","urgency":"watch"}
+{"date":"2026-12-04T15:00:16.220Z","id":"CVE-2026-143156","kev":false,"reported":true,"title":"Linux カーネルの xprtrdma 処理に修正された脆弱性（CVSS 9.8）","urgency":"watch"}
+{"date":"2026-12-04T15:00:16.220Z","id":"CVE-2026-143211","kev":false,"reported":true,"title":"Linux カーネルの KVM ptp 処理に修正された脆弱性（CVSS 9.3）","urgency":"watch"}
+{"date":"2026-12-04T15:00:16.220Z","id":"CVE-2026-130609","kev":false,"reported":false}
+{"date":"2026-12-04T15:00:16.220Z","id":"CVE-2026-121827","kev":false,"reported":false}
+{"date":"2026-12-04T15:00:16.220Z","id":"CVE-2026-136369","kev":false,"reported":false}
+{"date":"2026-12-04T15:00:16.220Z","id":"CVE-2026-136364","kev":false,"reported":false}
+{"date":"2026-12-04T15:00:16.220Z","id":"CVE-2026-136358","kev":false,"reported":false}
