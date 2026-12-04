@@ -1714,3 +1714,28 @@
 {"date":"2026-12-04T15:00:16.220Z","id":"CVE-2026-136369","kev":false,"reported":false}
 {"date":"2026-12-04T15:00:16.220Z","id":"CVE-2026-136364","kev":false,"reported":false}
 {"date":"2026-12-04T15:00:16.220Z","id":"CVE-2026-136358","kev":false,"reported":false}
+{"date":"2026-12-04T22:34:31.311Z","id":"CVE-2026-139934","kev":true,"reported":true,"title":"Azure API Management の認可不備で未認証の攻撃者が管理操作を実行される","urgency":"watch"}
+{"date":"2026-12-04T22:34:31.311Z","id":"CVE-2026-80325","kev":true,"reported":true,"title":"Ping Identity PingIDM の権限設定不備で任意スクリプトを実行される","urgency":"watch"}
+{"date":"2026-12-04T22:34:31.311Z","id":"CVE-2026-80326","kev":true,"reported":true,"title":"Ping Identity PingIDM の権限保持不備で権限昇格を許す","urgency":"watch"}
+{"date":"2026-12-04T22:34:31.311Z","id":"CVE-2026-68548","kev":false,"reported":false}
+{"date":"2026-12-04T22:34:31.311Z","id":"CVE-2026-145025","kev":false,"reported":false}
+{"date":"2026-12-04T22:34:31.311Z","id":"CVE-2026-145040","kev":false,"reported":false}
+{"date":"2026-12-04T22:34:31.311Z","id":"CVE-2026-145051","kev":false,"reported":false}
+{"date":"2026-12-04T22:34:31.311Z","id":"CVE-2026-145055","kev":false,"reported":false}
+{"date":"2026-12-04T22:34:31.311Z","id":"CVE-2026-144884","kev":false,"reported":false}
+{"date":"2026-12-04T22:34:31.311Z","id":"CVE-2026-145039","kev":false,"reported":false}
+{"date":"2026-12-04T22:34:31.311Z","id":"CVE-2026-11705","kev":false,"reported":false}
+{"date":"2026-12-04T22:34:31.311Z","id":"CVE-2026-144337","kev":false,"reported":false}
+{"date":"2026-12-04T22:34:31.311Z","id":"CVE-2026-145038","kev":false,"reported":false}
+{"date":"2026-12-04T22:34:31.311Z","id":"CVE-2026-145153","kev":false,"reported":false}
+{"date":"2026-12-04T22:34:31.311Z","id":"CVE-2026-144956","kev":false,"reported":false}
+{"date":"2026-12-04T22:34:31.311Z","id":"CVE-2026-126111","kev":false,"reported":false}
+{"date":"2026-12-04T22:34:31.311Z","id":"CVE-2026-126106","kev":false,"reported":false}
+{"date":"2026-12-04T22:34:31.311Z","id":"CVE-2026-126099","kev":false,"reported":false}
+{"date":"2026-12-04T22:34:31.311Z","id":"CVE-2026-64884","kev":false,"reported":false}
+{"date":"2026-12-04T22:34:31.311Z","id":"CVE-2026-64883","kev":false,"reported":false}
+{"date":"2026-12-04T22:34:31.311Z","id":"CVE-2026-115991","kev":false,"reported":false}
+{"date":"2026-12-04T22:34:31.311Z","id":"CVE-2026-115977","kev":false,"reported":false}
+{"date":"2026-12-04T22:34:31.311Z","id":"CVE-2026-115523","kev":false,"reported":false}
+{"date":"2026-12-04T22:34:31.311Z","id":"CVE-2026-129109","kev":false,"reported":false}
+{"date":"2026-12-04T22:34:31.311Z","id":"CVE-2026-136376","kev":false,"reported":false}

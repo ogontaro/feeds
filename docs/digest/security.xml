@@ -4,11 +4,53 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Fri, 04 Dec 2026 15:00:16 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 22:34:31 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[監視] Azure API Management の認可不備で未認証の攻撃者が管理操作を実行される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-139934.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-139934.html#2026-12-04T22:34:31.311Z</guid>
+            <pubDate>Fri, 04 Dec 2026 22:34:31 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Azure API Management の認可不備で未認証の攻撃者が管理操作を実行される</h3>
+<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-04 追加され、実際の悪用が確認されている。CVSS 9.8、EPSS 0.015。Azure のマネージドサービスであり、自宅インフラの構成には該当しない。</p>
+<p>Azure API Management の Classic インスタンスに認可の不備がある。未認証のリモート攻撃者が細工したリクエストを送ることで、シークレット管理操作を含む管理者向けの操作を不正に実行できる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Azure 側で修正が適用されているか確認する。自前で APIM Classic を運用している場合は、ベンダーの指示に従って緩和策を適用する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-qmg2-29m3-vhvm">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Ping Identity PingIDM の権限設定不備で任意スクリプトを実行される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-80325.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-80325.html#2026-12-04T22:34:31.311Z</guid>
+            <pubDate>Fri, 04 Dec 2026 22:34:31 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Ping Identity PingIDM の権限設定不備で任意スクリプトを実行される</h3>
+<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-04 追加。CVSS は不明、EPSS 0.007 と低いが、KEV のため通知対象。PingIDM は自宅インフラの構成には該当しない。</p>
+<p>PingIDM の重要なリソースに対する権限割り当ての不備。認証済みユーザーがポリシーオブジェクトの検証機能を悪用し、IDM サーバー上で任意のスクリプトを実行できる。アプリケーションの制御を奪われる可能性がある。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認する。PingIDM を運用していない場合は対応不要。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-80325">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Ping Identity PingIDM の権限保持不備で権限昇格を許す]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-80326.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-80326.html#2026-12-04T22:34:31.311Z</guid>
+            <pubDate>Fri, 04 Dec 2026 22:34:31 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Ping Identity PingIDM の権限保持不備で権限昇格を許す</h3>
+<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-04 追加。CVSS は不明、EPSS 0.006。KEV のため通知対象だが、PingIDM は自宅インフラの構成には該当しない。</p>
+<p>PingIDM の権限保持に関する不備。低権限のユーザーがマネージドオブジェクトのコピーを通じてフィールド単位のアクセス制御を回避できる。結果として権限昇格やアプリケーションの不正な制御につながる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認する。PingIDM を運用していない場合は対応不要。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-80326">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[監視] Linux カーネルの TCP 処理に修正された脆弱性（CVSS 9.8）]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-143152.html</link>
@@ -804,48 +846,6 @@
 <p>NGINX Plus / NGINX Open Source で、クライアント接続とプロキシに HTTP/2 を使う構成に影響する。入力では概要が途中で切れており、影響の詳細はアドバイザリで確認が必要。</p>
 <p><strong>自宅インフラへの該当:</strong> nginx<br><strong>推奨アクション:</strong> nginx のバージョンを確認し、影響バージョンであればベンダーのアドバイザリに従って修正版へ更新する。</p>
 <p class="links"><a href="https://github.com/advisories/GHSA-7xxj-p8w5-434q">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] HTTP/2 を使う nginx の構成に影響する脆弱性]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-123007.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-123007.html#2026-11-18T20:43:33.896Z</guid>
-            <pubDate>Wed, 18 Nov 2026 20:43:33 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>HTTP/2 を使う nginx の構成に影響する脆弱性</h3>
-<p><strong>緊急度: 監視</strong> — 自宅インフラで nginx を使用している。CVSS 8.1 で CISA KEV への追加はなく、悪用の兆候は確認されていない。影響バージョンかは入力から判断できないため監視として扱う。</p>
-<p>HTTP/2 を使用する NGINX Plus / NGINX Open Source の構成に影響する。入力では概要が途中で切れているため、詳細な影響はアドバイザリで確認が必要。</p>
-<p><strong>自宅インフラへの該当:</strong> nginx<br><strong>推奨アクション:</strong> nginx のバージョンを確認し、影響バージョンであればベンダーのアドバイザリに従って修正版へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-m4q8-cf44-f42r">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] HTTP/3 を使う nginx の構成に影響する脆弱性]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-121810.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-121810.html#2026-11-18T20:43:33.896Z</guid>
-            <pubDate>Wed, 18 Nov 2026 20:43:33 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>HTTP/3 を使う nginx の構成に影響する脆弱性</h3>
-<p><strong>緊急度: 監視</strong> — 自宅インフラで nginx を使用している。CVSS 8.1 で CISA KEV への追加はなく、悪用の兆候は確認されていない。影響バージョンかは入力から判断できないため監視として扱う。</p>
-<p>HTTP/3 を使用する NGINX Plus / NGINX Open Source の構成に影響する。入力では概要が途中で切れているため、詳細な影響はアドバイザリで確認が必要。</p>
-<p><strong>自宅インフラへの該当:</strong> nginx<br><strong>推奨アクション:</strong> nginx のバージョンを確認し、影響バージョンであればベンダーのアドバイザリに従って修正版へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-fxx2-rrmx-x4v2">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] プロキシとして構成した nginx に影響する脆弱性]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-123634.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-123634.html#2026-11-18T20:43:33.896Z</guid>
-            <pubDate>Wed, 18 Nov 2026 20:43:33 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>プロキシとして構成した nginx に影響する脆弱性</h3>
-<p><strong>緊急度: 監視</strong> — 自宅インフラで nginx を使用している。CVSS 8.1 で CISA KEV への追加はなく、悪用の兆候は確認されていない。影響バージョンかは入力から判断できないため監視として扱う。</p>
-<p>NGINX Plus / NGINX Open Source をプロキシとして構成している場合に発生する。入力の概要が途中で切れているため、プロキシ先の条件を含む詳細はアドバイザリで確認が必要。</p>
-<p><strong>自宅インフラへの該当:</strong> nginx<br><strong>推奨アクション:</strong> nginx のバージョンを確認し、影響バージョンであればベンダーのアドバイザリに従って修正版へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-qxf8-26hv-4jh5">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>
