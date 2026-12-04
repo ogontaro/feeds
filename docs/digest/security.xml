@@ -4,11 +4,25 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Thu, 03 Dec 2026 02:36:48 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 04:31:03 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[今週中] Acronis Backup の cPanel・Plesk 向け連携に認可の不備、機微情報が漏えい]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-87887.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-87887.html#2026-12-04T04:31:03.634Z</guid>
+            <pubDate>Fri, 04 Dec 2026 04:31:03 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Acronis Backup の cPanel・Plesk 向け連携に認可の不備、機微情報が漏えい</h3>
+<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-12-03 追加され、悪用が確認されているため。CVSS・EPSS は入力に無い。cPanel・Plesk は自宅インフラの構成に含まれず該当しないが、新規 KEV のため通知する。</p>
+<p>cPanel &amp; WHM 向けの Acronis Backup プラグインと Plesk 向けの Acronis Backup 拡張に認可の不備があり、本来権限のない利用者が機微な情報を取得できる。実際の悪用が確認され、CISA KEV に追加された。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、cPanel・Plesk 上の Acronis Backup を更新する。修正版が無い場合は CISA の案内に従って緩和策を適用するか、利用を中止する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-87887">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[監視] Synology MailPlus Server の認可不備で DSM 上の任意ファイルを読み書きされる]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-13136.html</link>
@@ -832,20 +846,6 @@
 <p>Google Chrome の Tint における境界外書き込みの脆弱性。158.0.8127.36 より前のバージョンが対象で、リモートの攻撃者がメモリ破壊を引き起こせる可能性がある。同じ 158.0.8127.36 では、ANGLE・GPU・WebGL などにも複数の Critical なメモリ破壊（境界外読み書き、use after free 等）が修正されている。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Chrome を 158.0.8127.36 以降へ更新する。</p>
 <p class="links"><a href="https://github.com/advisories/GHSA-mw27-mqc6-5xhj">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] OpenFunction の権限昇格で namespace テナントからノード権限を取得される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-130587.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-130587.html#2026-11-17T16:12:28.970Z</guid>
-            <pubDate>Tue, 17 Nov 2026 16:12:28 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>OpenFunction の権限昇格で namespace テナントからノード権限を取得される</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.4 の Critical だが、CISA KEV への追加は無く EPSS も不明で、悪用の確認はまだ無い。OpenFunction は自宅インフラの構成には含まれておらず、利用しているかは入力から判断できないため「監視」とする。Kubernetes 上でテナント分離を前提に運用している場合は該当しうる。</p>
-<p>OpenFunction 1.2.0 以前では、Function / Serving リソースの PodSpec テンプレートが制限されていないため、当該 namespace のテナント権限しか持たない攻撃者が privileged・hostNetwork・hostPID・hostPath を指定した Pod を作成できる。ノードのルートファイルシステムをマウントして、ワーカーノードの権限まで昇格できる。</p>
-<p><strong>自宅インフラへの該当:</strong> Kubernetes<br><strong>推奨アクション:</strong> OpenFunction を使用している場合は、ベンダーのアドバイザリで 1.2.0 より新しい修正版を確認して更新する。あわせて Function / Serving の作成権限を持つ利用者を確認し、特権 Pod や hostPath を許可しないポリシーが効いているか点検する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-130587">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>
