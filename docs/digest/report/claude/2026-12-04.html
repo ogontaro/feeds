@@ -12,30 +12,30 @@
 <h1>Claude 日次レポート 2026-12-04</h1>
 <article class="report"><h2>Claude / Claude Code（4 本）</h2>
 <section class="item">
-<h3>Claude Code の Code Mode、有効化前に確認したい権限とフックの変化</h3>
-<p>Claude Code の実験機能「Code Mode」は、Claude がツールを1つずつ呼ぶ代わりに、Bash・Read・Edit などを呼ぶ JavaScript を書いてまとめて実行する仕組みで、ツール呼び出しの単位がスクリプトに変わる。権限設定とフックの効き方も変わるため、常用しているなら有効化の前に影響を確認したい。エージェントの権限境界をどう設計するかという関心に直結する話題。</p>
-<p class="links"><a href="https://qiita.com/sakutto-panda/items/97d20f809d0a13656826">記事を読む</a></p>
+<h3>AIエージェントの限界を決めるのは「頼む側の野心」——Claude Code開発者が説く10倍の目標と検証の作り方</h3>
+<p>Claude Codeの開発に関わるAddy Osmani氏が、エージェントの性能の上限は依頼する側の野心で決まるという論考「Your Ambition is your Agent&#39;s Bottleneck」を公開した。10倍の目標を置くことと、その達成をどう検証するかの設計が主題で、日々のタスク依頼や受け入れ基準の作り方を見直す材料になる。</p>
+<p class="links"><a href="https://www.techno-edge.net/article/2026/12/04/5897.html">記事を読む</a></p>
 </section>
 <section class="item">
-<h3>Claude Code v2.1.335、<code>claude mcp add --web</code> と8件の破壊的変更</h3>
-<p>ターミナルから claude.ai にコネクタを追加できる <code>claude mcp add --web</code> が入り、破壊的変更が8件、ファイル消失を防ぐ修正も含まれる。Claude Managed Agents for Amazon Bedrock（プレビュー）を東京リージョンで動かした検証もあり、更新前に影響範囲と新機能をまとめて把握するのに向く。MCP 経由で外部ツールをつないでいるなら特に見ておきたい。</p>
-<p class="links"><a href="https://dev.classmethod.jp/articles/20261203-cc-updates-v2-1-335/">記事を読む</a></p>
+<h3>Dockerサンドボックス上にClaude Codeの実行環境を組んだ実践記録</h3>
+<p>コマンドやツールの実行前に毎回承認を求める方式は実効的な制御にならないという問題意識から、Dockerサンドボックス上でClaude Codeのエージェントを動かす構成を組み立てた記録。実装はGitHubで公開されている。エージェントの権限境界とサンドボックスをどう設計するかの具体例として読める。</p>
+<p class="links"><a href="https://dev.to/crionuke/agents-at-your-fingertips-my-claude-code-setup-with-docker-sandboxes-3330">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fcrionuke%2Fagents-at-your-fingertips-my-claude-code-setup-with-docker-sandboxes-3330">Google 翻訳で全文を読む</a></p>
 </section>
 <section class="item">
-<h3>Claude Code と Codex CLI が残す認証情報、13か所を1コマンドで点検</h3>
-<p>API キーが平文で残る場所を13か所まとめて確認するコマンドを作り、実際に11か所で平文が見つかり、purge・delete・logout の後も4か所に残ったという検証。手元の開発機にどの認証情報が残っているかを定期的に見直すきっかけになる。共有端末や CI ランナーでエージェントを動かすなら、一度は点検しておきたい。</p>
-<p class="links"><a href="https://qiita.com/supportapp3/items/a5fbadf7996a54da2ad9">記事を読む</a></p>
+<h3>スマホからClaude Codeを操作する——公式のモバイル経路とセルフホスト型ADE</h3>
+<p>Claude Codeをスマホから操作する方法を、Anthropicのモバイルアプリ内にある公式の経路と、自分で動かすセルフホスト型のADE（TaroBird）の2つに整理している。席を外している間にエージェントの作業を進めたり確認したりする使い方を検討する際の出発点になる。</p>
+<p class="links"><a href="https://qiita.com/devEric_ai/items/573ec73dff47af8df5a1">記事を読む</a></p>
 </section>
 <section class="item">
-<h3>Cowork の Windows 環境で、拒否ルールがコマンドを止められなかった検証</h3>
-<p>管理画面の Claude Code 設定でも、Windows の managed-settings.json でも、拒否ルールでは対象コマンドを止められなかったという検証結果。権限設定を「書いたから守られる」と前提にすると危ういことを示しており、エージェントを隔離環境で動かす際の前提を見直す材料になる。サンドボックス設計を考えるうえで具体的な落とし穴として読める。</p>
-<p class="links"><a href="https://dev.classmethod.jp/articles/cowork-windows-local-vm-and-cloud/">記事を読む</a></p>
+<h3>用語定義の揺れをコンテキストレイヤーで抑え、ClaudeからSnowflakeを分析する構成の検証</h3>
+<p>製造業で同じ指標でも定義によって数値が変わる問題に対し、catalog・用語集・オントロジーをGoogleドライブ上のコンテキストレイヤーとして置き、Skillで参照を強制する構成を検証した事例。Claudeに業務ルールを確実に参照させたいときの、コンテキストとSkillの組み合わせ方として参考になる。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/query-with-context-layer-and-snowflake-cortex-agent-for-manufacturing/">記事を読む</a></p>
 </section>
 <h2>新ツール・サブスク（1 本）</h2>
 <section class="item">
-<h3>Grok Build が OpenAI の GPT-6 系モデルに対応、GPT 利用分は追加課金に</h3>
-<p>ターミナル型コーディングエージェントの Grok Build が、OpenAI の GPT-6 系モデルを選べるようになった。The New Stack は、GPT モデルを利用する分は購読者が追加で支払うことになると伝えている。コーディングエージェントのサブスクをモデル横断で選ぶ際、料金体系を比較する材料になる。</p>
-<p class="links"><a href="https://thenewstack.io/openai-spacex-grok-build/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Fopenai-spacex-grok-build%2F">Google 翻訳で全文を読む</a></p>
+<h3>AWSがStrands Stashをオープンソース化——Claude CodeとCodexが1つのフォルダからコンテキストを取得</h3>
+<p>AWSが、Claude CodeやCodexなどのコーディングエージェントが1つのフォルダからコンテキストを取得できるようにするStrands Stashをオープンソース化した。エージェントが必要とするのは文書やデータベースのごく数行という場面が多く、コンテキストの供給を共通化する発想は、MCPサーバーを増やす前に検討できる選択肢に見える。新規プロジェクトの位置づけを確かめる価値がある。</p>
+<p class="links"><a href="https://thenewstack.io/aws-strands-stash-context/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Faws-strands-stash-context%2F">Google 翻訳で全文を読む</a></p>
 </section>
 </article>
 </main>

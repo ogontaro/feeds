@@ -4,7 +4,7 @@
         <title>ゲーム環境 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>ゲーム環境 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Thu, 03 Dec 2026 21:51:20 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 11:28:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,7 +14,12 @@
             <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-04.html</link>
             <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-04.html</guid>
             <pubDate>Fri, 04 Dec 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p>本日の対象記事はありませんでした</p>
+            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
+<section class="item">
+<h3>Bazzite Linux が Easy Anti-Cheat V2 対応の「Fortnite Update」をリリース</h3>
+<p>Bazzite Linux が、Easy Anti-Cheat V2 に対応する「Fortnite Update」を急遽リリースした。PC ゲーミング向けハンドヘルドやメディア PC で人気の配布で、Linux 上の Fortnite ベータの動作を改善するもの。対チート機構への対応は、その環境でゲームを動かせるかどうかを直接左右するため、Bazzite を常用しているなら適用するかどうかの判断材料になる。</p>
+<p class="links"><a href="https://www.gamingonlinux.com/2026/12/bazzite-linux-gets-a-quick-fortnite-update-release-to-support-easy-anti-cheat-v2/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.gamingonlinux.com%2F2026%2F12%2Fbazzite-linux-gets-a-quick-fortnite-update-release-to-support-easy-anti-cheat-v2%2F">Google 翻訳で全文を読む</a></p>
+</section>
 ]]></content:encoded>
         </item>
         <item>

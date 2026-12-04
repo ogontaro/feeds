@@ -4,7 +4,7 @@
         <title>AWS 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>AWS 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Thu, 03 Dec 2026 21:41:14 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 11:17:33 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -16,24 +16,27 @@
             <pubDate>Fri, 04 Dec 2026 22:00:00 GMT</pubDate>
             <content:encoded><![CDATA[<h2>今日の 4 本</h2>
 <section class="item">
-<h3>EKS Hybrid Nodes のネットワーク設計で決めるべき4つのこと（re:Invent 2026 CON410）</h3>
-<p>re:Invent 2026 のセッション CON410 のレポート。EKS Hybrid Nodes でオンプレミスをクラスタに接続するときに決めるべき、Pod CIDR のルーティング、Cilium の SNAT とファイアウォール、オンプレミスでのサービス公開、Hybrid Nodes gateway と BGP の使い分けの4点を整理している。Cilium を CNI に使う構成では SNAT とファイアウォールの設計がそのまま効いてくるので、Hybrid Nodes を使う予定がなくても EKS のネットワーク設計の判断材料になる。</p>
-<p class="links"><a href="https://dev.classmethod.jp/articles/reinvent2026-report-con410/">記事を読む</a></p>
+<h3>Claude Managed Agents for Amazon Bedrock のツール実行環境に AgentCore Runtime を使ってみた</h3>
+<p>プレビュー公開された Claude Managed Agents for Amazon Bedrock で、ツール実行用のコンテナイメージを自作し、AgentCore Runtime 上で bash を動かすところまで確かめた記録です。セルフホストとの違い、コンテナの中身、エージェントに付与するロールの権限まで踏み込んでおり、エージェントにどこまで実行させるかを決めるときの権限境界の実例として読めます。Bedrock 上で Claude のマネージドエージェントを試すなら、まず押さえたい構成です。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/reinvent-2026-cma-for-amazon-bedrock-agentcore-runtime/">記事を読む</a></p>
 </section>
 <section class="item">
-<h3>Backstage・Crossplane・Argo CD で EKS 上に社内開発者プラットフォームを作る（COM323）</h3>
-<p>re:Invent 2026 のセッション COM323 のレポート。FICO が EKS 上に Backstage、Crossplane、Argo CD で構築した社内開発者プラットフォームのライブデモと、うまくいったこと・苦労したことを紹介し、EKS Capabilities を使うマネージド構成にも触れている。同じ組み合わせで IDP を運用しているなら、自前で持つ部分とマネージドに寄せる部分の線引きを考える参考になる。</p>
-<p class="links"><a href="https://dev.classmethod.jp/articles/reinvent2026-report-com323/">記事を読む</a></p>
-</section>
-<section class="item">
-<h3>Amazon Bedrock AgentCore Runtime の V2 がデフォルトに</h3>
-<p>コンソールでも AWS CLI でも、Amazon Bedrock AgentCore Runtime の既定が V2 になり、V1 を使うには明示が必要になった。V2 ではセッションが 8 vCPU・約 32 GB まで広がり、9.7 GB のコンテナイメージも東京リージョンで使えることを確認している。AgentCore 上でエージェントを動かしているなら、既定の切り替えが既存の構成やデプロイに与える影響を先に押さえておきたい。</p>
+<h3>AgentCore Runtime の V2 がデフォルトに、東京リージョンで大型セッションとイメージを確認</h3>
+<p>AgentCore Runtime の既定が V2 に切り替わり、V1 を使うには明示的な指定が必要になりました。V2 では 8 vCPU・約 32 GB のセッションや 9.7 GB のイメージといった従来上限を超える構成が東京リージョンでも使えることを確認しており、エージェントを載せる実行基盤のサイジング前提が変わります。既存のデプロイがどちらの Runtime で動いているかを点検するきっかけになります。</p>
 <p class="links"><a href="https://dev.classmethod.jp/articles/bedrock-agentcore-runtime-v2-default/">記事を読む</a></p>
 </section>
 <section class="item">
-<h3>Claude Managed Agents for Amazon Bedrock を東京リージョンで検証（Claude Code v2.1.335）</h3>
-<p>Claude Code v2.1.335 のアップデート記事だが、AWS の読者にとっての見どころは Claude Managed Agents for Amazon Bedrock（プレビュー）を東京リージョンで動かした検証。Bedrock 経由のマネージドエージェントが東京リージョンで実際にどう動くかを、動かした結果として確認できる。Claude Code 側の破壊的変更 8 件と、ファイル消失を防ぐ修正にも触れている。</p>
-<p class="links"><a href="https://dev.classmethod.jp/articles/20261203-cc-updates-v2-1-335/">記事を読む</a></p>
+<h3>Claude を顧客データセンター内で動かす「Claude via AWS AI Factories」発表</h3>
+<p>Claude を顧客のデータセンター内の専用環境で実行できる「Claude via AWS AI Factories」が発表されました。設備・電力・冷却は顧客が用意し、構築・運用は AWS、推論は Amazon Bedrock 経由でオンプレミス完結という分担で、閉域やデータ所在地の制約が強い環境でも Bedrock 経由で Claude を選べるようになります。調達・設置の前提が変わるため、エンタープライズ案件に関わるなら一次情報を確認しておきたい発表です。</p>
+<ul>
+<li><a href="https://x.com/oikon48/status/2128456088634937651">@oikon48 のポスト</a></li>
+<li><a href="https://claude.com/resources/articles/run-claude-on-premises-via-AWS-ai-factories">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fclaude.com%2Fresources%2Farticles%2Frun-claude-on-premises-via-AWS-ai-factories">Google 翻訳で全文を読む</a></li>
+</ul>
+</section>
+<section class="item">
+<h3>Amazon Bedrock AgentCore Memory の短期記憶と長期記憶を Strands Agents で動かして仕組みを理解する</h3>
+<p>AgentCore Memory の短期記憶と長期記憶を Strands Agents から使う実装例で、会話履歴をどう保持し、何を長期側に残すかの役割分担が具体的に分かります。エージェントの記憶を自前で持つかマネージドに寄せるかを判断する材料になり、エージェントの外側の構成として押さえておく価値があります。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/agentcore-memory-strandsagents/">記事を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

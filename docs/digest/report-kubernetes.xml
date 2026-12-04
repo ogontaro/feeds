@@ -4,7 +4,7 @@
         <title>Kubernetes 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Kubernetes 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Thu, 03 Dec 2026 21:35:25 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 11:12:04 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,26 +14,21 @@
             <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-04.html</link>
             <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-04.html</guid>
             <pubDate>Fri, 04 Dec 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 4 本</h2>
+            <content:encoded><![CDATA[<h2>今日の 3 本</h2>
 <section class="item">
-<h3>Kubernetes 1.38 の新セキュリティ機能</h3>
-<p>cgroups のセキュリティ強化、きめ細かい認可、Pod のネットワーク分離など、1.38 で入るセキュリティ面の変更をまとめた記事。マルチテナント設計や Pod 間通信の境界に直結する内容で、アップグレード前に挙動の差分を押さえておきたい人向け。</p>
-<p class="links"><a href="https://webflow.sysdig.com/blog/kubernetes-1-38-new-security-features">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwebflow.sysdig.com%2Fblog%2Fkubernetes-1-38-new-security-features">Google 翻訳で全文を読む</a></p>
+<h3>プラットフォームチームが今 Agentic Engineering Platform（AEP）を作る理由</h3>
+<p>IDP を、AI エージェントも利用者に含む基盤へ広げる「Agentic Engineering Platform」の考え方を、2026 年の調査データを根拠に、何を含みどこから始めるかまで整理している。Backstage で IDP を運用している読者にとって、エージェント向けの API・権限・ガードレールを次の一手としてどう用意するかを考える材料になる。利用者像が人間だけではなくなる前提でプラットフォームを設計し直す視点が得られる。</p>
+<p class="links"><a href="https://platformengineering.org/blog/why-platform-teams-are-building-agentic-engineering-platforms-now">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fplatformengineering.org%2Fblog%2Fwhy-platform-teams-are-building-agentic-engineering-platforms-now">Google 翻訳で全文を読む</a></p>
 </section>
 <section class="item">
-<h3>KubeVirt で 2,500 台の VM テストラボを再構築——IPMI プロビジョニングを KubeVirtBMC で維持</h3>
-<p>Kubernetes を土台に KubeVirt で VM を動かし、Metal3 で IPMI 経由のプロビジョニングを残しつつ、証明書と Helm まで CNCF プロジェクトで組んだ 2,500 台規模の再構築事例。既存のベアメタル運用を捨てずに VM 基盤を Kubernetes へ寄せる際の、構成の分け方と移行の現実的な線引きが参考になる。</p>
-<p class="links"><a href="https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F12%2F03%2Frebuilding-2500-vm-test-lab-on-kubevirt%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Webflow CTO に聞く、プラットフォームをエージェント対応にするために必要なこと</h3>
-<p>AI エージェントに変更を作らせ、その結果を公開してよいかをどう判断するか——Webflow の CTO が、エージェントを利用者に含めたプラットフォームの作り方を語る。エージェントの出力を前提にレビューと検証を基盤側へ組み込む設計は、IDP の次の論点として自宅クラスタの運用にも示唆がある。</p>
+<h3>Webflow CTO が語る、プラットフォームをエージェント対応にするために必要なこと</h3>
+<p>AI エージェントに Web ページの更新を頼み、結果が正しく見えても、公開前に何を確認すべきかという問いから始まる。プラットフォームをエージェント対応にするために必要なことを Webflow の CTO が語っており、AI が生成した変更をレビュー工程にどう組み込むかを考える実例になる。エージェントを「使う人」として受け入れ始めたチームにとって、ガードレールと確認の設計を判断する材料になる。</p>
 <p class="links"><a href="https://thenewstack.io/webflow-agent-code-review/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Fwebflow-agent-code-review%2F">Google 翻訳で全文を読む</a></p>
 </section>
 <section class="item">
-<h3>「退屈なソフトウェアが好き」——EKS 歴10年のベテランが Kubernetes を擁護する理由</h3>
-<p>KubeCon に10回近く参加してきた Amazon EKS のベテランが、AI エージェントの時代でも Kubernetes は「退屈」なまま基盤であり続けると論じる。新技術に置き換わるかという問いに対して、運用の継続性と学習コストの観点から実務家がどう答えるかを知る材料になる。</p>
-<p class="links"><a href="https://thenewstack.io/eks-kubernetes-ai-agents/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Feks-kubernetes-ai-agents%2F">Google 翻訳で全文を読む</a></p>
+<h3>KubeVirt で 2,500 台の VM テストラボを再構築、IPMI プロビジョニングは KubeVirtBMC で維持</h3>
+<p>Kubernetes を土台に KubeVirt で VM を動かしつつ、Metal3 と KubeVirtBMC で IPMI 前提のプロビジョニングを維持したまま 2,500 台規模のテストラボを作り直した事例。既存のベアメタル運用を捨てずに Kubernetes へ寄せられるかを判断する材料になる。VM とコンテナが混在する環境で、CNCF プロジェクトをどう組み合わせるかの現実感が参考になる。</p>
+<p class="links"><a href="https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F12%2F03%2Frebuilding-2500-vm-test-lab-on-kubevirt%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>
