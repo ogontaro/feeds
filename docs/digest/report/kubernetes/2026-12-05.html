@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kubernetes 日次レポート 2026-12-05</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Kubernetes 日次レポート 2026-12-05</h1>
+<article class="report"><h2>今日の 4 本</h2>
+<section class="item">
+<h3>プラットフォームチームが今 Agentic Engineering Platform（AEP）を構築する理由</h3>
+<p>IDP を人間の開発者だけでなく AI エージェントも使う前提へ広げる「AEP」の考え方を、2026 年の調査データを交えて整理した記事。Backstage でポータルを組んでいる読者にとっては、既存の IDP をどこからエージェント対応に直すか、権限とガードレールをどう置くかの判断材料になる。関心のある Platform Engineering 2.0 の現在地を知るのに向いている。</p>
+<p class="links"><a href="https://platformengineering.org/blog/why-platform-teams-are-building-agentic-engineering-platforms-now">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fplatformengineering.org%2Fblog%2Fwhy-platform-teams-are-building-agentic-engineering-platforms-now">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>CTO が夜眠れない理由 — 本番 AI エージェントの「次の一手」</h3>
+<p>Kubernetes のダッシュボードは緑なのに顧客レコードが消えていた、という状況を出発点に、本番で動く AI エージェントの操作をどう承認・統制するかを論じる記事。監視が正常でもエージェントの変更でデータが壊れうる前提は、AI SRE やエージェントにクラスタ操作を任せる際のガードレール設計に直結する。可観測性だけでは捕まえられない失敗の型を知っておきたい。</p>
+<p class="links"><a href="https://thenewstack.io/kubernetes-ai-agent-approvals/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Fkubernetes-ai-agent-approvals%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>OpenChoreo で OpenTelemetry の分散トレーシングと Kubernetes イベントを扱う</h3>
+<p>IDP が掲げる「黄金の道」に可観測性を組み込み、開発者がデプロイ直後からトレースと Kubernetes イベントを見られるようにする実装の解説。可観測性ツールが乱立する中で、どれをどう繋ぐかを IDP 側で決めてしまう設計は、Backstage と LGTM スタックを自前で組む際の参考になる。ツール選定よりも「利用者に何を見せるか」から逆算する例として読める。</p>
+<p class="links"><a href="https://opentelemetry.io/blog/2026/openchoreo-tracing-and-k8s-events/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fopentelemetry.io%2Fblog%2F2026%2Fopenchoreo-tracing-and-k8s-events%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>CRI-O がコンテナ単位のリストア対応を終了</h3>
+<p>Kubernetes のコンテナランタイムである CRI-O が、コンテナ単位のリストア機能のサポートを終えた。チェックポイント／リストアを運用に取り込んでいるクラスタでは、ランタイムのバージョン固定や代替手段への移行を検討する必要がある。地味だが、ランタイム側の機能縮小は Kubernetes のチェックポイント機能の実運用可否に効いてくる変更だ。</p>
+<p class="links"><a href="https://www.cncf.io/blog/2026/12/04/cri-o-ended-support-for-container-level-restore/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F12%2F04%2Fcri-o-ended-support-for-container-level-restore%2F">Google 翻訳で全文を読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

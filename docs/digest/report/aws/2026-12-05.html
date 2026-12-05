@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AWS 日次レポート 2026-12-05</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>AWS 日次レポート 2026-12-05</h1>
+<article class="report"><h2>今日の 5 本</h2>
+<section class="item">
+<h3>AWS IAM が AI エージェントとワークロードに個別のアイデンティティを付与（プレビュー）</h3>
+<p>AI エージェントを含むワークロードごとに IAM 上の一意なアイデンティティを持たせ、STS が発行前にワークロードの素性を検証して短期認証情報を渡す仕組みです。エージェントが増えるほど「どのエージェントが何をできるか」を静的な共有ロールで管理するのが難しくなるため、権限境界を設計する立場では前提が変わりうる発表です。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fsecurity%2Faws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>AWS Credential Daemon の紹介</h3>
+<p>開発者のラップトップは本番環境ほど統制されておらず、コーディングエージェントがリポジトリ・ビルドパイプライン・クラウドアカウントへの常設アクセスを握っている、という問題提起から始まるセキュリティブログです。開発機上の認証情報をどう短命化・仲介するかは、AI 支援開発を組織で回すときの実務的な弱点になるため、ゼロトラスト前提の開発環境を考える材料になります。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fsecurity%2Fintroducing-aws-credential-daemon%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Amazon Bedrock AgentCore Memory の短期記憶と長期記憶を Strands Agents で動かして仕組みを理解する</h3>
+<p>AgentCore Memory の短期記憶と長期記憶がそれぞれ何を担うのかを、Strands Agents との統合コードで確かめる実装記事です。エージェントに会話の文脈を保持させる設計は、セッションをまたぐ挙動やコストに直結するので、Memory を自前実装するかマネージドに寄せるかの判断材料になります。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/agentcore-memory-strandsagents/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code v2.1.336 の主要アップデート - WebFetch の無通信タイムアウトと Anthropic Terraform プロバイダーの検証</h3>
+<p>Anthropic 公式 Terraform プロバイダーで Bedrock 上の Claude Managed Agents のエージェントを宣言的に作成・更新・アーカイブできる点を検証しています。エージェント定義を IaC で管理できると、権限や設定の差分レビューが可能になるため、開発環境の宣言化を進めている読者には直接効く内容です。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/20261204-cc-updates-v2-1-336/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>AWS Interconnect - last mile が Megaport 経由で一般提供開始</h3>
+<p>Megaport の 31 カ国・1,200 以上のデータセンター網を介して、自社データセンターや拠点から AWS へマネージドなプライベート接続を張れるようになりました。クロスコネクトの手配やルーター設定なしで、既定で物理的に冗長な 2 拠点にプロビジョニングされる点が実務上の違いで、閉域接続の調達リードタイムを短くしたい案件では検討価値があります。</p>
+<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F12%2Finterconnect-last-mile-ga-megaport%2F">Google 翻訳で全文を読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>
