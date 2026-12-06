@@ -4,11 +4,19 @@
         <title>Kubernetes 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Kubernetes 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Sat, 05 Dec 2026 03:39:19 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 03:23:42 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Kubernetes 日次レポート 2026-12-06]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-06.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-06.html</guid>
+            <pubDate>Sun, 06 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<p>本日の対象記事はありませんでした</p>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Kubernetes 日次レポート 2026-12-05]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-05.html</link>
@@ -699,19 +707,6 @@
 <h3>Ingress API vs Gateway API — Kubernetes の外部公開をどちらで設計するか</h3>
 <p>Kubernetes の入口を Ingress API のまま運用するか、Gateway API へ寄せるかを比較した記事。Gateway API は Ingress の後継として位置づけられている API で、外部公開の設計は後から変えにくいプラットフォームの土台になるため、移行の是非と時期を判断する材料になる。Ingress で外部公開しているクラスタでは、既存マニフェストと運用のどこが移行コストになるかを意識しながら読むとよい。</p>
 <p class="links"><a href="https://www.sdxcentral.com/opinions/ingress-api-vs-gateway-api/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.sdxcentral.com%2Fopinions%2Fingress-api-vs-gateway-api%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Kubernetes 日次レポート 2026-11-01]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-11-01.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-11-01.html</guid>
-            <pubDate>Sun, 01 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
-<section class="item">
-<h3>Kubernetes 開発週報(10/25 週)——WG のコード所有と conformance の位置づけが明確化</h3>
-<p>上流の Kubernetes 開発では、SIG ContribEx がリポジトリ作成ガイドラインと WG ガバナンス文書を更新し、Working Group がコード所有とリポジトリ作成にどう関わるかを整理した。これにより、今後の WG 提案は charter からコードへ進む道筋が具体化される。あわせて SIG Architecture が、新設の WG Workload Conformance を含む今後の conformance 作業と既存の準拠定義との関係を開発者ガイドに追記しており、準拠の対象がワークロードへ広がる流れを早めに押さえておくと、クラスタ上で動かすワークロードの移植性やプラットフォーム標準を決めるときの前提の変化を先回りできる。</p>
-<p class="links"><a href="https://lwkd.info/2026/20261031">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Flwkd.info%2F2026%2F20261031">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

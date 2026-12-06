@@ -4,11 +4,24 @@
         <title>AWS 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>AWS 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Sat, 05 Dec 2026 03:44:07 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 03:28:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[AWS 日次レポート 2026-12-06]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-06.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-06.html</guid>
+            <pubDate>Sun, 06 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
+<section class="item">
+<h3>生成AIのコスト削減を「品質」と一緒に測る re:Invent セッション参加レポート</h3>
+<p>re:Invent 2026 の AIM409 セッションの参加レポートです。生成AIのコスト削減を、品質を犠牲にせず測るための考え方が扱われており、Bedrock を使うワークロードのコスト最適化を判断する材料になります。プロンプトエンジニアリングのベストプラクティスを気兼ねなく試せるセッションだったとのことで、Bedrock が有効なアカウントがあれば同じ試行を自環境でも再現できます。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/reinvent2026-report-aim409/">記事を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[AWS 日次レポート 2026-12-05]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-05.html</link>
@@ -909,19 +922,6 @@
 <h3>特定リージョンで利用できる Bedrock の推論プロファイルを確認する方法を教えてください</h3>
 <p>東京リージョンから呼べるモデルと、推論プロファイル経由でどこまで国内に閉じた推論ができるかを切り分ける手順の記事です。Bedrock では「そのモデルが使えるか」と「推論がどこで処理されるか」が別問題になり、ここを取り違えるとリージョン設計やデータの扱いの前提が崩れます。クロスリージョン推論やモデルのリージョン展開を追っているなら、手元のモデル一覧と突き合わせて確認しておく価値があります。</p>
 <p class="links"><a href="https://dev.classmethod.jp/articles/tsnote-bedrock-check-inference-profiles-in-region/">記事を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[AWS 日次レポート 2026-11-01]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-01.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-01.html</guid>
-            <pubDate>Sun, 01 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
-<section class="item">
-<h3>Windows の ChatGPT デスクトップアプリを Amazon Bedrock Runtime に接続する設定手順</h3>
-<p>クライアントは使い慣れた ChatGPT のデスクトップアプリのまま、呼び出し先を Amazon Bedrock Runtime に切り替えるための設定手順です。推論の経路と課金を AWS アカウント側に寄せられるため、モデル利用の統制やコストの把握を AWS 側で行いたいときの現実的な選択肢になります。Mac 利用者が Windows で試したときの備忘録なので、IAM 権限や利用可能なモデルなど前提条件は自分の環境に合わせて確認しながら読むのがよさそうです。</p>
-<p class="links"><a href="https://dev.classmethod.jp/articles/chatgpt-desktop-windows-bedrock-runtime-setup/">記事を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>
