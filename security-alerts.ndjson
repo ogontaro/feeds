@@ -1763,3 +1763,11 @@
 {"date":"2026-12-05T18:08:43.664Z","id":"CVE-2026-144993","kev":false,"reported":false}
 {"date":"2026-12-06T00:12:47.905Z","id":"CVE-2026-141056","kev":false,"reported":false}
 {"date":"2026-12-06T00:12:47.905Z","id":"CVE-2026-144994","kev":false,"reported":false}
+{"date":"2026-12-06T07:47:00.901Z","id":"CVE-2026-145650","kev":false,"reported":true,"title":"pnpm のパストラバーサルでストア外にファイルを書き込まれコード実行される","urgency":"watch"}
+{"date":"2026-12-06T07:47:00.901Z","id":"CVE-2026-145672","kev":false,"reported":true,"title":"LiteLLM の未認証ファイル読み取りで管理者鍵を窃取される","urgency":"watch"}
+{"date":"2026-12-06T07:47:00.901Z","id":"CVE-2026-145654","kev":false,"reported":false}
+{"date":"2026-12-06T07:47:00.901Z","id":"CVE-2026-145659","kev":false,"reported":false}
+{"date":"2026-12-06T07:47:00.901Z","id":"CVE-2026-145653","kev":false,"reported":false}
+{"date":"2026-12-06T07:47:00.901Z","id":"CVE-2026-145627","kev":false,"reported":false}
+{"date":"2026-12-06T07:47:00.901Z","id":"CVE-2026-145620","kev":false,"reported":false}
+{"date":"2026-12-06T07:47:00.901Z","id":"CVE-2026-145606","kev":false,"reported":false}

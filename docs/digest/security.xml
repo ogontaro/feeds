@@ -4,11 +4,39 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Sun, 06 Dec 2026 00:12:47 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 07:47:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[監視] pnpm のパストラバーサルでストア外にファイルを書き込まれコード実行される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-145650.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-145650.html#2026-12-06T07:47:00.901Z</guid>
+            <pubDate>Sun, 06 Dec 2026 07:47:00 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>pnpm のパストラバーサルでストア外にファイルを書き込まれコード実行される</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 10.0 だが CISA KEV 未収載、EPSS は不明。自宅インフラの列挙には含まれないが、広く使われるパッケージマネージャの Critical で悪用の兆候がまだ無いため監視とする。悪意ある依存パッケージの取り込みが前提となる。</p>
+<p>pnpm 12.0.0 以降 12.10.0 未満で、細工した manifest の version 文字列により、悪意ある依存パッケージがストア外へファイルを書き込める。enable-global-virtual-store が有効な場合、未検証の version からスロットパスを組み立てるため、git フックなどを上書きされてコード実行に至る。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> 12.10.0 以降へ更新する。更新までは enable-global-virtual-store を無効化し、信頼できない依存パッケージをインストールしない。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145650">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] LiteLLM の未認証ファイル読み取りで管理者鍵を窃取される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-145672.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-145672.html#2026-12-06T07:47:00.901Z</guid>
+            <pubDate>Sun, 06 Dec 2026 07:47:00 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>LiteLLM の未認証ファイル読み取りで管理者鍵を窃取される</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 10.0 だが CISA KEV 未収載、EPSS は不明。自宅インフラの列挙に LiteLLM は含まれないため即時対応・今週中とはせず、広く使われる製品の Critical で悪用の兆候がまだ無いものとして監視とする。</p>
+<p>Enterprise ライセンスの LiteLLM プロキシで、LLM ルートへのリクエストの gcs_path_service_account などのコールバックパラメータがローカルのファイルパスを制御し、プロキシがその内容を攻撃者の指定 URL へ送信してしまう。認証なしのリモート攻撃者が /proc/self/environ を窃取して LITELLM_MASTER_KEY やプロバイダの API キーを取得し、プロキシの全管理者権限を得られる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> 1.103.10 以降、1.104.8 以降、1.105.6 以降、1.106.5 以降のいずれかへ更新する。Enterprise のコールバック機能を使っている構成では特に優先する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145672">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[監視] Azure API Management の認可不備で未認証の攻撃者が管理操作を実行される]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-139934.html</link>
@@ -818,34 +846,6 @@
 <p>Apache Axis に安全でないリフレクションの脆弱性があり、細工した SOAP フォールトメッセージを送ることで、アプリケーションのクラスパス上に適当なクラスがある場合に Axis へ攻撃者指定のクラスを読み込ませてインスタンス化させ、認証なしの遠隔攻撃者が任意のコードを実行できる。影響製品は EoL／EoS の可能性があるとされる。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認する。EoL／EoS の場合はサポート中のバージョンへ移行する。</p>
 <p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-90436">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Chromium 系ブラウザの CanvasWebGL で境界条件の誤りにより権限昇格]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-130020.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-130020.html#2026-11-18T20:43:33.896Z</guid>
-            <pubDate>Wed, 18 Nov 2026 20:43:33 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Chromium 系ブラウザの CanvasWebGL で境界条件の誤りにより権限昇格</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.8 の Critical。ブラウザは広く使われる製品だが、CISA KEV への追加はなく EPSS 0.002 と悪用の兆候はまだ無いため監視とする。</p>
-<p>Graphics: CanvasWebGL コンポーネントの境界条件の誤りにより、権限昇格が可能となる脆弱性。入力では攻撃条件の詳細までは示されていない。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Chromium 系ブラウザを最新版に更新する。修正版はベンダーのアドバイザリで確認する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-g59q-pwmh-8wr5">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] HTTP/2 のクライアント接続とプロキシを使う nginx の構成に影響する脆弱性]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-123633.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-123633.html#2026-11-18T20:43:33.896Z</guid>
-            <pubDate>Wed, 18 Nov 2026 20:43:33 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>HTTP/2 のクライアント接続とプロキシを使う nginx の構成に影響する脆弱性</h3>
-<p><strong>緊急度: 監視</strong> — 自宅インフラで nginx を使用している。CVSS 8.1 で CISA KEV への追加はなく、悪用の兆候は確認されていない。影響バージョンかは入力から判断できないため監視として扱う。</p>
-<p>NGINX Plus / NGINX Open Source で、クライアント接続とプロキシに HTTP/2 を使う構成に影響する。入力では概要が途中で切れており、影響の詳細はアドバイザリで確認が必要。</p>
-<p><strong>自宅インフラへの該当:</strong> nginx<br><strong>推奨アクション:</strong> nginx のバージョンを確認し、影響バージョンであればベンダーのアドバイザリに従って修正版へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-7xxj-p8w5-434q">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>
