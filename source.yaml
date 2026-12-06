@@ -157,11 +157,15 @@ feeds:
     addedAt: "2026-09-29"
   # 新しい MCP サーバー・公式統合の発見源。公式リポジトリの README は PR で追記される運用
   # （readme-pr-check.yml があり ticker bot の自動更新はない）ため、path 指定の commits atom が効く。
+  # ただし 2026-09-29 の追加以降、採用実績がゼロ。README の更新には新規サーバーの追加以外
+  # （一覧の再生成・メタデータ更新）も混ざり、path 指定でもノイズが多い。発見源は
+  # awesome-mcp-servers と GitHub MCP Server releases で足りるため無効化（2026-12 の監査）。
   - url: https://github.com/modelcontextprotocol/servers/commits/main.atom?path=README.md
     name: MCP servers (official) updates
     domain: claude
     kind: content
     addedAt: "2026-09-29"
+    enabled: false
   # コミュニティ側の網羅リスト。README への PR で新規サーバーが追記されるため、path 指定の
   # commits atom で「新しい MCP サーバーの追加」だけを拾う（公式リストに載らないサードパーティ製を補う）。
   - url: https://github.com/punkpeye/awesome-mcp-servers/commits/main.atom?path=README.md
@@ -193,6 +197,13 @@ feeds:
     domain: claude
     kind: content
     addedAt: "2026-11-01"
+  # 公式 MCP レジストリの README 更新。新しい MCP サーバー/ツールの登録を path 指定の
+  # commits atom で拾う（interests.yaml の「MCPサーバー」「Model Context Protocol」）。
+  - url: https://github.com/modelcontextprotocol/registry/commits/main.atom?path=README.md
+    name: MCP Registry updates
+    domain: claude
+    kind: content
+    addedAt: "2026-12-06"
 
   # ================= kubernetes / content =================
   - url: https://kubernetes.io/feed.xml
@@ -390,6 +401,13 @@ feeds:
     domain: devtools
     kind: content
     addedAt: "2026-11-08"
+  # ターミナル（Windows Terminal / コマンドライン）の開発状況。interests.yaml の「ターミナル」
+  # 「CLIツール」を補う。
+  - url: https://devblogs.microsoft.com/commandline/feed/
+    name: Windows Terminal Blog
+    domain: devtools
+    kind: content
+    addedAt: "2026-12-06"
 
   # ----- Hacker News（関心キーワード限定。事前フィルタ済み少数ソース）-----
   - url: https://hnrss.org/newest?q=Claude&points=50
@@ -827,12 +845,14 @@ feeds:
     domain: gaming
     kind: content
     addedAt: "2026-10-04"
-  # 2025-09 以降リリースが止まっている(2026-10 時点)。再開を拾うために購読する。
+  # 2025-09 以降リリースが止まっている(2026-10 時点)。再開を拾うために購読していたが、
+  # 2026-12 の監査時点でも採用実績ゼロのため無効化。再開したら enabled を戻す。
   - url: https://github.com/ClassicOldSong/Apollo/releases.atom
     name: Apollo releases
     domain: gaming
     kind: content
     addedAt: "2026-10-04"
+    enabled: false
   # GameHub(GameSir の Android 向け Windows ゲーム実行アプリ)は公式 RSS が無いため、報道は見出し検索で拾う。
   - url: https://news.google.com/rss/search?q=%22GameHub%22%20Android%20Windows&hl=en-US&gl=US&ceid=US:en
     name: Google News — GameHub
@@ -852,3 +872,10 @@ feeds:
     domain: gaming
     kind: content
     addedAt: "2026-11-08"
+  # Linux / SteamOS ゲーミングの専門媒体。SteamOS ARM・Proton・Steam Frame の報道を補う
+  # （interests.yaml の「SteamOS ARM」「ゲームストリーミング」）。
+  - url: https://www.phoronix.com/rss.php
+    name: Phoronix
+    domain: gaming
+    kind: content
+    addedAt: "2026-12-06"
