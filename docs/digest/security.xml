@@ -4,11 +4,67 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Mon, 07 Dec 2026 00:21:53 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 13:50:25 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[監視] Edimax BR-6288ACL の /goform/formWlanMP に OS コマンドインジェクション、遠隔から任意コマンドを実行される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-145769.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-145769.html#2026-12-07T13:50:25.160Z</guid>
+            <pubDate>Mon, 07 Dec 2026 13:50:25 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Edimax BR-6288ACL の /goform/formWlanMP に OS コマンドインジェクション、遠隔から任意コマンドを実行される</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.3 の Critical でネットワーク機器の遠隔コマンド実行。CISA KEV への追加はなく EPSS も不明で、悪用の確認はまだない。自宅インフラの構成には該当しないため「監視」とする。</p>
+<p>Edimax BR-6288ACL 1.12 までの /goform/formWlanMP で、e2pTxFreqOffset 引数を操作されると OS コマンドインジェクションが成立する。攻撃はリモートから実行でき、エクスプロイトは公開されている。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> BR-6288ACL を使用している場合はファームウェアが 1.12 以前か確認し、ベンダーのアドバイザリで修正版を確認する。更新までは管理画面をインターネットに公開しない。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145769">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Edimax BR-6288ACL の /goform/formWlbasic にコマンドインジェクション、遠隔から任意コマンドを実行される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-145770.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-145770.html#2026-12-07T13:50:25.160Z</guid>
+            <pubDate>Mon, 07 Dec 2026 13:50:25 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Edimax BR-6288ACL の /goform/formWlbasic にコマンドインジェクション、遠隔から任意コマンドを実行される</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.3 の Critical でネットワーク機器の遠隔コマンド実行。CISA KEV への追加はなく EPSS も不明で、悪用の確認はまだない。自宅インフラの構成には該当しないため「監視」とする。</p>
+<p>Edimax BR-6288ACL 1.12 の /goform/formWlbasic（POST リクエストハンドラ）で、repeaterSSID 引数を操作されるとコマンドインジェクションが成立する。リモートから攻撃でき、エクスプロイトは公開されている。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> BR-6288ACL を使用している場合はファームウェアが 1.12 以前か確認し、ベンダーのアドバイザリで修正版を確認する。更新までは管理画面をインターネットに公開しない。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145770">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Edimax BR-6288ACL の /goform/formWlbasic5G に OS コマンドインジェクション、遠隔から任意コマンドを実行される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-145771.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-145771.html#2026-12-07T13:50:25.160Z</guid>
+            <pubDate>Mon, 07 Dec 2026 13:50:25 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Edimax BR-6288ACL の /goform/formWlbasic5G に OS コマンドインジェクション、遠隔から任意コマンドを実行される</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.3 の Critical でネットワーク機器の遠隔コマンド実行。CISA KEV への追加はなく EPSS も不明で、悪用の確認はまだない。自宅インフラの構成には該当しないため「監視」とする。</p>
+<p>Edimax BR-6288ACL 1.12 までの /goform/formWlbasic5G で、wlgetHiddenSSIDinfo5g 関数の repeaterSSID 引数を操作されると OS コマンドインジェクションが成立する。リモートから攻撃でき、エクスプロイトは公開されている。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> BR-6288ACL を使用している場合はファームウェアが 1.12 以前か確認し、ベンダーのアドバイザリで修正版を確認する。更新までは管理画面をインターネットに公開しない。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145771">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Edimax BR-6288ACL の /goform/mp に OS コマンドインジェクション、遠隔から任意コマンドを実行される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-145858.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-145858.html#2026-12-07T13:50:25.160Z</guid>
+            <pubDate>Mon, 07 Dec 2026 13:50:25 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Edimax BR-6288ACL の /goform/mp に OS コマンドインジェクション、遠隔から任意コマンドを実行される</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.3 の Critical でネットワーク機器の遠隔コマンド実行。CISA KEV への追加はなく EPSS も不明で、悪用の確認はまだない。自宅インフラの構成には該当しないため「監視」とする。</p>
+<p>Edimax BR-6288ACL 1.12 の /goform/mp で、command 引数を操作されると OS コマンドインジェクションが成立する。リモートから攻撃でき、エクスプロイトは公開されている。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> BR-6288ACL を使用している場合はファームウェアが 1.12 以前か確認し、ベンダーのアドバイザリで修正版を確認する。更新までは管理画面をインターネットに公開しない。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145858">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[監視] Edimax BR-6288ACL のコマンドインジェクションで遠隔から任意コマンドを実行される]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-145767.html</link>
@@ -790,62 +846,6 @@
 <p>D-Link DIR-600L 2.17b02 の gena.cgi（GENA ハンドラ）で、入力の扱いに起因する OS コマンドインジェクションの脆弱性。攻撃はリモートから実行でき、公開されたエクスプロイトが存在するため悪用される可能性がある。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> 使用中の機種が DIR-600L（2.17b02）か確認する。該当する場合はベンダーのアドバイザリで修正版を確認し、修正版が無ければ買い替えや管理画面の外部公開停止を検討する。</p>
 <p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133493">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Etherpad の認証前の任意ファイル読み取りでサーバー上のファイルを窃取される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-114516.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-114516.html#2026-11-20T02:25:50.745Z</guid>
-            <pubDate>Fri, 20 Nov 2026 02:25:50 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Etherpad の認証前の任意ファイル読み取りでサーバー上のファイルを窃取される</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.8 の Critical だが、CISA KEV への追加は無く EPSS も入力に無いため、悪用の兆候はまだ確認されていない。自宅インフラの構成リストに Etherpad は含まれないが、広くセルフホストされる製品の Critical であるため「監視」とする。</p>
-<p>Etherpad（ep_etherpad-lite）に、認証前の攻撃者が任意のファイルを読み取れる脆弱性がある。ログインしていない状態でサーバー上のファイルに到達できる可能性があり、設定ファイルなどに含まれる情報が漏えいしうる。影響するバージョンは入力に含まれていない。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版と影響バージョンを確認する。Etherpad を自宅クラスタで運用している場合は修正版へ更新し、更新までは管理画面を外部に公開しない。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-mc8w-wjhw-45x5">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] NLTK の java() のサンドボックス回避で任意のコードを実行される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-128138.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-128138.html#2026-11-20T02:25:50.745Z</guid>
-            <pubDate>Fri, 20 Nov 2026 02:25:50 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>NLTK の java() のサンドボックス回避で任意のコードを実行される</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.8 の Critical だが、CISA KEV への追加は無く EPSS も入力に無いため、悪用の兆候はまだ確認されていない。NLTK は広く使われる Python ライブラリで、自宅クラスタのコンテナイメージに含まれうるため「監視」とする。該当の有無は入力からは判断できない。</p>
-<p>NLTK の java() コマンドに渡す起動トークンの検証が不十分で、意図された JVM/JAR のサンドボックスを回避できる。アプリケーションが外部からの入力を java() の引数に渡している場合、サンドボックス外で任意のコードを実行される可能性がある。既存の修正が不完全だったとして追加の回避手法が報告されている。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、NLTK を更新する。自宅クラスタのイメージに NLTK が含まれていないか、外部入力を java() に渡していないかを確認する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-x8q7-6c7m-52gw">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] LiteLLM の未保護の代替チャネルで遠隔から任意コードを実行される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-40217.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-40217.html#2026-11-18T20:43:33.896Z</guid>
-            <pubDate>Wed, 18 Nov 2026 20:43:33 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>LiteLLM の未保護の代替チャネルで遠隔から任意コードを実行される</h3>
-<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-11-18 追加され、実際の悪用が確認されている。EPSS 0.170、CVSS は入力に無い。自宅インフラの構成に LiteLLM は含まれておらず該当しないが、KEV 新規追加のため通知する。</p>
-<p>BerriAI LiteLLM には未保護の代替チャネル（unprotected alternate channel）の問題があり、/guardrails/test_custom_code の URI に到達できる遠隔の攻撃者が、バイトコードの書き換えを通じて任意のコードを実行できる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、LiteLLM を更新する。運用していない場合は導入を見送る。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-40217">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] REDCap のコードインジェクションで認証なしにサーバー上の任意コードを実行される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-90817.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-90817.html#2026-11-18T20:43:33.896Z</guid>
-            <pubDate>Wed, 18 Nov 2026 20:43:33 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>REDCap のコードインジェクションで認証なしにサーバー上の任意コードを実行される</h3>
-<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-11-18 追加され、実際の悪用が確認されている。EPSS 0.037、CVSS は入力に無い。自宅インフラには該当しないが、KEV 新規追加のため通知する。</p>
-<p>Research Electronic Data Capture (REDCap) にコードインジェクションの脆弱性があり、公開アンケートのコンテキストから意図しないコントローラルートに到達し、データ取り込み処理で細工したファイルパスやストリームパラメータを渡すことで、認証なしの攻撃者がサーバー上で任意のコードを実行できる。悪用には有効な公開アンケートハッシュの知識が必要とされる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認する。REDCap を運用していない場合は対応不要。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-90817">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>
