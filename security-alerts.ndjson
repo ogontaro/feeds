@@ -1773,3 +1773,12 @@
 {"date":"2026-12-06T07:47:00.901Z","id":"CVE-2026-145606","kev":false,"reported":false}
 {"date":"2026-12-06T17:58:07.084Z","id":"CVE-2026-145649","kev":false,"reported":false}
 {"date":"2026-12-06T17:58:07.084Z","id":"CVE-2026-145755","kev":false,"reported":false}
+{"date":"2026-12-07T00:21:53.710Z","id":"CVE-2026-145810","kev":false,"reported":false}
+{"date":"2026-12-07T00:21:53.710Z","id":"CVE-2026-145825","kev":false,"reported":false}
+{"date":"2026-12-07T00:21:53.710Z","id":"CVE-2026-145767","kev":false,"reported":true,"title":"Edimax BR-6288ACL のコマンドインジェクションで遠隔から任意コマンドを実行される","urgency":"watch"}
+{"date":"2026-12-07T00:21:53.710Z","id":"CVE-2026-145768","kev":false,"reported":true,"title":"Edimax BR-6288ACL の OS コマンドインジェクションで遠隔から任意コマンドを実行される","urgency":"watch"}
+{"date":"2026-12-07T00:21:53.710Z","id":"CVE-2026-145811","kev":false,"reported":false}
+{"date":"2026-12-07T00:21:53.710Z","id":"CVE-2026-145831","kev":false,"reported":false}
+{"date":"2026-12-07T00:21:53.710Z","id":"CVE-2026-145814","kev":false,"reported":false}
+{"date":"2026-12-07T00:21:53.710Z","id":"CVE-2026-145829","kev":false,"reported":false}
+{"date":"2026-12-07T00:21:53.710Z","id":"CVE-2026-145826","kev":false,"reported":false}
