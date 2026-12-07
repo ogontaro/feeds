@@ -4,11 +4,25 @@
         <title>Claude リリースレポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Claude 系ツールの週次リリースまとめ（Claude が注目リリースを選定）</description>
-        <lastBuildDate>Mon, 30 Nov 2026 03:42:03 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 03:45:16 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各リリースノートの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Claude リリースレポート 2026-12-07]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/release/claude/2026-12-07.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/release/claude/2026-12-07.html</guid>
+            <pubDate>Mon, 07 Dec 2026 22:30:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今週のリリース</h2>
+<section class="item">
+<h3>Claude Code releases v2.1.333〜v2.1.337</h3>
+<p><strong>破壊的変更</strong>: 明示的な破壊的変更はなし。ただし v2.1.333 に、<code>--allowedTools</code> / <code>--tools</code> へ旧ツール名や素の <code>*</code> を渡すと起動が止まる退行があり、v2.1.337 で修正済み。2.1.333〜2.1.336 を使っているなら 2.1.337 へ上げるのが安全。また v2.1.335 以降、クラウドセッションがリポジトリの <code>.claude/skills</code> を読むとき、プラグイン外を <code>../</code> で参照するフックは失敗しシェルコマンドを止め得るので、該当プラグインは配置を見直すこと。</p>
+<p>5 バージョン連続の更新。プラグイン配布と MCP の導線が大きく改善され、<code>/plugin install &lt;git アドレス&gt;</code> で <code>git@</code>・<code>https://</code>・<code>owner/repo</code> から直接導入でき、<code>claude mcp add --web</code> でリモート MCP サーバーを claude.ai コネクタとしてターミナルから追加できる（有料プラン）。常用している MCP サーバーとプラグインの運用がそのまま軽くなる。<br>レビューとハーネス側は、<code>/code-review</code> の <code>REVIEW.md</code> 対応（ルート既定ブランチ→コミットを含む上位フォルダまで）と <code>/claude-api harness-audit</code>（旧モデル向けに書かれたエージェントハーネスコードを検出して diff を提案）が入り、プロンプトより外側の構成を設計する流れに直接効く。workflow の実行中エージェントを 1 つだけ止める操作や、<code>Interrupt</code> フック・mod の <code>session.state</code> / <code>session.load</code> / <code>ui.key</code> など権限境界と並行実行まわりの拡張も継続している。<br>企業・ゲートウェイ運用では、Enterprise Admin Console 管理組織の hooks と status line 配布、Bedrock（base URL・IdP サインイン）/ Mantle / Google Cloud Agent Platform / Microsoft Foundry 接続、<code>/status</code> の管理組織行が追加され、LLM 基盤を組織管理下に置く移行判断の材料になる。<br>品質面は、数万行の編集や巨大 diff 表示時のフリーズ、worktree 終了が最大 10 分ハングする問題、HTTP MCP のツール表示が最大 25 秒遅れる問題、Remote Control の大容量メッセージ欠落、コンパクション後の git ブランチ情報喪失など、実運用で刺さる修正が多数。</p>
+<p class="links"><a href="https://github.com/anthropics/claude-code/releases">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fanthropics%2Fclaude-code%2Freleases">Google 翻訳で読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Claude リリースレポート 2026-11-30]]></title>
             <link>https://ogontaro.github.io/feeds/digest/release/claude/2026-11-30.html</link>

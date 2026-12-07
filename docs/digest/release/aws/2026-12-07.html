@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AWS リリースレポート 2026-12-07</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>AWS リリースレポート 2026-12-07</h1>
+<article class="report"><h2>今週のリリース</h2>
+<section class="item">
+<h3>aws-load-balancer-controller v3.7.0 → v3.7.1</h3>
+<p><strong>破壊的変更</strong>: CRD の再適用が必要(v3.7.0)。あわせて IAM ポリシーに <code>ec2:ValidateSecurityGroupQuotasForInterface</code> の追加が必須。v3.7.0 は既知の不具合を含むため、適用するなら v3.7.1 を直接使う。</p>
+<p>v3.7.0 で NLB の相互 TLS(mTLS)認証とクライアント証明書の識別フィルタに対応し、クライアント認証を NLB にオフロードできるようになった。ほかに送信元 IP の種別で TargetGroup を振り分ける NLB のデュアルスタックルーティング、TargetGroupBinding の GENEVE プロトコル対応が入っている。ただし EnhancedDefaultBehavior 有効時に ALB の mTLS リスナーを更新できない不具合があり、v3.7.1 がその修正版。v3.7.1 はそれ以外の変更を含まないパッチ。</p>
+<p>Gateway API の CRD は v1.6.0 のまま据え置き。EKS を Terraform で管理している場合は、CRD と IAM ポリシーの差分を IaC 側にも反映してからコントローラを上げたい。</p>
+<p class="links"><a href="https://github.com/kubernetes-sigs/aws-load-balancer-controller/releases/tag/v3.7.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fkubernetes-sigs%2Faws-load-balancer-controller%2Freleases%2Ftag%2Fv3.7.0">Google 翻訳で読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

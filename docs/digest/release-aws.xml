@@ -4,11 +4,26 @@
         <title>AWS リリースレポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>AWS 系ツールの週次リリースまとめ（Claude が注目リリースを選定）</description>
-        <lastBuildDate>Mon, 30 Nov 2026 03:42:32 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 03:45:55 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各リリースノートの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[AWS リリースレポート 2026-12-07]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/release/aws/2026-12-07.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/release/aws/2026-12-07.html</guid>
+            <pubDate>Mon, 07 Dec 2026 22:30:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今週のリリース</h2>
+<section class="item">
+<h3>aws-load-balancer-controller v3.7.0 → v3.7.1</h3>
+<p><strong>破壊的変更</strong>: CRD の再適用が必要(v3.7.0)。あわせて IAM ポリシーに <code>ec2:ValidateSecurityGroupQuotasForInterface</code> の追加が必須。v3.7.0 は既知の不具合を含むため、適用するなら v3.7.1 を直接使う。</p>
+<p>v3.7.0 で NLB の相互 TLS(mTLS)認証とクライアント証明書の識別フィルタに対応し、クライアント認証を NLB にオフロードできるようになった。ほかに送信元 IP の種別で TargetGroup を振り分ける NLB のデュアルスタックルーティング、TargetGroupBinding の GENEVE プロトコル対応が入っている。ただし EnhancedDefaultBehavior 有効時に ALB の mTLS リスナーを更新できない不具合があり、v3.7.1 がその修正版。v3.7.1 はそれ以外の変更を含まないパッチ。</p>
+<p>Gateway API の CRD は v1.6.0 のまま据え置き。EKS を Terraform で管理している場合は、CRD と IAM ポリシーの差分を IaC 側にも反映してからコントローラを上げたい。</p>
+<p class="links"><a href="https://github.com/kubernetes-sigs/aws-load-balancer-controller/releases/tag/v3.7.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fkubernetes-sigs%2Faws-load-balancer-controller%2Freleases%2Ftag%2Fv3.7.0">Google 翻訳で読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[AWS リリースレポート 2026-11-30]]></title>
             <link>https://ogontaro.github.io/feeds/digest/release/aws/2026-11-30.html</link>

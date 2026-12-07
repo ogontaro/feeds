@@ -4,11 +4,99 @@
         <title>Kubernetes リリースレポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Kubernetes 系ツールの週次リリースまとめ（Claude が注目リリースを選定）</description>
-        <lastBuildDate>Mon, 30 Nov 2026 03:46:38 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 03:50:04 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各リリースノートの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Kubernetes リリースレポート 2026-12-07]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/release/kubernetes/2026-12-07.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/release/kubernetes/2026-12-07.html</guid>
+            <pubDate>Mon, 07 Dec 2026 22:30:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今週のリリース</h2>
+<section class="item">
+<h3>Helm v4.3.3 / v3.22.2</h3>
+<p><strong>破壊的変更</strong>: なし（セキュリティリリース。v4.3.2 / v3.22.1 以前は更新を推奨）<br>v4 系と v3 系を同時にセキュリティリリースとして公開。6 件の GHSA（GHSA-2hw7-vh8c-mm54 ほか）を修正しており、詳細は各 GHSA と後日公開のブログで説明される。次回はバグ修正のみの 4.3.4 / 3.22.3、機能追加は 4.4.3 / 3.23.2 の予定。chart の描画や CI で Helm SDK を組み込んでいる場合も依存を追随させたい。</p>
+<p class="links"><a href="https://github.com/helm/helm/releases/tag/v4.3.3">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fhelm%2Fhelm%2Freleases%2Ftag%2Fv4.3.3">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Argo CD v3.4.16 / v3.5.10 / v3.6.4</h3>
+<p><strong>破壊的変更</strong>: v3.6.4 に <code>fix(controller)!</code> があり、<code>resource.selectors</code> で除外したリソースが同期対象から外れるようになった。selectors で一部リソースを外している Application は同期差分を確認してから上げる。v3.5.10 / v3.4.16 は破壊的変更なし。<br>3 系列のパッチ同時リリース。FIPS 140-3 モード向けに、HKDF によるサーバー暗号鍵の導出、ランダム nonce の AES-GCM、FIPS 準拠の SSH 暗号へ切り替える修正が 3 系列とも入る。git コマンドがリクエストのコンテキストでキャンセルされない修正、OCI レジストリ ping 失敗時にリポジトリ単位のリクエストへ fallback する修正、アプリ一覧の描画・ソートや base href 保持などの UI 修正も含む。<br>Helm 4 使用時の out-of-sync に関するドキュメント整理もあり、同期挙動に直結する変更として 3.6 系は selectors の利用有無を先に確認したい。</p>
+<p class="links"><a href="https://github.com/argoproj/argo-cd/releases/tag/v3.6.4">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fargoproj%2Fargo-cd%2Freleases%2Ftag%2Fv3.6.4">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Cilium 1.21.0-pre.5</h3>
+<p><strong>破壊的変更</strong>: 1.21 系でデフォルト挙動が複数変わる。Kubernetes の ClusterNetworkPolicy 対応と operator の CRD インストールがデフォルト有効、HostPort の競合チェックがデフォルト有効になり競合する Pod 作成を拒否（<code>cni.checkHostPortConflict=false</code> で無効化可）、<code>spec.ipam.max-above-watermark</code> は非推奨で無効、ENI モードの IPv6 + IPsec 併用は拒否、BTF のないカーネルはエラー、agent の RBAC は最小権限化。<br>pre リリースなので本番導入は不可。ENA Express 対応、QoS CRD（alpha、<code>--enable-qos</code>）、multi-pool IPAM のメトリクス、Azure IPAM の余剰 IP 解放、Hubble の path ラベル付き HTTP メトリクスとインターフェース名解決の効率化が入る。ネイティブデバイスのパケットトレースはデフォルト無効になり CPU と遅延が改善（<code>trace-netdev</code> で再有効化）。<br>自宅クラスタは hostPort を使うアドオンが多いので、HostPort チェック有効化の影響を upgrade 前に洗っておく。</p>
+<p class="links"><a href="https://github.com/cilium/cilium/releases/tag/v1.21.0-pre.5">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fcilium%2Fcilium%2Freleases%2Ftag%2Fv1.21.0-pre.5">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>CloudNativePG v1.31.0-rc2</h3>
+<p><strong>破壊的変更</strong>: 新規クラスタのデフォルト証明書が ECDSA P-384 になる。既存クラスタの鍵は更新時に保持され自動ローテーションはされないが、既存クラスタを P-384 へ移す場合は CA が差し替わり、クライアント側の信頼更新が必要。liveness probe の terminationGracePeriodSeconds が既定 5 秒になり、一度だけローリング更新が走る。<br>プライマリ喪失時に新プライマリを選べない状態を示す NoPromotableInstance condition、<code>skipEmptyWalArchiveCheck</code> の不正値への admission 警告、switchover の診断改善が入る。<code>kubectl cnpg promote</code> は Pod 未 Ready のインスタンスへの switchover を開始しなくなった。<br>フェイルオーバークォータが同期スタンバイの追従前に公開される不具合、Ready condition の observedGeneration 未設定、メジャーアップグレード時の拡張ライブラリ衝突、論理レプリケーションスロットの残留などの修正を含む。可用性に効く修正が多いので rc のうちに検証したい。</p>
+<p class="links"><a href="https://github.com/cloudnative-pg/cloudnative-pg/releases/tag/v1.31.0-rc2">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fcloudnative-pg%2Fcloudnative-pg%2Freleases%2Ftag%2Fv1.31.0-rc2">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Kubernetes v1.38.0-rc.0 / v1.39.0-alpha.0</h3>
+<p><strong>破壊的変更</strong>: なし（RC / アルファのため。正式版の CHANGELOG で確認）<br>v1.38 が RC、v1.39 のアルファが公開された。入力のリリースノートは CHANGELOG 参照のみで個別の変更点は取れない。Talos でノードを上げる場合は、1.38 の正式版と Talos 側の対応バージョンが出てから追随するのが無難。</p>
+<p class="links"><a href="https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0-rc.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fkubernetes%2Fkubernetes%2Freleases%2Ftag%2Fv1.38.0-rc.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Loki v4.0.0-rc.4</h3>
+<p><strong>破壊的変更</strong>: 未使用の <code>max_chunks_per_query</code> リミットを削除。設定に書いている場合は外す。<br>4.0.0 系の rc4。Logs Drilldown の series 上限に達したときの挙動と、v4 のデフォルト / YAML 設定のバックポート修正が入る。golang.org/x/net・x/crypto・brotli のセキュリティ更新を含む。LGTM スタックのログ基盤を 4.0 に上げる計画があるなら、rc のうちにクエリとダッシュボードを確認しておく。</p>
+<p class="links"><a href="https://github.com/grafana/loki/releases/tag/v4.0.0-rc.4">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fgrafana%2Floki%2Freleases%2Ftag%2Fv4.0.0-rc.4">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Mimir 3.2.7 / mimir-distributed 6.2.3</h3>
+<p><strong>破壊的変更</strong>: なし<br>Mimir 3.2.7 は、Alertmanager のフォールバック設定が検証に失敗したときに設定のないテナントへ Alertmanager が渡らない不具合と、ingester / block-builder の per-tenant TSDB が毎秒ブロックを再読込して CPU を消費していた問題（3.1.0 以降）を修正。Helm chart 6.2.3 は Mimir 3.2.7 を同梱し、6.2.2 が積んでいなかった 3.2.4〜3.2.6 のセキュリティ修正を取り込む。ingester / store-gateway のゾーンを 1 つ縮めると後続ゾーンも即縮む問題も修正。6.2.2 以前の chart なら 6.2.3 へ。</p>
+<p class="links"><a href="https://github.com/grafana/mimir/releases/tag/mimir-3.2.7">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fgrafana%2Fmimir%2Freleases%2Ftag%2Fmimir-3.2.7">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Velero v1.18.5</h3>
+<p><strong>破壊的変更</strong>: なし<br>VolumeGroupSnapshot の API バージョン（v1 / v1beta2 / v1beta1）を実行時に判定し、異なるバージョンを提供するクラスタ間でも VGS のバックアップとリストアが動くようになった。VGS のクリーンアップはバックアップ確定まで遅延。BSL 由来の不完全な PVB を無視して意図しない実行を防ぐ修正、イメージの OpenSSL CVE 修正も入る。バックアップと DR の信頼性に効くので追随したい。</p>
+<p class="links"><a href="https://github.com/velero-io/velero/releases/tag/v1.18.5">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fvelero-io%2Fvelero%2Freleases%2Ftag%2Fv1.18.5">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Istio 1.30.9 / 1.31.5 / 1.32.1</h3>
+<p><strong>破壊的変更</strong>: なし（パッチ）<br>3 系列を同時に出すパッチ。入力のノートはリリースノートへのリンクのみで個別の修正内容は取れないため、セキュリティ修正の有無は各リリースノートで確認したい。アップグレードは <code>istioctl x precheck</code> と、サイドカー / ambient のバージョン整合を確認してから。</p>
+<p class="links"><a href="https://github.com/istio/istio/releases/tag/1.32.1">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fistio%2Fistio%2Freleases%2Ftag%2F1.32.1">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>HolmesGPT 0.49.0</h3>
+<p><strong>破壊的変更</strong>: Helm インストールで HTTP API がデフォルトで API キー必須になった。チャートが <code>&lt;release&gt;-holmes-api-auth</code> Secret を生成し、<code>X-API-Key</code> ヘッダーで送る。旧挙動に戻すには <code>apiAuth.enabled: false</code>。<br>実質この 1 点のリリース。自宅クラスタの HolmesGPT を Helm で上げる場合、API を叩くスクリプトや Alertmanager 連携にキーを渡す設定が要る。AI SRE の一次対応経路が止まらないよう、Secret の参照先を先に確認しておく。</p>
+<p class="links"><a href="https://github.com/HolmesGPT/holmesgpt/releases/tag/0.49.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FHolmesGPT%2Fholmesgpt%2Freleases%2Ftag%2F0.49.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Helmfile v1.8.7</h3>
+<p><strong>破壊的変更</strong>: なし<br>継承テンプレートよりリリース個別の設定を優先する修正、<code>--state-values-set</code> のネストしたリスト index の解釈、sub-helmfile が親の kubeContext を継承する修正、空値フラグの <code>=</code> を保持する修正、<code>write-values</code> への release set 値の適用など、複数環境を helmfile で回すときの取りこぼしを修正。helm-diff 3.15.16 / vals 0.53.0 へ更新。</p>
+<p class="links"><a href="https://github.com/helmfile/helmfile/releases/tag/v1.8.7">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fhelmfile%2Fhelmfile%2Freleases%2Ftag%2Fv1.8.7">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>k9s v0.60.0</h3>
+<p><strong>破壊的変更</strong>: なし<br>informer キャッシュ未同期時に API サーバーから読む修正、複数パートの SemVer 比較、ラベルセレクタの空キー / 空値の拒否、スキン定義の検証強化。DaemonSet をスケールするプラグインの追加、ノード Pod 数の集計を 1 回にする性能修正、dump ディレクトリの大文字小文字保持など。日々のクラスタ操作で刺さる不具合修正が中心。</p>
+<p class="links"><a href="https://github.com/derailed/k9s/releases/tag/v0.60.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fderailed%2Fk9s%2Freleases%2Ftag%2Fv0.60.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Tailscale (operator) v1.106.2 → v1.106.4</h3>
+<p><strong>破壊的変更</strong>: なし<br>3 パッチの連続リリース。ノートは公式 changelog へのリンクのみで個別内容は取れない。ゼロトラスト経路を Tailscale Operator で運用しているなら changelog を確認して追随する。</p>
+<p class="links"><a href="https://github.com/tailscale/tailscale/releases/tag/v1.106.4">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Ftailscale%2Ftailscale%2Freleases%2Ftag%2Fv1.106.4">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Terraform v1.17.3</h3>
+<p><strong>破壊的変更</strong>: なし<br>パッチリリース。入力のノートは日付のみで変更点が取れないため、CHANGELOG を確認する。AWS（EKS）側を Terraform で管理しているなら、provider の更新と併せて計画したい。</p>
+<p class="links"><a href="https://github.com/hashicorp/terraform/releases/tag/v1.17.3">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fhashicorp%2Fterraform%2Freleases%2Ftag%2Fv1.17.3">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>SeaweedFS 4.56 / Seaweed Block v1.1.2</h3>
+<p><strong>破壊的変更</strong>: 4.56 は互換。Seaweed Block v1.1.2 は保存フォーマットを変えない修正リリースで、CLI → blockmaster → holder の順に更新する。<br>本体 4.56 は S3 Vectors の索引限定検索、S3 Tables / Iceberg の整合性、S3 API と mount の多数の修正（アップロードのメモリ上限と back-pressure、rename 競合、NFS 再エクスポート等）を含む。別製品の Seaweed Block は v1.1.2 で非 root 起動、blockmaster 再起動時の停止、レプリカの rebalance が failover を巻き戻す問題を修正。Longhorn 以外のストレージを試すなら、v1.1.0 で 1 TiB ボリュームに対応した block が候補になる。</p>
+<p class="links"><a href="https://github.com/seaweedfs/seaweedfs/releases/tag/4.56">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fseaweedfs%2Fseaweedfs%2Freleases%2Ftag%2F4.56">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Backstage v1.58.0-next.1</h3>
+<p><strong>破壊的変更</strong>: 不明（プレリリース）<br>次期 1.58 系のプレリリース。ノートは changelog 参照のみで内容は取れない。IDP を Backstage で運用しているなら、正式版の前にプラグインの peer 依存と scaffolder テンプレートの互換だけ先に確認しておくとよい。</p>
+<p class="links"><a href="https://github.com/backstage/backstage/releases/tag/v1.58.0-next.1">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fbackstage%2Fbackstage%2Freleases%2Ftag%2Fv1.58.0-next.1">Google 翻訳で読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Kubernetes リリースレポート 2026-11-30]]></title>
             <link>https://ogontaro.github.io/feeds/digest/release/kubernetes/2026-11-30.html</link>

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>開発ツール リリースレポート 2026-12-07</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>開発ツール リリースレポート 2026-12-07</h1>
+<article class="report"><h2>今週のリリース</h2>
+<section class="item">
+<h3>mise v2026.12.4（+ vfox / mise-util / mise-ui / mise-system などサブクレートも同時公開）</h3>
+<p><strong>破壊的変更</strong>: 「Changed」節に優先順位（precedence）と失敗時の扱いの変更があり、アップグレード時に確認が必要。あわせて skills の <code>version</code> キーを使うと <code>mise.lock</code> に version と tag が記録され、旧バージョンの mise では読めなくなる。</p>
+<p>実験的な Skills が大きく前進した。<code>mise skills add</code> で GitHub URL・リポジトリ内の複数ディレクトリ・ローカルパスから技能を追加でき、<code>version = &quot;latest&quot;</code>（または完全一致・接頭辞）で GitHub のリリースに追従する。<code>skills.dirs</code> / <code>skills.global_dirs</code> を使えば <code>.agents/skills</code>・<code>.claude/skills</code>・<code>.github/skills</code> など複数のエージェント用ディレクトリへ同じ技能をリンクでき、<code>path:</code> ソースはフェッチもロックもせずプロジェクト内のディレクトリをそのまま使う。追加時は設定を書く前に全技能を取得するため、SKILL.md が欠けていれば設定ファイルは変更されない。</p>
+<p>起動まわりでは、アクティブ化済みシェルが設定を読まずにコマンドラッパーを再生するようになり、シムと <code>mise x</code> のファイルシステム操作も減って速くなった。Bootstrap は Homebrew の caveats 表示、cask の並列展開、<code>prune --zap</code> による cask データの削除（ホーム配下のみ・ゴミ箱経由）に対応し、<code>[bootstrap.repos]</code> に <code>optional = true</code> を書けるようになった。</p>
+<p>開発環境の宣言化を mise で回しているなら、<code>mise.lock</code> の後方互換だけ確認してから上げたい。skills を Claude Code 側のディレクトリに配れる点は、常用しているエージェントの指示・技能の配布を git 管理下に置く用途にそのまま効く。</p>
+<p class="links"><a href="https://github.com/jdx/mise/releases/tag/v2026.12.4">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fjdx%2Fmise%2Freleases%2Ftag%2Fv2026.12.4">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>uv 0.13.11 → 0.13.13</h3>
+<p><strong>破壊的変更</strong>: なし。ただし uv.lock に記録されたプレビュー機能（プロキシインデックス、wheel variants、lock-without-metadata）は、その機能を有効にしないと解決結果を使えなくなった。<code>--frozen</code> でも同じ扱いになる。</p>
+<p>プロキシインデックスのプレビュー機能が拡充され、<code>proxy-for</code> をインデックス名ではなく URL で指定でき、既定インデックスをプロキシにしつつ上流 URL を uv.lock に残せるようになった。<code>UV_PROXY_INDEX</code> などの環境変数でも設定でき、<code>uv tool upgrade</code> はインデックス名と URL で書かれた等価な <code>proxy-for</code> をマージする。0.13.13 では <code>wasm32-pyemscripten_2026_0</code> ターゲットトリプルを追加し、Pyodide 2025 の別名も受理する。</p>
+<p>修正面では、trusted publishing 時にレジストリが Sigstore 署名の資格情報を要求しないようにし、CloudFront と Google Cloud Storage の署名資格情報をログ・エラーから伏せるようにした。0.13.12 は管理 CPython 3.11〜3.16 のビルドを OpenSSL 3.5.10 に更新している。Python 側の依存解決をロックで固定しているなら、プレビュー機能を使っていない限りそのまま上げられる。</p>
+<p class="links"><a href="https://github.com/astral-sh/uv/releases/tag/0.13.13">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fastral-sh%2Fuv%2Freleases%2Ftag%2F0.13.13">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Node.js v26.14.0 / v24.23.0（LTS）</h3>
+<p><strong>破壊的変更</strong>: なし。どちらも SEMVER-MINOR のみの LTS リリース。</p>
+<p>v26.14.0 は <code>fs.mkstemp()</code>、<code>zlib.crc32c</code>、<code>child_process</code> の <code>subprocess.timedOut</code>、<code>--experimental-strip-private-modules</code>、test_runner の <code>mockReturnValue</code> と promise ヘルパー、AbortSignal の高速化、worker のストリームを起動スナップショットへ先読みする変更などを追加した。ES モジュールの同期読み込みの再適用も含む。v24.23.0 は <code>Buffer.stringLength()</code> と <code>isLatin1</code>、<code>http.isValidHeaderName()</code> / <code>isValidHeaderValue()</code>、<code>perf_hooks</code> の <code>histogram.diff()</code> / <code>snapshot()</code>、<code>process.ref</code> / <code>unref</code> の実験的扱いからの昇格、<code>--test-coverage-include-all</code>、Alpine Linux の tier 2 昇格が入っている。</p>
+<p>CLI ツール群の実行基盤として上げるなら、v24 系を使っている場合は v24.23.0 が対象。v26 系は current 系なので、ツール側が対応してから切り替えるのが無難。</p>
+<p class="links"><a href="https://github.com/nodejs/node/releases/tag/v26.14.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fnodejs%2Fnode%2Freleases%2Ftag%2Fv26.14.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Neovim v0.12.7</h3>
+<p><strong>破壊的変更</strong>: なし。</p>
+<p>安定版 0.12.7（LuaJIT 2.1.1774638290）が 12/1 に公開され、<code>stable</code> タグも同じビルドに更新された。リリースノートは changelog へのリンクのみで個別項目の記載がないため、内容は 0.12 系のパッチ修正とみてよい。nightly は v0.13.0-dev-2253+g9ac77ca701 が 12/6 に更新されている。設定を変える必要はなく、そのまま上げられる。</p>
+<p class="links"><a href="https://github.com/neovim/neovim/releases/tag/v0.12.7">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fneovim%2Fneovim%2Freleases%2Ftag%2Fv0.12.7">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>lazygit v0.67.0</h3>
+<p><strong>破壊的変更</strong>: files パネルのダブルクリックが再び「stage のトグル」に戻った。あわせて、親ディレクトリの <code>.lazygit.yml</code> は git が追跡している場合に無視されるようになった。</p>
+<p>branch を積み重ねたスタックをまたぐコミット移動が改善され、「go to bottom」はスタックの各 branch の先頭で止まる。bisect の操作性も上がり、<code>git am</code> の進行中と squash merge では continue / skip / abort を UI から選べる。detached HEAD へのマージを許可し、status・branches パネルに detached HEAD の読みやすい名前とハッシュ・サブジェクトを出すようにした。</p>
+<p>コミットメニューに「コミットメッセージをクリップボードへコピー」が加わり、横方向のマウスホイールでスクロール、サイドパネルのドラッグでリサイズができる。auto-update は実装し直されて実際に動くようになり、長い一覧・差分の描画と検索結果のスクロールが軽くなった。ダブルクリックの挙動変更だけ頭に置いておけば、そのまま上げて問題ない。</p>
+<p class="links"><a href="https://github.com/jesseduffield/lazygit/releases/tag/v0.67.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fjesseduffield%2Flazygit%2Freleases%2Ftag%2Fv0.67.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Tilt v0.38.0</h3>
+<p><strong>破壊的変更</strong>: なし（旧 analytics コードの削除のみ）。</p>
+<p>Web UI にライトモードが入り、リソースの詳細をテーブル横のドロワーで開けるようになった。サイドバーの最適化、検索欄フォーカス時の検索語選択、React Router v7 への移行も含む。Docker Compose のコマンドをキャンセルしたときにプロセスツリー全体を止める修正と、docker の認証設定初期化の簡素化が入り、残りは containerd / buildkit / helm などの依存更新が中心。ローカルで Tilt を回している場合、UI の見た目以外に移行作業はない。</p>
+<p class="links"><a href="https://github.com/tilt-dev/tilt/releases/tag/v0.38.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Ftilt-dev%2Ftilt%2Freleases%2Ftag%2Fv0.38.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Biome CLI v2.6.10</h3>
+<p><strong>破壊的変更</strong>: なし。追加はすべて nursery ルールで、既定では無効。</p>
+<p><code>noAmd</code>（AMD の <code>define()</code> / <code>require()</code> を import へ置き換える）、<code>noArrayReduce</code>、<code>noBreakInNestedLoop</code>、<code>noCollectionBracketAccess</code>（Map / Set へのブラケットアクセス）が加わった。加えて Convex 向けのドメインルール群（<code>noConvexCollectInQuery</code>、<code>noConvexQueryFilter</code>、<code>noConvexProcessEnv</code>、<code>noConvexOldRegisteredFunctionSyntax</code>、<code>noConvexTimeOrRandomInQueries</code>、<code>noConvexDuplicateIndexes</code>、<code>noConvexTopOfHourCrons</code>）が一気に入っている。nursery を有効にしていなければ lint 結果は変わらない。</p>
+<p class="links"><a href="https://github.com/biomejs/biome/releases/tag/%40biomejs%2Fbiome%402.6.10">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fbiomejs%2Fbiome%2Freleases%2Ftag%2F%2540biomejs%252Fbiome%25402.6.10">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>GitHub CLI (gh) v2.106.1</h3>
+<p><strong>破壊的変更</strong>: なし。</p>
+<p><code>gh skill</code> に WordPress Studio のサポートが加わり、<code>gh event listen</code> のヒントはイベント購読が有効なときだけ表示されるようになった。認証まわりでは、トークン更新時の資格情報保存の失敗を報告し、期限切れトークンを更新できない場合に警告する修正が入っている。CI で <code>gh</code> を使っているなら上げておきたい。</p>
+<p class="links"><a href="https://github.com/cli/cli/releases/tag/v2.106.1">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fcli%2Fcli%2Freleases%2Ftag%2Fv2.106.1">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>herdr preview-2026-12-05-47171967debc</h3>
+<p><strong>破壊的変更</strong>: 記載なし。</p>
+<p>プレビュービルドのみで、リリースノートは「View changes」へのリンクだけで具体的な変更内容は書かれていない。追うなら差分を直接見る必要がある。</p>
+<p class="links"><a href="https://github.com/herdrdev/herdr/releases/tag/preview-2026-12-05-47171967debc">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fherdrdev%2Fherdr%2Freleases%2Ftag%2Fpreview-2026-12-05-47171967debc">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Yazi nightly（コミット d827362）</h3>
+<p><strong>破壊的変更</strong>: 記載なし。</p>
+<p>ナイトリーのみの更新で、内容は CHANGELOG の Unreleased 節に集約されている。タグ付きリリースは今週は出ていない。</p>
+<p class="links"><a href="https://github.com/sxyazi/yazi/releases/tag/nightly">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fsxyazi%2Fyazi%2Freleases%2Ftag%2Fnightly">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Ghostty tip（ナイトリー）</h3>
+<p><strong>破壊的変更</strong>: 記載なし。</p>
+<p>タグ付きリリースではなく、main へのコミットのうちテストを通ったものごとに作られるビルド。常用はタグ付きリリースが推奨で、tip は WebAssembly 版（<code>ghostty-vt.wasm</code>）を含む配布物の確認用と位置づけられている。</p>
+<p class="links"><a href="https://github.com/ghostty-org/ghostty/releases/tag/tip">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fghostty-org%2Fghostty%2Freleases%2Ftag%2Ftip">Google 翻訳で読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>
