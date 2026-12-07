@@ -991,3 +991,10 @@
 {"date":"2026-12-06","domain":"aws","sourceName":"Amazon Bedrock | DevelopersIO"}
 {"date":"2026-12-06","domain":"gaming","sourceName":"SteamDeckHQ"}
 {"date":"2026-12-06","domain":"gaming","sourceName":"Sunshine releases"}
+{"date":"2026-12-07","domain":"claude","sourceName":"Claude | DevelopersIO"}
+{"date":"2026-12-07","domain":"claude","sourceName":"Anthropic | DevelopersIO"}
+{"date":"2026-12-07","domain":"claude","sourceName":"Qiita — Claude Code"}
+{"date":"2026-12-07","domain":"kubernetes","sourceName":"The New Stack — Platform Engineering"}
+{"date":"2026-12-07","domain":"kubernetes","sourceName":"Last Week in Kubernetes Development"}
+{"date":"2026-12-07","domain":"aws","sourceName":"Amazon Bedrock | DevelopersIO"}
+{"date":"2026-12-07","domain":"gaming","sourceName":"Sunshine releases"}

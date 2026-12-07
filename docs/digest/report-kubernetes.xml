@@ -4,11 +4,34 @@
         <title>Kubernetes 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Kubernetes 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Sun, 06 Dec 2026 03:23:42 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 03:21:43 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Kubernetes 日次レポート 2026-12-07]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-07.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-07.html</guid>
+            <pubDate>Mon, 07 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 3 本</h2>
+<section class="item">
+<h3>Kubernetes v1.38.0 は 12 月 16 日リリース、現在コードフリーズ中</h3>
+<p>Kubernetes 開発の週次まとめで、v1.38.0 のリリースが 12 月 16 日に予定され、コードフリーズに入っていることがわかる。フリーズ中はリリースブロッキングの issue と PR しか v1.38 マイルストーンに入らないため、アップグレード計画を立てる前に変更の締め切りと日程を押さえておきたい。KubeCon + CloudNativeCon EU 2027 のメンテナーサミットの日程や登録状況も載っており、上流の開発ペースを追う一次情報になる。</p>
+<p class="links"><a href="https://lwkd.info/2026/20261206">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Flwkd.info%2F2026%2F20261206">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>ロールバックを火消しではなく設定変更にするマイグレーションの型</h3>
+<p>データ基盤の移行では「まずいロールバックのコスト」が隠れた変数になる、という設計の話。切り戻しを手作業の緊急対応ではなく設定の切り替えで済ませられるようにしておけば、移行のたびに場当たりの判断を迫られる場面が減る。宣言的に状態を戻す GitOps の考え方を、クラスタだけでなくデータ移行にも広げるヒントとして読める。</p>
+<p class="links"><a href="https://thenewstack.io/compute-pointer-migration-rollback/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Fcompute-pointer-migration-rollback%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>最適化しても下流が追いつかなければ意味がない — Camille Fournier の指摘</h3>
+<p>Monster Scale Summit での Camille Fournier の基調講演を扱った記事。個々のコンポーネントを速くしても、その先の下流システムが処理しきれなければ全体は良くならないという主張で、ボトルネックを部分ではなく系全体で捉える視点を示している。スケーリングや容量設計で、どこを測り、どこに手を入れるかの優先順位を決めるときの判断材料になる。</p>
+<p class="links"><a href="https://thenewstack.io/camille-fournier-system-context/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Fcamille-fournier-system-context%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Kubernetes 日次レポート 2026-12-06]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-06.html</link>
@@ -694,19 +717,6 @@
 <h3>Keycloakの可観測性への道のり: プロジェクトメンテナーのためのOpenTelemetry導入ガイド</h3>
 <p>OpenTelemetryのDeveloper Experience SIGが、実際の導入事例を各組織に聞く連載の1本です。今回はCNCFプロジェクトのKeycloakを取り上げ、配布するソフトウェアにOpenTelemetryをネイティブ対応させるまでの道のりを、メンテナー自身の視点で語っています。自分のアプリに計装を足すのとは違い、利用者に配るOSSの側で標準の観測手段をどう用意するかという設計の勘所と、そこで得た実務的な教訓がまとまっており、OpenTelemetryで可観測性を組む際の判断材料になります。</p>
 <p class="links"><a href="https://opentelemetry.io/blog/2026/devex-keycloak/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fopentelemetry.io%2Fblog%2F2026%2Fdevex-keycloak%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Kubernetes 日次レポート 2026-11-02]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-11-02.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-11-02.html</guid>
-            <pubDate>Mon, 02 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
-<section class="item">
-<h3>Ingress API vs Gateway API — Kubernetes の外部公開をどちらで設計するか</h3>
-<p>Kubernetes の入口を Ingress API のまま運用するか、Gateway API へ寄せるかを比較した記事。Gateway API は Ingress の後継として位置づけられている API で、外部公開の設計は後から変えにくいプラットフォームの土台になるため、移行の是非と時期を判断する材料になる。Ingress で外部公開しているクラスタでは、既存マニフェストと運用のどこが移行コストになるかを意識しながら読むとよい。</p>
-<p class="links"><a href="https://www.sdxcentral.com/opinions/ingress-api-vs-gateway-api/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.sdxcentral.com%2Fopinions%2Fingress-api-vs-gateway-api%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

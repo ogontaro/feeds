@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude 日次レポート 2026-12-07</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Claude 日次レポート 2026-12-07</h1>
+<article class="report"><h2>Claude / Claude Code（3 本）</h2>
+<section class="item">
+<h3>Claude Codeのサンドボックスの中でaws-vaultのMFA付きスイッチロールを使ってみた</h3>
+<p>サンドボックスを必須にした Claude Code で、認証情報まわりの何が動いて何が動かないかを実際に確かめた記事です。aws-vault の MFA 付きスイッチロールは <code>credential_process</code> から呼ぶ形にし、<code>~/.aws/cli/cache</code> を allowWrite にすれば通り、MFA コードは普段のターミナルか <code>!</code> で入れる運用になります。サンドボックス化で AWS アクセスが壊れがちなチームにとって、設定の当たりどころが分かる実践例です。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/claude-code-sandbox-aws-vault-mfa/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude CodeにVFXの描画結果を見せたら5回とも溜めを強め、見せないと0回だった</h3>
+<p>検証は通ったのに、動かすと狙った演出になっていない——そんな「テストでは拾えないズレ」を突いた実験です。同じ斬撃エフェクトの依頼で、描画結果を見せた場合は5回とも「溜め」を強め、見せない場合は0回だったと報告しています。テストの成否だけでなく、実際の出力をフィードバックループに入れることの効果が具体的に分かります。</p>
+<p class="links"><a href="https://qiita.com/hatyibei/items/dfdce29302349a1e4991">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code を毎日使って残った習慣と、テストを疑うための SKILL</h3>
+<p>毎日の開発で Claude Code を使って残った習慣を並べた記事で、テストそのものを疑わせる SKILL の話が中心です。テストが緑でも実装が意図と合っているとは限らないため、AI にテストの妥当性を検証させる発想は、レビューの観点を増やすのに向いています。日常的に Claude Code を使うチームが、自分の運用ルールを見直すきっかけになります。</p>
+<p class="links"><a href="https://qiita.com/oliver-sensyn/items/adc9756a2eb2ea611bd2">記事を読む</a></p>
+</section>
+<h2>新ツール・サブスク（1 本）</h2>
+<section class="item">
+<h3>コードベースの「雑草」を決定論的な検査に変える新ボット samwise</h3>
+<p>X のポストで紹介されていた、繰り返し起きるミスやコードスメル、エージェントがよく踏む落とし穴を見つける新しいボットです。見つけた問題を lint・型・アーキテクチャ制約・テストといった決定論的な仕組みに変換し、pstack を内部で使って定期的に実行するルーチンも組めるとのこと。エージェントが働きやすいようコードベースを整備する「ハーネス」の考え方を、ツールとして試せる点が面白いところです。</p>
+<ul>
+<li><a href="https://x.com/cu30rry_/status/2129536076943647016">@cu30rry_ のポスト</a></li>
+<li><a href="https://x.ai/bot/XVhPCRTLUKviN4Lr4-AlP">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fx.ai%2Fbot%2FXVhPCRTLUKviN4Lr4-AlP">Google 翻訳で全文を読む</a></li>
+</ul>
+</section>
+<h2>AI 開発トレンド（1 本）</h2>
+<section class="item">
+<h3>AI に90回書かせても、行を拾うコードは毎回「記入例」を本とみなした</h3>
+<p>本の一覧を読む処理を AI に90回書かせたところ、毎回、記入例の行を実データとして扱うコードが生成されたという報告です。形式の例と実データの区別が生成コードに反映されないという再現性のある失敗例で、実ファイルや例を含むフィクスチャで検証することの重要性が伝わります。AI が書いたパーサをレビューするときの具体的な観点として使えます。</p>
+<p class="links"><a href="https://qiita.com/ai_jarvis/items/10375188c0b88aa8d3b2">記事を読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

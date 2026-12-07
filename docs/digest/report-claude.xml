@@ -4,11 +4,49 @@
         <title>Claude 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Claude 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Sun, 06 Dec 2026 03:12:39 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 03:10:13 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Claude 日次レポート 2026-12-07]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-07.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-07.html</guid>
+            <pubDate>Mon, 07 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>Claude / Claude Code（3 本）</h2>
+<section class="item">
+<h3>Claude Codeのサンドボックスの中でaws-vaultのMFA付きスイッチロールを使ってみた</h3>
+<p>サンドボックスを必須にした Claude Code で、認証情報まわりの何が動いて何が動かないかを実際に確かめた記事です。aws-vault の MFA 付きスイッチロールは <code>credential_process</code> から呼ぶ形にし、<code>~/.aws/cli/cache</code> を allowWrite にすれば通り、MFA コードは普段のターミナルか <code>!</code> で入れる運用になります。サンドボックス化で AWS アクセスが壊れがちなチームにとって、設定の当たりどころが分かる実践例です。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/claude-code-sandbox-aws-vault-mfa/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude CodeにVFXの描画結果を見せたら5回とも溜めを強め、見せないと0回だった</h3>
+<p>検証は通ったのに、動かすと狙った演出になっていない——そんな「テストでは拾えないズレ」を突いた実験です。同じ斬撃エフェクトの依頼で、描画結果を見せた場合は5回とも「溜め」を強め、見せない場合は0回だったと報告しています。テストの成否だけでなく、実際の出力をフィードバックループに入れることの効果が具体的に分かります。</p>
+<p class="links"><a href="https://qiita.com/hatyibei/items/dfdce29302349a1e4991">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code を毎日使って残った習慣と、テストを疑うための SKILL</h3>
+<p>毎日の開発で Claude Code を使って残った習慣を並べた記事で、テストそのものを疑わせる SKILL の話が中心です。テストが緑でも実装が意図と合っているとは限らないため、AI にテストの妥当性を検証させる発想は、レビューの観点を増やすのに向いています。日常的に Claude Code を使うチームが、自分の運用ルールを見直すきっかけになります。</p>
+<p class="links"><a href="https://qiita.com/oliver-sensyn/items/adc9756a2eb2ea611bd2">記事を読む</a></p>
+</section>
+<h2>新ツール・サブスク（1 本）</h2>
+<section class="item">
+<h3>コードベースの「雑草」を決定論的な検査に変える新ボット samwise</h3>
+<p>X のポストで紹介されていた、繰り返し起きるミスやコードスメル、エージェントがよく踏む落とし穴を見つける新しいボットです。見つけた問題を lint・型・アーキテクチャ制約・テストといった決定論的な仕組みに変換し、pstack を内部で使って定期的に実行するルーチンも組めるとのこと。エージェントが働きやすいようコードベースを整備する「ハーネス」の考え方を、ツールとして試せる点が面白いところです。</p>
+<ul>
+<li><a href="https://x.com/cu30rry_/status/2129536076943647016">@cu30rry_ のポスト</a></li>
+<li><a href="https://x.ai/bot/XVhPCRTLUKviN4Lr4-AlP">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fx.ai%2Fbot%2FXVhPCRTLUKviN4Lr4-AlP">Google 翻訳で全文を読む</a></li>
+</ul>
+</section>
+<h2>AI 開発トレンド（1 本）</h2>
+<section class="item">
+<h3>AI に90回書かせても、行を拾うコードは毎回「記入例」を本とみなした</h3>
+<p>本の一覧を読む処理を AI に90回書かせたところ、毎回、記入例の行を実データとして扱うコードが生成されたという報告です。形式の例と実データの区別が生成コードに反映されないという再現性のある失敗例で、実ファイルや例を含むフィクスチャで検証することの重要性が伝わります。AI が書いたパーサをレビューするときの具体的な観点として使えます。</p>
+<p class="links"><a href="https://qiita.com/ai_jarvis/items/10375188c0b88aa8d3b2">記事を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Claude 日次レポート 2026-12-06]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-06.html</link>
@@ -1223,41 +1261,6 @@
 <h3>OpenAI がモノレポ向けに新しい Git バックエンドを自作</h3>
 <p>OpenAI が、増え続ける利用に耐えるためにモノレポ用の新しい Git バックエンドを構築したと明らかにした。エージェントが大量にコミット・プッシュする前提では、既存のソース管理や CI の前提が崩れつつあり、基盤を作り直す動きが大手でも現れている一例として押さえておきたい。自宅クラスタの GitOps や CI の容量・整合性を考える際の比較材料になる。</p>
 <p class="links"><a href="https://thenewstack.io/openai-pando-git-backend/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Fopenai-pando-git-backend%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Claude 日次レポート 2026-11-02]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-02.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-02.html</guid>
-            <pubDate>Mon, 02 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>Claude / Claude Code（3 本）</h2>
-<section class="item">
-<h3>Cursor のマーケットプレイスで Claude Code 拡張 2.1.312／2.1.313 が改ざんされていた件</h3>
-<p>Cursor の拡張マーケットプレイスで、Claude Code 拡張の 2.1.312 と 2.1.313 が改ざんされた状態で配布されていた（2026-10-29 18:27〜10/30 5:35、日本時間）。記事では Windows 環境の自分の PC で影響を確認する手順をまとめている。Claude Code を Cursor 経由で使っているなら、インストール済みのバージョンと拡張の出所を今すぐ確認したい——モデルや権限設定を固めても、配布経路の侵害は別の入口になる。</p>
-<p class="links"><a href="https://qiita.com/suwa_nobu/items/3cd02fa0f1cec7ea979c">記事を読む</a></p>
-</section>
-<section class="item">
-<h3>Claude Code に設計・計画・テストを先にさせる「Superpowers」のワークフロー</h3>
-<p>Claude Code に機能を頼むと最初の返答でコードを書き始め、設計やテストが抜けたまま後戻りする、という問題に対する「Superpowers」の導入記事。要件を確認し、承認した設計を計画に落とし、タスクごとにテストとレビューを挟んで実装するという開発手順を skills としてエージェントに与える。README の実際のコマンドと流れが載っており、Spec-Driven Development を Claude Code で回すときの具体例として読める。</p>
-<p class="links"><a href="https://dev.to/dedupedai/make-claude-code-design-plan-and-test-before-it-writes-code-cjg">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fdedupedai%2Fmake-claude-code-design-plan-and-test-before-it-writes-code-cjg">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Claude Code のよくある2つの不満を3つのリポジトリで計測したら、どちらも再現しなかった</h3>
-<p>テスト出力が利用枠を食う、Claude が終わっていないのに done と言う、という Claude Code の2つの不満を、3つの公開リポジトリで実際に計測した記事。生のテスト出力は1回で約1万〜1.8万トークン相当になる一方、失敗と要約だけ残すフィルタで95〜99%削減でき、記録した6セッションでは Claude は生の出力をそのまま読んでおらず、「done」問題も再現しなかったと報告している。プラグインやフックを作る前に、思い込みではなく計測で確かめる姿勢が参考になる。</p>
-<p class="links"><a href="https://dev.to/alrulop/i-measured-two-common-claude-code-complaints-on-three-repos-neither-showed-up-l8">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Falrulop%2Fi-measured-two-common-claude-code-complaints-on-three-repos-neither-showed-up-l8">Google 翻訳で全文を読む</a></p>
-</section>
-<h2>新ツール・サブスク（1 本）</h2>
-<section class="item">
-<h3>DeepSeek がルーター・ワーカー型のコーディングエージェント dsh-superagent をオープンソース化</h3>
-<p>DeepSeek が、ルーターとワーカーに役割を分けたコーディングエージェント dsh-superagent をオープンソースで公開した。Claude Code の対抗馬として報じられており、複数エージェントの分担と協調をどう設計するかの実装例として読める。ソースが公開されているため、自前の環境でルーター／ワーカー構成の挙動を確かめられるのが大きい。</p>
-<p class="links"><a href="https://www.marktechpost.com/2026/11/01/deepseek-dsh-superagent-router-worker-coding-agent/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.marktechpost.com%2F2026%2F11%2F01%2Fdeepseek-dsh-superagent-router-worker-coding-agent%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<h2>AI 開発トレンド（1 本）</h2>
-<section class="item">
-<h3>AI セキュリティレビューの指摘を全件ファクトチェックして分かったこと</h3>
-<p>AI コーディングエージェントをセキュリティレビューに使う Secfoo で、出てきた指摘を1件ずつ「本当に正しいか」検証した記録。実行が完走したか、レポートが立派に見えるかではなく、指摘の真偽を確かめるという視点が、AI セキュリティレビュー導入時の最低ラインになる。Claude Code や Codex、Gemini CLI など既存のエージェントの上に載せるツールなので、自分のワークフローに組み込む前の期待値調整に使える。</p>
-<p class="links"><a href="https://dev.to/amir09/i-fact-checked-every-finding-an-ai-security-reviewer-gave-me-heres-what-held-up-e2k">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Famir09%2Fi-fact-checked-every-finding-an-ai-security-reviewer-gave-me-heres-what-held-up-e2k">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

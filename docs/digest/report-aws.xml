@@ -4,11 +4,29 @@
         <title>AWS 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>AWS 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Sun, 06 Dec 2026 03:28:36 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 03:26:26 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[AWS 日次レポート 2026-12-07]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-07.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-07.html</guid>
+            <pubDate>Mon, 07 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 2 本</h2>
+<section class="item">
+<h3>Amazon Bedrock で Z.ai の GLM 5.4 がリリースされました</h3>
+<p>Bedrock に Z.ai の GLM 5.4 が追加され、US と Global の推論プロファイルが ACTIVE になっています。Global の Standard は 100 万トークンあたり入力 $1.40 / 出力 $4.40 で、GLM 5.3 より入力・出力とも安いのが実務的に大きい点です。オープンウェイト系モデルを安くクロスリージョンで回したいときの第一候補になるので、単価と推論プロファイルの組み合わせを先に押さえておく価値があります。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/amazon-bedrock-glm-5-4/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>AgentCore Memory の長期記憶にレコードを登録・取得する方法を整理する</h3>
+<p>Bedrock AgentCore Memory の長期記憶にレコードを入れる 3 つの方法（CreateEvent / IngestData / BatchCreateMemoryRecords）を実際に試し、保存先や記録される内容がどう変わるかを比較しています。エージェントの記憶設計は後から方式を変えると作り直しになりやすいので、どの API が何を書き込むのかを先に把握しておくと設計判断の手戻りを減らせます。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/agentcore-memory-record-register-retrieve/">記事を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[AWS 日次レポート 2026-12-06]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-06.html</link>
@@ -909,19 +927,6 @@
 <h3>Claude Haiku 5.5 が Kiro の AWS GovCloud (US) で利用可能に</h3>
 <p>Kiro の IDE と CLI で Claude Haiku 5.5 が AWS GovCloud (US) リージョンで使えるようになり、Claude 5.5 ファミリーの 3 モデルが GovCloud の Kiro で揃った。Haiku 5.5 は大量処理や低遅延が要る用途に向く位置づけで、長いコンテキストの要約・圧縮や分類・ルーティングに使いやすい。GovCloud 環境でエージェント型開発を進めている場合、モデル選択の幅が広がる。</p>
 <p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/kiro-haiku-5-5-aws-govcloud-us/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Fkiro-haiku-5-5-aws-govcloud-us%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[AWS 日次レポート 2026-11-02]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-02.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-02.html</guid>
-            <pubDate>Mon, 02 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
-<section class="item">
-<h3>特定リージョンで利用できる Bedrock の推論プロファイルを確認する方法を教えてください</h3>
-<p>東京リージョンから呼べるモデルと、推論プロファイル経由でどこまで国内に閉じた推論ができるかを切り分ける手順の記事です。Bedrock では「そのモデルが使えるか」と「推論がどこで処理されるか」が別問題になり、ここを取り違えるとリージョン設計やデータの扱いの前提が崩れます。クロスリージョン推論やモデルのリージョン展開を追っているなら、手元のモデル一覧と突き合わせて確認しておく価値があります。</p>
-<p class="links"><a href="https://dev.classmethod.jp/articles/tsnote-bedrock-check-inference-profiles-in-region/">記事を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>
