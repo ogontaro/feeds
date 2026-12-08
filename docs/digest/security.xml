@@ -4,11 +4,81 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Tue, 08 Dec 2026 04:29:35 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 18:48:38 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[監視] Microsoft Azure Kubernetes Service の認可不備で権限を昇格される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-136558.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-136558.html#2026-12-08T18:48:38.142Z</guid>
+            <pubDate>Tue, 08 Dec 2026 18:48:38 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Microsoft Azure Kubernetes Service の認可不備で権限を昇格される</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.9 の Critical だが、CISA KEV 未収載、EPSS 不明で悪用の確認は無い。AKS は自宅インフラの構成（自前の Kubernetes）には該当しないため「監視」とする。</p>
+<p>Azure Kubernetes Service に認可の不備があり、認証済みの攻撃者がネットワーク経由で権限を昇格できる。CVSS 9.9 の Critical。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Azure 側で修正が適用されているか確認する。自前で AKS を運用している場合はベンダーのアドバイザリで修正版を確認する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136558">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] OpenShift OLM の catalog-operator で ServiceAccount トークンが漏えいし、クラスタ全体の RBAC を操作される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141373.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141373.html#2026-12-08T18:48:38.142Z</guid>
+            <pubDate>Tue, 08 Dec 2026 18:48:38 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>OpenShift OLM の catalog-operator で ServiceAccount トークンが漏えいし、クラスタ全体の RBAC を操作される</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.9 の Critical。CISA KEV 未収載、EPSS 不明で悪用の兆候は無い。Red Hat OpenShift の OLM は自宅インフラの構成（自前の Kubernetes）には含まれないため「今週中」とはせず、Kubernetes を運用する読者に関係する Critical として「監視」とする。</p>
+<p>k8s.io/client-go の metadata client が参照リソース名のパス区切りを検証しないため、名前空間にオブジェクトを作成できる認証済みユーザーが、細工した owner reference を使って catalog-operator に攻撃者制御のエンドポイントへ認証済みリクエストを送らせ、特権 ServiceAccount のトークンを漏えいさせられる。catalog-operator の ServiceAccount はクラスタスコープの RBAC を作成・変更できるため、クラスタ全体の権限昇格につながる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認する。OpenShift で OLM を運用している場合は catalog-operator を修正版へ更新する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-141373">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] OpenSSH for Windows のスタックバッファオーバーフローで遠隔からコードを実行される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-125570.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-125570.html#2026-12-08T18:48:38.142Z</guid>
+            <pubDate>Tue, 08 Dec 2026 18:48:38 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>OpenSSH for Windows のスタックバッファオーバーフローで遠隔からコードを実行される</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.8 の Critical。CISA KEV 未収載、EPSS 不明で悪用の確認は無い。自宅インフラには OpenSSH が含まれるが、対象は Windows 版で Linux ノードの OpenSSH とは別製品とみられるため「監視」とする。</p>
+<p>Windows 版の OpenSSH にスタックベースのバッファオーバーフローがあり、認証なしの攻撃者がネットワーク経由でコードを実行できる。CVSS 9.8 の Critical。</p>
+<p><strong>自宅インフラへの該当:</strong> OpenSSH<br><strong>推奨アクション:</strong> Windows で OpenSSH を運用している場合は、ベンダーのアドバイザリで修正版を確認して更新する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-125570">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] NFS-Ganesha の ACL 引数処理にヒープバッファオーバーフロー]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-147502.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-147502.html#2026-12-08T18:48:38.142Z</guid>
+            <pubDate>Tue, 08 Dec 2026 18:48:38 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>NFS-Ganesha の ACL 引数処理にヒープバッファオーバーフロー</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.8 の Critical。CISA KEV 未収載、EPSS 不明で悪用の兆候は無い。NFS-Ganesha は自宅インフラの一覧には無いが、Kubernetes の永続ボリューム（Longhorn や Rook-Ceph の NFS 連携など）で使われ得るストレージ基盤のため「監視」とする。</p>
+<p>NFS-Ganesha の xdr_setaclargs（ACL 引数の処理）にヒープバッファオーバーフローがある。NFS サーバとして ACL を受け取る際にヒープメモリを破壊されるおそれがあり、CVSS 9.8 の Critical。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> NFS-Ganesha を運用している場合はベンダーのアドバイザリで修正版を確認して更新する。心当たりが無ければ影響は無い。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-v7cm-wm6r-g7rh">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] tgt（iSCSI ターゲット）のヒープバッファオーバーフローで root 権限のコード実行を許す]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-147374.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-147374.html#2026-12-08T18:48:38.142Z</guid>
+            <pubDate>Tue, 08 Dec 2026 18:48:38 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>tgt（iSCSI ターゲット）のヒープバッファオーバーフローで root 権限のコード実行を許す</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.3 の Critical。CISA KEV 未収載、EPSS 不明で悪用の確認は無い。tgt は自宅インフラの一覧には無いが、Kubernetes のストレージ（Longhorn などの iSCSI 連携）に関わるため「監視」とする。攻撃には iSCSI へのログインが必要。</p>
+<p>tgt 1.0.99 までの iscsi_rx_handler()/do_recv() にヒープバッファオーバーフローがある。ログイン済みの iSCSI イニシエータが巨大なデータセグメントを持つ Logout・Task Management・長さ 0 の SCSI Command PDU を送ることで、tgtd のクラッシュ、提供ディスクデータの改ざん、root 権限での制御フローの奪取が可能になる。CVSS 9.3。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> tgt を iSCSI ターゲットとして運用している場合は、ベンダーのアドバイザリで修正版を確認して更新する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-147374">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[今週中] Microsoft Exchange Server の Outlook on the web に XSS、細工したメールの閲覧でメールを読み取り・送信される]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-145693.html</link>
@@ -776,76 +846,6 @@
 <p>Pomerium の 0.30.0 以降 0.34.0 未満に、MCP 連携における認証バイパスの脆弱性がある。認証を回避して保護対象へ到達される可能性がある。</p>
 <p><strong>自宅インフラへの該当:</strong> Pomerium<br><strong>推奨アクション:</strong> 稼働中のバージョンが 0.30.0 以上 0.34.0 未満か確認し、該当すれば 0.34.0 以降へ更新する。</p>
 <p class="links"><a href="https://github.com/advisories/GHSA-2hj6-2qpj-pqj2">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Synology DSM の OAuth API で任意ファイルの読み書きとサービス停止をさせられる]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-120382.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-120382.html#2026-11-23T13:05:10.109Z</guid>
-            <pubDate>Mon, 23 Nov 2026 13:05:10 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Synology DSM の OAuth API で任意ファイルの読み書きとサービス停止をさせられる</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.8 の Critical だが、CISA KEV には未追加で悪用の兆候は入力に無い。EPSS は不明。NAS 用 OS として広く使われる製品の Critical のため監視とする。自宅クラスタでの DSM の利用は入力からは確認できない。</p>
-<p>Synology DiskStation Manager (DSM) の OAuth API で、コマンド引数の区切り文字が適切に処理されていない。リモートの攻撃者がこれを突くことで、任意のファイルの読み書きとサービス拒否攻撃が可能になる。修正版より前の各ブランチが影響を受ける。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> 各ブランチの修正版(7.1.1-42962-10、7.2.1-69057-14、7.2.2-72806-11、7.3.2-86009-6、7.4.1-90080-2 以降)へ更新する。更新までは DSM の OAuth API を外部に公開しない。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-120382">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] D-Link DIR-600L の GENA 処理にスタックバッファオーバーフロー、公開エクスプロイトあり]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-133993.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-133993.html#2026-11-21T19:26:25.929Z</guid>
-            <pubDate>Sat, 21 Nov 2026 19:26:25 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>D-Link DIR-600L の GENA 処理にスタックバッファオーバーフロー、公開エクスプロイトあり</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.3 の Critical だが CISA KEV には未追加で EPSS も不明。自宅インフラの構成に D-Link 製品は含まれないため「監視」とする。ネットワーク機器の Critical で公開エクスプロイトがある点を踏まえ、把握しておく価値がある。</p>
-<p>D-Link DIR-600L 2.17b02 の gena.cgi(FUN_0040efb0)で、service 引数を細工したリクエストによりスタックベースのバッファオーバーフローが発生する。リモートから攻撃可能で、エクスプロイトが公開されており攻撃に利用されうる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> 使用している場合は、ベンダーのアドバイザリで修正版を確認する。修正版が提供されていない場合は、該当機器の GENA をインターネットに露出させない。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133993">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[即時対応] VMware vCenter の VMware Directory Service の認証バイパスで不正アクセスされる]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-123890.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-123890.html#2026-11-20T20:32:21.572Z</guid>
-            <pubDate>Fri, 20 Nov 2026 20:32:21 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>VMware vCenter の VMware Directory Service の認証バイパスで不正アクセスされる</h3>
-<p><strong>緊急度: 即時対応</strong> — CISA KEV に 2026-11-20 追加され、実際の悪用が確認されている。CVSS 9.8、EPSS 0.008 と数値は低いが KEV を優先した。自宅インフラの構成には VMware ESXi があり、vCenter は広く使われる仮想化管理製品のため「即時対応」とした（vCenter 自体の利用は入力からは確認できない）。</p>
-<p>Broadcom VMware vCenter の VMware Directory Service に、代替パス／チャネルを使った認証バイパスの脆弱性がある。vCenter にネットワークから到達できる未認証の攻撃者が認証を回避し、システムへの不正アクセスを得られる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版と影響バージョンを確認し、vCenter を使用している場合は直ちに適用する。更新までは vCenter の管理インターフェースを外部や信頼できないネットワークに公開しない。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-hxhc-xqhg-6gr5">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] Apache Roller の XML-RPC で認証前のデシリアライズにより任意コードを実行される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-129448.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-129448.html#2026-11-20T20:32:21.572Z</guid>
-            <pubDate>Fri, 20 Nov 2026 20:32:21 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Apache Roller の XML-RPC で認証前のデシリアライズにより任意コードを実行される</h3>
-<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-11-20 追加され、実際の悪用が確認されている。EPSS 0.012、CVSS は入力に無い。自宅インフラの構成に Apache Roller は含まれず該当しないが、KEV 新規追加のため「今週中」として通知する。</p>
-<p>Apache Roller の XML-RPC エンドポイントが、認証前にベンダー拡張型をデシリアライズする。認証なしのリモート攻撃者がこの処理を悪用し、任意のコードを実行できる。CVE-2026-82384 と同じ根本の脆弱性で、影響するバージョン範囲がより広い。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版と影響バージョンを確認する。Apache Roller を運用している場合は修正版へ更新する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-129448">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] Cisco Expressway Series のハードコードされた認証情報で root 権限のコマンド実行をされる]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-76466.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-76466.html#2026-11-20T20:32:21.572Z</guid>
-            <pubDate>Fri, 20 Nov 2026 20:32:21 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Cisco Expressway Series のハードコードされた認証情報で root 権限のコマンド実行をされる</h3>
-<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-11-20 追加され、実際の悪用が確認されている。EPSS 0.004、CVSS は入力に無い。自宅インフラの構成に Cisco Expressway は含まれず該当しないが、KEV 新規追加のため「今週中」として通知する。</p>
-<p>Cisco Expressway Series に、ハードコードされた認証情報の脆弱性がある。永続 Cookie とネットワークアクセスを持つ未認証のリモート攻撃者が、データベースサービス経由でクラスタ化された機器上で root としてコマンドを実行できる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版と影響バージョンを確認する。Cisco Expressway Series を運用している場合は修正版へ更新する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-76466">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>
