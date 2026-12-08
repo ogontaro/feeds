@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AWS 日次レポート 2026-12-08</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>AWS 日次レポート 2026-12-08</h1>
+<article class="report"><h2>今日の 5 本</h2>
+<section class="item">
+<h3>Bedrock の Claude Sonnet 5.5 が Japan cross-Region inference に対応、東京・大阪からの呼び出しを検証</h3>
+<p>東京・大阪のどちらからも推論プロファイル ID <code>jp.anthropic.claude-sonnet-5-5</code> を指定した Converse 呼び出しに成功した、という実機検証です。プロファイルの対象は東京と大阪の 2 リージョンで、東京からは global プロファイルも呼べたとのこと。国内にデータを留めつつスループットを確保したい設計では、リージョン指定とプロファイル ID の使い分けを先に押さえておく価値があります。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/amazon-bedrock-sonnet-5-5-japan-cris/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>AgentCore Gateway で AI エージェントの複数サービス認証を 1 つの MCP エンドポイントに統一</h3>
+<p>3LO・2LO・IAM という 3 つの外向き認証方式で、複数バックエンドの資格情報を単一の MCP エンドポイントの背後にまとめ、エージェント側のコードから資格情報をなくす構成です。MCP でツールを増やすほど認証情報の持ち方が散らかるので、境界をゲートウェイに寄せるかどうかの設計判断の材料になります。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Funify-multi-service-authentication-for-ai-agents-with-agentcore-gateway%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>SageMaker HyperPod EKS の学習・デプロイ・可観測性を SageMaker Studio から操作可能に</h3>
+<p>Kubernetes マニフェストを書いたり kubectl を叩いたりせずに、PyTorch / Ray の学習ジョブ投入、モデルのデプロイ、メトリクスとログによる診断までを Studio のフォームから行えるようになりました。EKS 上の ML 基盤をデータサイエンティストにセルフサービスで渡すとき、Platform 側がどこまで抽象化を提供するかの参考になります。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fintroducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>AWS Greenlight と Automated Reasoning checks で AI エージェントの行動を 2 層で制約する</h3>
+<p>re:Invent 2026 のワークショップで、AWS Greenlight と Automated Reasoning checks を使い、エージェントの判断とアクションを 2 層で縛る構成を体験したレポートです。何をどこまで止められるのか、限界も含めてまとめており、エージェントの権限境界を設計するときに現実的な守備範囲を見積もる材料になります。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/re2026-aim3314/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>AWS KMS で ML-KEM 鍵を使い RSA 暗号化を置き換える</h3>
+<p>KMS の RSA 鍵でデータキーや秘密情報を包んでいるアプリを、量子耐性のある ML-KEM ベースの鍵で保護するための手順を示したセキュリティブログです。長寿命の暗号化資産を抱えるシステムでは、移行の順序と既存データとの互換性を今のうちに確認しておく価値があります。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fsecurity%2Fusing-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption%2F">Google 翻訳で全文を読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

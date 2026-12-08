@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kubernetes 日次レポート 2026-12-08</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Kubernetes 日次レポート 2026-12-08</h1>
+<article class="report"><h2>今日の 2 本</h2>
+<section class="item">
+<h3>AI コーディングハーネスをベンダー中立に選ぶ — CNCF の整理</h3>
+<p>コーディングエージェントはメンテナの道具箱に入り、「使うかどうか」から「どのハーネスを選ぶか」へ関心が移っている、という CNCF の整理。モデルやベンダーを替えても運用を保てる構成をどう選ぶかは、Claude Code と CI 側のエージェントを使い分けている自分の環境にそのまま効く論点。エージェントを基盤の利用者として扱うプラットフォーム設計の前提として読んでおきたい。</p>
+<p class="links"><a href="https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F12%2F07%2Fchoosing-a-vendor-neutral-ai-coding-harness%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>HashiCorp のリリース署名鍵が流出か — Terraform/Vault 利用者は自動更新を止めて確認を</h3>
+<p>12月5日、HashiCorp の2つのボットアカウントが悪用され12のリポジトリに不正なブランチが作成され、少なくとも6つのリポジトリの CI/CD から認証情報が流出した。リリース署名鍵と署名サービスの資格情報が含まれるとみられ、公開済みリリースには今のところ悪性コードは確認されていないが、危険なのは次のリリース。Terraform のプロバイダーはクラウドへのアクセス権限を持って実行されるため、IaC を CI で自動更新している場合はバージョン固定・<code>terraform init -upgrade</code> の停止・チェックサムの別経路での確認を今日中に点検したい。</p>
+<ul>
+<li><a href="https://x.com/AikidoCommJP/status/2129887391007813939">@AikidoCommJP のポスト</a></li>
+<li><a href="https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.aikido.dev%2Fblog%2Fstolen-hashicorp-release-keys-users-at-risk">Google 翻訳で全文を読む</a></li>
+</ul>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

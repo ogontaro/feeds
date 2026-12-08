@@ -4,11 +4,49 @@
         <title>Claude 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Claude 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Mon, 07 Dec 2026 03:10:13 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 07:32:27 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Claude 日次レポート 2026-12-08]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-08.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-08.html</guid>
+            <pubDate>Tue, 08 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>Claude / Claude Code（3 本）</h2>
+<section class="item">
+<h3>Claude Code 2.1.336〜337：auto mode未判定でclaude -pがexit 1に、status lineも変更</h3>
+<p>2.1.337 で、auto mode が操作の安全性を判定できなかったときに claude -p と Agent SDK の実行が is_error: true・exit 1 で終わるようになりました。CI や cron で無人実行していると、これまで成功扱いだった処理が失敗に変わる可能性があります。バージョンを上げる前に、auto mode に依存したジョブの扱いと status line の変更を確認しておきたい記事です。</p>
+<p class="links"><a href="https://qiita.com/sakutto-panda/items/9b38d805a8b6ca1804e9">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Codeでマルチエージェント調査システムを構築した話：設計から落とし穴まで</h3>
+<p>調査・検証・まとめを別々のサブエージェントに分担させ、リブランディング調査を自動化した実装の記録です。役割分割の設計だけでなく、実際に踏んだ落とし穴まで書かれているので、複数エージェントを組むときの分担境界や受け渡しの決め方を具体例で拾えます。</p>
+<p class="links"><a href="https://qiita.com/sorabcjanne1/items/e7ffab5569f9045bdf38">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude computer use：アプリの範囲を絞ってから許可する</h3>
+<p>computer use は画面のスクリーンショットを見てマウスとキーボードを操作できるため、「PCを使って」と頼む前に、どのアプリを対象に許すかが実質的な制御点になります。低権限の VM やコンテナで動かす、ログイン情報を渡さない、ドメインを許可リスト化する、支払いと規約同意は人間に残す、といった Anthropic の推奨を導入前のチェックリストとして使えます。</p>
+<p class="links"><a href="https://dev.to/nexvolu/claude-computer-use-allow-it-only-after-you-scope-the-apps-1g2g">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fnexvolu%2Fclaude-computer-use-allow-it-only-after-you-scope-the-apps-1g2g">Google 翻訳で全文を読む</a></p>
+</section>
+<h2>新ツール・サブスク（1 本）</h2>
+<section class="item">
+<h3>ローカルモデルに下働きを任せ、Claudeは思考に残す：70セッションの実測</h3>
+<p>AI コーディングアシスタントの利用量の多くは「考える」以外の作業に向いている、という前提から、手元のローカルモデルに定型作業を回す Claude Code プラグインを作り、70 セッションで測った記録です。初版はかえって悪化したという失敗も含めて数字で比較しており、モデルルーティングやコスト最適化を実運用に落とすときの現実的な材料になります。</p>
+<p class="links"><a href="https://dev.to/jeethendra_kumar_d59245b5/let-local-models-do-the-heavy-lifting-keep-claude-for-the-thinking-70-measured-sessions-578h">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fjeethendra_kumar_d59245b5%2Flet-local-models-do-the-heavy-lifting-keep-claude-for-the-thinking-70-measured-sessions-578h">Google 翻訳で全文を読む</a></p>
+</section>
+<h2>AI 開発トレンド（1 本）</h2>
+<section class="item">
+<h3>GitHub Copilot Fusion：ターンごとにモデルと推論強度を選び、3分の1のコストでコーディングエージェント首位</h3>
+<p>Copilot Fusion は、エージェント的なコーディング作業の各ターンでモデル・ワークフロー・推論の強度を自動で選ぶ仕組みで、Artificial Analysis の Coding Agent Index で首位を取り、コストは3分の1だったと報告されています。モデルルーティングを自前のエージェント設計にどう取り込むかを考える材料になります。</p>
+<ul>
+<li><a href="https://x.com/github/status/2129988989159633268">github のポスト（原文）</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fx.com%2Fgithub%2Fstatus%2F2129988989159633268">Google 翻訳で読む</a></li>
+<li><a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fblog.github.com%2Fai-and-ml%2Fcopilot-fusion-1-among-coding-agents-at-one-third-the-cost%2F">Google 翻訳で全文を読む</a></li>
+</ul>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Claude 日次レポート 2026-12-07]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-07.html</link>
@@ -1224,43 +1262,6 @@
 <h3>並列エージェント時代の認知・理解・意図の負債</h3>
 <p>複数エージェントを並行で走らせる開発で、人が批判的思考をどう保つかを論じた長文の要約。出力が自然で正しく見えるぶん質問から回答までの思考時間が数秒に縮んで警戒が緩むこと、成果は増えても理解が追いつかない Cognitive / Comprehension / Intent Debt の 3 つを挙げている。レビューの目的をバグ探しから「この変更を出してよいと説明できるか」へ置き直す視点として読める。</p>
 <p class="links"><a href="https://x.com/mylifcc/status/2117534221283606608">@mylifcc のポスト（原文）</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fx.com%2Fmylifcc%2Fstatus%2F2117534221283606608">Google 翻訳で読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Claude 日次レポート 2026-11-03]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-03.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-03.html</guid>
-            <pubDate>Tue, 03 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>Claude / Claude Code（2 本）</h2>
-<section class="item">
-<h3>Messages API にメッセージスレッドがパブリックベータで登場</h3>
-<p>Anthropic が Messages API でメッセージスレッドのパブリックベータを開始した。会話をターン間でサーバー側にキャッシュし、毎回全履歴を再送する代わりに新規メッセージと直前のメッセージ ID だけを送れるため、Claude がより早く応答を始める。長い会話を扱うエージェントの API 設計とコスト見積もりを見直すきっかけになる。</p>
-<ul>
-<li><a href="https://x.com/ClaudeDevs/status/2117332449382510884">@ClaudeDevs のポスト（原文）</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fx.com%2FClaudeDevs%2Fstatus%2F2117332449382510884">Google 翻訳で読む</a></li>
-</ul>
-</section>
-<section class="item">
-<h3>Claude Code v2.1.317: メールアドレス送信前の確認と Agent SDK フックの強制ブロック</h3>
-<p>Web またはシェルツールの呼び出しがアカウントのメールアドレスをネットワークに送信する前に、確認を求めるチェックが入った。あわせて Agent SDK の hook コールバックに <code>onFailure: &#39;block&#39;</code> が加わり、失敗したコールバックがアクションを実行させずに止められるようになった。エージェントに何をどこまで許すかを運用で決めているなら、既定の挙動が変わる点として押さえておきたい。</p>
-<p class="links"><a href="https://claude-code-log.com/changelog/v2.1.317">記事を読む</a></p>
-</section>
-<h2>新ツール・サブスク（2 本）</h2>
-<section class="item">
-<h3>DBX MCP サーバーで Claude Code にデータベースを読み取り専用で調べさせる</h3>
-<p>DBX はデスクトップ・Docker・CLI・Web で使えるデータベースクライアントで、100 以上の DB に対応しながら 25MB に収まる。同梱の MCP サーバー経由なら、許可した接続に限って読み取り専用で実テーブルを Claude Code や Cursor に調べさせられるため、スキーマをチャットに貼るか生の認証情報を渡すかの二択を避けられる。接続権限を絞ったまま DB 調査をエージェントに任せたいときに効く。</p>
-<p class="links"><a href="https://dev.to/dedupedai/let-claude-code-query-your-database-read-only-with-the-dbx-mcp-server-3o32">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fdedupedai%2Flet-claude-code-query-your-database-read-only-with-the-dbx-mcp-server-3o32">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>コーディングエージェントの安全判定に 322M モデルを微調整して分かったこと</h3>
-<p>laya-guard はコーディングエージェントとシェルの間に立ち、危険なコマンドを規則で止めつつ、規則で決められないものだけをローカルの 322M モデル Laya に判定させる。常用 50 コマンドのベンチマークではモデル単体が約半数を確認対象にしてしまい、著者は 3 回の微調整（うち 2 回は失敗）を試して何が変わったかを報告している。権限境界を「大きなモデルに全部聞く」以外で設計するときの、小さなモデルの現実的な限界と使いどころが分かる。</p>
-<p class="links"><a href="https://dev.to/scs0209/fine-tuning-a-322m-model-for-coding-agent-safety-what-3-runs-and-2-failures-taught-me-1anc">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fscs0209%2Ffine-tuning-a-322m-model-for-coding-agent-safety-what-3-runs-and-2-failures-taught-me-1anc">Google 翻訳で全文を読む</a></p>
-</section>
-<h2>AI 開発トレンド（1 本）</h2>
-<section class="item">
-<h3>OpenAI がモノレポ向けに新しい Git バックエンドを自作</h3>
-<p>OpenAI が、増え続ける利用に耐えるためにモノレポ用の新しい Git バックエンドを構築したと明らかにした。エージェントが大量にコミット・プッシュする前提では、既存のソース管理や CI の前提が崩れつつあり、基盤を作り直す動きが大手でも現れている一例として押さえておきたい。自宅クラスタの GitOps や CI の容量・整合性を考える際の比較材料になる。</p>
-<p class="links"><a href="https://thenewstack.io/openai-pando-git-backend/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Fopenai-pando-git-backend%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

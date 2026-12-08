@@ -4,11 +4,44 @@
         <title>AWS 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>AWS 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Mon, 07 Dec 2026 03:26:26 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 07:49:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[AWS 日次レポート 2026-12-08]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-08.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-08.html</guid>
+            <pubDate>Tue, 08 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 5 本</h2>
+<section class="item">
+<h3>Bedrock の Claude Sonnet 5.5 が Japan cross-Region inference に対応、東京・大阪からの呼び出しを検証</h3>
+<p>東京・大阪のどちらからも推論プロファイル ID <code>jp.anthropic.claude-sonnet-5-5</code> を指定した Converse 呼び出しに成功した、という実機検証です。プロファイルの対象は東京と大阪の 2 リージョンで、東京からは global プロファイルも呼べたとのこと。国内にデータを留めつつスループットを確保したい設計では、リージョン指定とプロファイル ID の使い分けを先に押さえておく価値があります。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/amazon-bedrock-sonnet-5-5-japan-cris/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>AgentCore Gateway で AI エージェントの複数サービス認証を 1 つの MCP エンドポイントに統一</h3>
+<p>3LO・2LO・IAM という 3 つの外向き認証方式で、複数バックエンドの資格情報を単一の MCP エンドポイントの背後にまとめ、エージェント側のコードから資格情報をなくす構成です。MCP でツールを増やすほど認証情報の持ち方が散らかるので、境界をゲートウェイに寄せるかどうかの設計判断の材料になります。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Funify-multi-service-authentication-for-ai-agents-with-agentcore-gateway%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>SageMaker HyperPod EKS の学習・デプロイ・可観測性を SageMaker Studio から操作可能に</h3>
+<p>Kubernetes マニフェストを書いたり kubectl を叩いたりせずに、PyTorch / Ray の学習ジョブ投入、モデルのデプロイ、メトリクスとログによる診断までを Studio のフォームから行えるようになりました。EKS 上の ML 基盤をデータサイエンティストにセルフサービスで渡すとき、Platform 側がどこまで抽象化を提供するかの参考になります。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fintroducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>AWS Greenlight と Automated Reasoning checks で AI エージェントの行動を 2 層で制約する</h3>
+<p>re:Invent 2026 のワークショップで、AWS Greenlight と Automated Reasoning checks を使い、エージェントの判断とアクションを 2 層で縛る構成を体験したレポートです。何をどこまで止められるのか、限界も含めてまとめており、エージェントの権限境界を設計するときに現実的な守備範囲を見積もる材料になります。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/re2026-aim3314/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>AWS KMS で ML-KEM 鍵を使い RSA 暗号化を置き換える</h3>
+<p>KMS の RSA 鍵でデータキーや秘密情報を包んでいるアプリを、量子耐性のある ML-KEM ベースの鍵で保護するための手順を示したセキュリティブログです。長寿命の暗号化資産を抱えるシステムでは、移行の順序と既存データとの互換性を今のうちに確認しておく価値があります。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fsecurity%2Fusing-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[AWS 日次レポート 2026-12-07]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-07.html</link>
@@ -894,39 +927,6 @@
 <h3>Strands Box でエージェントのファイル操作と通信をポリシーで制御する</h3>
 <p>Strands Box を使い、エージェントのファイル書き込みや外部への送信をポリシーで 1 つずつ許可・拒否できるかを実際に確かめた記事。サンドボックスと権限境界を「設定として表現できるか」を検証する内容で、エージェントにどこまで触らせるかの線引きを決める材料になる。Claude Code 側の権限設定と見比べて、ツールごとに境界の粒度がどう違うかを把握しておきたい。</p>
 <p class="links"><a href="https://dev.classmethod.jp/articles/strands-box-agent-sandbox-policy/">記事を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[AWS 日次レポート 2026-11-03]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-03.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-03.html</guid>
-            <pubDate>Tue, 03 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 5 本</h2>
-<section class="item">
-<h3>EKS Capability for Argo CD に通知機能が追加</h3>
-<p>EKS Capability for Argo CD が、Application の同期・失敗・ヘルス変化をチームへ通知できるようになった。SQS や EventBridge への送信、IAM Capability Role、Secrets Manager での認証情報管理、名前空間ごとの設定までドキュメントに揃っている。Argo CD での GitOps 運用に通知を組み込みたいとき、別コンポーネントを足さずに済む選択肢として確認する価値がある。</p>
-<p class="links"><a href="https://docs.aws.amazon.com/eks/latest/userguide/argocd-notifications.html">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdocs.aws.amazon.com%2Feks%2Flatest%2Fuserguide%2Fargocd-notifications.html">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Circle K が Bedrock のエージェント型トリアージで障害対応を 15 分未満に短縮</h3>
-<p>Circle K の DevOps チームが、Amazon Bedrock 上のエージェント型トリアージで障害の一次切り分けを 45〜60 分から 15 分未満に短縮した。当初の Bedrock Flows から AgentCore へ移行した構成と、スケールさせた際の学びがまとまっている。AI SRE を自前の運用に取り込むとき、フロー型とエージェント型のどちらから始めるかを判断する材料になる。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/how-circle-k-accelerated-devops-incident-triage-to-under-15-minutes-with-amazon-bedrock/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fhow-circle-k-accelerated-devops-incident-triage-to-under-15-minutes-with-amazon-bedrock%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>SageMaker AI の知識蒸留でエージェントの推論コストを下げる</h3>
-<p>フロンティアモデルで組んだエージェントは、多段のツール呼び出しのたびに高い推論コストがかかる。この記事は SageMaker AI 上で系列レベルの知識蒸留（SeqKD）を使い、フロンティアモデルのエージェント挙動を小型で安価なモデルへ移す手順を示す。エージェントの品質を保ちながら本番コストを下げたいときの具体的な選択肢になる。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/build-efficient-agents-with-knowledge-distillation-on-amazon-sagemaker-ai/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fbuild-efficient-agents-with-knowledge-distillation-on-amazon-sagemaker-ai%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>GPT-6.1 Terra の Bedrock 提供と Step Functions のエージェントツール化</h3>
-<p>AWS の週次まとめで、OpenAI の GPT-6.1 Terra が Bedrock で使えるようになったこと、Step Functions をエージェントのツールとして渡せるようになったことが取り上げられている。220 以上の AWS サービスをオーケストレーションする既存ワークフローを書き換えずにエージェントから呼べる点は、エージェントと基盤の接点を設計するうえで押さえておきたい。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/aws/aws-weekly-roundup-gpt-6-1-terra-on-bedrock-step-functions-as-agent-tools-and-more-november-2-2026/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Faws%2Faws-weekly-roundup-gpt-6-1-terra-on-bedrock-step-functions-as-agent-tools-and-more-november-2-2026%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Claude Haiku 5.5 が Kiro の AWS GovCloud (US) で利用可能に</h3>
-<p>Kiro の IDE と CLI で Claude Haiku 5.5 が AWS GovCloud (US) リージョンで使えるようになり、Claude 5.5 ファミリーの 3 モデルが GovCloud の Kiro で揃った。Haiku 5.5 は大量処理や低遅延が要る用途に向く位置づけで、長いコンテキストの要約・圧縮や分類・ルーティングに使いやすい。GovCloud 環境でエージェント型開発を進めている場合、モデル選択の幅が広がる。</p>
-<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/kiro-haiku-5-5-aws-govcloud-us/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Fkiro-haiku-5-5-aws-govcloud-us%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>
