@@ -4,11 +4,39 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Mon, 07 Dec 2026 13:50:25 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 04:29:35 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[今週中] Microsoft Exchange Server の Outlook on the web に XSS、細工したメールの閲覧でメールを読み取り・送信される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-145693.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-145693.html#2026-12-08T04:29:35.332Z</guid>
+            <pubDate>Tue, 08 Dec 2026 04:29:35 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Microsoft Exchange Server の Outlook on the web に XSS、細工したメールの閲覧でメールを読み取り・送信される</h3>
+<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-12-07 追加され、実際の悪用が確認されている。CVSS 9.3。ただし Exchange Server は自宅インフラの構成に含まれないため、基準の「KEV だが自宅インフラには該当しない」に当たり「今週中」とした。</p>
+<p>Exchange Server の Outlook on the web に、Web ページ生成時の入力中和が不適切な脆弱性がある。認証不要の攻撃者が細工したメールを送り、利用者が OWA でそれを開くと、利用者のセッションで攻撃者のスクリプトが実行され、その利用者としてメールの読み取りや送信ができてしまう。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認して適用する。KEV の推奨に従い、ベンダー手順の緩和策も併せて実施する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-xfhp-2854-w5g9">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Linux カーネルのネットワーク受信ヘッダ処理の脆弱性（CVSS 9.8）]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-143522.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-143522.html#2026-12-08T04:29:35.332Z</guid>
+            <pubDate>Tue, 08 Dec 2026 04:29:35 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Linux カーネルのネットワーク受信ヘッダ処理の脆弱性（CVSS 9.8）</h3>
+<p><strong>緊急度: 監視</strong> — Linux カーネルは自宅クラスタのノードで稼働している。CVSS 9.8 の Critical だが、EPSS 0.004 と悪用の見込みは低く、CISA KEV にも未追加で悪用の兆候が無いため「監視」とした。影響バージョンは入力に無い。</p>
+<p>Linux カーネルのネットワーク受信ヘッダの扱いに関する脆弱性が修正された。入力では説明が途中で切れており、攻撃条件や影響の詳細までは読み取れない。</p>
+<p><strong>自宅インフラへの該当:</strong> Linux カーネル<br><strong>推奨アクション:</strong> 利用中のカーネルのバージョンが影響を受けるか確認し、修正版が提供されていれば更新する。詳細は GitHub Advisory を参照する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-6v3h-wvhj-wpqf">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[監視] Edimax BR-6288ACL の /goform/formWlanMP に OS コマンドインジェクション、遠隔から任意コマンドを実行される]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-145769.html</link>
@@ -818,34 +846,6 @@
 <p>Cisco Expressway Series に、ハードコードされた認証情報の脆弱性がある。永続 Cookie とネットワークアクセスを持つ未認証のリモート攻撃者が、データベースサービス経由でクラスタ化された機器上で root としてコマンドを実行できる。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版と影響バージョンを確認する。Cisco Expressway Series を運用している場合は修正版へ更新する。</p>
 <p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-76466">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] SAP NetWeaver Enterprise Portal の JNDI 注入でサーバー情報を窃取・改ざんされる]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2025-42884.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2025-42884.html#2026-11-20T20:32:21.572Z</guid>
-            <pubDate>Fri, 20 Nov 2026 20:32:21 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>SAP NetWeaver Enterprise Portal の JNDI 注入でサーバー情報を窃取・改ざんされる</h3>
-<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-11-20 追加され、実際の悪用が確認されている。EPSS 0.003、CVSS は入力に無い。自宅インフラの構成に SAP NetWeaver は含まれず該当しないが、KEV 新規追加のため「今週中」として通知する。</p>
-<p>SAP NetWeaver Enterprise Portal のデータクエリ処理で、特殊要素の中和が不適切な脆弱性がある。未認証の攻撃者が、JNDI ルックアップで使われる JNDI 環境プロパティや URL を注入し、サーバー情報の開示や改ざんを行える。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版と影響バージョンを確認する。SAP NetWeaver Enterprise Portal を運用している場合は修正版を適用する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-42884">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] D-Link DIR-600L の GENA ハンドラで OS コマンドインジェクション]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-133493.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-133493.html#2026-11-20T11:52:31.002Z</guid>
-            <pubDate>Fri, 20 Nov 2026 11:52:31 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>D-Link DIR-600L の GENA ハンドラで OS コマンドインジェクション</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.3 の Critical でリモートからコマンド実行が可能。CISA KEV には未収載、EPSS は不明で実際の悪用は未確認のため「監視」とする。ルーターは自宅クラスタの前面に位置し、侵害されると内部への足がかりになり得る。</p>
-<p>D-Link DIR-600L 2.17b02 の gena.cgi（GENA ハンドラ）で、入力の扱いに起因する OS コマンドインジェクションの脆弱性。攻撃はリモートから実行でき、公開されたエクスプロイトが存在するため悪用される可能性がある。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> 使用中の機種が DIR-600L（2.17b02）か確認する。該当する場合はベンダーのアドバイザリで修正版を確認し、修正版が無ければ買い替えや管理画面の外部公開停止を検討する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133493">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>

@@ -1798,3 +1798,35 @@
 {"date":"2026-12-07T13:50:25.160Z","id":"CVE-2026-141995","kev":false,"reported":false}
 {"date":"2026-12-07T13:50:25.160Z","id":"CVE-2026-146430","kev":false,"reported":false}
 {"date":"2026-12-07T13:50:25.160Z","id":"CVE-2026-103639","kev":false,"reported":false}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-145693","kev":true,"reported":true,"title":"Microsoft Exchange Server の Outlook on the web に XSS、細工したメールの閲覧でメールを読み取り・送信される","urgency":"week"}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-143522","kev":false,"reported":true,"title":"Linux カーネルのネットワーク受信ヘッダ処理の脆弱性（CVSS 9.8）","urgency":"watch"}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-143754","kev":false,"reported":false}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-143551","kev":false,"reported":false}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-120171","kev":false,"reported":false}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-145894","kev":false,"reported":false}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-64854","kev":false,"reported":false}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-58922","kev":false,"reported":false}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-124048","kev":false,"reported":false}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-133538","kev":false,"reported":false}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-133539","kev":false,"reported":false}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-120166","kev":false,"reported":false}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-145892","kev":false,"reported":false}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-145893","kev":false,"reported":false}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-146462","kev":false,"reported":false}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-146731","kev":false,"reported":false}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-120172","kev":false,"reported":false}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-120161","kev":false,"reported":false}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-146728","kev":false,"reported":false}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-146729","kev":false,"reported":false}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-146730","kev":false,"reported":false}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-146732","kev":false,"reported":false}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-146733","kev":false,"reported":false}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-146756","kev":false,"reported":false}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-146751","kev":false,"reported":false}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-146610","kev":false,"reported":false}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-146758","kev":false,"reported":false}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-146607","kev":false,"reported":false}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-137399","kev":false,"reported":false}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-136384","kev":false,"reported":false}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-136379","kev":false,"reported":false}
+{"date":"2026-12-08T04:29:35.332Z","id":"CVE-2026-104088","kev":false,"reported":false}
