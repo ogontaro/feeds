@@ -4,11 +4,49 @@
         <title>Claude 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Claude 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Tue, 08 Dec 2026 07:32:27 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 06:33:04 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Claude 日次レポート 2026-12-09]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-09.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-09.html</guid>
+            <pubDate>Wed, 09 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>Claude / Claude Code（3 本）</h2>
+<section class="item">
+<h3>エージェントハーネスを縛りすぎない — Claude の性能を引き出すためのアンチパターン</h3>
+<p>Claude の性能を引き出すうえで、指示やフックを足しすぎたハーネスが逆に足を引っ張る——そんなアンチパターンを Claude 開発チームが整理し、見つけて直すための skill も公開しています。モデルが賢くなるほど既存のハーネスを見直す必要があり、CLAUDE.md やサブエージェント構成を運用している読者にとっては、定期的な棚卸しの観点として直接役立ちます。</p>
+<p class="links"><a href="https://claude.dev/blog/unhobbling-agent-harnesses/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fclaude.dev%2Fblog%2Funhobbling-agent-harnesses%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code Self-Hosted Environments を EKS で試す：安全に使うために気にしたいこと</h3>
+<p>Claude Code を自社の EKS 上で動かす Self-Hosted Environments を、実際に試して安全に使うための注意点をまとめた記事です。実行基盤を自前で持つと認証・ネットワーク・権限の境界設計が要になるため、EKS 上にエージェントを載せる際の判断材料になります。Talos や EKS でプラットフォームを組んでいる読者には、既存クラスタへの適用イメージがつかめる点が価値です。</p>
+<p class="links"><a href="https://qiita.com/kisozaki/items/c03f9f4c775d6f123679">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code v2.1.340 の破壊的変更まとめ：mv 確認必須化と runner 課金変更</h3>
+<p>Claude Code v2.1.340 の破壊的変更を、自動実行やチーム運用への影響を中心にまとめた記事です。accept edits モードで mv の前に毎回確認が入る変更と runner の課金変更は、ヘッドレス実行や CI のワークフローに直接響くため、アップデート前に把握しておきたい内容です。バージョン固定や自動化をしている読者ほど、先に確認する価値があります。</p>
+<p class="links"><a href="https://qiita.com/picnic/items/743e6af250b8f747de8b">記事を読む</a></p>
+</section>
+<h2>新ツール・サブスク（1 本）</h2>
+<section class="item">
+<h3>GitHub Copilot の新オーケストレーター「Copilot Fusion」— モデル選択と実行経路を自動化</h3>
+<p>GitHub Copilot の「Copilot Fusion」は、プロンプトに応じて最適なモデルを選び、複数の実行経路を自動で組み合わせるオーケストレーターです。モデルを手動で選ぶ代わりに、より安く速く良い結果を狙う仕組みで、Artificial Analysis の Coding Agent Index で1位を取ったとされています。コーディングエージェントのモデル選択を自動化する動きとして、サブスク型ツールの比較軸に加えたい話題です。</p>
+<ul>
+<li><a href="https://x.com/chomado/status/2130530845333336228">@chomado のポスト（原文）</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fx.com%2Fchomado%2Fstatus%2F2130530845333336228">Google 翻訳で読む</a></li>
+<li><a href="https://msft.it/6014xTL52">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fmsft.it%2F6014xTL52">Google 翻訳で全文を読む</a></li>
+</ul>
+</section>
+<h2>AI 開発トレンド（1 本）</h2>
+<section class="item">
+<h3>強いモデルより「見直し」が効いた ― AIエージェントの精度・コスト・速度を計測で改善した記録</h3>
+<p>AI エージェントの精度・コスト・速度を、実際の計測を通じて改善した記録です。マルチエージェントをやめて約6倍速くなったことや、強いモデルに替えるより別コンテキストでの「見直し」が効いたことなど、モデル選定だけでは届かない改善の勘所が具体的に書かれています。プロンプトキャッシュやツール出力の軽量化など、日々のエージェント運用にそのまま持ち帰れる工夫が多い点が読む価値です。</p>
+<p class="links"><a href="https://developersblog.dmm.com/entry/2026/12/09/110000">記事を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Claude 日次レポート 2026-12-08]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-08.html</link>
@@ -1221,47 +1259,6 @@
 <ul>
 <li><a href="https://www.technology.org/2026/11/04/deepseek-super-agent-open-source-coding-agent-dsh-superagent/">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.technology.org%2F2026%2F11%2F04%2Fdeepseek-super-agent-open-source-coding-agent-dsh-superagent%2F">Google 翻訳で全文を読む</a></li>
 </ul>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Claude 日次レポート 2026-11-04]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-04.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-04.html</guid>
-            <pubDate>Wed, 04 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>Claude / Claude Code（2 本）</h2>
-<section class="item">
-<h3>Messages API の message threads で長いエージェントループの待ち時間を削る</h3>
-<p>会話をサーバー側に保持し、2 回目以降は新しいメッセージと前回の応答 ID だけを送る仕組みが、Messages API のパブリックベータで入った。50 万〜100 万トークンのリクエストでは最初のトークンまでの時間が中央値で約 35% 下がり、多くの Claude Code ユーザーでは既定で有効になっている。トークン使用量と料金は変わらないので、コスト削減ではなく長いセッションの待ち時間を縮める改善として、最後のリクエストから 5 分で切れるスレッドの期限を前提にした設計を確認しておきたい。</p>
-<p class="links"><a href="https://dev.to/sueun-dev/claude-message-threads-send-only-new-messages-on-long-agent-loops-4b0g">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fsueun-dev%2Fclaude-message-threads-send-only-new-messages-on-long-agent-loops-4b0g">Google 翻訳で全文を読む</a></p>
-<ul>
-<li><a href="https://x.com/oikon48/status/2117469450639421493">@oikon48 のポスト</a></li>
-</ul>
-</section>
-<section class="item">
-<h3>Claude Code が pkill -f で自分のシェルを巻き込む exit 144 の罠</h3>
-<p><code>pkill -f server.js &amp;&amp; node server.js &amp;</code> のように書くと、pkill が自分自身のコマンドラインにも一致してシェルごと終了し、exit 144（ときに 143）で以降が実行されない。<code>while pgrep -f server.js; do sleep 1; done</code> の待ちループも終わらないままだ。開発サーバーの再起動をエージェントに任せたときに踏みやすい罠で、再現条件と 2 分で入る回避策、上流の issue がまとまっている。</p>
-<p class="links"><a href="https://dev.to/hadiux0295/claude-code-killed-its-own-shell-with-pkill-f-exit-144-why-and-a-2-minute-fix-2n7c">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fhadiux0295%2Fclaude-code-killed-its-own-shell-with-pkill-f-exit-144-why-and-a-2-minute-fix-2n7c">Google 翻訳で全文を読む</a></p>
-</section>
-<h2>新ツール・サブスク（1 本）</h2>
-<section class="item">
-<h3>Claude Task Master — PR 作成から CI 対応・マージまで回す CLI</h3>
-<p>ゴールを渡すと、計画・実装・PR 作成・CI 失敗への対応・レビューコメントの反映・全通過時のマージまでを続ける CLI ツール。Claude Agent SDK 上に作られ、Claude Code のセッションからも Anthropic 互換 API からも動く。自作のループを組む前に、既存ツールでどこまで回せるか、どの工程を人間に残すかを比べる材料になる。</p>
-<p class="links"><a href="https://dev.to/developerzai/automating-end-to-end-pull-request-workflows-with-claude-task-master-35mo">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fdeveloperzai%2Fautomating-end-to-end-pull-request-workflows-with-claude-task-master-35mo">Google 翻訳で全文を読む</a></p>
-</section>
-<h2>AI 開発トレンド（2 本）</h2>
-<section class="item">
-<h3>ISUCON2026、AI エージェントに解かせたチームが上位を占める</h3>
-<p>コードを 1 行も書かず AI と挑んだ 18 位のチームが、ハーネス設計の知見を公開している。優勝者は 3 か月かけて自作エージェントを 100 回以上走らせて調整し、当日は <code>CONDITIONS.md</code> を読ませる 1 行プロンプトだけで、承認も追加指示もなしに完走したと投稿されている。モデルではなく外側のハーネスを鍛えることが順位に直結した事例で、自前のエージェント運用を見直す材料になる。</p>
-<p class="links"><a href="https://dev.classmethod.jp/articles/isucon2026-suekou/">記事を読む</a></p>
-<ul>
-<li><a href="https://x.com/chomado/status/2117643464565543296">@chomado のポスト</a></li>
-</ul>
-</section>
-<section class="item">
-<h3>並列エージェント時代の認知・理解・意図の負債</h3>
-<p>複数エージェントを並行で走らせる開発で、人が批判的思考をどう保つかを論じた長文の要約。出力が自然で正しく見えるぶん質問から回答までの思考時間が数秒に縮んで警戒が緩むこと、成果は増えても理解が追いつかない Cognitive / Comprehension / Intent Debt の 3 つを挙げている。レビューの目的をバグ探しから「この変更を出してよいと説明できるか」へ置き直す視点として読める。</p>
-<p class="links"><a href="https://x.com/mylifcc/status/2117534221283606608">@mylifcc のポスト（原文）</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fx.com%2Fmylifcc%2Fstatus%2F2117534221283606608">Google 翻訳で読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

@@ -4,11 +4,44 @@
         <title>Kubernetes 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Kubernetes 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Tue, 08 Dec 2026 07:43:42 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 06:44:23 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Kubernetes 日次レポート 2026-12-09]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-09.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-09.html</guid>
+            <pubDate>Wed, 09 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 5 本</h2>
+<section class="item">
+<h3>Kueue v0.21 が Karpenter と連携、CapacityBuffer で容量を確認してから admit する</h3>
+<p>Kueue がオートスケーラに容量を問い合わせ、ノードが用意できるまでジョブの admit を待つ CapacityBuffer を alpha で追加した。これまでは Karpenter がノードを追加する前に Kueue が admit してしまい、バッチや AI/ML のワークロードが起動待ちになっていたギャップを埋める。キュー起点のスケールとノード調達の間をどうつなぐかは自宅クラスタでも同じ悩みで、イベント駆動オートスケールを組む際の設計の参考になる。</p>
+<p class="links"><a href="https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fkubernetes.io%2Fblog%2F2026%2F12%2F08%2Fkueue-karpenter-capacitybuffers%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>CVE-2026-124275: kube-apiserver の data race によるリモートコード実行</h3>
+<p>Kubernetes 公式 CVE フィードが、kube-apiserver の data race に起因するリモートコード実行を公表した。コントロールプレーンの主要コンポーネントの脆弱性なので、影響バージョンと緩和策を一次情報で確認し、パッチ適用の優先度を判断したい。当日中に公式フィードで内容を押さえる価値がある。</p>
+<p class="links"><a href="https://github.com/kubernetes/kubernetes/issues/144789">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fkubernetes%2Fkubernetes%2Fissues%2F144789">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>CVE-2026-126533: 細工した ownerReference でガベージコレクタのサービスアカウントトークンが漏れる</h3>
+<p>Kubernetes 公式 CVE フィードが、細工した owner reference によってガベージコレクタのサービスアカウントトークンが開示される問題を公表した。ガベージコレクタの資格情報が漏れるということはクラスタ内の権限境界に直結する話で、複数テナントに ownerReference を書かせる構成では影響を確認しておきたい。マルチテナンシーの設計を見直す材料になる。</p>
+<p class="links"><a href="https://github.com/kubernetes/kubernetes/issues/144790">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fkubernetes%2Fkubernetes%2Fissues%2F144790">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>OpenTelemetry の Linux パッケージが署名付きで packages.opentelemetry.io から配布開始</h3>
+<p>7 月に登場した OpenTelemetry の Linux システムパッケージが、GitHub Pages 依存と署名チェックを飛ばすインストール手順という 2 つの caveat を解消し、署名付きで正規のパッケージリポジトリから配布されるようになった。観測エージェントを本番ホストに入れる際の供給網の整備として読む価値がある。Grafana 系スタックに OTel を組み込む際、エージェントの配布と検証をどうそろえるかの判断材料になる。</p>
+<p class="links"><a href="https://opentelemetry.io/blog/2026/packages-opentelemetry-io/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fopentelemetry.io%2Fblog%2F2026%2Fpackages-opentelemetry-io%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>言語ランタイムはアプリの一部か、プラットフォームの一部か</h3>
+<p>Dockerfile の <code>FROM python:3.13</code> のような一行が、ランタイムの所有者・パッチ適用の速さ・供給網の責任を静かに決めている、という CNCF ブログの整理。プラットフォームチームがベースイメージを標準化し、誰がパッチ責任を持つかを決めるための論点がそろう。Backstage のゴールデンパスを設計するときに直結するテーマで、アプリ側とプラットフォーム側の境界の引き方を見直すきっかけになる。</p>
+<p class="links"><a href="https://www.cncf.io/blog/2026/12/08/is-your-language-runtime-part-of-the-app-or-part-of-the-platform/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F12%2F08%2Fis-your-language-runtime-part-of-the-app-or-part-of-the-platform%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Kubernetes 日次レポート 2026-12-08]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-08.html</link>
@@ -712,19 +745,6 @@
 <li><a href="https://x.com/watson1978/status/2118158292530929972">@watson1978 のポスト</a></li>
 <li><a href="https://htn.to/3eLxeY9cvk">リンク先を読む</a></li>
 </ul>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Kubernetes 日次レポート 2026-11-04]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-11-04.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-11-04.html</guid>
-            <pubDate>Wed, 04 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
-<section class="item">
-<h3>OpenKruise Agents v0.6.0、エージェントサンドボックスのセキュリティと自動化を強化</h3>
-<p>OpenKruise は CNCF のアプリケーション自動化・ワークロードオーケストレーションのプロジェクトで、そのサブプロジェクト OpenKruise Agents は Kubernetes 上で大規模に動かす Agent Sandbox のライフサイクル管理を担います。v0.6.0 はサンドボックスのセキュリティと自動化を前に進めるリリースで、自宅クラスタで AI エージェントを動かすときに隔離と権限の境界を Kubernetes 側の仕組みに寄せたい人には、自前のスクリプトで組む前の比較対象になります。</p>
-<p class="links"><a href="https://www.cncf.io/blog/2026/11/03/openkruise-agents-v0-6-0-leaping-ahead-in-agent-sandbox-security-and-automation/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F11%2F03%2Fopenkruise-agents-v0-6-0-leaping-ahead-in-agent-sandbox-security-and-automation%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

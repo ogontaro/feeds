@@ -4,11 +4,34 @@
         <title>ゲーム環境 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>ゲーム環境 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Tue, 08 Dec 2026 08:01:06 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 07:06:09 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[ゲーム環境 日次レポート 2026-12-09]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-09.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-09.html</guid>
+            <pubDate>Wed, 09 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 3 本</h2>
+<section class="item">
+<h3>SteamOS 3.9.8 Beta が配信、長時間プレイ後のまれなフリーズを修正</h3>
+<p>SteamOS の Beta / Preview チャンネル向けの更新で、3.9 安定版以降の変更をまとめて収録する。3.9.8 で新しく入ったのは、長時間プレイ後にゲームが目に見えて止まるまれな問題の修正だけで、機能追加はない。ベータチャンネルで長時間セッションの固まりに悩んでいるなら試す価値があるが、安定版で問題がないならチャンネルを切り替える理由にはならない。</p>
+<p class="links"><a href="https://store.steampowered.com/news/app/1675200/view/687524772404264965">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fstore.steampowered.com%2Fnews%2Fapp%2F1675200%2Fview%2F687524772404264965">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Sunshine v2026.1209.32134 — 変更履歴は前日までのビルドと同一</h3>
+<p>自宅ゲームストリーミングの配信側である Sunshine の新しいビルド。同日に 2 本出ているが変更履歴が同じため、新しいこの 1 本にまとめた。Web UI のシングルページアプリケーション化、Flatpak 版でコマンドの接頭辞を不要にする修正、ペアリング時の重複クライアント証明書の置き換えといった項目は前日までに報じたビルドと同じで、新しい変更は入っていない。まだ適用していない環境ならペアリングの修正を取り込む意味はあるが、前日分を適用済みなら急いで更新する理由はない。</p>
+<p class="links"><a href="https://github.com/SunshineStream/Sunshine/releases/tag/v2026.1209.32134">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FSunshineStream%2FSunshine%2Freleases%2Ftag%2Fv2026.1209.32134">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>DXVK 3.2.1 がリリース、Dawn of War 4 の VRAM 問題などを改善</h3>
+<p>Valve の Proton が Direct3D 8/9/10/11 の変換に使う DXVK の 3.2.1 が公開された。Dawn of War 4 の異常に高い VRAM 要求を緩和するほか、DayZ や Warhammer 40k: Darktide などへの改善が含まれる。これらを Steam Deck や Linux デスクトップで Proton 経由で遊んでいるなら、更新後に挙動が変わるか確認する価値がある。</p>
+<p class="links"><a href="https://www.gamingonlinux.com/2026/12/dxvk-3-2-1-brings-improvements-for-dawn-of-war-4-dayz-warhammer-40k-darktide-and-more/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.gamingonlinux.com%2F2026%2F12%2Fdxvk-3-2-1-brings-improvements-for-dawn-of-war-4-dayz-warhammer-40k-darktide-and-more%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[ゲーム環境 日次レポート 2026-12-08]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-08.html</link>
@@ -575,29 +598,6 @@
 <h3>ゲーマー向け Bazzite 45 が登場、Fedora Linux 45 ベースに</h3>
 <p>ハンドヘルドに Linux を入れる定番の選択肢の一つで、基盤の Fedora Linux 45 への追随が入った。SteamOS 以外の環境を試している人や、手持ちの携帯機の OS を更新するか迷っている人にとって、新版の対応状況を確認する価値がある。</p>
 <p class="links"><a href="https://www.gamingonlinux.com/2026/11/bazzite-45-arrives-powered-by-fedora-linux-45-for-gamers/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.gamingonlinux.com%2F2026%2F11%2Fbazzite-45-arrives-powered-by-fedora-linux-45-for-gamers%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[ゲーム環境 日次レポート 2026-11-04]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-04.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-04.html</guid>
-            <pubDate>Wed, 04 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 3 本</h2>
-<section class="item">
-<h3>Steam Frame 向け SteamOS 0.5.7 ベータが公開、SteamVR 2.19.1 を同梱</h3>
-<p>Steam Frame のベータチャンネル向けに SteamOS 0.5.7 が出ました。SteamVR が 2.19.1 に更新され、一部個体で問題になっていたポーズ予測の振動フィルタ改善、スリープ前 30 秒の画面減光、視線追跡をオフにしてもフォビエイテッドシャープニングが独立して効くようになるなど、装着時の見え方に関わる調整が入っています。設定のシステム更新チャンネルからオプトインできるので、Steam Frame の実機挙動を追っているならベータの変化を確認しておく価値があります。</p>
-<p class="links"><a href="https://store.steampowered.com/news/app/4165890/view/694276363007298391">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fstore.steampowered.com%2Fnews%2Fapp%2F4165890%2Fview%2F694276363007298391">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>SteamVR Beta 2.19.1、Steam Link のストリーミング画質を改善</h3>
-<p>Steam Frame 向け SteamOS にも同梱された SteamVR 2.19.1 ですが、こちらは PC 側 SteamVR の Steam Link 配信に焦点を当てた記事です。ストリーミングの画質が明確に良くなり、Linux 環境にとっても大きなアップグレードだと評価されています。ヘッドセットへの配信品質は自宅のゲーム環境の組み替え判断に直結するので、Steam Link を使っているなら更新して比べてみる価値があります。</p>
-<p class="links"><a href="https://www.gamingonlinux.com/2026/11/steamvr-beta-2-19-1-is-a-big-upgrade-for-streaming-steam-link-and-linux/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.gamingonlinux.com%2F2026%2F11%2Fsteamvr-beta-2-19-1-is-a-big-upgrade-for-streaming-steam-link-and-linux%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Sunshine v2026.1103.235308、Web UI の SPA 化とペアリング修正を含むリリース</h3>
-<p>自宅ゲームストリーミングの配信側として使われる Sunshine の正式リリースです。Web UI がシングルページアプリケーションに作り直され、テストとカバレッジの追加、ペアリング時の重複クライアント証明書の修正、Flatpak でコマンドに接頭辞を付けなくて済む修正などが入っています。ペアリング不具合に当たっている環境では特に、アップデートで解消するか確認する価値があります。</p>
-<p class="links"><a href="https://github.com/LizardByte/Sunshine/releases/tag/v2026.1103.235308">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FLizardByte%2FSunshine%2Freleases%2Ftag%2Fv2026.1103.235308">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

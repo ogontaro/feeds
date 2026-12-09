@@ -4,11 +4,44 @@
         <title>AWS 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>AWS 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Tue, 08 Dec 2026 07:49:36 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 06:49:40 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[AWS 日次レポート 2026-12-09]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-09.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-09.html</guid>
+            <pubDate>Wed, 09 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 5 本</h2>
+<section class="item">
+<h3>Amazon EKS で NVIDIA ModelExpress と EFA を使い LLM 推論のスケールアウトを高速化</h3>
+<p>EKS で LLM を動かすと、レプリカを増やすたびに重みのダウンロード、GPU メモリへのロード、カーネルのコンパイルが走り、スケールアウトが追いつかない。この記事は、S3 からのチェックポイントのストリーミングと、EFA 経由での GPU 常駐重み・コンパイル成果物のレプリカ間再利用で起動時間を短縮する方法を解説する。EKS 上の推論基盤の設計に直結するので、最優先で読む価値がある。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/containers/scaling-llm-inference-faster-on-amazon-eks-with-nvidia-modelexpress-and-efa/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fcontainers%2Fscaling-llm-inference-faster-on-amazon-eks-with-nvidia-modelexpress-and-efa%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Strands Box を Amazon Bedrock AgentCore ランタイムで動かし、ポリシー統制された分離環境に AI エージェントを配備</h3>
+<p>エージェントにツールの資格情報を持たせずに、ローカルと本番で同じポリシー統制のサンドボックスを使えるようにする。AgentCore CLI でのエージェント構築、ゲートウェイ経由での GitHub ツール追加、AgentCore ランタイムへの配備までを順に解説しており、エージェントの権限境界とサンドボックスの設計にそのまま効く。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fdeploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>bedrock-runtime の Responses API で OpenAI GPT モデルの Web Search を試してみた</h3>
+<p>これまで bedrock-mantle エンドポイントが必要だった web_search ツールが、bedrock-runtime の Responses API でも使えるようになった。OpenAI SDK と SigV4 署名の HTTP リクエストから、US と Global の推論プロファイルで呼び出せることを実機で検証している。グローバル推論プロファイル経由で OpenAI モデルを使う際の実装例として参考になる。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/amazon-bedrock-web-search-runtime/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>CentralSquare が Amazon Bedrock 上の Claude モデルと Kiro・Claude Code で AI 駆動開発を実践</h3>
+<p>Kiro と Claude Code、Anthropic Claude モデルを Amazon Bedrock 上で組み合わせ、5 回のハンズオンワークショップを通じて AI-Driven Development Lifecycle を適用した事例。うまくいった点だけでなく、このアプローチが合わなかった領域にも触れている。自チームの AI 支援開発の進め方を考える材料になる。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fhow-centralsquare-builds-and-tests-software-with-ai-driven-development%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Amazon Transcribe に同期 API「TranscribeAudio」が登場、数秒で文字起こし</h3>
+<p>音声ファイルを 1 リクエストで送ると、ジョブの起動もステータスのポーリングもストリーミング接続もなしに、数秒で全文の文字起こしが返る。バッチ並みの精度を保ちながら非同期ジョブ管理を不要にするので、短い音声を扱うアプリの実装が大きく簡素化される。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fget-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[AWS 日次レポート 2026-12-08]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-08.html</link>
@@ -894,39 +927,6 @@
 <h3>AWS Interconnect – last mile が Equinix とプレビュー提供開始、クロスコネクト不要のプライベート接続</h3>
 <p>Equinix の 282 データセンター網から AWS へ、クロスコネクトの発注やルーター設定なしでプライベート接続を張れるプレビュー。リージョン・帯域・Direct Connect ゲートウェイ・Equinix Fabric のプロジェクト ID を選ぶだけで、オンプレや自社拠点と AWS の間の接続設計が大きく簡略化される。閉域前提のハイブリッド構成を検討しているなら、回線調達のリードタイムを見直すきっかけになる。プレビュー段階である点は前提に置きたい。</p>
 <p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-preview-equinix/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Finterconnect-last-mile-preview-equinix%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[AWS 日次レポート 2026-11-04]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-04.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-04.html</guid>
-            <pubDate>Wed, 04 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 5 本</h2>
-<section class="item">
-<h3>Amazon EKS Capabilities の Argo CD が Argo CD Notifications に対応</h3>
-<p>EKS のマネージド Argo CD 機能が Argo CD Notifications をサポートし、アプリの同期・失敗・ヘルス変化を Slack、PagerDuty、Opsgenie、SQS、EventBridge など 16 の通知先へ送れるようになった。トリガーとメッセージテンプレートはクラスタ側で定義し、Application にアノテーションを付けて購読するという上流 Argo CD と同じ使い方ができる。Argo CD で GitOps を回しているなら、同期失敗の検知を自前の監視からマネージド側へ寄せられるかどうかを判断する材料になる。</p>
-<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-eks-argo-cd-notifications">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Famazon-eks-argo-cd-notifications">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Amazon Bedrock で Kimi K3 のインド国内推論が提供開始</h3>
-<p>Bedrock の Kimi K3 が、ムンバイとハイデラバードの両リージョン内で処理を完結させる in-country 推論に対応した。グローバル推論・地理的クロスリージョン推論との使い分けと、インド系言語の文書を読ませるサンプルコードが示されている。データの居留地要件がある案件で、クロスリージョン推論を選ぶかどうかの判断材料になる。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/introducing-india-based-inference-for-kimi-k3-on-amazon-bedrock/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fintroducing-india-based-inference-for-kimi-k3-on-amazon-bedrock%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Bedrock AgentCore Gateway で ServiceNow の on-behalf-of トークン交換を行う</h3>
-<p>AgentCore Gateway が Microsoft Entra ID との on-behalf-of トークン交換をネイティブに処理し、AI エージェントが呼び出しユーザーの ID を保ったまま ServiceNow の REST API を叩ける構成を解説している。インターセプター用の Lambda や独自コードを挟まずに済むのが要点。エージェントを「誰の権限で動かすか」と、外部 SaaS へどこまで代理アクセスさせるかを設計するときの具体的な実装例になる。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/servicenow-on-behalf-of-token-exchange-with-bedrock-agentcore-gateway/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fservicenow-on-behalf-of-token-exchange-with-bedrock-agentcore-gateway%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>EDB Postgres AI と Bedrock AgentCore でエージェント向けセマンティックレイヤーを構築する</h3>
-<p>業務上の意味・結合パス・アクセス制御を Postgres 側のセマンティックレイヤーに置き、Strands Agents のエージェントから AgentCore 経由で問い合わせる構成を解説している。GRANT と行レベルセキュリティで、エージェントが読める範囲を DB の権限モデルで縛れるのが要点。エージェントに社内データを触らせるとき、統制をアプリ側と DB 側のどちらに置くかを考える参考になる。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/build-a-semantic-layer-for-agentic-ai-with-edb-postgres-ai-and-amazon-bedrock-agentcore/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fbuild-a-semantic-layer-for-agentic-ai-with-edb-postgres-ai-and-amazon-bedrock-agentcore%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Strands Box でエージェントのファイル操作と通信をポリシーで制御する</h3>
-<p>Strands Box を使い、エージェントのファイル書き込みや外部への送信をポリシーで 1 つずつ許可・拒否できるかを実際に確かめた記事。サンドボックスと権限境界を「設定として表現できるか」を検証する内容で、エージェントにどこまで触らせるかの線引きを決める材料になる。Claude Code 側の権限設定と見比べて、ツールごとに境界の粒度がどう違うかを把握しておきたい。</p>
-<p class="links"><a href="https://dev.classmethod.jp/articles/strands-box-agent-sandbox-policy/">記事を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude 日次レポート 2026-12-09</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Claude 日次レポート 2026-12-09</h1>
+<article class="report"><h2>Claude / Claude Code（3 本）</h2>
+<section class="item">
+<h3>エージェントハーネスを縛りすぎない — Claude の性能を引き出すためのアンチパターン</h3>
+<p>Claude の性能を引き出すうえで、指示やフックを足しすぎたハーネスが逆に足を引っ張る——そんなアンチパターンを Claude 開発チームが整理し、見つけて直すための skill も公開しています。モデルが賢くなるほど既存のハーネスを見直す必要があり、CLAUDE.md やサブエージェント構成を運用している読者にとっては、定期的な棚卸しの観点として直接役立ちます。</p>
+<p class="links"><a href="https://claude.dev/blog/unhobbling-agent-harnesses/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fclaude.dev%2Fblog%2Funhobbling-agent-harnesses%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code Self-Hosted Environments を EKS で試す：安全に使うために気にしたいこと</h3>
+<p>Claude Code を自社の EKS 上で動かす Self-Hosted Environments を、実際に試して安全に使うための注意点をまとめた記事です。実行基盤を自前で持つと認証・ネットワーク・権限の境界設計が要になるため、EKS 上にエージェントを載せる際の判断材料になります。Talos や EKS でプラットフォームを組んでいる読者には、既存クラスタへの適用イメージがつかめる点が価値です。</p>
+<p class="links"><a href="https://qiita.com/kisozaki/items/c03f9f4c775d6f123679">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code v2.1.340 の破壊的変更まとめ：mv 確認必須化と runner 課金変更</h3>
+<p>Claude Code v2.1.340 の破壊的変更を、自動実行やチーム運用への影響を中心にまとめた記事です。accept edits モードで mv の前に毎回確認が入る変更と runner の課金変更は、ヘッドレス実行や CI のワークフローに直接響くため、アップデート前に把握しておきたい内容です。バージョン固定や自動化をしている読者ほど、先に確認する価値があります。</p>
+<p class="links"><a href="https://qiita.com/picnic/items/743e6af250b8f747de8b">記事を読む</a></p>
+</section>
+<h2>新ツール・サブスク（1 本）</h2>
+<section class="item">
+<h3>GitHub Copilot の新オーケストレーター「Copilot Fusion」— モデル選択と実行経路を自動化</h3>
+<p>GitHub Copilot の「Copilot Fusion」は、プロンプトに応じて最適なモデルを選び、複数の実行経路を自動で組み合わせるオーケストレーターです。モデルを手動で選ぶ代わりに、より安く速く良い結果を狙う仕組みで、Artificial Analysis の Coding Agent Index で1位を取ったとされています。コーディングエージェントのモデル選択を自動化する動きとして、サブスク型ツールの比較軸に加えたい話題です。</p>
+<ul>
+<li><a href="https://x.com/chomado/status/2130530845333336228">@chomado のポスト（原文）</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fx.com%2Fchomado%2Fstatus%2F2130530845333336228">Google 翻訳で読む</a></li>
+<li><a href="https://msft.it/6014xTL52">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fmsft.it%2F6014xTL52">Google 翻訳で全文を読む</a></li>
+</ul>
+</section>
+<h2>AI 開発トレンド（1 本）</h2>
+<section class="item">
+<h3>強いモデルより「見直し」が効いた ― AIエージェントの精度・コスト・速度を計測で改善した記録</h3>
+<p>AI エージェントの精度・コスト・速度を、実際の計測を通じて改善した記録です。マルチエージェントをやめて約6倍速くなったことや、強いモデルに替えるより別コンテキストでの「見直し」が効いたことなど、モデル選定だけでは届かない改善の勘所が具体的に書かれています。プロンプトキャッシュやツール出力の軽量化など、日々のエージェント運用にそのまま持ち帰れる工夫が多い点が読む価値です。</p>
+<p class="links"><a href="https://developersblog.dmm.com/entry/2026/12/09/110000">記事を読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

@@ -1034,3 +1034,18 @@
 {"date":"2026-12-08","domain":"aws","sourceName":"AWS AI Blog"}
 {"date":"2026-12-08","domain":"aws","sourceName":"AWS Security Blog"}
 {"date":"2026-12-08","domain":"gaming","sourceName":"Sunshine releases"}
+{"date":"2026-12-09","domain":"claude","sourceName":"Qiita — Claude Code"}
+{"date":"2026-12-09","domain":"claude","sourceName":"AI - DMM Developers Blog"}
+{"date":"2026-12-09","domain":"claude","sourceName":"はてなブックマーク — AIエージェント (50users+)"}
+{"date":"2026-12-09","domain":"kubernetes","sourceName":"OpenTelemetry Blog"}
+{"date":"2026-12-09","domain":"kubernetes","sourceName":"Kubernetes Blog"}
+{"date":"2026-12-09","domain":"kubernetes","sourceName":"Kubernetes Official CVE Feed"}
+{"date":"2026-12-09","domain":"kubernetes","sourceName":"CNCF Blog"}
+{"date":"2026-12-09","domain":"aws","sourceName":"AWS Machine Learning Blog"}
+{"date":"2026-12-09","domain":"aws","sourceName":"AWS AI Blog"}
+{"date":"2026-12-09","domain":"aws","sourceName":"AWS Containers Blog"}
+{"date":"2026-12-09","domain":"aws","sourceName":"Amazon Bedrock | DevelopersIO"}
+{"date":"2026-12-09","domain":"gadget","sourceName":"Google News — Meta グラス・XR"}
+{"date":"2026-12-09","domain":"gaming","sourceName":"Sunshine releases"}
+{"date":"2026-12-09","domain":"gaming","sourceName":"Steam Deck news (SteamOS)"}
+{"date":"2026-12-09","domain":"gaming","sourceName":"GamingOnLinux"}
