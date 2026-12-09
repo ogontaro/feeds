@@ -4,11 +4,95 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Wed, 09 Dec 2026 05:54:57 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 21:17:57 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[今週中] .NET Framework の ASP.NET 動的コンパイルで未認証のリモートコード実行]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-142748.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-142748.html#2026-12-09T21:17:57.914Z</guid>
+            <pubDate>Wed, 09 Dec 2026 21:17:57 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>.NET Framework の ASP.NET 動的コンパイルで未認証のリモートコード実行</h3>
+<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-12-09 追加され、実際の悪用が確認されている。CVSS 9.8、EPSS 0.092（0.1 未満）。.NET Framework は自宅インフラの構成には含まれないため該当は未確認。</p>
+<p>Microsoft .NET Framework の ASP.NET 動的コンパイル処理にコードインジェクションの脆弱性がある。未認証の攻撃者が細工した HTTP リクエストパスを影響を受けるアプリケーションに送ることで、任意のコードを実行できる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認して適用する。ASP.NET アプリケーションを外部に公開している場合は、修正版適用までの緩和を検討する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-w9qr-77fg-vpph">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] WhatsApp の入力検証不備で標的の IP 情報が漏えい]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-23871.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-23871.html#2026-12-09T21:17:57.914Z</guid>
+            <pubDate>Wed, 09 Dec 2026 21:17:57 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>WhatsApp の入力検証不備で標的の IP 情報が漏えい</h3>
+<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-09 追加。EPSS は 0.005 と低く、CVSS は入力に無い。WhatsApp は自宅インフラの構成には含まれず、影響は IP 情報の漏えいに限られる。</p>
+<p>WhatsApp の入力検証不備により、攻撃者が管理する URL からメディアを送り、細工した Click to WhatsApp 広告返信メッセージがメッセージスレッドに表示されると、標的の端末が IP 情報を攻撃者に開示する可能性がある。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> WhatsApp をベンダーの修正版に更新する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-23871">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[即時対応] Linux カーネル BPF reuseport の競合状態でローカル権限昇格]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-52910.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-52910.html#2026-12-09T21:17:57.914Z</guid>
+            <pubDate>Wed, 09 Dec 2026 21:17:57 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Linux カーネル BPF reuseport の競合状態でローカル権限昇格</h3>
+<p><strong>緊急度: 即時対応</strong> — CISA KEV に 2026-12-09 追加され、実際の悪用が確認されている。Linux カーネルは Kubernetes / Talos Linux ノードの基盤であり自宅インフラに該当する。EPSS は 0.002 と低いが、KEV かつ自宅インフラ該当のため即時対応とする。</p>
+<p>Linux カーネルの BPF reuseport 機構で、cBPF プログラムを切り離す際の同期不備による競合状態がある。既存のリーダーがまだ参照している間に解放されることで use-after-free とメモリ破壊が生じ、ローカルアクセスを持つ攻撃者が権限昇格して root 相当の実行を得る可能性がある。</p>
+<p><strong>自宅インフラへの該当:</strong> Linux カーネル, Talos Linux<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版カーネルを確認し、Talos Linux のノードを更新する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-52910">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[今週中] F5 BIG-IP APM の未認証リモートコード実行]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-145717.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-145717.html#2026-12-09T21:17:57.914Z</guid>
+            <pubDate>Wed, 09 Dec 2026 21:17:57 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>F5 BIG-IP APM の未認証リモートコード実行</h3>
+<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-12-09 追加され、実際の悪用が確認されている。CVSS・EPSS は入力に無い。F5 BIG-IP は自宅インフラの構成には含まれない。</p>
+<p>F5 BIG-IP Access Policy Manager (APM) で、APM がプロビジョニングされ VDI プロファイルが構成されている場合に、動的評価コードの命令中和不備がある。未認証のリモート攻撃者が細工したリクエストを送ることで、Traffic Management Microkernel (TMM) に攻撃者のコードを実行させられる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認して適用する。APM と VDI プロファイルの構成状況を確認する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145717">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] F5 AI Guardrails / Red Team の SSRF でローカルネットワークへ到達]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-144435.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-144435.html#2026-12-09T21:17:57.914Z</guid>
+            <pubDate>Wed, 09 Dec 2026 21:17:57 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>F5 AI Guardrails / Red Team の SSRF でローカルネットワークへ到達</h3>
+<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-09 追加。CVSS・EPSS は入力に無い。非デフォルト設定かつ高い管理者権限が必要で、自宅インフラには該当しない。</p>
+<p>F5 AI Guardrails と F5 AI Red Team にサーバーサイドリクエストフォージェリ（SSRF）の脆弱性がある。非デフォルトの CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL が有効な場合、高い管理者権限を持つ認証済み攻撃者が、影響を受けるシステムからローカルネットワーク上のサービスへ HTTP リクエストを送らせることができる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認する。CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL を有効にした構成を見直す。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-144435">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[今週中] Cisco Secure Email Gateway でメール経由の未認証ルート実行]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-131530.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-131530.html#2026-12-09T21:17:57.914Z</guid>
+            <pubDate>Wed, 09 Dec 2026 21:17:57 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Cisco Secure Email Gateway でメール経由の未認証ルート実行</h3>
+<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-12-09 追加され、実際の悪用が確認されている。CVSS・EPSS は入力に無い。Cisco Secure Email Gateway は自宅インフラの構成には含まれない。</p>
+<p>Cisco AsyncOS（Cisco Secure Email Gateway）のアンチスパムエンジンのメールヘッダー解析に、動的評価コードの命令中和不備がある。未認証のリモート攻撃者が特定の SMTP ヘッダーに任意コードを含むメールを送ると、基盤 OS 上で root 権限のコマンド実行につながる可能性がある。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正済みの AsyncOS を確認して適用する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-131530">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[監視] Kubernetes のガベージコレクタで細工した owner 参照によりサービスアカウントトークンが漏えいする]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-126533.html</link>
@@ -762,90 +846,6 @@
 <p>compose-farm 0.19.0 から 1.22.0 未満の未認証 Web UI は Origin 検証を行わないため、クロスサイト WebSocket ハイジャックと CSRF が成立する。利用者が悪意あるサイトを訪れると /ws/shell/{host} や /ws/exec を開かされ、未クォートのサービスパラメータや PUT /api/console/file と組み合わせて、管理下の全ホストでコマンドを実行される。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> 1.22.0 以降へ更新する。更新までは Web UI を外部に公開せず、管理用ブラウザから不要なサイトを開かない。</p>
 <p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136184">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] n2n supernode の未認証バッファオーバーフローでコード実行]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-136404.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-136404.html#2026-11-24T23:59:03.758Z</guid>
-            <pubDate>Tue, 24 Nov 2026 23:59:03 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>n2n supernode の未認証バッファオーバーフローでコード実行</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.3 で、認証なしのリモート攻撃が可能とされる。KEV・EPSS は入力に無く、自宅インフラの構成に n2n は含まれないため「監視」とし、supernode を運用している場合の確認を求める。</p>
-<p>ntop n2n supernode 3.0 から 3.1.1 の REGISTER_SUPER_NAK 処理が、16 ビットの auth token_size を検証せずスタックバッファオーバーフローを起こす。コミュニティに edge を登録できる攻撃者が、スタックカナリアやポインタを漏洩させ、リターンアドレスを上書きしてコード実行や supernode の停止を狙える。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> 3.1.1 より新しい修正版をベンダーのアドバイザリで確認して適用する。修正版が出るまでは supernode を停止するか、信頼できるネットワークからのみ到達させる。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136404">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Pangolin の認証バイパスで保護パスに到達される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-136132.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-136132.html#2026-11-24T23:59:03.758Z</guid>
-            <pubDate>Tue, 24 Nov 2026 23:59:03 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Pangolin の認証バイパスで保護パスに到達される</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 8.6。悪用の確認（KEV）や EPSS は入力に無い。自宅インフラの構成に Pangolin は含まれないが、自前の公開用リバースプロキシ／トンネルを運用している場合は該当し得るため「監視」とする。</p>
-<p>Pangolin 1.21.0 未満の isPathAllowed() に認証バイパスの脆弱性がある。本来は認証を要求するパスへ、認証なしで到達できる可能性がある。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Pangolin を 1.21.0 以降へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-vg9w-pr99-7q53">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Google Chrome の入力検証不備、リモートから攻撃可能]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-134401.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-134401.html#2026-11-24T14:02:26.914Z</guid>
-            <pubDate>Tue, 24 Nov 2026 14:02:26 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Google Chrome の入力検証不備、リモートから攻撃可能</h3>
-<p><strong>緊急度: 監視</strong> — CISA KEV への追加はなく、悪用の兆候も確認されていない。EPSS は不明。ブラウザは広く使われる製品で、Critical のため監視とする。自宅インフラの構成には該当しない。</p>
-<p>Google Chrome の 158.0.8127.88 より前のバージョンで、Variations コンポーネントに入力検証の不備がある。リモートから攻撃可能な脆弱性で、CVSS は 9.6（Critical）。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Chrome を 158.0.8127.88 以降に更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-vcxr-fgjm-43ff">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] MONAI Label のパストラバーサルで任意ファイル書き込み、遠隔コード実行のおそれ]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-133968.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-133968.html#2026-11-24T02:17:50.993Z</guid>
-            <pubDate>Tue, 24 Nov 2026 02:17:50 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>MONAI Label のパストラバーサルで任意ファイル書き込み、遠隔コード実行のおそれ</h3>
-<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-11-23 追加され、実際の悪用が確認されている。EPSS は 0.037。MONAI Label は自宅インフラの構成には含まれないため「今週中」とした。</p>
-<p>Project MONAI の MONAI Label にパストラバーサルの脆弱性があり、認証なしの遠隔攻撃者が想定されたデータストアディレクトリの外へ任意のファイルを書き込める。その結果として遠隔コード実行に至る可能性がある。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> CISA KEV の推奨対応に従い、ベンダーの指示に沿って緩和策を適用する。修正版はベンダーのアドバイザリで確認する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133968">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] N-able MailAssure(SpamExperts)の SSRF で内部ホストへ到達される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-134624.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-134624.html#2026-11-24T02:17:50.993Z</guid>
-            <pubDate>Tue, 24 Nov 2026 02:17:50 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>N-able MailAssure(SpamExperts)の SSRF で内部ホストへ到達される</h3>
-<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-11-23 追加され、実際の悪用が確認されている。EPSS は 0.004。自宅インフラの構成には含まれないため「今週中」とした。</p>
-<p>MailAssure の LDAP 同期接続チェックに SSRF の脆弱性があり、認証済みの API ユーザーが任意の内部ホスト・ポートへ接続して到達性を判定し、細工したデータを内部サービスへ送信できる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> CISA KEV の推奨対応に従い、ベンダーの指示に沿って緩和策を適用する。修正版はベンダーのアドバイザリで確認する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-134624">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Azure Event Grid の認証不備で権限を昇格される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-62841.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-62841.html#2026-11-24T02:17:50.993Z</guid>
-            <pubDate>Tue, 24 Nov 2026 02:17:50 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Azure Event Grid の認証不備で権限を昇格される</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 10.0 だが CISA KEV には未追加で EPSS も不明、悪用の兆候は示されていない。Azure は広く使われるクラウドのため「監視」とする。自宅インフラに Azure は含まれない。</p>
-<p>Azure Event Grid の認証処理に不備があり、認証されていない攻撃者がネットワーク経由で権限を昇格できる。CVSS は 10.0。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正状況と回避策を確認する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-62841">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>

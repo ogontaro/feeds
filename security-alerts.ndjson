@@ -1962,3 +1962,22 @@
 {"date":"2026-12-09T05:54:57.630Z","id":"CVE-2025-3274","kev":false,"reported":false}
 {"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-126533","kev":false,"reported":true,"title":"Kubernetes のガベージコレクタで細工した owner 参照によりサービスアカウントトークンが漏えいする","urgency":"watch"}
 {"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-124275","kev":false,"reported":true,"title":"kube-apiserver のデータ競合によりリモートでコードを実行される","urgency":"watch"}
+{"date":"2026-12-09T21:17:57.914Z","id":"CVE-2026-142748","kev":true,"reported":true,"title":".NET Framework の ASP.NET 動的コンパイルで未認証のリモートコード実行","urgency":"week"}
+{"date":"2026-12-09T21:17:57.914Z","id":"CVE-2026-23871","kev":true,"reported":true,"title":"WhatsApp の入力検証不備で標的の IP 情報が漏えい","urgency":"watch"}
+{"date":"2026-12-09T21:17:57.914Z","id":"CVE-2026-52910","kev":true,"reported":true,"title":"Linux カーネル BPF reuseport の競合状態でローカル権限昇格","urgency":"immediate"}
+{"date":"2026-12-09T21:17:57.914Z","id":"CVE-2026-145717","kev":true,"reported":true,"title":"F5 BIG-IP APM の未認証リモートコード実行","urgency":"week"}
+{"date":"2026-12-09T21:17:57.914Z","id":"CVE-2026-144435","kev":true,"reported":true,"title":"F5 AI Guardrails / Red Team の SSRF でローカルネットワークへ到達","urgency":"watch"}
+{"date":"2026-12-09T21:17:57.914Z","id":"CVE-2026-131530","kev":true,"reported":true,"title":"Cisco Secure Email Gateway でメール経由の未認証ルート実行","urgency":"week"}
+{"date":"2026-12-09T21:17:57.914Z","id":"CVE-2024-35233","kev":false,"reported":false}
+{"date":"2026-12-09T21:17:57.914Z","id":"CVE-2026-147482","kev":false,"reported":false}
+{"date":"2026-12-09T21:17:57.914Z","id":"CVE-2026-110801","kev":false,"reported":false}
+{"date":"2026-12-09T21:17:57.914Z","id":"CVE-2026-110796","kev":false,"reported":false}
+{"date":"2026-12-09T21:17:57.914Z","id":"CVE-2026-85283","kev":false,"reported":false}
+{"date":"2026-12-09T21:17:57.914Z","id":"CVE-2026-148486","kev":false,"reported":false}
+{"date":"2026-12-09T21:17:57.914Z","id":"CVE-2026-85282","kev":false,"reported":false}
+{"date":"2026-12-09T21:17:57.914Z","id":"CVE-2026-103934","kev":false,"reported":false}
+{"date":"2026-12-09T21:17:57.914Z","id":"CVE-2026-146629","kev":false,"reported":false}
+{"date":"2026-12-09T21:17:57.914Z","id":"CVE-2026-135499","kev":false,"reported":false}
+{"date":"2026-12-09T21:17:57.914Z","id":"CVE-2026-147791","kev":false,"reported":false}
+{"date":"2026-12-09T21:17:57.914Z","id":"CVE-2026-147792","kev":false,"reported":false}
+{"date":"2026-12-09T21:17:57.914Z","id":"CVE-2026-148948","kev":false,"reported":false}
