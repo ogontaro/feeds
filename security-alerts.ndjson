@@ -1930,3 +1930,35 @@
 {"date":"2026-12-08T18:48:38.142Z","id":"CVE-2026-147017","kev":false,"reported":false}
 {"date":"2026-12-08T18:48:38.142Z","id":"CVE-2026-146996","kev":false,"reported":false}
 {"date":"2026-12-08T18:48:38.142Z","id":"CVE-2026-146998","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-82401","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-126837","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-130526","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-141501","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-147359","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-79765","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-136774","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-141165","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-132874","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-147356","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-147357","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-147358","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-141475","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-141168","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-138008","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-141500","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-136790","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-136785","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-147360","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-136805","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-138263","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-136469","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-136467","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-136464","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-136470","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-136468","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-136465","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-136463","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-136466","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2025-3274","kev":false,"reported":false}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-126533","kev":false,"reported":true,"title":"Kubernetes のガベージコレクタで細工した owner 参照によりサービスアカウントトークンが漏えいする","urgency":"watch"}
+{"date":"2026-12-09T05:54:57.630Z","id":"CVE-2026-124275","kev":false,"reported":true,"title":"kube-apiserver のデータ競合によりリモートでコードを実行される","urgency":"watch"}

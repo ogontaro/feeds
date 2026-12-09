@@ -4,11 +4,39 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Tue, 08 Dec 2026 18:48:38 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 05:54:57 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[監視] Kubernetes のガベージコレクタで細工した owner 参照によりサービスアカウントトークンが漏えいする]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-126533.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-126533.html#2026-12-09T05:54:57.630Z</guid>
+            <pubDate>Wed, 09 Dec 2026 05:54:57 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Kubernetes のガベージコレクタで細工した owner 参照によりサービスアカウントトークンが漏えいする</h3>
+<p><strong>緊急度: 監視</strong> — Kubernetes 公式のアドバイザリで、自宅クラスタで稼働する Kubernetes のガベージコレクタに該当する。入力に CVSS・EPSS・KEV の情報は無く、悪用の確認も示されていないため「監視」とする。</p>
+<p>細工した owner 参照を用意できる者が、Kubernetes のガベージコレクタが持つサービスアカウントトークンを取得できる可能性がある。トークンが漏えいすると、そのサービスアカウントの権限でクラスタ内のリソースを操作されるおそれがある。</p>
+<p><strong>自宅インフラへの該当:</strong> Kubernetes<br><strong>推奨アクション:</strong> Kubernetes の公式 Issue（kubernetes/kubernetes#144790）で影響バージョンと修正版を確認し、該当する場合は修正版へ更新する。</p>
+<p class="links"><a href="https://github.com/kubernetes/kubernetes/issues/144790">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] kube-apiserver のデータ競合によりリモートでコードを実行される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-124275.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-124275.html#2026-12-09T05:54:57.630Z</guid>
+            <pubDate>Wed, 09 Dec 2026 05:54:57 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>kube-apiserver のデータ競合によりリモートでコードを実行される</h3>
+<p><strong>緊急度: 監視</strong> — Kubernetes 公式が kube-apiserver のリモートコード実行として公表しており、自宅クラスタで稼働する Kubernetes 本体に該当する。入力に CVSS・EPSS・KEV の値が無く、悪用の確認も示されていないため「監視」とする。</p>
+<p>kube-apiserver にデータ競合の脆弱性があり、リモートからコードを実行される可能性がある。kube-apiserver は自宅クラスタの制御プレーンの中核であり、ここでコードを実行されるとクラスタ全体の制御が侵害されるおそれがある。</p>
+<p><strong>自宅インフラへの該当:</strong> Kubernetes<br><strong>推奨アクション:</strong> Kubernetes の公式 Issue（kubernetes/kubernetes#144789）で影響バージョンと修正版を確認し、該当する場合は速やかに修正版へ更新する。</p>
+<p class="links"><a href="https://github.com/kubernetes/kubernetes/issues/144789">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[監視] Microsoft Azure Kubernetes Service の認可不備で権限を昇格される]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-136558.html</link>
@@ -818,34 +846,6 @@
 <p>Azure Event Grid の認証処理に不備があり、認証されていない攻撃者がネットワーク経由で権限を昇格できる。CVSS は 10.0。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正状況と回避策を確認する。</p>
 <p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-62841">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] SharePoint のパストラバーサルで遠隔コード実行される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-70193.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-70193.html#2026-11-24T02:17:50.993Z</guid>
-            <pubDate>Tue, 24 Nov 2026 02:17:50 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>SharePoint のパストラバーサルで遠隔コード実行される</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.9 だが CISA KEV には未追加で EPSS も不明、悪用の兆候は示されていない。SharePoint は広く使われる製品のため「監視」とする。</p>
-<p>Microsoft Office SharePoint にパストラバーサルの脆弱性があり、認証済みの攻撃者がネットワーク経由でコードを実行できる。CVSS は 9.9。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、適用する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-70193">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Pomerium の MCP 連携で認証バイパス]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-135300.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-135300.html#2026-11-24T02:17:50.993Z</guid>
-            <pubDate>Tue, 24 Nov 2026 02:17:50 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Pomerium の MCP 連携で認証バイパス</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 7.4 で CISA KEV 未追加・EPSS 不明のため緊急度は上がらないが、Pomerium は自宅クラスタで稼働するコンポーネントのため「監視」として載せる。</p>
-<p>Pomerium の 0.30.0 以降 0.34.0 未満に、MCP 連携における認証バイパスの脆弱性がある。認証を回避して保護対象へ到達される可能性がある。</p>
-<p><strong>自宅インフラへの該当:</strong> Pomerium<br><strong>推奨アクション:</strong> 稼働中のバージョンが 0.30.0 以上 0.34.0 未満か確認し、該当すれば 0.34.0 以降へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-2hj6-2qpj-pqj2">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>
