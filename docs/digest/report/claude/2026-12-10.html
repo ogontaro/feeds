@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude 日次レポート 2026-12-10</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Claude 日次レポート 2026-12-10</h1>
+<article class="report"><h2>Claude / Claude Code（2 本）</h2>
+<section class="item">
+<h3>Claude Code v2.1.341：sandbox が保存済み認証情報を既定で読まなくなる変更と customHeadersHelper</h3>
+<p>sandbox が <code>~/.aws</code> や <code>~/.ssh</code> の資格情報を既定で読まなくなり、allowRead で明示的に戻す必要が出ました。認証情報に依存した自動化は気づかないうちに壊れる可能性があるため、アップデート前に影響範囲を確認したい変更です。短命トークンを使うゲートウェイ向けの customHeadersHelper も、LLM ゲートウェイを挟む構成では押さえておく価値があります。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/20261210-cc-updates-v2-1-341/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code のサブエージェントに権限をどこまで渡すか — allow・ask・deny と tools の分け方</h3>
+<p>サブエージェントに作業を任せるとき、「何をさせないか」を settings.json の allow・ask・deny とサブエージェント側の tools のどちらに書くかで迷いがちです。公式ドキュメントを突き合わせて整理しており、権限境界を見直すときの出発点になります。権限を絞るほど自動化は止まりやすくなるので、その線引きを考える材料としても有用です。</p>
+<p class="links"><a href="https://qiita.com/oaoage/items/39f992bf35aa59bbb271">記事を読む</a></p>
+</section>
+<h2>新ツール・サブスク（1 本）</h2>
+<section class="item">
+<h3>JetBrains、Slack から使う AI コーディングエージェント「Kite」のアーリーアクセスを開始</h3>
+<p>JetBrains が、Slack を入口に使う AI コーディングエージェント Kite のアーリーアクセスを始めました。ターミナルや IDE ではなく会話の流れからエージェントに作業を振る形で、チームでのエージェント運用を考える材料になります。新しいコーディングエージェントの入口が増える動きとして、サブスク型ツールの比較軸にも加えたいところです。</p>
+<p class="links"><a href="https://thenewstack.io/jetbrains-kite-slack-agent/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Fjetbrains-kite-slack-agent%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<h2>AI 開発トレンド（2 本）</h2>
+<section class="item">
+<h3>131 の公開データ API を 3 つの MCP ツールにまとめた理由 — スキーマ肥大とツール選択ミスを避ける設計</h3>
+<p>OpenAPI のエンドポイントごとに MCP ツールを生やすと、JSON Schema が会話のたびに数万トークンを占め、似た名前のツールを取り違える原因になります。131 の API を 3 ツールに畳んだ判断と、その過程で何を捨てたかは、MCP サーバーを自作するときの具体的な指針になります。ツール数を増やすほど便利になるわけではない、という前提を共有できる記事です。</p>
+<p class="links"><a href="https://dev.to/apiverket/why-we-collapsed-131-swedish-public-data-endpoints-into-a-3-tool-mcp-server-3j3p">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fapiverket%2Fwhy-we-collapsed-131-swedish-public-data-endpoints-into-a-3-tool-mcp-server-3j3p">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>PR が45日ごとに倍増する中で、Anthropic はコードレビューをどう回したか</h3>
+<p>Claude Code と Claude アプリの PR が約45日ごとに倍増する中、Anthropic はリスク分類器で人間の関与を変え、実インシデントを評価セットにしてレビューを調整したと報告しています。変更の96%が人間1人以下でマージされ、revert 率は下がったという数字は、エージェントが大量に PR を出す前提のレビュー設計を考える材料になります。AI レビューを足すだけでは人間がボトルネックになる、という指摘は自チームの運用にも当てはまります。</p>
+<ul>
+<li><a href="https://x.com/oikon48/status/2130826993566617811">oikon48 のポスト</a></li>
+<li><a href="https://x.com/yagiryuuu/status/2130826645397557336">yagiryuuu のポスト</a></li>
+<li><a href="https://claude.dev/blog/our-prs-doubled-every-45-days/">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fclaude.dev%2Fblog%2Four-prs-doubled-every-45-days%2F">Google 翻訳で全文を読む</a></li>
+</ul>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

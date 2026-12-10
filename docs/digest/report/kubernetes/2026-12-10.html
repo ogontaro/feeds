@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kubernetes 日次レポート 2026-12-10</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Kubernetes 日次レポート 2026-12-10</h1>
+<article class="report"><h2>今日の 3 本</h2>
+<section class="item">
+<h3>HCP Terraform で不正アクセス、HashiCorp が状況を公開</h3>
+<p>HashiCorp が HCP Terraform 環境内での不正アクセスを確認したと、ステータスページで公表している。ホスト版の Terraform にステートやクラウド認証情報を預けている構成では、影響範囲と推奨対応を一次情報で確認し、変数・トークンの棚卸しとローテーションを検討したい。GitOps/IaC の運用基盤そのものが侵害されうるという意味で、他人事ではない。</p>
+<ul>
+<li><a href="https://x.com/kahirokunn/status/2130829158251221294">@kahirokunn のポスト（原文）</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fx.com%2Fkahirokunn%2Fstatus%2F2130829158251221294">Google 翻訳で読む</a></li>
+<li><a href="https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fstatus.hashicorp.com%2Fincidents%2F01M9DS6RZCX399J3JDHHHVJ65W">Google 翻訳で全文を読む</a></li>
+</ul>
+</section>
+<section class="item">
+<h3>可観測性パイプラインを守る「ゼロトラスト・テレメトリー」</h3>
+<p>KubeCon + CloudNativeCon North America 2026 の講演をもとに、クラウドネイティブセキュリティで見落とされがちな「観測データの完全性」を扱っている。メトリクスやログを細工されると障害検知もオートスケールの判断も静かに狂うため、収集経路を信頼境界として設計する視点は、自宅クラスタの可観測性を組むときの判断材料になる。</p>
+<p class="links"><a href="https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F12%2F09%2Fzero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>kagent 1.0 と「エージェントに Pod は適切な単位か」という問い</h3>
+<p>CNCF の kagent が 1.0 に到達し、agentgateway を組み合わせた Agent Substrate 上での運用が論じられている。タイトルが示す「エージェントの単位は Pod ではない」という主張は、AI エージェントをプラットフォームの利用者として迎える際のスケジューリングやライフサイクル設計に直結する論点で、Platform Engineering 2.0 を考える上で押さえておきたい。</p>
+<p class="links"><a href="https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVlU2TV9tRVJPVXJPcnhzVjI0YVQ4WkNKSFN6M1c3dXJ1dF9RVko1Si1vUTV3TU5DZGFwUTJ0TnJYX1Jpc3JZTHpYdldkVGhVcjBPTmRtdkJ3RVJQQTFUWjZIQXFUWmI5ampRcm5MTkV3eHE5bTh0R0FrcDJEY1ZySkNWbmI0TnczdjZFZE1kakRhYkxiLV9rR29sYU1LempHTVczc0ZkOTh0RDJOWUxpbF9vOHR5MHBBQVZDb25pM0JKdE1sSFR2dTdzWXRmMEcyZ0pqd2J3Nk83cHFaeE1RVnNGdzZSay05cGtNQWEwcmkwN0Y2S3c?oc=5">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMi9gFBVV95cUxQVlU2TV9tRVJPVXJPcnhzVjI0YVQ4WkNKSFN6M1c3dXJ1dF9RVko1Si1vUTV3TU5DZGFwUTJ0TnJYX1Jpc3JZTHpYdldkVGhVcjBPTmRtdkJ3RVJQQTFUWjZIQXFUWmI5ampRcm5MTkV3eHE5bTh0R0FrcDJEY1ZySkNWbmI0TnczdjZFZE1kakRhYkxiLV9rR29sYU1LempHTVczc0ZkOTh0RDJOWUxpbF9vOHR5MHBBQVZDb25pM0JKdE1sSFR2dTdzWXRmMEcyZ0pqd2J3Nk83cHFaeE1RVnNGdzZSay05cGtNQWEwcmkwN0Y2S3c%3Foc%3D5">Google 翻訳で全文を読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

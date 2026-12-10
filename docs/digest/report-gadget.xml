@@ -4,11 +4,29 @@
         <title>ガジェット 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>ガジェット 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Wed, 09 Dec 2026 06:53:24 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 10:35:45 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[ガジェット 日次レポート 2026-12-10]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-12-10.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/gadget/2026-12-10.html</guid>
+            <pubDate>Thu, 10 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 2 本</h2>
+<section class="item">
+<h3>Samsung の Android XR グラス、米国で発売開始</h3>
+<p>Android XR を搭載する Samsung のグラスが米国で発売され、他地域では売り切れが相次いでいる。Meta の Ray-Ban Display が先行するスマートグラス市場に、Android XR という別プラットフォームの実売が加わる転換点であり、価格・対応アプリ・地域展開を追う起点になる。</p>
+<p class="links"><a href="https://www.androidauthority.com/samsung-android-xr-smart-glasses-us-sale-3744945/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.androidauthority.com%2Fsamsung-android-xr-smart-glasses-us-sale-3744945%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Xiaomi のスマートグラス、4K カメラとアイトラッキングを搭載</h3>
+<p>Xiaomi のスマートグラスが 4K カメラとアイトラッキングを備え、Meta の Ray-Ban シリーズを強く意識した製品として報じられている。カメラ画質と視線入力をどこまで実用レベルに詰めてくるかは、Meta の次期モデルを評価する比較軸にもなるため、仕様の詳細を確認しておく価値がある。</p>
+<p class="links"><a href="https://www.yankodesign.com/2026/12/09/xiaomis-smart-glasses-have-a-4k-camera-eye-tracking-and-take-aim-at-metas-ray-bans/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.yankodesign.com%2F2026%2F12%2F09%2Fxiaomis-smart-glasses-have-a-4k-camera-eye-tracking-and-take-aim-at-metas-ray-bans%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[ガジェット 日次レポート 2026-12-09]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-12-09.html</link>
@@ -371,19 +389,6 @@
 <h3>Warby Parker、スマートグラス予約開始日を 11 月 12 日に決定</h3>
 <p>Warby Parker が自社スマートグラスの予約受付を 11 月 12 日に開始すると明らかにした。同社は Google の Android XR 眼鏡のパートナーであり、具体的な日付が出たことで Android XR 端末が発表段階から購入段階へ移る最初の事例のひとつになる。Meta Ray-Ban Display が先行するスマートグラス市場で、Android XR 陣営が実際にどの価格・機能で投入してくるかを見極める材料になる。</p>
 <p class="links"><a href="https://mezha.net/eng/news/mezha-bef3d8885a31ca155b276584_warby_parker_says/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fmezha.net%2Feng%2Fnews%2Fmezha-bef3d8885a31ca155b276584_warby_parker_says%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[ガジェット 日次レポート 2026-11-05]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-11-05.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/gadget/2026-11-05.html</guid>
-            <pubDate>Thu, 05 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
-<section class="item">
-<h3>Meta、Quest 2 と Quest Pro の新機能提供を2027年に終了へ</h3>
-<p>Meta が Quest 2 と Quest Pro について、2027年に新機能の提供を終えると伝えている。現行ヘッドセットへの機能追加が止まることは、今後のアプリ対応や中古での購入判断に直結する。Reality Labs の製品ライン整理の動きとして、XR ヘッドセットを長く使う前提の人ほど押さえておきたい。</p>
-<p class="links"><a href="https://space4games.com/en/news-en/meta-quest-2-quest-pro-feature-updates-end-2027/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fspace4games.com%2Fen%2Fnews-en%2Fmeta-quest-2-quest-pro-feature-updates-end-2027%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

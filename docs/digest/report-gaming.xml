@@ -4,11 +4,29 @@
         <title>ゲーム環境 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>ゲーム環境 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Wed, 09 Dec 2026 07:06:09 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 10:43:39 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[ゲーム環境 日次レポート 2026-12-10]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-10.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-10.html</guid>
+            <pubDate>Thu, 10 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 2 本</h2>
+<section class="item">
+<h3>SteamOS 3.9.8 が安定版に、フレームタイミングを改善</h3>
+<p>Steam Deck 向けの安定版 SteamOS 3.9.8 がリリースされた。フレームレートリミッターを VRR と併用したとき／併用しないときの両方でフレームタイミングが改善され、上限の倍数で動くゲーム（例: 60 FPS 上限で 30 FPS のゲーム）が上限を下回らなくなったとされている。体感の滑らかさに直結する変更なので、アップデート前に何が変わるかを公式の変更点で確認しておく価値がある。</p>
+<p class="links"><a href="https://store.steampowered.com/news/app/1675200/view/687524796634759350">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fstore.steampowered.com%2Fnews%2Fapp%2F1675200%2Fview%2F687524796634759350">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Sunshine v2026.1210.14002 リリース、Web UI をシングルページアプリに刷新</h3>
+<p>自宅ゲームストリーミングの配信側を担う Sunshine の新リリース。Web UI がシングルページアプリケーションに作り直され、ペアリングで重複したクライアント証明書を置き換える修正や、Flatpak 版でコマンドにプレフィックスを付けずに済む変更が入っている。Moonlight と組んでゲーム配信を運用しているなら、更新前に自環境へ影響する変更かを確認したい。</p>
+<p class="links"><a href="https://github.com/SunshineStream/Sunshine/releases/tag/v2026.1210.14002">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FSunshineStream%2FSunshine%2Freleases%2Ftag%2Fv2026.1210.14002">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[ゲーム環境 日次レポート 2026-12-09]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-09.html</link>
@@ -580,24 +598,6 @@
 <h3>GOG Galaxy、2027年にLinux完全対応へ</h3>
 <p>GOG が初の GOG Showcase で、2027 年に GOG Galaxy を Linux で完全サポートすると明言した。Linux 上では GOG のゲーム自体は動かせても、Galaxy クライアントのライブラリ管理やクラウドセーブをネイティブに使う手段は限られており、SteamOS 系の携帯機や HTPC を中心に組んでいる環境では待望の発表といえる。ただし現時点で示されたのは時期だけで、対応ディストリビューションや機能範囲は不明なため、買い替えの判断材料としては「2027 年に向けた前提が一つ揃った」程度に留めて読むのがよい。</p>
 <p class="links"><a href="https://www.gamingonlinux.com/2026/11/a-new-gog-galaxy-is-coming-in-2027-with-full-linux-support/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.gamingonlinux.com%2F2026%2F11%2Fa-new-gog-galaxy-is-coming-in-2027-with-full-linux-support%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[ゲーム環境 日次レポート 2026-11-05]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-05.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-05.html</guid>
-            <pubDate>Thu, 05 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 2 本</h2>
-<section class="item">
-<h3>NVIDIA、Linux 向け安定版ドライバー 620.70.06 をリリース</h3>
-<p>Linux でゲームを動かす前提のマシンにとって、推奨される安定版ドライバーの更新は追従判断の起点になる。ベータ版ではなく全員向けの stable 系なので、自宅のゲーム環境を組み替えるタイミングで確認しておきたい。概要には変更点が書かれていないため、実際の修正内容や既知の問題は原文で確かめる必要がある。</p>
-<p class="links"><a href="https://www.gamingonlinux.com/2026/11/nvidia-stable-driver-620-70-06-released-for-linux/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.gamingonlinux.com%2F2026%2F11%2Fnvidia-stable-driver-620-70-06-released-for-linux%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>ゲーマー向け Bazzite 45 が登場、Fedora Linux 45 ベースに</h3>
-<p>ハンドヘルドに Linux を入れる定番の選択肢の一つで、基盤の Fedora Linux 45 への追随が入った。SteamOS 以外の環境を試している人や、手持ちの携帯機の OS を更新するか迷っている人にとって、新版の対応状況を確認する価値がある。</p>
-<p class="links"><a href="https://www.gamingonlinux.com/2026/11/bazzite-45-arrives-powered-by-fedora-linux-45-for-gamers/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.gamingonlinux.com%2F2026%2F11%2Fbazzite-45-arrives-powered-by-fedora-linux-45-for-gamers%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

@@ -4,11 +4,37 @@
         <title>Kubernetes 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Kubernetes 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Wed, 09 Dec 2026 06:44:23 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 10:27:25 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Kubernetes 日次レポート 2026-12-10]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-10.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-10.html</guid>
+            <pubDate>Thu, 10 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 3 本</h2>
+<section class="item">
+<h3>HCP Terraform で不正アクセス、HashiCorp が状況を公開</h3>
+<p>HashiCorp が HCP Terraform 環境内での不正アクセスを確認したと、ステータスページで公表している。ホスト版の Terraform にステートやクラウド認証情報を預けている構成では、影響範囲と推奨対応を一次情報で確認し、変数・トークンの棚卸しとローテーションを検討したい。GitOps/IaC の運用基盤そのものが侵害されうるという意味で、他人事ではない。</p>
+<ul>
+<li><a href="https://x.com/kahirokunn/status/2130829158251221294">@kahirokunn のポスト（原文）</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fx.com%2Fkahirokunn%2Fstatus%2F2130829158251221294">Google 翻訳で読む</a></li>
+<li><a href="https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fstatus.hashicorp.com%2Fincidents%2F01M9DS6RZCX399J3JDHHHVJ65W">Google 翻訳で全文を読む</a></li>
+</ul>
+</section>
+<section class="item">
+<h3>可観測性パイプラインを守る「ゼロトラスト・テレメトリー」</h3>
+<p>KubeCon + CloudNativeCon North America 2026 の講演をもとに、クラウドネイティブセキュリティで見落とされがちな「観測データの完全性」を扱っている。メトリクスやログを細工されると障害検知もオートスケールの判断も静かに狂うため、収集経路を信頼境界として設計する視点は、自宅クラスタの可観測性を組むときの判断材料になる。</p>
+<p class="links"><a href="https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F12%2F09%2Fzero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>kagent 1.0 と「エージェントに Pod は適切な単位か」という問い</h3>
+<p>CNCF の kagent が 1.0 に到達し、agentgateway を組み合わせた Agent Substrate 上での運用が論じられている。タイトルが示す「エージェントの単位は Pod ではない」という主張は、AI エージェントをプラットフォームの利用者として迎える際のスケジューリングやライフサイクル設計に直結する論点で、Platform Engineering 2.0 を考える上で押さえておきたい。</p>
+<p class="links"><a href="https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVlU2TV9tRVJPVXJPcnhzVjI0YVQ4WkNKSFN6M1c3dXJ1dF9RVko1Si1vUTV3TU5DZGFwUTJ0TnJYX1Jpc3JZTHpYdldkVGhVcjBPTmRtdkJ3RVJQQTFUWjZIQXFUWmI5ampRcm5MTkV3eHE5bTh0R0FrcDJEY1ZySkNWbmI0TnczdjZFZE1kakRhYkxiLV9rR29sYU1LempHTVczc0ZkOTh0RDJOWUxpbF9vOHR5MHBBQVZDb25pM0JKdE1sSFR2dTdzWXRmMEcyZ0pqd2J3Nk83cHFaeE1RVnNGdzZSay05cGtNQWEwcmkwN0Y2S3c?oc=5">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMi9gFBVV95cUxQVlU2TV9tRVJPVXJPcnhzVjI0YVQ4WkNKSFN6M1c3dXJ1dF9RVko1Si1vUTV3TU5DZGFwUTJ0TnJYX1Jpc3JZTHpYdldkVGhVcjBPTmRtdkJ3RVJQQTFUWjZIQXFUWmI5ampRcm5MTkV3eHE5bTh0R0FrcDJEY1ZySkNWbmI0TnczdjZFZE1kakRhYkxiLV9rR29sYU1LempHTVczc0ZkOTh0RDJOWUxpbF9vOHR5MHBBQVZDb25pM0JKdE1sSFR2dTdzWXRmMEcyZ0pqd2J3Nk83cHFaeE1RVnNGdzZSay05cGtNQWEwcmkwN0Y2S3c%3Foc%3D5">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Kubernetes 日次レポート 2026-12-09]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-09.html</link>
@@ -724,27 +750,6 @@
 <h3>OpenTelemetry JavaScript SDK 3.0 がリリース — API 1.10.0 と破壊的変更</h3>
 <p>JavaScript の計装は SDK 3.0（安定版 v3.0.0 / 実験版 v0.300.0）と API 1.10.0 に更新され、移行ガイドが公開されている。メジャー更新は計装ライブラリ側の追随状況によって上げられるタイミングが変わるので、破壊的変更を先に把握しておくと更新計画を立てやすい。可観測性を OTel に寄せている構成ほど、影響を早めに洗っておきたい。</p>
 <p class="links"><a href="https://opentelemetry.io/blog/2026/otel-js-sdk-3-0/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fopentelemetry.io%2Fblog%2F2026%2Fotel-js-sdk-3-0%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Kubernetes 日次レポート 2026-11-05]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-11-05.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-11-05.html</guid>
-            <pubDate>Thu, 05 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 2 本</h2>
-<section class="item">
-<h3>Kubernetes 上で AI エージェントのシェル実行をどう扱うか — OpenShell ガイド</h3>
-<p>CNCF ブログが、プラットフォームエンジニア向けに OpenShell を Kubernetes で動かすためのガイドを公開しました。AI エージェントは API を呼ぶだけでなく、シェルを実行し、パッケージを導入し、ファイルを読み、ネットワークに接続する。しかも直前にネットから取ってきたテキストに従って動くことがある、という前提から出発しています。エージェントを基盤の利用者に含めるなら権限境界とサンドボックスをどう引くかが設計の中心になるので、その具体例として読む価値があります。</p>
-<p class="links"><a href="https://www.cncf.io/blog/2026/11/04/openshell-on-kubernetes-a-guide-for-platform-engineers/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F11%2F04%2Fopenshell-on-kubernetes-a-guide-for-platform-engineers%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>コンテナイメージの脆弱性を Debian のポイントリリースで修正してもらう方法</h3>
-<p>コンテナイメージで検出された脆弱性を、Debian のポイントリリース側で修正してもらうための手順をまとめた記事です。ベースイメージ由来の脆弱性を自前のパッチや再ビルドで抱え込まず、ディストリビューションの更新に寄せられるなら、イメージ運用の再現性と追従コストの両方に効きます。スキャン結果をどう消化するかの判断材料になります。</p>
-<ul>
-<li><a href="https://x.com/watson1978/status/2118158292530929972">@watson1978 のポスト</a></li>
-<li><a href="https://htn.to/3eLxeY9cvk">リンク先を読む</a></li>
-</ul>
 </section>
 ]]></content:encoded>
         </item>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AWS 日次レポート 2026-12-10</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>AWS 日次レポート 2026-12-10</h1>
+<article class="report"><h2>今日の 4 本</h2>
+<section class="item">
+<h3>EKS Auto Mode で Pod ごとにセキュリティグループを割り当て可能に</h3>
+<p>EKS Auto Mode でも Security Groups for Pods が使えるようになり、同じノードで動く Pod のうち RDS に接続できるものだけを SG で絞れることを実機で確認した記事。ノード単位の SG では粗すぎた最小権限の設計を、ノードを分けずに Pod 単位まで下げられるのが要点。EKS を Terraform で管理している現場でも、ネットワーク境界の引き方をそのまま一段細かくできる変更として読む価値がある。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/202612-eks-auto-mode-security-groups-for-pods/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Bedrock AgentCore payments でエージェント内決済が可能に</h3>
+<p>AgentCore payments が Stripe / PayPal / Amazon Pay に対応し、チャットの中で購入まで完結するエージェント型コマースを 1 つの API で組めるようになった。購入者による承認と署名付きマンデート、可観測性が組み込みで用意されており、「エージェントに支払いという外部作用を持たせるときの統制」を自前で作り込まずに済む。エージェントの権限境界や承認フローをどう設計するかの具体例として読める。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fenable-safe-agentic-payments-through-your-agent-with-agentcore-payments%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>AgentCore Memory の組み込みストラテジー3種の挙動を比較検証</h3>
+<p>Semantic / User Preference / Summary という組み込みストラテジー3種に同じ会話を流し、長期記憶に実際どんなレコードが抽出されるかを並べて確認している。どれを選ぶかの判断はドキュメントの説明だけでは掴みにくく、設計前に挙動の違いを押さえられるのは大きい。エージェントの記憶設計に着手するとき、最初に読む候補になる記事。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/agentcore-memory-built-in-strategies-behavior/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>CloudFormation / CDK に AI エージェント向けの予防的ガードレール</h3>
+<p>データ保護と事業継続に関する 88 個の AWS マネージド proactive controls が CloudFormation と CDK に追加され、リソース変更の前に「使用中テーブルの削除」のような典型的な事故を検出できるようになった。コンソール・CI/CD・AI エージェントのどの経路から変更しても効くため、エージェントに IaC を触らせる際の最後の防波堤になる。エージェントも利用者に含めて基盤を設計するなら、権限で縛る前にここを入れておきたい。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/devops/guardrails-for-ai-agents-aws-managed-proactive-controls-in-cloudformation-and-cdk/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fdevops%2Fguardrails-for-ai-agents-aws-managed-proactive-controls-in-cloudformation-and-cdk%2F">Google 翻訳で全文を読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>
