@@ -4,11 +4,67 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Wed, 09 Dec 2026 21:17:57 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 09:50:37 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[監視] Google Chrome の複数コンポーネントに Critical な use-after-free、159.0.8154.58 で修正]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-148083.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-148083.html#2026-12-10T09:50:37.373Z</guid>
+            <pubDate>Thu, 10 Dec 2026 09:50:37 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Google Chrome の複数コンポーネントに Critical な use-after-free、159.0.8154.58 で修正</h3>
+<p><strong>緊急度: 監視</strong> — CISA KEV への追加は無く、EPSS も 0.003〜0.005 と低い。ただしブラウザは広く使われる製品で、Critical が同一修正版にまとまって公表されたため「監視」として更新を促す。</p>
+<p>Google Chrome の 159.0.8154.58 より前の版に、Core・ANGLE・Extensions・WebView・Media など複数コンポーネントの use-after-free や境界外書き込みなど Critical（CVSS 9.0〜9.6）が 25 件まとめて公表された。細工したページを閲覧させるとメモリ破壊を引き起こされる。加えて 158.0.8127.107 より前を対象とする Critical も 2 件ある。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Chrome を 159.0.8154.58 以降へ更新する。自動更新が無効な環境では手動で更新を確認する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-gv5j-7mhq-2rv5">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] D-Link DIR-2150 の wfa_dut に OS コマンドインジェクション、遠隔から任意コマンドを実行される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-148955.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-148955.html#2026-12-10T09:50:37.373Z</guid>
+            <pubDate>Thu, 10 Dec 2026 09:50:37 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>D-Link DIR-2150 の wfa_dut に OS コマンドインジェクション、遠隔から任意コマンドを実行される</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.3 の Critical で、公開されたエクスプロイトがある。CISA KEV には未追加、EPSS は入力に無い。自宅インフラでの利用は未確認だが、ネットワーク機器の Critical として「監視」とする。</p>
+<p>D-Link DIR-2150 1.06B01 の /sbin/wfa_dut の wfaStaCliCommand に OS コマンドインジェクションがある。遠隔から細工した入力で任意の OS コマンドを実行される。エクスプロイトは公開済みで、攻撃に悪用されるおそれがある。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> DIR-2150 を利用している場合は、D-Link のアドバイザリで修正版を確認して適用する。修正版が提供されていない場合は、当該機器の管理画面をインターネットに直接公開しない。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-148955">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] D-Link DIR-685 の cm.cgi にスタックバッファオーバーフロー、遠隔から攻撃可能]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-148952.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-148952.html#2026-12-10T09:50:37.373Z</guid>
+            <pubDate>Thu, 10 Dec 2026 09:50:37 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>D-Link DIR-685 の cm.cgi にスタックバッファオーバーフロー、遠隔から攻撃可能</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 8.6。CISA KEV には未追加、EPSS は入力に無い。公開エクスプロイトがあるネットワーク機器の脆弱性のため「監視」とする。自宅インフラでの利用は未確認。</p>
+<p>D-Link DIR-685 1.01/2.02b02 の /usr/sbin/cm.cgi の is_valid_DT_TIME で、starttime 引数の処理にスタックベースのバッファオーバーフローがある。遠隔から細工したリクエストで攻撃でき、エクスプロイトは公開済み。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> DIR-685 を利用している場合は、D-Link のアドバイザリで修正版を確認して適用する。修正版が提供されていない場合は、当該機器の管理画面をインターネットに直接公開しない。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-148952">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] D-Link DIR-816 のファームウェア更新処理でデータの真正性を検証せず、遠隔から攻撃される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-148954.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-148954.html#2026-12-10T09:50:37.373Z</guid>
+            <pubDate>Thu, 10 Dec 2026 09:50:37 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>D-Link DIR-816 のファームウェア更新処理でデータの真正性を検証せず、遠隔から攻撃される</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 8.5。CISA KEV には未追加、EPSS は入力に無い。公開エクスプロイトがあるネットワーク機器の脆弱性のため「監視」とする。自宅インフラでの利用は未確認。</p>
+<p>D-Link DIR-816 1.01CNB04 の /cgi-bin/upload.cgi（ファームウェア更新ハンドラ）で、データの真正性の検証が不十分。遠隔から細工したデータを受け入れさせられるおそれがある。エクスプロイトは公開済みで、悪用される可能性がある。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> DIR-816 を利用している場合は、D-Link のアドバイザリで修正版を確認して適用する。修正版が提供されていない場合は、当該機器の管理画面をインターネットに直接公開しない。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-148954">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[今週中] .NET Framework の ASP.NET 動的コンパイルで未認証のリモートコード実行]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-142748.html</link>
@@ -790,62 +846,6 @@
 <p>Idunno AntiCsrf に、信頼できないデータのデシリアライズ（オブジェクトインジェクション）の脆弱性がある。認証なしのリモート攻撃者が任意コードを実行できる。製品は EOL／EoS の可能性があり、ベンダーは使用中止とサポート版への移行を勧めている。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> 使用している場合は直ちに使用を中止し、サポートされている実装へ移行する。使用していなければ対応は不要。</p>
 <p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-131914">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Optimizely Web Experimentation の状態データ制御不備で顧客サイトに攻撃者製 JS が配信される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-132224.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-132224.html#2026-11-24T23:59:03.758Z</guid>
-            <pubDate>Tue, 24 Nov 2026 23:59:03 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Optimizely Web Experimentation の状態データ制御不備で顧客サイトに攻撃者製 JS が配信される</h3>
-<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-11-24 追加。ただし EPSS は 0.004（percentile 0.358）と低く、自宅インフラの構成にも該当しないため「監視」とする。KEV のため掲載する。</p>
-<p>Optimizely Web Experimentation のアカウント登録フローに、重要状態データの外部制御の不備がある。攻撃者が既存顧客ユーザーになりすまして Project JavaScript を改変すると、Optimizely 配信アセット経由で攻撃者製 JavaScript が顧客サイトの訪問者に実行される。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Optimizely Web Experimentation を利用している場合は、ベンダーの案内に従って修正を適用し、Project JavaScript の改変有無を確認する。利用していなければ対応は不要。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132224">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] Drupal Core の認証不要 RCE で既存サイトを乗っ取られる]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-132165.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-132165.html#2026-11-24T23:59:03.758Z</guid>
-            <pubDate>Tue, 24 Nov 2026 23:59:03 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Drupal Core の認証不要 RCE で既存サイトを乗っ取られる</h3>
-<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-11-24 追加され、実際の悪用対象になっている。CVSS・EPSS は入力に無い。自宅インフラの構成に Drupal は含まれないため「KEV だが該当しない」に当たる今週中とし、使用有無の確認を求める。</p>
-<p>Drupal Core に、安全側に失敗しない不備がある。認証なしの攻撃者が install.php を使ってサイトの再インストールを試み、既存サイトの乗っ取りや任意コード実行につながる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Drupal を稼働させている場合は、ベンダーのアドバイザリで修正版を確認して適用する。公開しているサイトでは install.php への到達制限も併せて検討する。使用していなければ対応は不要。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132165">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Firefox のサンドボックスエスケープが多数修正（161 で修正）]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-135597.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-135597.html#2026-11-24T23:59:03.758Z</guid>
-            <pubDate>Tue, 24 Nov 2026 23:59:03 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Firefox のサンドボックスエスケープが多数修正（161 で修正）</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical が 18 件まとまって公表されている。悪用の確認（KEV）や EPSS は入力に無いが、ブラウザは広く使われる製品のため「監視」として更新を促す。</p>
-<p>Firefox の DOM・Graphics: WebRender・Networking など複数コンポーネントに、use-after-free や境界条件の誤りによるサンドボックスエスケープが報告されている。入力には同種の Critical（CVSS 9.6）が 18 件並び、いずれも Firefox 161 で修正済み。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Firefox 161 以降へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-fpx6-frf8-5gv3">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] compose-farm の未認証 Web UI を悪用され、管理下の全ホストでコマンド実行]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-136184.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-136184.html#2026-11-24T23:59:03.758Z</guid>
-            <pubDate>Tue, 24 Nov 2026 23:59:03 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>compose-farm の未認証 Web UI を悪用され、管理下の全ホストでコマンド実行</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.4。悪用の確認（KEV）や EPSS は入力に無い。自宅インフラの構成に compose-farm は含まれないが、Docker Compose の運用に直結するため「監視」として掲載する。</p>
-<p>compose-farm 0.19.0 から 1.22.0 未満の未認証 Web UI は Origin 検証を行わないため、クロスサイト WebSocket ハイジャックと CSRF が成立する。利用者が悪意あるサイトを訪れると /ws/shell/{host} や /ws/exec を開かされ、未クォートのサービスパラメータや PUT /api/console/file と組み合わせて、管理下の全ホストでコマンドを実行される。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> 1.22.0 以降へ更新する。更新までは Web UI を外部に公開せず、管理用ブラウザから不要なサイトを開かない。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136184">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>
