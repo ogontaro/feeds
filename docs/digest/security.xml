@@ -4,11 +4,25 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Fri, 11 Dec 2026 05:58:49 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 23:42:26 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[今週中] Vite の出力エンコーディング不備で未認証のリモートコード実行]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-140097.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-140097.html#2026-12-11T23:42:26.470Z</guid>
+            <pubDate>Fri, 11 Dec 2026 23:42:26 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Vite の出力エンコーディング不備で未認証のリモートコード実行</h3>
+<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-12-11 付けで追加され、実際の悪用が確認されている。EPSS 0.023。Vite は自宅インフラの構成には含まれないため、KEV だが該当なしとして今週中とした。</p>
+<p>Vite に出力のエンコーディング／エスケープ不備があり、未認証のリモート攻撃者が細工したモジュール識別子を介してコードを注入できる。攻撃が成功すると任意コード実行に至る。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、Vite を使うビルド環境や開発サーバーを更新する。該当する構成がなければ対応は不要。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-140097">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[監視] JetBrains TeamCity On-Premises の認可バイパスでビルドエージェントを乗っ取られる]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-136858.html</link>
@@ -832,20 +846,6 @@
 <p>Mitel MiCollab の AWV コンポーネントに、ファイル種別の検証不備がある。認証されていない攻撃者が、任意のファイルをアップロードできる。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、CISA KEV の推奨に従って緩和策を適用する。</p>
 <p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133275">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] HPE Networking の Web 管理インターフェースに認証バイパス（CVSS 9.8）]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-133971.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-133971.html#2026-11-26T03:39:46.600Z</guid>
-            <pubDate>Thu, 26 Nov 2026 03:39:46 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>HPE Networking の Web 管理インターフェースに認証バイパス（CVSS 9.8）</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.8 の Critical。EPSS は入力に無く、CISA KEV への追加も無い。ネットワーク機器の管理インターフェースとして広く使われる製品のため監視とする。自宅インフラの構成に該当製品は無い。</p>
-<p>HPE Networking 製品の Web 管理インターフェースに、認証バイパスの脆弱性がある（CVSS 9.8）。入力ではアドバイザリ本文が途中までしか取得できておらず、影響する製品とバージョンは GitHub Advisory で確認する必要がある。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> GitHub Advisory（GHSA-52gc-235f-mr49）で影響製品・修正版を確認し、該当する機器があれば更新する。更新までは管理インターフェースを外部に公開しない。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-52gc-235f-mr49">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>
