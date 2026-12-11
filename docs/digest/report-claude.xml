@@ -4,11 +4,49 @@
         <title>Claude 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Claude 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Thu, 10 Dec 2026 10:15:09 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 11:29:41 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Claude 日次レポート 2026-12-11]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-11.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-11.html</guid>
+            <pubDate>Fri, 11 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>Claude / Claude Code（2 本）</h2>
+<section class="item">
+<h3>Claude Code v2.1.345 の主要アップデート — Claude Duet 連携とワークフロー再開</h3>
+<p>失敗・停止したワークフローを <code>/workflows</code> の <code>p</code> で再開でき、完了済みのエージェントを再実行せずに済むようになりました。あわせて Claude Duet からのセッション開始、auto モードの承認見直し、更新前に確認したい破壊的変更まで一本にまとまっており、アップデート可否の判断材料になります。changelog の個別項目を追うより、まずこの記事で全体像と注意点を押さえるのが早いです。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/20261211-cc-updates-v2-1-345/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code に「無料です」「手数料はかかりません」を調べずに言わせない Stop フック</h3>
+<p>「無料です」「手数料はかかりません」といった金銭条件を、調べずに言い切るのを返答直前に止める Stop フックの実装記事です。筆者はそれを信じて2回続けて実際に損をしたという実例付きで、フックで「未検証の断定」を機械的にブロックする型が学べます。金額に限らず、根拠が必要な主張全般に流用できるハーネス側の作り方として読む価値があります。</p>
+<p class="links"><a href="https://qiita.com/ai_ops_memo/items/2d5169ab7d7f44c16bb3">記事を読む</a></p>
+</section>
+<h2>新ツール・サブスク（2 本）</h2>
+<section class="item">
+<h3>Claude Code・Cursor・Cline で AI 動画生成を呼ぶ OSS MCP サーバー</h3>
+<p>AI 動画生成を Claude Code / Cursor / Cline から呼び出すオープンソース MCP サーバーの紹介です。720p/1080p のレンダリングに 45〜180 秒かかる一方、多くの MCP ホストは約 60 秒で stdio のツール呼び出しを打ち切り、二重課金の罠もある——テキスト向けツールの前提が通用しない点を具体的に挙げています。長時間かかる処理を MCP ツールにするときの非同期化とタイムアウト対策を考える教材になります。</p>
+<p class="links"><a href="https://dev.to/wyun100/generate-ai-videos-inside-claude-code-cursor-cline-with-one-open-source-mcp-server-495m">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fwyun100%2Fgenerate-ai-videos-inside-claude-code-cursor-cline-with-one-open-source-mcp-server-495m">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>AEL — 仕様とコードの整合性を機械的に検証するエージェント向け設計仕様言語</h3>
+<p>AEL（Agentic Engineering Language）を薦めるポストで、<code>.ael/</code> に仕様を書き、<code>impl.Bind</code> でコードに紐づけ、<code>ael check</code> で食い違いをエラーにし、エージェントは編集前に <code>ael contract &lt;ファイル&gt;</code> で守るべき制約を確認できる、という流れが具体的に説明されています。Markdown の仕様書がコードから乖離していく問題に対して、仕様を「コードと一緒に検証される設計の真実」として扱う発想は、Spec-Driven Development を試す際の比較対象になります。</p>
+<ul>
+<li><a href="https://x.com/cu30rry_/status/2131316055976911052">@cu30rry_ のポスト</a></li>
+<li><a href="https://ael.sh">リンク先を読む</a></li>
+</ul>
+</section>
+<h2>AI 開発トレンド（1 本）</h2>
+<section class="item">
+<h3>Orca で AI エージェントの並列作業を 1 画面にまとめる</h3>
+<p>Claude Code や Codex を worktree で並列に動かすと、どれが終わったか追えなくなる——この課題に対して、Orca で複数エージェントの作業を 1 画面にまとめる方法を、統括役・監視役・ワーカーの3階層で回す Orca Bots の運用例として紹介しています。並列エージェントは「動かす」より「状態を把握して収束させる」方が難しく、その運用の型が具体的に学べます。自前の並列実行を組む前の比較対象として読めます。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/orca-parallel-ai-agents-bots/">記事を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Claude 日次レポート 2026-12-10]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-10.html</link>
@@ -1214,45 +1252,6 @@
 <h3>gVisor などエージェント基盤 OSS が CNCF へ</h3>
 <p>Anthropic や OpenAI も使うコード実行サンドボックス gVisor が、エージェント基盤の OSS 群とともに CNCF へ寄贈される。エージェントの隔離方式が単一ベンダー主導ではなくコミュニティ主導の標準へ寄っていく流れは、自前の Kubernetes クラスタでエージェントを走らせる際のサンドボックス選定に効いてくる。Kubernetes の次の定番を作れるか、という視点でも読める。</p>
 <p class="links"><a href="https://thenewstack.io/gvisor-cncf-kubernetes-open-source/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Fgvisor-cncf-kubernetes-open-source%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Claude 日次レポート 2026-11-06]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-06.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-06.html</guid>
-            <pubDate>Fri, 06 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>Claude / Claude Code（4 本）</h2>
-<section class="item">
-<h3>Claude Code プラグインは入力前に何を実行するか — 公開プラグイン2,688件の調査</h3>
-<p>公開されている Claude Code プラグイン2,688件を実際に開き、インストール前に何が動くかを調べた記事。SessionStart フックや、バージョン番号を付けずに npx/uvx から起動する MCP サーバーは、こちらが1文字も入力する前にコードを実行する。プラグインはユーザー権限で任意コードを動かし得るため、導入前に hooks/hooks.json・.mcp.json・bin/ を見る確認をそのまま習慣にできる。</p>
-<p class="links"><a href="https://dev.to/adrian2016/what-a-claude-code-plugin-runs-before-you-type-we-read-2688-public-plugins-4agn">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fadrian2016%2Fwhat-a-claude-code-plugin-runs-before-you-type-we-read-2688-public-plugins-4agn">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Anthropic のメールアドレス漏えい修正、23通りの検証で8通りがすり抜け</h3>
-<p>Claude Code が利用者のメールアドレスを漏らす問題への Anthropic の修正は171行の正規表現で、報告された形は塞ぐが同種の8形態は素通りする、と実際に23回動かして確かめた記事。原因は Claude Code がサインイン中のアカウントのメールをモデルのコンテキストに渡し、モデルが利用者を特定できてしまうことにある。メモリや CLAUDE.md に方針を書くだけでは防げないという報告もあり、エージェントに何を渡しているかを自分で把握しておきたい。</p>
-<p class="links"><a href="https://dev.to/frankchu/8-leaks-pass-anthropics-23-test-email-fix-2e66">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Ffrankchu%2F8-leaks-pass-anthropics-23-test-email-fix-2e66">Google 翻訳で全文を読む</a></p>
-<ul>
-<li><a href="https://x.com/kojirofukazawa/status/2118169856839397460">@kojirofukazawa のポスト</a></li>
-</ul>
-</section>
-<section class="item">
-<h3>Claude Code のコミット前フックで TruffleHog を走らせ、シークレット入りのコミットを止める</h3>
-<p>Claude Code のようなエージェントは変更からコミットまで自分で進めるため、API キーを直書きしたまま履歴に入れてしまう事故が起きやすい。コミット前に TruffleHog を走らせるフックを入れれば、ファイルを消しても残る Git 履歴への混入を入口で止められる。エージェントにコミット権を渡すなら、先に入れておきたいガードレール。</p>
-<p class="links"><a href="https://qiita.com/CircleCIJapan/items/00c07ba3c040a8d2e84d">記事を読む</a></p>
-</section>
-<section class="item">
-<h3>Claude Code のバックグラウンドサブエージェント、状態更新のコストが約99%減</h3>
-<p>動いているサブエージェントは30秒ごとにステータス行を更新し、そのたびに会話全体を読み直していた。これが Haiku 5.5 の短いメモからステータスを書く方式になり、更新1回あたりのコストが約99%減った。サブエージェント本体のモデルは変わらないため、並行実行を多用して使用量上限に悩む人ほど効果が大きい。</p>
-<ul>
-<li><a href="https://x.com/hokazuya/status/2118141820626706792">@hokazuya のポスト</a></li>
-</ul>
-</section>
-<h2>新ツール・サブスク（1 本）</h2>
-<section class="item">
-<h3>Raindrop — プロンプトやモデルの変更でエージェントの何が壊れるかをシミュレーションする</h3>
-<p>エージェントのプロンプトを書き換えたり、モデルを差し替えたり、ツールを足したりしたときに、ほかに何が変わる・壊れるかをシミュレーションで先に検出するツール。プロンプトとモデルの変更は回帰テストが難しく、影響が本番で初めて出がちなので、変更前の検証を仕組みにできるかが焦点になる。エージェントの評価を属人的な試行にしないための選択肢として押さえておきたい。</p>
-<p class="links"><a href="https://thenewstack.io/raindrop-simulations-ai-agents/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Fraindrop-simulations-ai-agents%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

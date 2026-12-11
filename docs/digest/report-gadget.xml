@@ -4,11 +4,29 @@
         <title>ガジェット 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>ガジェット 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Thu, 10 Dec 2026 10:35:45 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 11:49:43 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[ガジェット 日次レポート 2026-12-11]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-12-11.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/gadget/2026-12-11.html</guid>
+            <pubDate>Fri, 11 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 2 本</h2>
+<section class="item">
+<h3>Google、Gemini 搭載スマートグラスを投入——Meta Ray-Ban に正面から挑む</h3>
+<p>Google が Gemini を組み込んだスマートグラスを打ち出し、Meta の Ray-Ban グラスとぶつかる構図になった。スマートグラス市場の選択肢が増える転換点になりうる発表で、価格や提供範囲の続報を追う価値がある。</p>
+<p class="links"><a href="https://adaderana.lk/news/253154">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fadaderana.lk%2Fnews%2F253154">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Samsung、スマートグラス販売を開始——競合より5年遅れ、供給はごく限定</h3>
+<p>Samsung がスマートグラスの販売にようやく着手した。競合より5年遅い立ち上がりで、しかも入手できる範囲はごく限られているとされ、後発がどこまで市場に入り込めるのかを測る最初の材料になる。</p>
+<p class="links"><a href="https://samsungmagazine.eu/en/2026/12/11/samsung-intelligent-eyewear-available/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fsamsungmagazine.eu%2Fen%2F2026%2F12%2F11%2Fsamsung-intelligent-eyewear-available%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[ガジェット 日次レポート 2026-12-10]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-12-10.html</link>
@@ -377,19 +395,6 @@
 <li><a href="https://www.t3.com/tech/vr/samsungs-intelligent-eyewear-smart-glasses-get-a-pre-order-date-and-you-only-have-to-wait-one-more-week-until-you-can-book-your-android-xr-pair">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.t3.com%2Ftech%2Fvr%2Fsamsungs-intelligent-eyewear-smart-glasses-get-a-pre-order-date-and-you-only-have-to-wait-one-more-week-until-you-can-book-your-android-xr-pair">Google 翻訳で全文を読む</a></li>
 <li><a href="https://ua.news/en/dovkolo-svitu/gentle-monster-ogolosila-grudnevii-zapusk-okuliariv-android-xr-engadget">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fua.news%2Fen%2Fdovkolo-svitu%2Fgentle-monster-ogolosila-grudnevii-zapusk-okuliariv-android-xr-engadget">Google 翻訳で全文を読む</a></li>
 </ul>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[ガジェット 日次レポート 2026-11-06]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-11-06.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/gadget/2026-11-06.html</guid>
-            <pubDate>Fri, 06 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
-<section class="item">
-<h3>Warby Parker、スマートグラス予約開始日を 11 月 12 日に決定</h3>
-<p>Warby Parker が自社スマートグラスの予約受付を 11 月 12 日に開始すると明らかにした。同社は Google の Android XR 眼鏡のパートナーであり、具体的な日付が出たことで Android XR 端末が発表段階から購入段階へ移る最初の事例のひとつになる。Meta Ray-Ban Display が先行するスマートグラス市場で、Android XR 陣営が実際にどの価格・機能で投入してくるかを見極める材料になる。</p>
-<p class="links"><a href="https://mezha.net/eng/news/mezha-bef3d8885a31ca155b276584_warby_parker_says/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fmezha.net%2Feng%2Fnews%2Fmezha-bef3d8885a31ca155b276584_warby_parker_says%2F">Google 翻訳で全文を読む</a></p>
-</section>
 ]]></content:encoded>
         </item>
     </channel>

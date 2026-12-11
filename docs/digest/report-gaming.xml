@@ -4,11 +4,29 @@
         <title>ゲーム環境 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>ゲーム環境 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Thu, 10 Dec 2026 10:43:39 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 11:57:49 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[ゲーム環境 日次レポート 2026-12-11]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-11.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-11.html</guid>
+            <pubDate>Fri, 11 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 2 本</h2>
+<section class="item">
+<h3>PPSSPP 2.0 がリリース、XMB 完全対応と多数の新規プレイ可能タイトル</h3>
+<p>PSP エミュレータの PPSSPP がついに 2.0 に到達した。PSP 本体の UI である XMB への完全対応に加え、動くようになったタイトルがまとまった範囲で増えている。Steam Deck で PSP ソフトを持ち込んでいる人にとっては、手持ちのタイトルの動作状況と設定を見直す良い区切りになるリリースだ。</p>
+<p class="links"><a href="https://steamdeckhq.com/news/ppsspp-2-0-releases-with-full-xmb-support/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fsteamdeckhq.com%2Fnews%2Fppsspp-2-0-releases-with-full-xmb-support%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Unifideck の最新アップデートで EA Store 対応、Game Mode から直接 EA ゲームをダウンロード可能に</h3>
+<p>Steam 以外のストアを Steam Deck に統合する Unifideck が、EA Store に対応した。デスクトップモードに切り替えずに Game Mode のまま EA のゲームを取得できるようになるため、複数ストアを 1 台で回している自宅の環境では導線を整理し直す材料になる。</p>
+<p class="links"><a href="https://steamdeckhq.com/news/unifidecks-newest-update-adds-ea-store-support/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fsteamdeckhq.com%2Fnews%2Funifidecks-newest-update-adds-ea-store-support%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[ゲーム環境 日次レポート 2026-12-10]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-10.html</link>
@@ -585,19 +603,6 @@
 <h3>Epic Games ランチャーの Linux 対応、対象ディストロの方針が明らかに</h3>
 <p>Linux 対応の Epic Games Launcher プレビューが出たことを受け、Epic Games がどのディストリビューションを対象にする予定かを説明した。SteamOS を含む Linux 環境で Epic のタイトルを動かせるかは、自宅のゲーム環境をどう組むかを決める材料になる。まだプレビュー段階なので、実際に導入する前に自分のディストロが対象に入っているかを記事で確認しておきたい。</p>
 <p class="links"><a href="https://www.gamingonlinux.com/2026/11/epic-games-comments-on-planned-linux-distribution-support/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.gamingonlinux.com%2F2026%2F11%2Fepic-games-comments-on-planned-linux-distribution-support%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[ゲーム環境 日次レポート 2026-11-06]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-06.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-06.html</guid>
-            <pubDate>Fri, 06 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
-<section class="item">
-<h3>GOG Galaxy、2027年にLinux完全対応へ</h3>
-<p>GOG が初の GOG Showcase で、2027 年に GOG Galaxy を Linux で完全サポートすると明言した。Linux 上では GOG のゲーム自体は動かせても、Galaxy クライアントのライブラリ管理やクラウドセーブをネイティブに使う手段は限られており、SteamOS 系の携帯機や HTPC を中心に組んでいる環境では待望の発表といえる。ただし現時点で示されたのは時期だけで、対応ディストリビューションや機能範囲は不明なため、買い替えの判断材料としては「2027 年に向けた前提が一つ揃った」程度に留めて読むのがよい。</p>
-<p class="links"><a href="https://www.gamingonlinux.com/2026/11/a-new-gog-galaxy-is-coming-in-2027-with-full-linux-support/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.gamingonlinux.com%2F2026%2F11%2Fa-new-gog-galaxy-is-coming-in-2027-with-full-linux-support%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

@@ -4,11 +4,47 @@
         <title>AWS 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>AWS 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Thu, 10 Dec 2026 10:32:33 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 11:47:07 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[AWS 日次レポート 2026-12-11]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-11.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-11.html</guid>
+            <pubDate>Fri, 11 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 5 本</h2>
+<section class="item">
+<h3>VPC フローログに EKS の Pod 名とラベルを記録できるようになった</h3>
+<p>VPC フローログに、通信した EKS の Pod 名とラベルが残せるようになりました。どの Pod がどこへ通信したかをログ側から辿れるので、ネットワーク障害の切り分けや侵害時の調査が一段と楽になります。EKS Auto Mode で VPC 外への通信に Pod 名を記録するには SNAT を無効にする必要があるという落とし穴も実際に検証されており、有効化前に読んでおきたい内容です。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/202612-vpc-flow-logs-eks-metadata/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Karpenter と Kueue が CapacityBuffers で統合、ノードの空きを見てワークロード投入を判断</h3>
+<p>Kueue が Karpenter の CapacityBuffers と統合され、ノードがどれだけ稼働しているか・確保できそうかを踏まえてバッチや AI/ML ワークロードの実行タイミングを決められるようになりました。Pod の Pending 放置や、実は不要だったノード追加を抑えられるのが要点です。GPU ジョブを EKS で回すときのスケジューリングとコストの両方に効く変更なので、Karpenter を使っているなら追っておきたい話題です。</p>
+<ul>
+<li><a href="https://x.com/kahirokunn/status/2131191365904343514">@kahirokunn のポスト</a></li>
+<li><a href="https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fkubernetes.io%2Fblog%2F2026%2F12%2F08%2Fkueue-karpenter-capacitybuffers%2F">Google 翻訳で全文を読む</a></li>
+</ul>
+</section>
+<section class="item">
+<h3>Amazon Bedrock の「data retention mode &#39;default&#39; is not available for this model」を回避する</h3>
+<p>Bedrock で Claude Fable を呼び出すと <code>ValidationException</code> になる原因と対処を整理した記事です。モデルごとに選べるデータ保持モードが異なるため、既存の呼び出し設定のままだと踏みやすい罠で、原因がエラーメッセージからは分かりにくいのが厄介です。モデルを切り替える前や検証の初日に読んでおくと、原因調査で時間を溶かさずに済みます。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/tsnote-bedrock-change-data-retention-mode/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Jamf が Bedrock AgentCore で本番運用するエージェントの構成</h3>
+<p>Jamf が Apple デバイス群を自然言語で照会できるエージェントを、Amazon Bedrock・Strands Agents SDK・AgentCore で構築し本番までスケールさせた経緯の解説です。マルチテナントのセキュリティと可観測性まで踏み込んでおり、AgentCore を実運用に置くときの設計判断の材料になります。エージェントの外側をどう固めるかの実例として読む価値があります。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fhow-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>AgentCore の continuous insights でエージェントの失敗を継続的に追跡する</h3>
+<p>Amazon Bedrock AgentCore に、繰り返し起きるエージェントの失敗を継続的に追跡する continuous insights が加わりました。失敗を安定した ID を持つ名前付きのインサイトとしてまとめるので、どの問題が再発しているか、プロンプト・ツール・モデルの変更で直ったかを確認できます。エージェント運用の改善ループを回す土台になる機能で、評価と改善を属人的にやっているなら押さえておきたいところです。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Ftrack-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[AWS 日次レポート 2026-12-10]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-10.html</link>
@@ -889,39 +925,6 @@
 <h3>EKS のサービスリンクロールに ResourceOptimizer 系のマネージドポリシーが追加</h3>
 <p>EKS のサービスリンクロールが、新たに追加された AmazonEKSResourceOptimizerClusterPolicy と AmazonEKSResourceOptimizerPolicy を、クラスタのアクセスエントリに対して付与・剥奪できるようになった。ResourceOptimizer という名前のマネージドポリシーが先にドキュメントへ現れた形で、EKS 側のリソース最適化機能が入ってくる前提の動きと見られる。アクセスエントリを IaC で管理しているなら、新しいポリシーを既存の権限設計にどう位置づけるかを先に確認しておきたい。</p>
 <p class="links"><a href="https://docs.aws.amazon.com/eks/latest/userguide/security-iam-awsmanpol.html">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdocs.aws.amazon.com%2Feks%2Flatest%2Fuserguide%2Fsecurity-iam-awsmanpol.html">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[AWS 日次レポート 2026-11-06]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-06.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-06.html</guid>
-            <pubDate>Fri, 06 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 5 本</h2>
-<section class="item">
-<h3>Amazon Bedrock AgentCore の Web Answer が一般提供に</h3>
-<p>検索・取得・要約・引用のパイプラインを自前で組まなくても、1 回の呼び出しで出典付きの回答が返るマネージドツールです。AgentCore Gateway にぶら下げればエージェントのツールとしてそのまま使えるので、エージェントに「根拠のある最新情報で答える」能力を足すときの実装コストが大きく下がります。既存の Web Search の上に作られている点も含め、エージェントのツール構成をどう組むかの判断材料になります。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/getting-started-with-web-answer-on-amazon-bedrock-agentcore/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fgetting-started-with-web-answer-on-amazon-bedrock-agentcore%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>TUI が 100 チーム超の脅威モデリングを Amazon Bedrock でスケールさせた方法</h3>
-<p>100 を超えるプロダクトチームの脅威モデリングを、Bedrock と Bedrock AgentCore 上の AI で回す仕組みをどう作ったかの事例です。脅威モデリングの所要時間を最大 70% 削減しつつ、セキュリティ基準の適用を揃えられたとしています。セキュリティレビューを人手のボトルネックにせず標準化する、というプラットフォーム側の設計として参考になります。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/architecture/how-tui-scales-threat-modeling-for-100-teams-with-amazon-bedrock/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Farchitecture%2Fhow-tui-scales-threat-modeling-for-100-teams-with-amazon-bedrock%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Amazon SageMaker AI で商品ページの品質を評価する Amazon Marketplace の仕組み</h3>
-<p>商品ページを 1 枚のスナップショットとして描画し、視覚言語モデルと OCR の可読性シグナルを CatBoost で統合して品質を採点、その判断を SHAP で「次に直すべき点」に変換して販売者へ返しています。生成 AI を評価に使うときに問題になりがちな「なぜその判定か」を説明可能な形で出しているのが要点です。コンテンツや出力の品質を大規模に採点するパイプラインを設計するときの型として読めます。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/how-amazon-marketplace-evaluates-content-quality-with-amazon-sagemaker-ai/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fhow-amazon-marketplace-evaluates-content-quality-with-amazon-sagemaker-ai%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Amazon OpenSearch Service の最適化エンジンがエージェントトレースに対応</h3>
-<p>OpenTelemetry のトレースを取り込み、ログと同じ場所でエージェントのセッションを最初から最後まで追えるようになりました。スパンイベントやスパンリンク、プロンプトまでマッピングされるため、どのステップで失敗・遅延したのかをツールをまたいで探さずに済みます。エージェントの挙動を OTel 前提で可観測にしていく流れの中での選択肢として押さえておきたい変更です。</p>
-<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-opensearch-service-support-traces">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Famazon-opensearch-service-support-traces">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Amazon DynamoDB が S3 からの一括書き込み(bulk put items)に対応</h3>
-<p>S3 にあるデータを既存の DynamoDB テーブルへ書き込むマネージド機能が一般提供になりました。これまで自前のパイプラインとテーブルキャパシティの管理が必要だった取り込みを、既存ワークロードに影響を与えずに実行できるとしています。日次バッチやバックフィルのために Glue や Lambda を組み合わせていた構成は、置き換えられるか検討する価値があります。</p>
-<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-dynamodb-now-supports-bulk-put-items/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Famazon-dynamodb-now-supports-bulk-put-items%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

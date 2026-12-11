@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AWS 日次レポート 2026-12-11</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>AWS 日次レポート 2026-12-11</h1>
+<article class="report"><h2>今日の 5 本</h2>
+<section class="item">
+<h3>VPC フローログに EKS の Pod 名とラベルを記録できるようになった</h3>
+<p>VPC フローログに、通信した EKS の Pod 名とラベルが残せるようになりました。どの Pod がどこへ通信したかをログ側から辿れるので、ネットワーク障害の切り分けや侵害時の調査が一段と楽になります。EKS Auto Mode で VPC 外への通信に Pod 名を記録するには SNAT を無効にする必要があるという落とし穴も実際に検証されており、有効化前に読んでおきたい内容です。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/202612-vpc-flow-logs-eks-metadata/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Karpenter と Kueue が CapacityBuffers で統合、ノードの空きを見てワークロード投入を判断</h3>
+<p>Kueue が Karpenter の CapacityBuffers と統合され、ノードがどれだけ稼働しているか・確保できそうかを踏まえてバッチや AI/ML ワークロードの実行タイミングを決められるようになりました。Pod の Pending 放置や、実は不要だったノード追加を抑えられるのが要点です。GPU ジョブを EKS で回すときのスケジューリングとコストの両方に効く変更なので、Karpenter を使っているなら追っておきたい話題です。</p>
+<ul>
+<li><a href="https://x.com/kahirokunn/status/2131191365904343514">@kahirokunn のポスト</a></li>
+<li><a href="https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fkubernetes.io%2Fblog%2F2026%2F12%2F08%2Fkueue-karpenter-capacitybuffers%2F">Google 翻訳で全文を読む</a></li>
+</ul>
+</section>
+<section class="item">
+<h3>Amazon Bedrock の「data retention mode &#39;default&#39; is not available for this model」を回避する</h3>
+<p>Bedrock で Claude Fable を呼び出すと <code>ValidationException</code> になる原因と対処を整理した記事です。モデルごとに選べるデータ保持モードが異なるため、既存の呼び出し設定のままだと踏みやすい罠で、原因がエラーメッセージからは分かりにくいのが厄介です。モデルを切り替える前や検証の初日に読んでおくと、原因調査で時間を溶かさずに済みます。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/tsnote-bedrock-change-data-retention-mode/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Jamf が Bedrock AgentCore で本番運用するエージェントの構成</h3>
+<p>Jamf が Apple デバイス群を自然言語で照会できるエージェントを、Amazon Bedrock・Strands Agents SDK・AgentCore で構築し本番までスケールさせた経緯の解説です。マルチテナントのセキュリティと可観測性まで踏み込んでおり、AgentCore を実運用に置くときの設計判断の材料になります。エージェントの外側をどう固めるかの実例として読む価値があります。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fhow-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>AgentCore の continuous insights でエージェントの失敗を継続的に追跡する</h3>
+<p>Amazon Bedrock AgentCore に、繰り返し起きるエージェントの失敗を継続的に追跡する continuous insights が加わりました。失敗を安定した ID を持つ名前付きのインサイトとしてまとめるので、どの問題が再発しているか、プロンプト・ツール・モデルの変更で直ったかを確認できます。エージェント運用の改善ループを回す土台になる機能で、評価と改善を属人的にやっているなら押さえておきたいところです。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Ftrack-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore%2F">Google 翻訳で全文を読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>
