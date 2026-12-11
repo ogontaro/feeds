@@ -4,11 +4,67 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Thu, 10 Dec 2026 09:50:37 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 05:58:49 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[監視] JetBrains TeamCity On-Premises の認可バイパスでビルドエージェントを乗っ取られる]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-136858.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-136858.html#2026-12-11T05:58:49.255Z</guid>
+            <pubDate>Fri, 11 Dec 2026 05:58:49 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>JetBrains TeamCity On-Premises の認可バイパスでビルドエージェントを乗っ取られる</h3>
+<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-10 追加され、実際の悪用が確認されている。EPSS 0.017、CVSS は入力になし。自宅インフラの構成に TeamCity は含まれないため「今週中」とする。</p>
+<p>ビルドエージェント登録時の認可バイパスにより、未認証のリモート攻撃者が正規のビルドエージェントになりすまして乗っ取ることができる。乗っ取られるとビルドの傍受、ビルドシークレットへのアクセス、ビルド結果や成果物の改ざんが可能になる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認して適用する。KEV の推奨に従い、ベンダー手順の緩和策も併せて適用する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136858">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Fortinet FortiAnalyzer / FortiManager の認証不備で管理者コマンドを実行される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-147577.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-147577.html#2026-12-11T05:58:49.255Z</guid>
+            <pubDate>Fri, 11 Dec 2026 05:58:49 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Fortinet FortiAnalyzer / FortiManager の認証不備で管理者コマンドを実行される</h3>
+<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-10 追加され、実際の悪用が確認されている。EPSS 0.010、CVSS は入力になし。自宅インフラの構成に該当製品は無いため「今週中」とする。</p>
+<p>認証不備により、未認証の攻撃者が細工した HTTP または HTTPS リクエストを送るだけで、影響を受ける機器上で管理者コマンドを実行できる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認して適用する。KEV の推奨に従い、ベンダー手順の緩和策も併せて適用する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-147577">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Palo Alto PAN-OS の SAML 署名検証不備でサービス拒否や内部サービスへの不正リクエストを引き起こされる]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-0342.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-0342.html#2026-12-11T05:58:49.255Z</guid>
+            <pubDate>Fri, 11 Dec 2026 05:58:49 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Palo Alto PAN-OS の SAML 署名検証不備でサービス拒否や内部サービスへの不正リクエストを引き起こされる</h3>
+<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-10 追加され、実際の悪用が確認されている。EPSS 0.004、CVSS は入力になし。自宅インフラの構成に PAN-OS は含まれないため「今週中」とする。</p>
+<p>SAML 認証における暗号署名の検証不備により、未認証の攻撃者がファイアウォールをサービス拒否状態にしたり、影響を受けるファイアウォールから内部サービスへ不正なリクエストを送らせたりできる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認して適用する。KEV の推奨に従い、ベンダー手順の緩和策も併せて適用する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-0342">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Windows IIS のパス等価解決の不備で未認証のリモートコード実行をされる]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-105519.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-105519.html#2026-12-11T05:58:49.255Z</guid>
+            <pubDate>Fri, 11 Dec 2026 05:58:49 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Windows IIS のパス等価解決の不備で未認証のリモートコード実行をされる</h3>
+<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-10 追加され、実際の悪用が確認されている。EPSS と CVSS は入力になし。自宅インフラの構成に IIS は含まれないため「今週中」とする。</p>
+<p>IIS のパス等価解決の不備により、未認証の攻撃者がネットワーク経由でコードを実行できる。悪用には、保護対象エンドポイントで ASP.NET Forms 認証と構成ベースのアクセス制限を使っているアプリケーションが必要とされる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認して適用する。KEV の推奨に従い、ベンダー手順の緩和策も併せて適用する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-105519">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[監視] Google Chrome の複数コンポーネントに Critical な use-after-free、159.0.8154.58 で修正]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-148083.html</link>
@@ -790,62 +846,6 @@
 <p>HPE Networking 製品の Web 管理インターフェースに、認証バイパスの脆弱性がある（CVSS 9.8）。入力ではアドバイザリ本文が途中までしか取得できておらず、影響する製品とバージョンは GitHub Advisory で確認する必要がある。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> GitHub Advisory（GHSA-52gc-235f-mr49）で影響製品・修正版を確認し、該当する機器があれば更新する。更新までは管理インターフェースを外部に公開しない。</p>
 <p class="links"><a href="https://github.com/advisories/GHSA-52gc-235f-mr49">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] HPE Networking の Web 管理インターフェースにコマンドインジェクション（CVSS 9.8）]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-133973.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-133973.html#2026-11-26T03:39:46.600Z</guid>
-            <pubDate>Thu, 26 Nov 2026 03:39:46 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>HPE Networking の Web 管理インターフェースにコマンドインジェクション（CVSS 9.8）</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.8 の Critical。EPSS は入力に無く、CISA KEV への追加も無い。ネットワーク機器の管理インターフェースとして広く使われる製品のため監視とする。自宅インフラの構成に該当製品は無い。</p>
-<p>HPE Networking 製品の Web ベース管理インターフェースに、コマンドインジェクションの脆弱性がある（CVSS 9.8）。入力ではアドバイザリ本文が途中までしか取得できておらず、影響する製品とバージョンは GitHub Advisory で確認する必要がある。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> GitHub Advisory（GHSA-fg38-qc74-cfhj）で影響製品・修正版を確認し、該当する機器があれば更新する。更新までは管理インターフェースを外部に公開しない。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-fg38-qc74-cfhj">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] HPE Networking でネットワークアクセスを持つ攻撃者に防御をバイパスされる（CVSS 9.8）]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-133972.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-133972.html#2026-11-26T03:39:46.600Z</guid>
-            <pubDate>Thu, 26 Nov 2026 03:39:46 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>HPE Networking でネットワークアクセスを持つ攻撃者に防御をバイパスされる（CVSS 9.8）</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.8 の Critical。EPSS は入力に無く、CISA KEV への追加も無い。ネットワーク機器として広く使われる製品のため監視とする。自宅インフラの構成に該当製品は無い。</p>
-<p>HPE Networking 製品のシステム機能に、ネットワークアクセスを持つ攻撃者が防御をバイパスできる脆弱性がある（CVSS 9.8）。入力ではアドバイザリ本文が途中までしか取得できておらず、影響する製品とバージョンは GitHub Advisory で確認する必要がある。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> GitHub Advisory（GHSA-5xxr-mwh2-rxrh）で影響製品・修正版を確認し、該当する機器があれば更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-5xxr-mwh2-rxrh">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] Juniper Session Smart Conductor / Router の OS コマンドインジェクションで root 権限の任意コマンド実行を許す]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-103406.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-103406.html#2026-11-25T19:24:11.612Z</guid>
-            <pubDate>Wed, 25 Nov 2026 19:24:11 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Juniper Session Smart Conductor / Router の OS コマンドインジェクションで root 権限の任意コマンド実行を許す</h3>
-<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-11-25 追加され、実際の悪用が確認されている。CVSS・EPSS は入力に無い。自宅インフラの構成に該当する製品は無いが、KEV 新規追加のため通知する。</p>
-<p>HPE Juniper Session Smart Conductor と Session Smart Router に OS コマンドインジェクションの脆弱性がある。細工された salt minion ID を介して、リモートの攻撃者が root 権限で任意のコマンドを実行できる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、CISA KEV の推奨に従って緩和策を適用する。該当機器を管理している場合は、外部から管理インターフェースに到達できないようにする。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-103406">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] EOL の Idunno AntiCsrf に認証不要の任意コード実行]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-131914.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-131914.html#2026-11-24T23:59:03.758Z</guid>
-            <pubDate>Tue, 24 Nov 2026 23:59:03 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>EOL の Idunno AntiCsrf に認証不要の任意コード実行</h3>
-<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-11-24 追加。ただし EPSS は 0.006（percentile 0.502）と低く、EOL のニッチ製品で自宅インフラにも該当しないため「監視」とする。KEV のため掲載する。</p>
-<p>Idunno AntiCsrf に、信頼できないデータのデシリアライズ（オブジェクトインジェクション）の脆弱性がある。認証なしのリモート攻撃者が任意コードを実行できる。製品は EOL／EoS の可能性があり、ベンダーは使用中止とサポート版への移行を勧めている。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> 使用している場合は直ちに使用を中止し、サポートされている実装へ移行する。使用していなければ対応は不要。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-131914">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>
