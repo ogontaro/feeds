@@ -4,11 +4,39 @@
         <title>AWS 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>AWS 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Fri, 11 Dec 2026 11:47:07 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 12:04:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[AWS 日次レポート 2026-12-12]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-12.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-12.html</guid>
+            <pubDate>Sat, 12 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 3 本</h2>
+<section class="item">
+<h3>OpenAI GPT-6.3 Astra、Amazon Bedrock で一般提供開始</h3>
+<p>Bedrock 上のモデル更新の中でも、コーディングとエージェント用途を正面から狙った旗艦モデルの交代なので、既存のエージェント構成をどのモデルに載せるかを見直す判断材料になります。X でも実務での手応えが早速共有されており、価格を据え置いたまま利用枠が広がったという点は、モデル選定より先にコスト設計へ効いてきます。Bedrock 経由で使う場合は、リージョン展開とクォータの確認を先に済ませておきたいところです。</p>
+<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F12%2Fopenai-gpt-6-3-astra-on-amazon-bedrock%2F">Google 翻訳で全文を読む</a></p>
+<ul>
+<li><a href="https://x.com/y_matsuwitter/status/2131692009484358073">@y_matsuwitter のポスト</a></li>
+<li><a href="https://x.com/hokazuya/status/2131676267464507520">@hokazuya のポスト</a></li>
+<li><a href="https://x.com/oikon48/status/2131678869879198138">@oikon48 のポスト</a></li>
+</ul>
+</section>
+<section class="item">
+<h3>Claude Managed Agents for Amazon Bedrock(プレビュー)</h3>
+<p>Anthropic のエージェントループ自体を AWS のマネージドサービスとして動かせるようになり、モデル呼び出しは自分のアカウントの IAM ロール、ツールは自分で管理する環境、社内システムへは AgentCore Gateway 経由で到達する構成になります。自前でループと実行基盤を持たずに済む代わりに、権限境界とサンドボックスの設計がそのまま導入可否を決めるので、エージェントの権限設計を普段から詰めている読者ほど一次情報として読む価値があります。最初のエージェントを組むまでの手順まで含まれているため、PoC の見積もりにも使えます。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fintroducing-claude-managed-agents-for-amazon-bedrock-preview%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Amazon S3 Vectors がサーバーアクセスログに対応</h3>
+<p>ベクトルバケットとインデックスへの書き込み・クエリを、通常の S3 と同じサーバーアクセスログで追えるようになりました。ログ配信自体は追加料金なしで、保存分だけを払う形なので、RAG 基盤を運用しているときに課題になりがちな「誰がどのインデックスをどれだけ引いているか」の説明にそのまま使えます。監査とコスト按分の両方に効くので、ベクトルストアを選ぶ際の比較軸が一つ増えたと捉えてよいでしょう。</p>
+<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F12%2Famazon-s3-vectors-server-access-logging%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[AWS 日次レポート 2026-12-11]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-11.html</link>
@@ -893,39 +921,6 @@
             <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-08.html</guid>
             <pubDate>Sun, 08 Nov 2026 22:00:00 GMT</pubDate>
             <content:encoded><![CDATA[<p>本日の対象記事はありませんでした</p>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[AWS 日次レポート 2026-11-07]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-07.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-07.html</guid>
-            <pubDate>Sat, 07 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 5 本</h2>
-<section class="item">
-<h3>Moonshot AI の Kimi K3.1 Pro（Highspeed）が Amazon Bedrock で利用可能に</h3>
-<p>Moonshot AI のオープンウェイトモデル Kimi K3.1 Pro（Highspeed）が Bedrock のモデル群に加わった。コーディングや文書処理のようなエージェント用途を想定した、ネイティブにマルチモーダルなモデルで、出力トークン毎秒（OTPS）を高めた高速版とされている。Bedrock 側のセキュリティとガバナンスをそのまま適用したまま、オープンウェイトの選択肢を増やせる点が実務上の意味を持つ。</p>
-<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/moonshot-ai-kimi-k3-1-pro-on-amazon-bedrock">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Fmoonshot-ai-kimi-k3-1-pro-on-amazon-bedrock">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Claude Code を Bedrock AgentCore 上のリモートセッションで動かす構成</h3>
-<p>Claude Code をリモートエージェントとして Amazon Bedrock AgentCore 上で動かす方法。コーディングのタスクごとに自分の AWS アカウント内で独立したセッションを立て、モデル呼び出しはすべて Bedrock 経由にし、結果はレビューしてマージする GitHub の pull request として返す。エージェントに何をどこまで触らせるかを、サンドボックスと権限境界としてどう組むかの具体的な型になっている。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/extend-claude-code-to-remote-sessions-on-amazon-bedrock-agentcore-with-security-controls/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fextend-claude-code-to-remote-sessions-on-amazon-bedrock-agentcore-with-security-controls%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>SageMaker Inference が NVIDIA MIG に対応、1 枚の GPU を区画分割して使えるように</h3>
-<p>SageMaker Inference が NVIDIA Multi-Instance GPU（MIG）に対応し、1 枚の GPU をハードウェア分離された区画に分けて、区画ごとに別のモデルを載せたり、新しいアクセラレータの一部だけを切り出したりできるようになった。API のオプションフィールド 2 つでモデルを区画に割り当てる手順と、旧世代 GPU 1 枚と比較した測定結果が示されている。推論エンドポイントの単価とモデルの詰め込み方を決める際に直接効いてくる。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/sagemaker-inference-now-supports-multi-instance-gpu-to-maximize-gpu-utilization-for-model-endpoints/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fsagemaker-inference-now-supports-multi-instance-gpu-to-maximize-gpu-utilization-for-model-endpoints%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Okta Cross App Access と Bedrock AgentCore でエージェントのアクセスを統制する（Part 2）</h3>
-<p>ユーザーの代わりに動くエージェントについて「どのエージェントが誰のために動けるか」を統制する 2 回目。Bedrock AgentCore Gateway を単一の入口にして Okta の grant を引き換え、Cedar ポリシーで各ツールをエージェントに紐づけ、2 つ目のエージェントは EKS 上で動かし、許可と拒否の判断を AgentCore Observability から CloudWatch で Okta のログと並べて追跡する。エージェントを基盤の利用者として扱うとき、認可の判断をどこに置くかを考える材料になる。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/govern-ai-agent-access-with-okta-cross-app-access-and-amazon-bedrock-agentcore-part-2/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fgovern-ai-agent-access-with-okta-cross-app-access-and-amazon-bedrock-agentcore-part-2%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>EKS のサービスリンクロールに ResourceOptimizer 系のマネージドポリシーが追加</h3>
-<p>EKS のサービスリンクロールが、新たに追加された AmazonEKSResourceOptimizerClusterPolicy と AmazonEKSResourceOptimizerPolicy を、クラスタのアクセスエントリに対して付与・剥奪できるようになった。ResourceOptimizer という名前のマネージドポリシーが先にドキュメントへ現れた形で、EKS 側のリソース最適化機能が入ってくる前提の動きと見られる。アクセスエントリを IaC で管理しているなら、新しいポリシーを既存の権限設計にどう位置づけるかを先に確認しておきたい。</p>
-<p class="links"><a href="https://docs.aws.amazon.com/eks/latest/userguide/security-iam-awsmanpol.html">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdocs.aws.amazon.com%2Feks%2Flatest%2Fuserguide%2Fsecurity-iam-awsmanpol.html">Google 翻訳で全文を読む</a></p>
-</section>
 ]]></content:encoded>
         </item>
     </channel>

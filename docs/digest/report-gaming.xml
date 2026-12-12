@@ -4,11 +4,24 @@
         <title>ゲーム環境 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>ゲーム環境 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Fri, 11 Dec 2026 11:57:49 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 12:14:57 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[ゲーム環境 日次レポート 2026-12-12]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-12.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-12.html</guid>
+            <pubDate>Sat, 12 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
+<section class="item">
+<h3>OpenNOW v1.0.7 リリース、配信の音声・入力まわりの不具合を修正</h3>
+<p>自宅のゲームストリーミングで OpenNOW を使っているなら、更新して損のない内容です。NVIDIA WebRTC の割り当てや Windows デコーダのスケジューリング、送信側の時間が遅れたときの音声復帰、Linux の音声バックログ上限といった、視聴中の音切れや映像の詰まりにつながる修正がまとまっています。Linux の X11 マウスキャプチャと診断情報の出力も改善され、不具合の切り分けがしやすくなります。</p>
+<p class="links"><a href="https://github.com/OpenCloudGaming/OpenNOW/releases/tag/v1.0.7">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FOpenCloudGaming%2FOpenNOW%2Freleases%2Ftag%2Fv1.0.7">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[ゲーム環境 日次レポート 2026-12-11]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-11.html</link>
@@ -580,29 +593,6 @@
 <h3>Steam Frame 向け SteamOS 0.5.8 Beta と SteamVR Beta 2.19.2 が公開</h3>
 <p>Steam Frame 向けの SteamOS が 0.5.8 Beta に上がり、あわせて SteamVR Beta 2.19.2 も配信された。今回は大きな新機能ではなく、細かな粗削りをならす多数の改善が中心とされており、Steam Frame の実機環境が正式版に向けてどこまで整ってきたかを版ごとに追える一次情報になる。Steam Frame の購入を検討しているなら、仕様の確定とは別に、この種のベータの積み上がり方を見ておくと発売時の完成度を判断しやすい。</p>
 <p class="links"><a href="https://www.gamingonlinux.com/2026/11/steamos-0-5-8-beta-for-steam-frame-and-steamvr-beta-2-19-2-released/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.gamingonlinux.com%2F2026%2F11%2Fsteamos-0-5-8-beta-for-steam-frame-and-steamvr-beta-2-19-2-released%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[ゲーム環境 日次レポート 2026-11-07]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-07.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-07.html</guid>
-            <pubDate>Sat, 07 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 3 本</h2>
-<section class="item">
-<h3>Steam Frame 向け SteamOS 0.5.8 ベータ、PC ストリーミングで Room View に対応</h3>
-<p>Steam Frame のベータチャンネル向けに SteamOS 0.5.8 が配信された。PC ストリーミングで Room View が使えるようになり、これまでカメラパススルーを有効にすると隠れていたリモートのデスクトップやゲームシアターを、パススルーしたまま重ねて見られるようになったという。OpenXR の複合現実（MR）に対応した PC VR タイトルにも変更が及んでおり、ヘッドセットを付けたまま周囲と PC の画面を同時に扱う使い方を試している人は、ベータチャンネルに切り替えて挙動を確認する価値がある。</p>
-<p class="links"><a href="https://store.steampowered.com/news/app/4165890/view/694277107352601013">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fstore.steampowered.com%2Fnews%2Fapp%2F4165890%2Fview%2F694277107352601013">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Sunshine の新リリース、Web UI を SPA 化しペアリングの証明書重複を修正</h3>
-<p>自宅ゲームストリーミングのホスト側として使われる Sunshine が新しいリリースを出した。Web UI がシングルページアプリケーションになり、テストとカバレッジも追加されたほか、ペアリング時に重複したクライアント証明書を置き換える修正、Flatpak でコマンドに接頭辞を付けなくて済むようになる変更が入っている。クライアント側の Moonlight や Apollo と組み合わせて常用しているなら、更新後にペアリングと Web UI の操作を一度確認しておきたい。</p>
-<p class="links"><a href="https://github.com/LizardByte/Sunshine/releases/tag/v2026.1106.201906">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FLizardByte%2FSunshine%2Freleases%2Ftag%2Fv2026.1106.201906">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Epic Games ランチャーの Linux 対応、対象ディストロの方針が明らかに</h3>
-<p>Linux 対応の Epic Games Launcher プレビューが出たことを受け、Epic Games がどのディストリビューションを対象にする予定かを説明した。SteamOS を含む Linux 環境で Epic のタイトルを動かせるかは、自宅のゲーム環境をどう組むかを決める材料になる。まだプレビュー段階なので、実際に導入する前に自分のディストロが対象に入っているかを記事で確認しておきたい。</p>
-<p class="links"><a href="https://www.gamingonlinux.com/2026/11/epic-games-comments-on-planned-linux-distribution-support/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.gamingonlinux.com%2F2026%2F11%2Fepic-games-comments-on-planned-linux-distribution-support%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

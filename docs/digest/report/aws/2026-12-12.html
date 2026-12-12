@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AWS 日次レポート 2026-12-12</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>AWS 日次レポート 2026-12-12</h1>
+<article class="report"><h2>今日の 3 本</h2>
+<section class="item">
+<h3>OpenAI GPT-6.3 Astra、Amazon Bedrock で一般提供開始</h3>
+<p>Bedrock 上のモデル更新の中でも、コーディングとエージェント用途を正面から狙った旗艦モデルの交代なので、既存のエージェント構成をどのモデルに載せるかを見直す判断材料になります。X でも実務での手応えが早速共有されており、価格を据え置いたまま利用枠が広がったという点は、モデル選定より先にコスト設計へ効いてきます。Bedrock 経由で使う場合は、リージョン展開とクォータの確認を先に済ませておきたいところです。</p>
+<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F12%2Fopenai-gpt-6-3-astra-on-amazon-bedrock%2F">Google 翻訳で全文を読む</a></p>
+<ul>
+<li><a href="https://x.com/y_matsuwitter/status/2131692009484358073">@y_matsuwitter のポスト</a></li>
+<li><a href="https://x.com/hokazuya/status/2131676267464507520">@hokazuya のポスト</a></li>
+<li><a href="https://x.com/oikon48/status/2131678869879198138">@oikon48 のポスト</a></li>
+</ul>
+</section>
+<section class="item">
+<h3>Claude Managed Agents for Amazon Bedrock(プレビュー)</h3>
+<p>Anthropic のエージェントループ自体を AWS のマネージドサービスとして動かせるようになり、モデル呼び出しは自分のアカウントの IAM ロール、ツールは自分で管理する環境、社内システムへは AgentCore Gateway 経由で到達する構成になります。自前でループと実行基盤を持たずに済む代わりに、権限境界とサンドボックスの設計がそのまま導入可否を決めるので、エージェントの権限設計を普段から詰めている読者ほど一次情報として読む価値があります。最初のエージェントを組むまでの手順まで含まれているため、PoC の見積もりにも使えます。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fintroducing-claude-managed-agents-for-amazon-bedrock-preview%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Amazon S3 Vectors がサーバーアクセスログに対応</h3>
+<p>ベクトルバケットとインデックスへの書き込み・クエリを、通常の S3 と同じサーバーアクセスログで追えるようになりました。ログ配信自体は追加料金なしで、保存分だけを払う形なので、RAG 基盤を運用しているときに課題になりがちな「誰がどのインデックスをどれだけ引いているか」の説明にそのまま使えます。監査とコスト按分の両方に効くので、ベクトルストアを選ぶ際の比較軸が一つ増えたと捉えてよいでしょう。</p>
+<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F12%2Famazon-s3-vectors-server-access-logging%2F">Google 翻訳で全文を読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>
