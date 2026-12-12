@@ -2174,3 +2174,8 @@
 {"date":"2026-12-11T23:42:26.470Z","id":"CVE-2026-150341","kev":false,"reported":false}
 {"date":"2026-12-11T23:42:26.470Z","id":"CVE-2026-56105","kev":false,"reported":false}
 {"date":"2026-12-11T23:42:26.470Z","id":"CVE-2026-132226","kev":false,"reported":false}
+{"date":"2026-12-12T14:56:12.535Z","id":"CVE-2026-147652","kev":false,"reported":false}
+{"date":"2026-12-12T14:56:12.535Z","id":"CVE-2026-150504","kev":false,"reported":false}
+{"date":"2026-12-12T14:56:12.535Z","id":"CVE-2025-8387","kev":false,"reported":false}
+{"date":"2026-12-12T14:56:12.535Z","id":"CVE-2026-150514","kev":false,"reported":false}
+{"date":"2026-12-12T14:56:12.535Z","id":"GHSA-hmvv-g278-4x95","kev":false,"reported":false}
