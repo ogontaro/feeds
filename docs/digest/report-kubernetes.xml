@@ -4,11 +4,27 @@
         <title>Kubernetes 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Kubernetes 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Sat, 12 Dec 2026 11:59:39 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 09:48:44 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Kubernetes 日次レポート 2026-12-13]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-13.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-13.html</guid>
+            <pubDate>Sun, 13 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
+<section class="item">
+<h3>HashiCorp の CI 資格情報漏洩について OpenTofu が公開</h3>
+<p>Terraform と互換の IaC ツールである OpenTofu が、HashiCorp の CI で起きた資格情報の漏洩について公開した記事です。IaC の CI はクラウドやクラスタの強い権限を持つ認証情報を扱うため、Terraform で EKS を管理し Argo CD で自宅クラスタを同期している構成では、CI に置くシークレットと権限の絞り込みを点検する材料になります。ツールチェーンの供給網が、自分で作ったリソースと同じくらい攻撃面になるという視点で読めます。</p>
+<ul>
+<li><a href="https://x.com/azu_re/status/2131568442029621573">@azu_re のポスト</a></li>
+<li><a href="https://opentofu.org/blog/supply-chain-26-12-05/">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fopentofu.org%2Fblog%2Fsupply-chain-26-12-05%2F">Google 翻訳で全文を読む</a></li>
+</ul>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Kubernetes 日次レポート 2026-12-12]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-12.html</link>
@@ -734,24 +750,6 @@
 <h3>Lima v2.3、Windows で追加依存なしに起動、Linux では VMnet を採用</h3>
 <p>CNCF プロジェクトの Lima が v2.3 をリリースし、Windows 上では Host Compute System 経由で追加の依存なしに VM が起動するようになりました。Linux での VMnet 利用とメニュー式 TUI も加わり、開発機で Linux VM を扱うための下回りが一段と軽くなっています。Talos のような宣言的な OS を含め、手元のコンテナ開発環境をどう再現するかを考える際に、土台となる層の変化として押さえておきたい一本です。</p>
 <p class="links"><a href="https://www.cncf.io/blog/2026/11/08/lima-v2-3-native-on-windows-vmnet-on-linux-and-menu-tui/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F11%2F08%2Flima-v2-3-native-on-windows-vmnet-on-linux-and-menu-tui%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Kubernetes 日次レポート 2026-11-08]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-11-08.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-11-08.html</guid>
-            <pubDate>Sun, 08 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 2 本</h2>
-<section class="item">
-<h3>Kubernetes 週次開発まとめ（11/1 週）— SIG 年次レポート、DRA、CRD API 型の整備</h3>
-<p>Kubernetes の開発動向を毎週追う LWKd の 11/1 週版で、SIG ContribEx と WG Device Management が年次レポートを公開し、後者はデバイスプラグインのアーキテクチャと DRA 関連の作業の進捗をまとめている。SIG API Machinery は server-crd サブプロジェクトに apiextensions-api を加え、CRD の API 型を保守対象に含めた。DRA は GPU などのデバイス割り当てを Pod のスケジューリングに統合する仕組みで、CRD の型は Crossplane や Argo のようなコントローラ側の実装に直結するため、自作コントローラやデバイスプラグインを持つ人ほど差分を追っておきたい。</p>
-<p class="links"><a href="https://lwkd.info/2026/20261107">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Flwkd.info%2F2026%2F20261107">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>ソフトウェア工場では、エンジニアはプロセスエンジニアになる</h3>
-<p>「コードを書ける人」が希少資源だった時代に組まれた開発プロセスが、エージェントがコードを書く前提へ移るとどう変わるかを論じた記事。実装の速度が制約でなくなればボトルネックは工程の設計と検証に移り、エンジニアの役割はプロセスエンジニアに近づくという主張で、Platform Engineering 2.0（エージェントも基盤の利用者に含める）と同じ問題意識にある。CI・レビュー・権限のどこをエージェント向けに作り直すかを考える材料になる。</p>
-<p class="links"><a href="https://thenewstack.io/engineers-become-process-engineers/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Fengineers-become-process-engineers%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

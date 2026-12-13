@@ -4,11 +4,24 @@
         <title>ガジェット 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>ガジェット 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Sat, 12 Dec 2026 12:07:01 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 09:55:55 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[ガジェット 日次レポート 2026-12-13]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-12-13.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/gadget/2026-12-13.html</guid>
+            <pubDate>Sun, 13 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
+<section class="item">
+<h3>Rokid、4K撮影とジェスチャーリングを備えたスマートグラス「Rokid Color」を発表</h3>
+<p>Rokid が 55 g のスマートグラス「Rokid Color」を発表し、4K 撮影とジェスチャーリングによる操作、CNY 4,999 からの価格が示されました。Meta Ray-Ban Display と同じ価格帯・用途を狙う製品として報じられており、表示系グラスに競合が入るかを見る材料になります。日本での発売や対応可否はこの記事では触れられていないため、購入判断には続報の確認が必要です。</p>
+<p class="links"><a href="https://shattered.io/rokid-color-4k-capture-gesture-ring-cny-4999-meta-ray-ban-display-dec-13/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fshattered.io%2Frokid-color-4k-capture-gesture-ring-cny-4999-meta-ray-ban-display-dec-13%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[ガジェット 日次レポート 2026-12-12]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-12-12.html</link>
@@ -381,19 +394,6 @@
             <guid>https://ogontaro.github.io/feeds/digest/report/gadget/2026-11-09.html</guid>
             <pubDate>Mon, 09 Nov 2026 22:00:00 GMT</pubDate>
             <content:encoded><![CDATA[<p>本日の対象記事はありませんでした</p>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[ガジェット 日次レポート 2026-11-08]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-11-08.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/gadget/2026-11-08.html</guid>
-            <pubDate>Sun, 08 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
-<section class="item">
-<h3>Samsung の Android XR スマートグラス、12月発売・11月12日予約開始</h3>
-<p>Samsung の Android XR スマートグラスについて、12月の発売と11月12日の予約開始という具体的な日程が示された。Meta のグラスとは別陣営となるスマートグラスが実際に発売される時期が固まることで、Android XR プラットフォームがどこまで本格始動するかを判断する材料になる。予約開始が目前に迫っているため、購入を検討しているなら早めに一次情報を確認しておきたい。</p>
-<p class="links"><a href="https://me.pcmag.com/en/smart-glasses/38557/samsungs-android-xr-smart-glasses-arrive-in-december-preorders-nov-12">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fme.pcmag.com%2Fen%2Fsmart-glasses%2F38557%2Fsamsungs-android-xr-smart-glasses-arrive-in-december-preorders-nov-12">Google 翻訳で全文を読む</a></p>
-</section>
 ]]></content:encoded>
         </item>
     </channel>

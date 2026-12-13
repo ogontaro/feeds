@@ -4,11 +4,29 @@
         <title>ゲーム環境 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>ゲーム環境 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Sat, 12 Dec 2026 12:14:57 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 10:04:17 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[ゲーム環境 日次レポート 2026-12-13]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-13.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-13.html</guid>
+            <pubDate>Sun, 13 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 2 本</h2>
+<section class="item">
+<h3>Sunshine、Web UI の SPA 化とペアリング修正を含む新版をリリース</h3>
+<p>自宅ゲームストリーミングのホスト側として使う Sunshine のリリースです。Web UI がシングルページアプリケーションに刷新され、ペアリング時に重複したクライアント証明書を置き換える修正が入っています。Flatpak でコマンドにプレフィックスを付けずに済む修正も含まれており、ホストを更新する前にペアリングや Flatpak 運用で不具合を踏んでいないか確認する価値があります。</p>
+<p class="links"><a href="https://github.com/SunshineStream/Sunshine/releases/tag/v2026.1213.34013">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FSunshineStream%2FSunshine%2Freleases%2Ftag%2Fv2026.1213.34013">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>GE-Proton 11-18、コントローラー・Wayland・動画再生の改善を搭載</h3>
+<p>SteamOS / Linux で Windows ゲームを動かすコミュニティ製互換レイヤー GE-Proton の新版です。コントローラー、Wayland、動画再生まわりの改善が入っており、デスクトップの Linux 環境でコントローラーが認識されない、動画が再生されないといった不具合に当たっている場合に試す価値があります。個別タイトルでは Warhammer: Vermintide 2 と Frosthaven の修正が挙がっています。</p>
+<p class="links"><a href="https://www.gamingonlinux.com/2026/12/ge-proton-11-18-brings-improvements-for-controllers-wayland-video-playback/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.gamingonlinux.com%2F2026%2F12%2Fge-proton-11-18-brings-improvements-for-controllers-wayland-video-playback%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[ゲーム環境 日次レポート 2026-12-12]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-12.html</link>
@@ -580,19 +598,6 @@
 <h3>Sunshine v2026.1109.513: Web UI の SPA 化とペアリングの証明書修正</h3>
 <p>自宅ゲームストリーミングの配信側である Sunshine の正式リリースです。Web UI がシングルページアプリケーションに作り直され、テストとカバレッジも追加されました。Flatpak でコマンドに接頭辞を付ける必要がなくなった点と、重複したクライアント証明書を置き換えるペアリング修正は、実際に動かしている環境に影響する変更です。</p>
 <p class="links"><a href="https://github.com/LizardByte/Sunshine/releases/tag/v2026.1109.513">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FLizardByte%2FSunshine%2Freleases%2Ftag%2Fv2026.1109.513">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[ゲーム環境 日次レポート 2026-11-08]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-08.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-08.html</guid>
-            <pubDate>Sun, 08 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
-<section class="item">
-<h3>Steam Frame 向け SteamOS 0.5.8 Beta と SteamVR Beta 2.19.2 が公開</h3>
-<p>Steam Frame 向けの SteamOS が 0.5.8 Beta に上がり、あわせて SteamVR Beta 2.19.2 も配信された。今回は大きな新機能ではなく、細かな粗削りをならす多数の改善が中心とされており、Steam Frame の実機環境が正式版に向けてどこまで整ってきたかを版ごとに追える一次情報になる。Steam Frame の購入を検討しているなら、仕様の確定とは別に、この種のベータの積み上がり方を見ておくと発売時の完成度を判断しやすい。</p>
-<p class="links"><a href="https://www.gamingonlinux.com/2026/11/steamos-0-5-8-beta-for-steam-frame-and-steamvr-beta-2-19-2-released/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.gamingonlinux.com%2F2026%2F11%2Fsteamos-0-5-8-beta-for-steam-frame-and-steamvr-beta-2-19-2-released%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>
