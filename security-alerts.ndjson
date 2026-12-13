@@ -2179,3 +2179,16 @@
 {"date":"2026-12-12T14:56:12.535Z","id":"CVE-2025-8387","kev":false,"reported":false}
 {"date":"2026-12-12T14:56:12.535Z","id":"CVE-2026-150514","kev":false,"reported":false}
 {"date":"2026-12-12T14:56:12.535Z","id":"GHSA-hmvv-g278-4x95","kev":false,"reported":false}
+{"date":"2026-12-13T06:00:11.037Z","id":"CVE-2026-130877","kev":false,"reported":true,"title":"External Secrets Operator の権限昇格でクラスタ管理者権限を取得される","urgency":"week"}
+{"date":"2026-12-13T06:00:11.037Z","id":"CVE-2026-150703","kev":false,"reported":false}
+{"date":"2026-12-13T06:00:11.037Z","id":"CVE-2026-150683","kev":false,"reported":false}
+{"date":"2026-12-13T06:00:11.037Z","id":"CVE-2026-150684","kev":false,"reported":false}
+{"date":"2026-12-13T06:00:11.037Z","id":"CVE-2026-150428","kev":false,"reported":false}
+{"date":"2026-12-13T06:00:11.037Z","id":"CVE-2026-150421","kev":false,"reported":false}
+{"date":"2026-12-13T06:00:11.037Z","id":"CVE-2026-150649","kev":false,"reported":false}
+{"date":"2026-12-13T06:00:11.037Z","id":"CVE-2026-150454","kev":false,"reported":false}
+{"date":"2026-12-13T06:00:11.037Z","id":"CVE-2026-150458","kev":false,"reported":false}
+{"date":"2026-12-13T06:00:11.037Z","id":"CVE-2026-150682","kev":false,"reported":false}
+{"date":"2026-12-13T06:00:11.037Z","id":"CVE-2026-150681","kev":false,"reported":false}
+{"date":"2026-12-13T06:00:11.037Z","id":"CVE-2026-150674","kev":false,"reported":false}
+{"date":"2026-12-13T06:00:11.037Z","id":"CVE-2026-150675","kev":false,"reported":false}
