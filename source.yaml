@@ -168,11 +168,15 @@ feeds:
     enabled: false
   # コミュニティ側の網羅リスト。README への PR で新規サーバーが追記されるため、path 指定の
   # commits atom で「新しい MCP サーバーの追加」だけを拾う（公式リストに載らないサードパーティ製を補う）。
+  # ただし 2026-12 の監査時点で、README は一覧再生成・メタデータ更新の自動コミットが多く、path 指定
+  # でも新規サーバー追加だけに絞れない（CONTRIBUTING の対象外条件）。追加以降の採用実績もゼロのため、
+  # 発見源は MCP Registry updates と GitHub MCP Server releases に絞って無効化する。
   - url: https://github.com/punkpeye/awesome-mcp-servers/commits/main.atom?path=README.md
     name: awesome-mcp-servers updates
     domain: claude
     kind: content
     addedAt: "2026-10-11"
+    enabled: false
   # Anthropic 公式の Agent Skills リポジトリ。README は新しいスキルの追加 PR で更新される
   # （ticker bot のような自動更新はない）ため、path 指定の commits atom で「新しいスキルの追加」
   # だけを拾う（interests.yaml の「AIエージェントツール」「MCPプラグイン」）。
