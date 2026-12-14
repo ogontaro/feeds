@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AWS リリースレポート 2026-12-14</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>AWS リリースレポート 2026-12-14</h1>
+<article class="report"><h2>今週のリリース</h2>
+<section class="item">
+<h3>Karpenter (aws) v1.9.3〜v1.15.4</h3>
+<p><strong>破壊的変更</strong>: v1.9.4 / v1.14.4 / v1.15.3 以降、<code>tags</code> が空のマップ、空の <code>name</code>、空の <code>ssmParameter</code> を持つ EC2NodeClass の selector term は無視される（#9964）。全 term が空になるとその EC2NodeClass は NotReady になり、そこから起動済みのノードは自動では置き換わらないため、修正後に手動で入れ替える。一部だけ空の場合は選択対象が狭まり、外れたノードは drift として置き換えられる。owner 付きで値が空の AMI term は何も選択しなくなるので、owner の全 AMI を対象にするには <code>name: &quot;*&quot;</code> を併記する。CRD のアップグレードは不要。Terraform で EC2NodeClass を管理しているなら、アップグレード前に selector の空値を洗い出しておきたい。<br>最新パッチの v1.9.5 / v1.14.5 / v1.15.4 は、いずれも「このコントローラが作成した起動テンプレート以外からは起動しない」ようにする修正（#10023）を同時に入れている。3 本のメンテナンスラインへ一斉に backport されているため、稼働中のクラスタは優先して当てる価値がある。v1.9.5 は LTS で 2027 年 2 月まで、v1.14.5 は LTS で 2027 年 7 月までのサポート。<br>v1.15.2 は DRA のインスタンスタイプメタデータ更新が中心で、alpha の <code>settings.awsFeatureGates.draNVIDIAGPU</code> / <code>draEFA</code>（または <code>enableDRA</code>）を有効にしていなければ影響しない。g7/g7e の NVIDIA GPU DRA メタデータ追加、既存 GPU のメモリ属性更新、fractional-GPU の g6f/gr6f が <code>gpu.nvidia.com</code> の claim 対象から外れる変更、EFA DRA の対象が 29 から 302 インスタンスタイプへ拡大（新規分は <code>dra.net/pciDevice</code>・<code>pciVendor</code>・<code>rdma</code> のみ設定）が入る。既知の問題として、AMI alias に <code>@</code> が 2 つある場合（例 <code>al2023@latest@foo</code>）は検証を通ってしまいコントローラが crash-loop し、全 NodePool のプロビジョニングが止まる。該当 EC2NodeClass を消せば復旧するので、alias にその形を使わないこと。<br>それ以前の v1.15.1 / v1.14.3 / v1.9.3 は、Spot の <code>SpotMaxPriceTooLow</code> を ICE エラーとして分類、reclaim 中の中断可能な capacity reservation を利用不可として扱う修正などが中心で、残りは Go と依存の更新。自宅の Talos クラスタとは別に EKS 側を Karpenter で回している場合、LTS ラインを維持しつつ、空 selector の点検 → 最新パッチ適用の順で進めるのが安全。</p>
+<p class="links"><a href="https://github.com/aws/karpenter-provider-aws/releases/tag/v1.15.4">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Faws%2Fkarpenter-provider-aws%2Freleases%2Ftag%2Fv1.15.4">Google 翻訳で読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

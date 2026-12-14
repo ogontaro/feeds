@@ -4,11 +4,79 @@
         <title>開発ツール リリースレポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>開発ツール 系ツールの週次リリースまとめ（Claude が注目リリースを選定）</description>
-        <lastBuildDate>Mon, 07 Dec 2026 03:52:17 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 10:38:54 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各リリースノートの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[開発ツール リリースレポート 2026-12-14]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/release/devtools/2026-12-14.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/release/devtools/2026-12-14.html</guid>
+            <pubDate>Mon, 14 Dec 2026 22:30:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今週のリリース</h2>
+<section class="item">
+<h3>Node.js v22.24.0 / v24.24.0 / v26.15.0（LTS）+ v27.0.0-alpha.0.3.0</h3>
+<p><strong>破壊的変更</strong>: セキュリティリリースのため、TLS の再ネゴシエーション時の <code>authorized</code> リセット、PSK サーバーのセッション再開、明示的な空 <code>ca</code> リストの扱いが変わる。該当する構成では接続挙動が変わりうる。<br>3 本の LTS ラインに同じ修正が入る。High は http2 の読み取り中 FileHandle 解放（CVE-2026-143941）、TLS 再ネゴシエーション（-143942）、ブラケット付き IPv6 サーバー identity（-143943）、公開 PEM パース時のプロンプト（-143948）の 4 件。Medium は http2 の GOAWAY 後終了検知・受信 DATA の保持、TLS セッション再開の制限、プロキシ URL の資格情報マスクなど多数。<br>v27 alpha では <code>--experimental-import-text</code> のフラグ不要化、<code>URLPatternList</code>、<code>server.close(timeout)</code>、<code>&#39;sendingHeaders&#39;</code> イベント、<code>tls.getGroups()</code> / <code>--tls-groups</code> が入り、<code>BlockList.PRIVATE_RANGES</code> に <code>0.0.0.0/8</code> と <code>::/128</code> が加わる（ブロックリスト利用時は挙動変化）。mise 管理の Node で MCP サーバーや CLI を動かしているなら、LTS 側を優先して上げたい。</p>
+<p class="links"><a href="https://github.com/nodejs/node/releases/tag/v24.24.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fnodejs%2Fnode%2Freleases%2Ftag%2Fv24.24.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Docker Engine (moby) v29.10.2（+ client v0.6.4 / api v1.57.1）</h3>
+<p><strong>破壊的変更</strong>: Docker CLI の接続でハイブリッド耐量子 TLS 鍵交換が既定で有効になる。古い TLS 実装や TLS を終端・検査するプロキシを挟んでいると接続に失敗しうる。<br>Windows junction のパス解決（CVE-2026-115540）、Unicode ホスト名と HTTP/2 trailer 処理の過剰 CPU 消費（-97044 / -97047）を修正。BuildKit 0.35.2 で 10 件入り、ローカルソース展開の状態ディレクトリ外への書き込み、不正な frontend ポリシー・protobuf・OTel データによるデーモンクラッシュ、曖昧な Git 参照や不整合なタグメタデータによるビルドキャッシュ汚染、署名付きタグへの未署名追記の拒否などが含まれる。<br>Go 1.27.5、containerd 2.4.3、RootlessKit 3.4.0 へ更新。信頼できないリポジトリをビルドする機会があるなら優先度は高い。client v0.6.4 は最小 Go バージョンが 1.25 に上がる。</p>
+<p class="links"><a href="https://github.com/moby/moby/releases/tag/docker-v29.10.2">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fmoby%2Fmoby%2Freleases%2Ftag%2Fdocker-v29.10.2">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>mise v2026.12.8（+ vfox / mise-util / mise-ui / mise-system / mise-system-packages / mise-sigstore / mise-settings / mise-oci も同日、mise-lsp は 2026.12.1）</h3>
+<p><strong>破壊的変更</strong>: なし（リリースノートに破壊的変更の記載なし）。<br>メインの変更は aqua バックエンドのプラットフォーム URL フォールバックと、Windows での aws-cli・kiro 系ツールの扱い。サブクレートはバージョン番号の同期が主で、個別の変更記載はない。<br>先週の 2026.12.4 で入った skills と <code>mise.lock</code> の後方互換だけ確認しておけば、そのまま上げられる。開発環境の宣言化を mise 側で回しているなら、Devbox より先にこちらを上げて lock の挙動を見るのが安全。</p>
+<p class="links"><a href="https://github.com/jdx/mise/releases/tag/v2026.12.8">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fjdx%2Fmise%2Freleases%2Ftag%2Fv2026.12.8">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>uv 0.13.14 → 0.13.15</h3>
+<p><strong>破壊的変更</strong>: 明示なし。ただし 0.13.14 から未知の設定キーはエラーではなく警告して読み飛ばすようになり、設定のタイポが黙って無視される。<br>0.13.15 は管理 CPython に 3.14.11 と 3.15.3 を追加し、3.11〜3.16 のビルドに pip 26.3.1 を同梱、Linux/macOS で OpenSSL を 1 コピーに統一した。macOS の長いインストールパス対応、PyPy 3.12.15（build 8.1.1）、<code>--allow-insecure-host</code> を対象ホストだけに適用する修正、weak ETag でのキャッシュ再検証、中断した wheel ダウンロードのやり直しも入る。<br>0.13.14 は PyPI Publish attestation のプレビュー、<code>uv init</code> / <code>uv tool install</code> の提案、終了コードの整理（<code>--locked</code> / <code>--frozen</code> の lockfile 欠落は 1、ダウンロードの途中失敗は 2）、tar 展開時の hard-link 拒否が中心。終了コードに依存した CI を組んでいるなら確認したい。</p>
+<p class="links"><a href="https://github.com/astral-sh/uv/releases/tag/0.13.15">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fastral-sh%2Fuv%2Freleases%2Ftag%2F0.13.15">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Neovim v0.13.0（+ v0.12.7 / nightly v0.14.0-dev-26）</h3>
+<p><strong>破壊的変更</strong>: リリース本文に記載がないため不明。0.12 系からの機能リリースなので、<code>:help news</code> の breaking changes を確認してから上げたい。<br>12/9 に 0.13.0 が安定版として公開され、<code>stable</code> タグも同じビルドを指す。LuaJIT は 2.1.1795877850 で、0.12.7 の 2.1.1774638290 から更新された。リリース本文はインストール手順と changelog / news へのリンクだけで個別項目の記載がないため、内容は本文ではなく <code>:help news</code> と CHANGELOG で追う必要がある。<br>同日に 0.12 系のパッチ 0.12.7 も出ており、nightly は 0.14.0-dev-26+gf6ee388dae。プラグインを多く入れているなら、0.13 対応が済んでいるか先に確認してから切り替える。</p>
+<p class="links"><a href="https://github.com/neovim/neovim/releases/tag/v0.13.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fneovim%2Fneovim%2Freleases%2Ftag%2Fv0.13.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>lazygit v0.68.0</h3>
+<p><strong>破壊的変更</strong>: 記載なし。ただし commits パネルは起動時に全コミットをバックグラウンドで読むようになり、「新しい 300 件だけ」を前提にした操作感が変わる。<br>大規模リポジトリ対応が主眼で、300 コミット上限が撤廃され、起動を遅くせず全件を裏で読み込む。マージの多い履歴ではグラフの長い縦線を矢印に畳んで幅の爆発を抑え（gitk 風）、commit-graph ファイルが無い大規模リポジトリでは作成を提案する（git 2.54 未満で有効）。<br>diff ビューに「Show origin of line」が加わり、行を選んで <code>&lt;enter&gt;</code> でその行を最後に変えたコミットへ飛び、<code>alt+left</code> / <code>alt+right</code> で行き来できる。<code>--blame</code> / <code>--line-range</code> / <code>--listen</code> / <code>--server</code>、<code>--base-config-file</code> / <code>--override-config-file</code> が入り、VS Code 拡張のようなエディタ連携が可能になった。巨大なリポジトリを lazygit で見ているなら体感差が大きい。</p>
+<p class="links"><a href="https://github.com/jesseduffield/lazygit/releases/tag/v0.68.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fjesseduffield%2Flazygit%2Freleases%2Ftag%2Fv0.68.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>tmux 3.8a</h3>
+<p><strong>破壊的変更</strong>: なし（3.8 のバグ修正版）。<br>3.8 の不具合修正のみのリリースで、個別項目はリポジトリの CHANGES とリリースノート用 issue に集約されている。3.8 系で設定・プラグインを組んでいるなら上げておきたい。3.7 系から移る場合は、先に 3.8 本体の変更点（ペイン周りの挙動を含む）を確認してからのほうがよい。</p>
+<p class="links"><a href="https://github.com/tmux/tmux/releases/tag/3.8a">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Ftmux%2Ftmux%2Freleases%2Ftag%2F3.8a">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Deno v2.9.9</h3>
+<p><strong>破壊的変更</strong>: なし。ただし権限チェックが厳格化し、ソースマップをディスクから解決するのに read 権限が必要になり、fd ベースの <code>fstat</code> / <code>futimes</code> / <code>fchmod</code> / <code>fchown</code> でもパス権限を見るようになった。<br><code>deno deploy</code> の設定スキーマに <code>deploy.buildTimeout</code> と <code>deploy.runtime.memoryLimit</code> を追加。修正は権限・堅牢性が中心で、<code>AbortSignal.any()</code> の入力を Node と同じ検証に合わせ、不正な brotli 入力で例外を投げ、<code>node:net</code> のゼロコピー書き込みバッファを保持する。<br>install は lockfile を <code>node_modules</code> に複製して再解決を避け、<code>minimumDependencyAge</code> 下で省略 packument を取得するよう高速化。rustls と quinn-proto も更新済み。<code>--allow-read</code> を絞った構成なら一度動作を確かめたい。</p>
+<p class="links"><a href="https://github.com/denoland/deno/releases/tag/v2.9.9">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fdenoland%2Fdeno%2Freleases%2Ftag%2Fv2.9.9">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>GitHub CLI (gh) v2.107.0</h3>
+<p><strong>破壊的変更</strong>: なし。<br>SHA-256 リポジトリ（github.com / GHE.com の public preview）に対応し、<code>gh repo create</code> / <code>gh extension create</code> に <code>--hash-algorithm sha256</code> が付いた。<code>gh repo create --source</code> はローカルのオブジェクト形式を引き継ぎ、<code>gh pr create --fill</code> は 64 桁の SHA-256 コミット ID を扱う。<br><code>gh pr review</code> に <code>--attach</code> が加わり、画像・動画をレビューに添付できる（複数指定可）。認証はトークン更新前に資格情報の保存先を確認するようになった。SHA-256 リポジトリは preview なので、CI や他ツールが 40 桁ハッシュを前提にしていないか注意。</p>
+<p class="links"><a href="https://github.com/cli/cli/releases/tag/v2.107.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fcli%2Fcli%2Freleases%2Ftag%2Fv2.107.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Biome CLI v2.6.11</h3>
+<p><strong>破壊的変更</strong>: なし（追加はすべて nursery ルールで既定は無効）。<br><code>noUnsafeMemberAccess</code>（<code>any</code> 型へのプロパティアクセス）、<code>useAwaitInsteadOfThen</code>（<code>.then</code> / <code>.catch</code> / <code>.finally</code> を <code>await</code> に）、<code>useConsistentGenericConstructors</code>、<code>usePackageJsonValidOs</code>（<code>os</code> フィールドの値を検証）、<code>usePromiseParamNames</code>（<code>resolve</code> / <code>reject</code> の名前）、<code>useSetHas</code>（配列の <code>includes</code> 連打を Set に）が加わった。<br><code>biome migrate</code> が Promise を export する JS 設定（<code>@antfu/eslint-config</code> など）を読めるようになり、循環参照のある設定でも落ちない。type alias の整形と、<code>useExponentiationOperator</code> / <code>useObjectSpread</code> の修正がセミコロン無しの行で壊れる問題も直っている。</p>
+<p class="links"><a href="https://github.com/biomejs/biome/releases/tag/%40biomejs%2Fbiome%402.6.11">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fbiomejs%2Fbiome%2Freleases%2Ftag%2F%2540biomejs%252Fbiome%25402.6.11">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Yazi nightly（コミット 289b5a1）</h3>
+<p><strong>破壊的変更</strong>: 記載なし。<br>ナイトリーのみの更新で、内容は CHANGELOG の Unreleased 節に集約されている。タグ付きリリースは今週は出ていない。</p>
+<p class="links"><a href="https://github.com/sxyazi/yazi/releases/tag/nightly">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fsxyazi%2Fyazi%2Freleases%2Ftag%2Fnightly">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Ghostty（tip ナイトリー / libghostty-vt 1.1.0）</h3>
+<p><strong>破壊的変更</strong>: 記載なし。<br>ターミナル本体のタグ付きリリースは今週は無く、main のコミットごとの tip ビルドと、VT ライブラリの <code>vt-1.1.0</code>（本文はバージョン名のみ）が出ている。常用はタグ付きリリースが推奨で、tip は WebAssembly 版を含む配布物の確認用という位置づけ。</p>
+<p class="links"><a href="https://github.com/ghostty-org/ghostty/releases/tag/tip">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fghostty-org%2Fghostty%2Freleases%2Ftag%2Ftip">Google 翻訳で読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[開発ツール リリースレポート 2026-12-07]]></title>
             <link>https://ogontaro.github.io/feeds/digest/release/devtools/2026-12-07.html</link>

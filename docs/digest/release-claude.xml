@@ -4,11 +4,39 @@
         <title>Claude リリースレポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Claude 系ツールの週次リリースまとめ（Claude が注目リリースを選定）</description>
-        <lastBuildDate>Mon, 07 Dec 2026 03:45:16 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 10:29:23 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各リリースノートの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Claude リリースレポート 2026-12-14]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/release/claude/2026-12-14.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/release/claude/2026-12-14.html</guid>
+            <pubDate>Mon, 14 Dec 2026 22:30:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今週のリリース</h2>
+<section class="item">
+<h3>Claude Code releases v2.1.339〜v2.1.346</h3>
+<p><strong>破壊的変更</strong>: v2.1.341 で <code>defaultMode: &quot;default&quot;</code> を設定しているセッションが auto ではなく手動モードで開始するよう修正。v2.1.345 で Node.js 18/20 の <code>npm install</code> はバージョンを固定しない限り最新版を入れるようになり（従来は 2.1.197）、v2.1.346 で OpenTelemetry の失敗ターンが <code>status=error</code> になるため、この status を数えるダッシュボードとアラートは見直しが必要。Claude Desktop が 2026-12-17 に受け付けを止める 4 設定には起動時警告が付く。<br>サンドボックスと権限の管理が厚くなり、macOS の <code>sandbox.allowNewRepositories</code>（サンドボックス内からプロジェクト内に git リポジトリを作成・clone できる）、<code>permissions.webFetchAllowRulesSkipAsk</code>、管理者だけが sandbox 除外コマンドを決められる <code>sandbox.allowManagedExcludedCommandsOnly</code>、組織の effort を固定する <code>lockedEffortLevel</code> が追加された。可観測性は <code>OTEL_LOG_SYSTEM_PROMPTS</code>（既定 off）、スパンへの <code>error.type</code>・リクエスト設定・ツール名、プロバイダー非依存の <code>canonical_model</code>、リクエストごとのコストとコンテキスト長が入り、フックにもモデルと <code>context_window_size</code> が渡る。<br><code>/workflows</code> で <code>p</code> を押すと失敗・停止したワークフローを再開でき、完了済みのエージェントは再実行しない。安全側の判定で cryptanalysis とされたメッセージは Fable 5.2→5.1、Opus 5.5→Opus 5 へ自動で切り替わる。fast mode が usage credits を消費することを起動時と <code>/fast</code> で知らせる通知も追加された。ほかに Haiku 5.5 の Bedrock/Vertex/Foundry 対応、Entra ID・Workforce Identity の <code>/login</code>、ゲートウェイの短期トークン向け <code>customHeadersHelper</code>、Code Mode への Remote Control・<code>/background</code>・<code>/fork</code> 追加が入った。<br>修正は worktree が未コミット変更ごと消える問題、Stop 後に古いメッセージを再実行する問題、<code>claude -p</code> で 10 分超のタイムアウトが早く切られる問題、大きなファイル編集での GB 級メモリ増、ゲートウェイ越しのモデル ID 切替などで、常用環境ほど効く。権限境界・サンドボックスと可観測性が同じ週に進んでおり、エージェント運用の監査に直結する。</p>
+<p class="links"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.346">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fanthropics%2Fclaude-code%2Freleases%2Ftag%2Fv2.1.346">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>opencode releases v2.4.6〜v2.5.1 / opencode-native 0.1.0-preview.1〜6 / process-daemon v0.6.1</h3>
+<p><strong>破壊的変更</strong>: v2.5.0 で <code>plugin.use</code> ポリシーが厳格化。npm が実際にインストールする内容を検査するようになり、Git/URL ソースのプラグインは完全一致の許可ルールが必要（<code>acme-*</code> のようなワイルドカードは一致せず、<code>deny *</code> の下では遮断）。エイリアスは実パッケージとして判定され、npm が解析できない spec は deny が 1 つでもあれば遮断される。v2.4.6 は実験的な <code>model_speeds</code> フラグ、<code>/speed</code>・<code>/fast</code> コマンド、速度セレクタを削除した。<br>v2.5.0 はリモート MCP サーバーをディレクトリ横断で 1 接続にプールし（サーバーごとに <code>pool: false</code> で従来動作）、Copilot Auto に Efficiency/Balance/Intelligence の段階を追加、Home 検索をサーバー全体のセッション名に拡大した。v2.4.6 は Gemini ネイティブ経路での音声・動画読み取り、添付過多・巨大ボディからの自動回復、管理ポリシーによるリモートアクセス無効化、Desktop の <code>@</code> 添付メンションを入れた。<br>opencode-native は Rust 製の別 TUI で、preview.5 で SHA256 検証付きの自己更新、preview.6 でサブエージェントと子セッションを 4 タブのフローティングポップアップに統一、preview.3 で履歴をスライディングウィンドウ化してメモリを削減、preview.4 でセッション全体のメディアビューアを追加した。既存の opencode と同じサーバー・セッションを共有するため、opencode 側を v2.5.1 以降にしてから使う。<br>v2.5.1 はタブストリップの高速化、他クライアントのモデル変更への追従、Claude Agent のプラン上限を quota エラーとして扱う修正。process-daemon v0.6.1 は <code>@opencode/pty</code> の版上げのみ。CI の AI 呼び出しを OpenCode Go に寄せている場合、プラグイン許可ルールの見直しが要る。</p>
+<p class="links"><a href="https://github.com/anomalyco/opencode/releases/tag/v2.5.1">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fanomalyco%2Fopencode%2Freleases%2Ftag%2Fv2.5.1">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Orca v1.4.302〜v1.4.310 / Android 0.0.77〜0.0.78</h3>
+<p><strong>破壊的変更</strong>: Windows ARM64 は v1.4.309 と v1.4.310 でも v1.4.308 のまま据え置き。v1.4.310 で Claude の Artifact ツールがチャット設定になり既定オフ（使うには明示的に有効化）。スマホ側の新機能は多くがホストの更新を前提とするため、本体とペアリング先の両方を更新する。<br>v1.4.302 でチャット途中のエージェント切替（Claude から Codex・Antigravity・OpenCode へ）と、使用上限に達した Claude ターミナルの自動アカウント切替が入り、v1.4.304 で Codex/Antigravity ターミナルにも拡大、ボットごとのモデル・effort、worktree の既定ホストを追加した。<br>v1.4.307/308 で Claude/Codex チャット内に MCP Apps を表示、Linux のシステムトレイと未読バッジ、ブラウザのサイト単位ログイン移行、<code>/plan</code> へのプロンプト同時送信、API キーログインの当日課金表示。v1.4.309 で定義ジャンプ・参照検索・ホバーと Vim モード、JSON スキーマ検証が入った。<br>v1.4.310 は複数ウィンドウ、Orca 内での Antigravity サインイン、Telegram コネクタの全員開放、プロバイダーアカウント一覧。v1.4.306 は Codex/OpenCode の新モデルを 15 分間隔で反映する。Android 0.0.77/0.0.78 は GitLab MR 表示、ペアリング改善、多言語化。複数エージェントをサブスク上限で切り替えながら 1 画面で回す志向がはっきり出ている。</p>
+<p class="links"><a href="https://github.com/stablyai/orca/releases/tag/v1.4.310">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fstablyai%2Forca%2Freleases%2Ftag%2Fv1.4.310">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Codex CLI 0.176.1〜0.177.4 / 0.178.0-alpha.2〜5 / 0.179.0-alpha.1</h3>
+<p><strong>破壊的変更</strong>: 記載なし。ただし 0.177.3 で GPT-6.3 Astra が同梱カタログの既定モデルになり、Amazon Bedrock と Google Vertex AI でも選べるようになった。両者では未対応の Persistent reasoning オプションと、Vertex の Fast mode が非表示になる。<br>0.177.3 以外はリリースノートが「Release 0.17x.x」だけで、実質バグ修正と依存更新（0.176.1 / 0.177.1 / 0.177.2 / 0.177.4 は changelog リンクのみ、alpha も同様）。<br>Claude Code が Fable/Opus の自動切替を入れた同じ週に既定モデルを GPT-6.3 Astra へ更新しており、モデル更新の速さとプロバイダー横断の可用性が競争軸になっている。</p>
+<p class="links"><a href="https://github.com/openai/codex/releases/tag/rust-v0.177.3">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fopenai%2Fcodex%2Freleases%2Ftag%2Frust-v0.177.3">Google 翻訳で読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Claude リリースレポート 2026-12-07]]></title>
             <link>https://ogontaro.github.io/feeds/digest/release/claude/2026-12-07.html</link>
