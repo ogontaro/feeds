@@ -2197,3 +2197,23 @@
 {"date":"2026-12-13T21:53:14.342Z","id":"CVE-2026-150737","kev":false,"reported":false}
 {"date":"2026-12-13T21:53:14.342Z","id":"CVE-2026-150724","kev":false,"reported":false}
 {"date":"2026-12-13T21:53:14.342Z","id":"CVE-2026-151064","kev":false,"reported":false}
+{"date":"2026-12-14T14:27:14.107Z","id":"CVE-2026-147929","kev":false,"reported":false}
+{"date":"2026-12-14T14:27:14.107Z","id":"CVE-2026-147933","kev":false,"reported":true,"title":"Google Chrome for Android の ANGLE にバッファオーバーフロー、159.0.8154.58 未満が影響","urgency":"watch"}
+{"date":"2026-12-14T14:27:14.107Z","id":"CVE-2026-148023","kev":false,"reported":true,"title":"Google Chrome for Android の WebGL にバッファオーバーフロー、159.0.8154.58 未満が影響","urgency":"watch"}
+{"date":"2026-12-14T14:27:14.107Z","id":"CVE-2026-147938","kev":false,"reported":true,"title":"Google Chrome for Windows の Media にメモリ破壊、159.0.8154.58 未満が影響","urgency":"watch"}
+{"date":"2026-12-14T14:27:14.107Z","id":"CVE-2026-151154","kev":false,"reported":false}
+{"date":"2026-12-14T14:27:14.107Z","id":"CVE-2026-150795","kev":false,"reported":false}
+{"date":"2026-12-14T14:27:14.107Z","id":"CVE-2026-151104","kev":false,"reported":false}
+{"date":"2026-12-14T14:27:14.107Z","id":"CVE-2026-151105","kev":false,"reported":false}
+{"date":"2026-12-14T14:27:14.107Z","id":"CVE-2026-151106","kev":false,"reported":false}
+{"date":"2026-12-14T14:27:14.107Z","id":"CVE-2026-151116","kev":false,"reported":false}
+{"date":"2026-12-14T14:27:14.107Z","id":"CVE-2026-151118","kev":false,"reported":false}
+{"date":"2026-12-14T14:27:14.107Z","id":"CVE-2026-151156","kev":false,"reported":false}
+{"date":"2026-12-14T14:27:14.107Z","id":"CVE-2026-121015","kev":false,"reported":false}
+{"date":"2026-12-14T14:27:14.107Z","id":"CVE-2026-151108","kev":false,"reported":false}
+{"date":"2026-12-14T14:27:14.107Z","id":"CVE-2026-150804","kev":false,"reported":false}
+{"date":"2026-12-14T14:27:14.107Z","id":"CVE-2026-151115","kev":false,"reported":false}
+{"date":"2026-12-14T14:27:14.107Z","id":"CVE-2026-151117","kev":false,"reported":false}
+{"date":"2026-12-14T14:27:14.107Z","id":"CVE-2026-151155","kev":false,"reported":false}
+{"date":"2026-12-14T14:27:14.107Z","id":"CVE-2026-151184","kev":false,"reported":false}
+{"date":"2026-12-14T14:27:14.107Z","id":"CVE-2026-151181","kev":false,"reported":false}

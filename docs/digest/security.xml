@@ -4,11 +4,53 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Sun, 13 Dec 2026 21:53:14 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 14:27:14 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[監視] Google Chrome for Android の ANGLE にバッファオーバーフロー、159.0.8154.58 未満が影響]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-147933.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-147933.html#2026-12-14T14:27:14.107Z</guid>
+            <pubDate>Mon, 14 Dec 2026 14:27:14 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Google Chrome for Android の ANGLE にバッファオーバーフロー、159.0.8154.58 未満が影響</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical。CISA KEV 未登録、EPSS 0.005 で実際の悪用は確認されていない。基準の「広く使われるブラウザの Critical で悪用の兆候がまだ無い」に該当するため監視。自宅クラスタのコンポーネントには該当しない。</p>
+<p>Google Chrome for Android の ANGLE にバッファオーバーフローがあり、159.0.8154.58 より前のバージョンが影響を受ける。リモートから到達できる不具合で、メモリ破壊を引き起こす。入力の概要は途中で切れており、攻撃条件や影響の詳細は読み取れない。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Chrome for Android を 159.0.8154.58 以降へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-jvp7-96m2-5gjx">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Google Chrome for Android の WebGL にバッファオーバーフロー、159.0.8154.58 未満が影響]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-148023.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-148023.html#2026-12-14T14:27:14.107Z</guid>
+            <pubDate>Mon, 14 Dec 2026 14:27:14 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Google Chrome for Android の WebGL にバッファオーバーフロー、159.0.8154.58 未満が影響</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical。CISA KEV 未登録、EPSS 0.004 で実際の悪用は確認されていない。基準の「広く使われるブラウザの Critical で悪用の兆候がまだ無い」に該当するため監視。自宅クラスタのコンポーネントには該当しない。</p>
+<p>Google Chrome for Android の WebGL にバッファオーバーフローがあり、159.0.8154.58 より前のバージョンが影響を受ける。リモートから到達できる不具合で、メモリ破壊を引き起こす。入力の概要は途中で切れており、攻撃条件や影響の詳細は読み取れない。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Chrome for Android を 159.0.8154.58 以降へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-w3qj-52p6-h3vf">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Google Chrome for Windows の Media にメモリ破壊、159.0.8154.58 未満が影響]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-147938.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-147938.html#2026-12-14T14:27:14.107Z</guid>
+            <pubDate>Mon, 14 Dec 2026 14:27:14 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Google Chrome for Windows の Media にメモリ破壊、159.0.8154.58 未満が影響</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical。CISA KEV 未登録、EPSS 0.004 で実際の悪用は確認されていない。基準の「広く使われるブラウザの Critical で悪用の兆候がまだ無い」に該当するため監視。自宅クラスタのコンポーネントには該当しない。</p>
+<p>Google Chrome for Windows の Media にメモリ破壊の脆弱性があり、159.0.8154.58 より前のバージョンが影響を受ける。リモートから到達できる不具合だが、入力の概要は途中で切れており、攻撃条件や影響の詳細は読み取れない。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Chrome for Windows を 159.0.8154.58 以降へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-g6rw-3wq9-cgv6">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[今週中] External Secrets Operator の権限昇格でクラスタ管理者権限を取得される]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-130877.html</link>
@@ -804,48 +846,6 @@
 <p>Mitel MiCollab の AWV コンポーネントに、XML インジェクションの脆弱性がある。事前に仕込んだ悪意あるコンテンツを使って、認証されていない攻撃者が任意のコマンドを実行できる。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、CISA KEV の推奨に従って緩和策を適用する。</p>
 <p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133303">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] Danfoss AK-SM 800A の認証不備で内部 IP・ユーザー名を含むレポートを生成される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2025-41450.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2025-41450.html#2026-11-26T03:39:46.600Z</guid>
-            <pubDate>Thu, 26 Nov 2026 03:39:46 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Danfoss AK-SM 800A の認証不備で内部 IP・ユーザー名を含むレポートを生成される</h3>
-<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-11-25 追加。EPSS 0.005、CVSS は入力に無い。自宅インフラに該当する製品は無いが、KEV 新規追加のため通知する。</p>
-<p>Danfoss AK-SM 800A シリーズに、認証の不備がある。攻撃者が Web レポートを生成し、内部 IP アドレス・ユーザー名・店舗名などの機微情報を露出させられる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、CISA KEV の推奨に従って緩和策を適用する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-41450">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] Mitel MiCollab の認証制御バイパスで未認証の操作をされる]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-133324.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-133324.html#2026-11-26T03:39:46.600Z</guid>
-            <pubDate>Thu, 26 Nov 2026 03:39:46 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Mitel MiCollab の認証制御バイパスで未認証の操作をされる</h3>
-<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-11-25 追加。EPSS 0.004、CVSS は入力に無い。自宅インフラに該当する製品は無いが、KEV 新規追加のため通知する。</p>
-<p>Mitel MiCollab の AWV コンポーネントに、安全側に失敗しない（not failing securely）問題がある。認証されていない攻撃者が認証制御をバイパスし、許可されていない操作を実行できる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、CISA KEV の推奨に従って緩和策を適用する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133324">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] Mitel MiCollab の認証の弱さで機微情報を取得される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-133311.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-133311.html#2026-11-26T03:39:46.600Z</guid>
-            <pubDate>Thu, 26 Nov 2026 03:39:46 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Mitel MiCollab の認証の弱さで機微情報を取得される</h3>
-<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-11-25 追加。EPSS 0.004、CVSS は入力に無い。自宅インフラに該当する製品は無いが、KEV 新規追加のため通知する。</p>
-<p>Mitel MiCollab の AWV コンポーネントに、認証が弱い問題がある。システムが生成する特定のランダム識別子や事前に仕込んだコンテンツを用いて、認証されていない攻撃者が機微情報にアクセスできる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、CISA KEV の推奨に従って緩和策を適用する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133311">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>
