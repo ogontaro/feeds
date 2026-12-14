@@ -4,11 +4,24 @@
         <title>AWS 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>AWS 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Sun, 13 Dec 2026 09:53:50 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 10:14:03 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[AWS 日次レポート 2026-12-14]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-14.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-14.html</guid>
+            <pubDate>Mon, 14 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
+<section class="item">
+<h3>Amazon Bedrock AgentCore Gateway を MCP Gateway として使い、本人の権限で SaaS を呼ぶ構成を検証</h3>
+<p>エージェントに強い権限を渡さず、利用者本人の権限で外部 SaaS を呼ばせる構成を AgentCore Gateway で組めるかを検証した記事です。アクセス制御・流量制限・DLP といった統制要件をどこまで満たせるかが整理されており、MCP を社内 SaaS 連携の共通口にするときの権限境界の設計判断に直結します。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/agentcore-gateway-as-mcp-gateway-with-user-permissions/">記事を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[AWS 日次レポート 2026-12-13]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-13.html</link>
@@ -912,24 +925,6 @@
 <h3>CloudWatch Logs にアカウントレベルの保持ポリシー</h3>
 <p>アカウント内の全ロググループ、または <code>/aws/lambda</code> のようなプレフィックスで絞ったロググループに、1 つのポリシーで保持期間を適用できるようになりました。ロググループごとに設定がばらつくと、コストが見えにくいまま保管が延びたり、監査で保持根拠を説明できなくなるので、保持の下限をアカウント単位で固定できるのは効きます。IaC でロググループを量産している構成ほど、個別設定の抜け漏れを潰す手段として効いてきます。</p>
 <p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-log-retention/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Famazon-cloudwatch-log-retention%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[AWS 日次レポート 2026-11-09]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-09.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-09.html</guid>
-            <pubDate>Mon, 09 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 2 本</h2>
-<section class="item">
-<h3>Bedrock Managed Knowledge Bases でメタデータ項目を検索対象にする</h3>
-<p>RAG の検索品質を、ベクトル検索の調整ではなくメタデータ設計でコントロールできるようになったという話です。既存のメタデータフィルタリングとの違いが整理されているので、ナレッジベースを運用しているなら、どの項目を検索対象に上げるべきかを判断する材料になります。マネージドでここまでできると、外部のベクトルストアを自分で組む前提が変わってきます。</p>
-<p class="links"><a href="https://dev.classmethod.jp/articles/bedrock-managed-kb-searchable-metadata/">記事を読む</a></p>
-</section>
-<section class="item">
-<h3>AgentCore Gateway のインターセプターでユーザーごとに回答を制御する</h3>
-<p>同じ MCP サーバーを全員に開放したまま、ログインユーザーによって返す情報だけを変える構成を実際に検証した記事です。インバウンド認証とインターセプターの組み合わせで認可を後段に差し込める点は、エージェントの権限境界をどこで切るかを決めるときの具体的な選択肢になります。MCP サーバーを社内や複数利用者向けに立てる前提なら、先に知っておきたい作りです。</p>
-<p class="links"><a href="https://dev.classmethod.jp/articles/claude-agentcore-gateway-interceptor-per-user-access-control/">記事を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

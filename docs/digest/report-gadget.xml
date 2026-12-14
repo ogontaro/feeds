@@ -4,11 +4,19 @@
         <title>ガジェット 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>ガジェット 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Sun, 13 Dec 2026 09:55:55 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 10:15:49 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[ガジェット 日次レポート 2026-12-14]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-12-14.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/gadget/2026-12-14.html</guid>
+            <pubDate>Mon, 14 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<p>本日の対象記事はありませんでした</p>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[ガジェット 日次レポート 2026-12-13]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-12-13.html</link>
@@ -386,14 +394,6 @@
 <p>韓国のアイウェアブランド Gentle Monster が、Samsung・Google と共同開発する Android XR スマートグラスを 12 月に投入すると明らかにした。今月中に Joaquin Phoenix 出演の短編映像からマーケティングを始めるとしており、眼鏡ブランドのデザイン力と Android XR プラットフォームが組み合わさる最初の量産品になる可能性がある。具体的な発売日や価格はまだ示されていないため、続報待ちの段階ではあるが、Android XR 端末が発表から実売に移るタイミングとして押さえておきたい。</p>
 <p class="links"><a href="https://roadtovr.com/gentle-monster-android-xr-joaquin-phoenix-trailer/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Froadtovr.com%2Fgentle-monster-android-xr-joaquin-phoenix-trailer%2F">Google 翻訳で全文を読む</a></p>
 </section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[ガジェット 日次レポート 2026-11-09]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-11-09.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/gadget/2026-11-09.html</guid>
-            <pubDate>Mon, 09 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p>本日の対象記事はありませんでした</p>
 ]]></content:encoded>
         </item>
     </channel>

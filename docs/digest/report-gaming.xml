@@ -4,11 +4,29 @@
         <title>ゲーム環境 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>ゲーム環境 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Sun, 13 Dec 2026 10:04:17 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 10:23:54 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[ゲーム環境 日次レポート 2026-12-14]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-14.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-14.html</guid>
+            <pubDate>Mon, 14 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 2 本</h2>
+<section class="item">
+<h3>Sunshine が新版を公開、Web UI を単一ページアプリに刷新しペアリングの証明書重複を修正</h3>
+<p>ゲームストリーミングのホスト側を担う Sunshine の正式リリース。Web UI が単一ページアプリケーションに作り直され、テストとカバレッジの追加、Sonar 指摘の修正も同時に入っている。ペアリング時にクライアント証明書が重複する問題の修正も含まれるので、Moonlight 側から接続が不安定な環境は変更点を確認しておきたい。</p>
+<p class="links"><a href="https://github.com/SunshineStream/Sunshine/releases/tag/v2026.1214.917">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FSunshineStream%2FSunshine%2Freleases%2Ftag%2Fv2026.1214.917">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Proton-CachyOS 11.0-20261203、PipeWire と Wayland の改善を多数取り込む</h3>
+<p>SteamOS / Linux 上で Windows ゲームを動かすコミュニティ保守の互換レイヤー、Proton-CachyOS の 11.0 系更新。今回は PipeWire と Wayland まわりの改善が中心で、音声や画面表示の不具合を踏んでいる環境では動作が変わりうる。SteamOS 側のゲーム環境を維持しているなら、まずこの差分を確認する価値がある。</p>
+<p class="links"><a href="https://www.gamingonlinux.com/2026/12/proton-cachyos-11-0-20261203-brings-plenty-of-pipewire-and-wayland-improvements/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.gamingonlinux.com%2F2026%2F12%2Fproton-cachyos-11-0-20261203-brings-plenty-of-pipewire-and-wayland-improvements%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[ゲーム環境 日次レポート 2026-12-13]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-13.html</link>
@@ -580,24 +598,6 @@
 <h3>Unifideck、Xbox Game Pass 対応を追加 — Steam Deck で Game Pass のゲームをダウンロードして遊べるように</h3>
 <p>Steam Deck 向けの Decky プラグイン Unifideck が Xbox Game Pass に対応した。Game Pass サブスクリプションのゲームを Steam Deck 上でダウンロードしてプレイできるようになり、手持ちの携帯機で遊べるカタログの選び方が変わる。追加ハードを買う前に、いま使っている Steam Deck と Game Pass の組み合わせでどこまで賄えるかを確認しておきたい人向けの話題。</p>
 <p class="links"><a href="https://steamdeckhq.com/news/unifideck-gets-xodus-xbox-game-pass-support/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fsteamdeckhq.com%2Fnews%2Funifideck-gets-xodus-xbox-game-pass-support%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[ゲーム環境 日次レポート 2026-11-09]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-09.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-09.html</guid>
-            <pubDate>Mon, 09 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 2 本</h2>
-<section class="item">
-<h3>OpenNOW 1.0.4: Qt Quick の新 UI とネイティブ Rust ストリーミングエンジン</h3>
-<p>GeForce NOW を自前のクライアントで使う OpenNOW の正式リリースです。Qt Quick とネイティブの Rust ストリーミングエンジンに移行し、設定画面の余白確保やホーム行の伸縮、画面を閉じたときに入力処理をキャンセルする修正が入りました。GeForce NOW の接続ストア状態の表示も修正されており、ストリーミング環境のクライアントを乗り換えるか判断する材料になります。</p>
-<p class="links"><a href="https://github.com/OpenCloudGaming/OpenNOW/releases/tag/v1.0.4">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FOpenCloudGaming%2FOpenNOW%2Freleases%2Ftag%2Fv1.0.4">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Sunshine v2026.1109.513: Web UI の SPA 化とペアリングの証明書修正</h3>
-<p>自宅ゲームストリーミングの配信側である Sunshine の正式リリースです。Web UI がシングルページアプリケーションに作り直され、テストとカバレッジも追加されました。Flatpak でコマンドに接頭辞を付ける必要がなくなった点と、重複したクライアント証明書を置き換えるペアリング修正は、実際に動かしている環境に影響する変更です。</p>
-<p class="links"><a href="https://github.com/LizardByte/Sunshine/releases/tag/v2026.1109.513">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FLizardByte%2FSunshine%2Freleases%2Ftag%2Fv2026.1109.513">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

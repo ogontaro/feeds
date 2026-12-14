@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude 日次レポート 2026-12-14</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Claude 日次レポート 2026-12-14</h1>
+<article class="report"><h2>Claude / Claude Code（4 本）</h2>
+<section class="item">
+<h3>MCP サーバーから Claude Code へ skill を配る「Skills extension」の仕組み</h3>
+<p>MCP の Skills extension を使うと、MCP サーバー側から Claude Code に skill を配れます。プラグインを配り直さずに更新できるため、複数の環境へ同じ手順を配る運用の選択肢になります。サーバーに必要なメソッド、Claude Code 側の設定と制約、配る skill の選び方まで書かれており、skills の配布経路を設計するときの判断材料になります。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/mcp-skills-extension-claude-code/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code のサンドボックスは何を守り、何を守らないか</h3>
+<p>Claude Code の OS サンドボックスは既定でオフで、実際に守れる範囲は多くの人が思うより狭い、という前提から始まる記事です。settings.json の <code>sandbox.enabled</code> で有効化でき、macOS・Linux・WSL2 で動く一方、ネイティブ Windows ではコマンドがサンドボックス外で動く点など、ベンダードキュメントを 2026-12-01 時点で確認した内容がまとまっています。権限境界を設計する前に、何が変わり何が変わらないかを押さえるのに向いています。</p>
+<p class="links"><a href="https://dev.to/prokittools/how-to-sandbox-claude-code-and-what-the-sandbox-does-not-cover-386b">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fprokittools%2Fhow-to-sandbox-claude-code-and-what-the-sandbox-does-not-cover-386b">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Skill を詰め込みすぎると Claude Desktop が遅くなる — MCP と Skills を分ける設計</h3>
+<p>グローバル指示にワークフロー集とツール定義を大量に入れると、Claude Desktop が遅くなり、手順を飛ばし、入力トークン費も膨らむ、という問題を扱っています。MCP（接続）と Skills（繰り返す手順）を厳密に分け、必要な skill だけを読み込む progressive disclosure の構成と、クロスプラットフォームの設定修正を整理しています。skill やツール定義を増やしがちな運用を見直すきっかけになります。</p>
+<p class="links"><a href="https://dev.to/bqzh/why-loading-20-skills-makes-claude-desktop-worse-progressive-disclosure-mcp-guardrails--dp5">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fbqzh%2Fwhy-loading-20-skills-makes-claude-desktop-worse-progressive-disclosure-mcp-guardrails--dp5">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Devin・Slack・Claude Code を組み合わせたマルチタスク開発</h3>
+<p>Devin、Slack、Claude Code を組み合わせ、プランニングの質を上げながら Git のブランチ管理コストを下げるマルチタスク開発の実践です。複数のエージェントやツールを並行して走らせるときに、どこで計画を固め、ブランチをどう分けるかの判断材料になります。単発のプロンプト改善ではなく、開発フロー全体をどう組み替えたかの記録として読めます。</p>
+<p class="links"><a href="https://qiita.com/akariinc_talent_success/items/ae0b81c83cb626957296">記事を読む</a></p>
+</section>
+<h2>新ツール・サブスク（1 本）</h2>
+<section class="item">
+<h3>Claude Code の代わりに使う無料・オープンソースのコーディングエージェント</h3>
+<p>Claude Code の代わりに常用しているという、無料・オープンソースのコーディングエージェントを紹介する記事です。有料のコーディングエージェントを前提にしたフローを見直したいときや、サブスク費用を抑えた選択肢を比べたいときの入口になります。まずは「何を任せ、何を任せないか」を既存ツールと比べて読むのがよさそうです。</p>
+<p class="links"><a href="https://www.howtogeek.com/this-is-the-free-open-source-coding-agent-i-use-instead-of-claudecode/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.howtogeek.com%2Fthis-is-the-free-open-source-coding-agent-i-use-instead-of-claudecode%2F">Google 翻訳で全文を読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>
