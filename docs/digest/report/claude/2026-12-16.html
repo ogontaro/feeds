@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude 日次レポート 2026-12-16</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Claude 日次レポート 2026-12-16</h1>
+<article class="report"><h2>Claude / Claude Code（3 本）</h2>
+<section class="item">
+<h3>Claude Code のパス限定ルール：CLAUDE.md と同じルール遵守率で 15% 安い</h3>
+<p><code>.claude/rules/*.md</code> に <code>paths</code> を書いて、該当ファイルを扱うときだけルールを読み込ませる方式を、実際のリポジトリでプロンプト数を固定して比較検証しています。長大な CLAUDE.md を抱えているチームが、遵守率を落とさずトークンコストを下げられるかを判断する材料になります。</p>
+<p class="links"><a href="https://dev.to/bitroot/claude-codes-path-scoped-rules-same-rule-following-as-claudemd-15-cheaper-3jjl">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fbitroot%2Fclaude-codes-path-scoped-rules-same-rule-following-as-claudemd-15-cheaper-3jjl">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code v2.1.347 の主要アップデート - /eval-builder の追加と auto mode の許可プロンプト</h3>
+<p>auto mode がブロックした操作をその場で許可できるプロンプト（<code>ctrl+x y</code> で常に許可、<code>ctrl+x o</code> で一度だけ許可）や、過去の PR に対して <code>/code-review</code> のテストと <code>REVIEW.md</code> の改善を試せる <code>/eval-builder</code> の追加がまとまっています。ホーム・ディスク全体・システムフォルダの <code>rm</code> を拒否する安全チェックなど、エージェントの権限境界に関わる変更も確認できます。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/20261215-cc-updates-v2-1-347/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>なぜチームで共有したスキル（SKILL.md）は使われないのか</h3>
+<p>チームや社内でスキルを共有しても活用されない原因を整理した記事です。スキルを配るだけでは定着しない前提で、指示ファイルや開発フローの設計を見直したいときに参考になります。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/why-shared-ai-skills-go-unused/">記事を読む</a></p>
+</section>
+<h2>新ツール・サブスク（2 本）</h2>
+<section class="item">
+<h3>Sakana AI、自動モデルルーティングを備えたオープンなコーディングエージェントをリリース</h3>
+<p>Sakana AI が、タスクに応じた自動モデルルーティングを組み合わせたオープンソースのコーディングエージェントを公開したという話題です。モデル選択をエージェント側に任せる構成は、自前のエージェント運用やコスト設計を考えるうえで押さえておく価値があります。</p>
+<p class="links"><a href="https://superpowerdaily.com/posts/sakana-ai-releases-an-open-coding-agent-paired-with-automatic-model-routing">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fsuperpowerdaily.com%2Fposts%2Fsakana-ai-releases-an-open-coding-agent-paired-with-automatic-model-routing">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>調査効率10倍アップ！軽量ポータブルなRedash MCPによるDB調査の自動化</h3>
+<p>問い合わせ対応で発生する DB 調査を、Go 製の軽量ポータブルな Redash MCP サーバーで自動化した実装事例です。セキュリティ対策やスキル化によって調査手順を AI に持たせる工夫まで解説されており、社内データを安全にエージェントへ渡す設計の参考になります。</p>
+<p class="links"><a href="https://developersblog.dmm.com/entry/2026/12/15/110000">記事を読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

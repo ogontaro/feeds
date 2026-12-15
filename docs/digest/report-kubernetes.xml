@@ -4,11 +4,38 @@
         <title>Kubernetes 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Kubernetes 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Mon, 14 Dec 2026 10:09:23 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 16:11:09 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Kubernetes 日次レポート 2026-12-16]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-16.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-16.html</guid>
+            <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 3 本</h2>
+<section class="item">
+<h3>エージェントの行動にプラットフォームが責任を持つには ― Safe Operating Model をクラウドネイティブ技術で実装する</h3>
+<p>AI エージェントに自律性を持たせる際、その境界をアプリ側ではなくプラットフォーム側の性質として設計し、クラウドネイティブ技術で Safe Operating Model を実装する議論です。自宅クラスタを Platform Engineering として運用し、エージェントも利用者に含める基盤を考えている読者にとって、権限境界やガードレールの置き場所を整理する材料になります。</p>
+<p class="links"><a href="https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F12%2F15%2Fthe-platform-must-account-for-what-its-agents-do%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>NGINX から Gateway API へ何が引き継がれ、次に何が来るか</h3>
+<p>NGINX を Ingress コントローラーとして使ってきた Kubernetes チームが、CNCF の推奨に従って Ingress API から Gateway API へ移行するとき、何がそのまま持ち越せて何が変わるのかを整理した記事です。Ingress 相当のルーティングを Gateway API でどう設計するか、移行期の判断に効く内容です。</p>
+<p class="links"><a href="https://www.cncf.io/blog/2026/12/14/what-carries-over-from-nginx-to-gateway-api-and-what-comes-next/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F12%2F14%2Fwhat-carries-over-from-nginx-to-gateway-api-and-what-comes-next%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>HashiCorp CI システムのセキュリティ更新で HCP Terraform に影響、復旧とテナント再有効化が必要</h3>
+<p>HashiCorp が CI システムに関するセキュリティ更新（HCSEC-2026-64）を公開し、HCP Terraform は日本時間 12 月 15 日 10:00 までの復旧予定と、復旧後に利用者自身がテナントの操作を再有効化する必要があると案内していました。その後 HashiCorp はサービスの完全復旧と操作再開を投稿しています。Terraform で IaC を運用している場合、影響の有無と自分のテナントで必要な操作を確認しておきたい話題です。</p>
+<ul>
+<li><a href="https://x.com/igeightV2/status/2132588083535344083">@igeightV2 のポスト</a></li>
+<li><a href="https://x.com/kahirokunn/status/2132753198884728841">@kahirokunn のポスト（原文）</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fx.com%2Fkahirokunn%2Fstatus%2F2132753198884728841">Google 翻訳で読む</a></li>
+<li><a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-14-2026/78844?utm_source=chatgpt.com">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdiscuss.hashicorp.com%2Ft%2Fhcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-14-2026%2F78844%3Futm_source%3Dchatgpt.com">Google 翻訳で全文を読む</a></li>
+</ul>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Kubernetes 日次レポート 2026-12-14]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-14.html</link>
@@ -692,67 +719,6 @@
 <h3>CNCF の Kubernetes AI Conformance バッジが 40 プラットフォームに到達</h3>
 <p>Kubernetes 上で AI ワークロードを動かすための適合性バッジに、対応を表明するプラットフォームが 40 に達したという話です。一方で、テストスイートが NVIDIA の GPU しか名指ししていない点が指摘されています。「AI 対応 Kubernetes」の定義が特定ベンダーの前提に寄っていないかを見る材料になり、アクセラレータの選択肢やポータビリティを気にするなら押さえておきたい動きです。</p>
 <p class="links"><a href="https://www.techtimes.com/articles/330454/20261111/kubernetes-ai-conformance-badge-cncf-hits-40-platforms-test-suite-names-only-nvidia-gpus.htm">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.techtimes.com%2Farticles%2F330454%2F20261111%2Fkubernetes-ai-conformance-badge-cncf-hits-40-platforms-test-suite-names-only-nvidia-gpus.htm">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Kubernetes 日次レポート 2026-11-11]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-11-11.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-11-11.html</guid>
-            <pubDate>Wed, 11 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 5 本</h2>
-<section class="item">
-<h3>KubeVirt が CNCF を卒業、Kubernetes 上の VM 運用が10年の節目に</h3>
-<p>KubeVirt が CNCF の卒業プロジェクトになった。仮想マシンを Kubernetes のワークロードとして同じ API で扱えるため、既存の VM 資産とコンテナ基盤の運用を一本化したいプラットフォームには効く。10年をかけてガバナンスとエコシステムが成熟したことを示す節目で、VM 移行の判断材料として押さえたい。</p>
-<p class="links"><a href="https://cloudnativenow.com/kubecon-cloudnativecon-north-america-2026/cncf-graduates-kubevirt-as-project-marks-10-years-of-running-vms-on-kubernetes/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fcloudnativenow.com%2Fkubecon-cloudnativecon-north-america-2026%2Fcncf-graduates-kubevirt-as-project-marks-10-years-of-running-vms-on-kubernetes%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>CloudNativePG が CNCF インキュベーティングプロジェクトに</h3>
-<p>PostgreSQL の高可用クラスタを Operator で管理する CloudNativePG が、CNCF のインキュベーティングプロジェクトに承認された。ステートフルな DB を Kubernetes に寄せる選択肢として、今後のガバナンスやロードマップの前提が固まる。CloudNativePG を運用しているなら、採用継続の判断材料として読む価値がある。</p>
-<p class="links"><a href="https://www.cncf.io/blog/2026/11/10/cloudnativepg-becomes-a-cncf-incubating-project/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F11%2F10%2Fcloudnativepg-becomes-a-cncf-incubating-project%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Open Cluster Management が CNCF インキュベーティングプロジェクトに</h3>
-<p>Open Cluster Management が CNCF のインキュベーティングプロジェクトになった。複数の Kubernetes クラスタをクラウド・オンプレミスにまたがって管理するためのプロジェクトで、マルチクラスタ運用をプラットフォーム側でどう抽象化するかの参考になる。クラスタが増える前提の設計を考えるなら、採用候補として名前と位置づけを押さえておきたい。</p>
-<p class="links"><a href="https://www.cncf.io/blog/2026/11/10/open-cluster-management-ocm-becomes-a-cncf-incubating-project/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F11%2F10%2Fopen-cluster-management-ocm-becomes-a-cncf-incubating-project%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Istio、従来型アプリと AI エージェントをまたぐ全ワークロードに対象を拡大</h3>
-<p>Istio が、従来型のクラウドネイティブアプリと AI エージェントが混在する環境まで対象を広げ、全ワークロードで一貫したセキュリティ・可視性・制御を提供するとしている。エージェントをサービスメッシュに載せるかどうかは、通信の可視性と運用負荷のトレードオフで決まるため、適用範囲の拡大は設計判断に直結する。追加の運用負荷を抑えるという点も、メッシュ運用コストの評価に効く。</p>
-<p class="links"><a href="https://www.cncf.io/blog/2026/11/10/istio-enables-global-availability-for-all-workloads-traditional-agentic-and-beyond/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F11%2F10%2Fistio-enables-global-availability-for-all-workloads-traditional-agentic-and-beyond%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Jaeger、AI 支援のトラブルシューティングと GenAI 可観測性をプレビュー</h3>
-<p>Jaeger に、自然言語によるトラブルシューティング、MCP ネイティブのツール、GenAI を意識したトレース可視化という実験的機能が加わる。AI アプリの分散トレースは従来のリクエスト追跡だけでは読み解きにくく、OpenTelemetry の運用に AI 支援をどう組み込むかの具体例になる。実験段階の機能だが、可観測性スタックの次の形を先に掴む価値がある。</p>
-<p class="links"><a href="https://www.cncf.io/blog/2026/11/10/jaeger-previews-ai-assisted-troubleshooting-and-genai-observability-for-opentelemetry-traces-at-kubecon/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F11%2F10%2Fjaeger-previews-ai-assisted-troubleshooting-and-genai-observability-for-opentelemetry-traces-at-kubecon%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Kubernetes 日次レポート 2026-11-10]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-11-10.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-11-10.html</guid>
-            <pubDate>Tue, 10 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 4 本</h2>
-<section class="item">
-<h3>Argo Rollouts 1.11 のリリース候補が公開</h3>
-<p>プログレッシブデリバリを担う Argo Rollouts の次期マイナー、1.11 のリリース候補。RC が出たということは仕様が固まりつつある合図なので、カナリアや Blue/Green の設定を GitOps で回しているなら、正式版を待つ前にリリースノートと自クラスタでの挙動を確認しておきたい。CRD のアップグレード手順を先に洗い出しておくと、適用当日に慌てずに済む。</p>
-<p class="links"><a href="https://blog.argoproj.io/argo-rollouts-1-11-release-candidate-943cc8de8696?source=rss----21be29067291---4">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fblog.argoproj.io%2Fargo-rollouts-1-11-release-candidate-943cc8de8696%3Fsource%3Drss----21be29067291---4">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Broadcom の VM API プロジェクトが CNCF Sandbox に参加、KubeVirt と競合</h3>
-<p>Broadcom が仮想マシン管理用の API プロジェクトを CNCF Sandbox に寄贈し、KubeVirt に対抗する位置づけになった。Kubernetes から VM を扱う手段がまだ一つに定まっていないことがはっきりした形で、VM とコンテナを同じ基盤で運用するときに「どの API に寄せるか」という設計判断へ直接効いてくる。</p>
-<p class="links"><a href="https://www.techtarget.com/news/broadcom-donates-vm-api-to-cncf-challenging-kubevirt/874211/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.techtarget.com%2Fnews%2Fbroadcom-donates-vm-api-to-cncf-challenging-kubevirt%2F874211%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>CNCF 調査: AI ワークロードの広がりで VM はクラウドネイティブ基盤に留まる</h3>
-<p>Linux Foundation Research が CNCF と Broadcom の支援でまとめた調査で、VM がコンテナと並んでクラウドネイティブ基盤の中心に残っていること、AI ワークロードの普及で分離の重要度が上がっていることを示している。基盤をコンテナだけに寄せる前提を置いているなら、その前提を見直す材料になる。</p>
-<p class="links"><a href="https://www.cncf.io/blog/2026/11/09/new-research-virtual-machines-remain-central-to-cloud-native-infrastructure-as-ai-workloads-evolve/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F11%2F09%2Fnew-research-virtual-machines-remain-central-to-cloud-native-infrastructure-as-ai-workloads-evolve%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Hyperlight: ハイパーバイザ分離のマイクロ VM で信頼できないコードを動かす</h3>
-<p>AI エージェントが数秒前に生成した Python や、顧客がアップロードしたプラグインなど、チームが書いていないコードを動かす場面が増えている。Hyperlight はハイパーバイザで分離したマイクロ VM 上で Linux アプリを動かす仕組みで、コンテナより強い境界をどこに置くかを考えるときの選択肢になる。エージェントに実行権限を渡す設計をしているなら押さえておきたい。</p>
-<p class="links"><a href="https://www.cncf.io/blog/2026/11/09/run-linux-applications-in-hypervisor-isolated-micro-vms-with-hyperlight/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F11%2F09%2Frun-linux-applications-in-hypervisor-isolated-micro-vms-with-hyperlight%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

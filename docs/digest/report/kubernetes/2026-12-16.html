@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kubernetes 日次レポート 2026-12-16</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Kubernetes 日次レポート 2026-12-16</h1>
+<article class="report"><h2>今日の 3 本</h2>
+<section class="item">
+<h3>エージェントの行動にプラットフォームが責任を持つには ― Safe Operating Model をクラウドネイティブ技術で実装する</h3>
+<p>AI エージェントに自律性を持たせる際、その境界をアプリ側ではなくプラットフォーム側の性質として設計し、クラウドネイティブ技術で Safe Operating Model を実装する議論です。自宅クラスタを Platform Engineering として運用し、エージェントも利用者に含める基盤を考えている読者にとって、権限境界やガードレールの置き場所を整理する材料になります。</p>
+<p class="links"><a href="https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F12%2F15%2Fthe-platform-must-account-for-what-its-agents-do%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>NGINX から Gateway API へ何が引き継がれ、次に何が来るか</h3>
+<p>NGINX を Ingress コントローラーとして使ってきた Kubernetes チームが、CNCF の推奨に従って Ingress API から Gateway API へ移行するとき、何がそのまま持ち越せて何が変わるのかを整理した記事です。Ingress 相当のルーティングを Gateway API でどう設計するか、移行期の判断に効く内容です。</p>
+<p class="links"><a href="https://www.cncf.io/blog/2026/12/14/what-carries-over-from-nginx-to-gateway-api-and-what-comes-next/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F12%2F14%2Fwhat-carries-over-from-nginx-to-gateway-api-and-what-comes-next%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>HashiCorp CI システムのセキュリティ更新で HCP Terraform に影響、復旧とテナント再有効化が必要</h3>
+<p>HashiCorp が CI システムに関するセキュリティ更新（HCSEC-2026-64）を公開し、HCP Terraform は日本時間 12 月 15 日 10:00 までの復旧予定と、復旧後に利用者自身がテナントの操作を再有効化する必要があると案内していました。その後 HashiCorp はサービスの完全復旧と操作再開を投稿しています。Terraform で IaC を運用している場合、影響の有無と自分のテナントで必要な操作を確認しておきたい話題です。</p>
+<ul>
+<li><a href="https://x.com/igeightV2/status/2132588083535344083">@igeightV2 のポスト</a></li>
+<li><a href="https://x.com/kahirokunn/status/2132753198884728841">@kahirokunn のポスト（原文）</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fx.com%2Fkahirokunn%2Fstatus%2F2132753198884728841">Google 翻訳で読む</a></li>
+<li><a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-14-2026/78844?utm_source=chatgpt.com">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdiscuss.hashicorp.com%2Ft%2Fhcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-14-2026%2F78844%3Futm_source%3Dchatgpt.com">Google 翻訳で全文を読む</a></li>
+</ul>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>
