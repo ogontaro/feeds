@@ -4,11 +4,109 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Mon, 14 Dec 2026 14:27:14 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 12:05:12 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[監視] Google Chrome の Autofill に use after free の脆弱性]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141742.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141742.html#2026-12-15T12:05:12.565Z</guid>
+            <pubDate>Tue, 15 Dec 2026 12:05:12 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Google Chrome の Autofill に use after free の脆弱性</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical だが CISA KEV なし、EPSS 0.008 で悪用の兆候はまだ無い。広く使われるブラウザの Critical として監視対象。</p>
+<p>Google Chrome 158.0.8127.107 より前のバージョンの Autofill に use after free の脆弱性がある。遠隔の攻撃者がこの脆弱性を悪用できるとされているが、入力の概要は省略されており具体的な攻撃条件は記載されていない。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome 158.0.8127.107 以降へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-9p67-pq2v-5f29">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Google Chrome の Linux Toolkit Theming に use after free の脆弱性]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141700.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141700.html#2026-12-15T12:05:12.565Z</guid>
+            <pubDate>Tue, 15 Dec 2026 12:05:12 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Google Chrome の Linux Toolkit Theming に use after free の脆弱性</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical だが CISA KEV なし、EPSS 0.007 で悪用の兆候はまだ無い。広く使われるブラウザの Critical として監視対象。</p>
+<p>Google Chrome 158.0.8127.107 より前のバージョンの Linux Toolkit Theming に use after free の脆弱性がある。遠隔の攻撃者がこの脆弱性を悪用できるとされているが、入力の概要は省略されており具体的な攻撃条件は記載されていない。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome 158.0.8127.107 以降へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-ff4j-mf22-chv3">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Google Chrome の PageInfo に use after free の脆弱性]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141702.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141702.html#2026-12-15T12:05:12.565Z</guid>
+            <pubDate>Tue, 15 Dec 2026 12:05:12 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Google Chrome の PageInfo に use after free の脆弱性</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical だが CISA KEV なし、EPSS 0.007 で悪用の兆候はまだ無い。広く使われるブラウザの Critical として監視対象。</p>
+<p>Google Chrome 158.0.8127.107 より前のバージョンの PageInfo に use after free の脆弱性がある。遠隔の攻撃者がこの脆弱性を悪用できるとされているが、入力の概要は省略されており具体的な攻撃条件は記載されていない。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome 158.0.8127.107 以降へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-59fm-qgjj-v3jp">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Google Chrome の Tint に out of bounds write の脆弱性]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141741.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141741.html#2026-12-15T12:05:12.565Z</guid>
+            <pubDate>Tue, 15 Dec 2026 12:05:12 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Google Chrome の Tint に out of bounds write の脆弱性</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical だが CISA KEV なし、EPSS 0.004 で悪用の兆候はまだ無い。広く使われるブラウザの Critical として監視対象。</p>
+<p>Google Chrome 158.0.8127.107 より前のバージョンの Tint に out of bounds write の脆弱性がある。遠隔の攻撃者がこの脆弱性を悪用できるとされているが、入力の概要は省略されており具体的な攻撃条件は記載されていない。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome 158.0.8127.107 以降へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-7383-c728-4g78">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Google Chrome の FedCM に use after free の脆弱性]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141714.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141714.html#2026-12-15T12:05:12.565Z</guid>
+            <pubDate>Tue, 15 Dec 2026 12:05:12 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Google Chrome の FedCM に use after free の脆弱性</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical だが CISA KEV なし、EPSS 0.004 で悪用の兆候はまだ無い。広く使われるブラウザの Critical として監視対象。</p>
+<p>Google Chrome 158.0.8127.107 より前のバージョンの FedCM に use after free の脆弱性がある。遠隔の攻撃者がこの脆弱性を悪用できるとされているが、入力の概要は省略されており具体的な攻撃条件は記載されていない。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome 158.0.8127.107 以降へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-r5q8-rx8f-f7vv">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Google Chrome の Blink AI に use after free の脆弱性]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141707.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141707.html#2026-12-15T12:05:12.565Z</guid>
+            <pubDate>Tue, 15 Dec 2026 12:05:12 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Google Chrome の Blink AI に use after free の脆弱性</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical だが CISA KEV なし、EPSS 0.004 で悪用の兆候はまだ無い。広く使われるブラウザの Critical として監視対象。</p>
+<p>Google Chrome 158.0.8127.107 より前のバージョンの Blink AI に use after free の脆弱性がある。遠隔の攻撃者がこの脆弱性を悪用できるとされているが、入力の概要は省略されており具体的な攻撃条件は記載されていない。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome 158.0.8127.107 以降へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-3vxc-mpm6-wj4q">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Google Chrome の Chromoting に use after free の脆弱性]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141701.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141701.html#2026-12-15T12:05:12.565Z</guid>
+            <pubDate>Tue, 15 Dec 2026 12:05:12 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Google Chrome の Chromoting に use after free の脆弱性</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical だが CISA KEV なし、EPSS 0.004 で悪用の兆候はまだ無い。広く使われるブラウザの Critical として監視対象。</p>
+<p>Google Chrome 158.0.8127.107 より前のバージョンの Chromoting に use after free の脆弱性がある。遠隔の攻撃者がこの脆弱性を悪用できるとされているが、入力の概要は省略されており具体的な攻撃条件は記載されていない。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome 158.0.8127.107 以降へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-3wcf-c45g-jhw3">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[監視] Google Chrome for Android の ANGLE にバッファオーバーフロー、159.0.8154.58 未満が影響]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-147933.html</link>
@@ -748,104 +846,6 @@
 <p>ESX の I/O フィルターサービスに、ヒープ領域の境界外書き込みの脆弱性がある。Broadcom が評価を公表しており、影響を受けるバージョンでは細工された処理によってヒープ外のメモリが書き換えられる。入力には攻撃条件や悪用状況の詳細は無い。</p>
 <p><strong>自宅インフラへの該当:</strong> VMware ESXi<br><strong>推奨アクション:</strong> Broadcom のアドバイザリで修正版を確認し、影響バージョンの ESXi を更新する。更新までは ESXi の管理インターフェースを外部に公開しない。</p>
 <p class="links"><a href="https://github.com/advisories/GHSA-286q-92g9-q2rv">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] VMware ESX の I/O フィルターサービスの解放後使用でメモリを不正に操作される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-123911.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-123911.html#2026-11-26T17:03:25.088Z</guid>
-            <pubDate>Thu, 26 Nov 2026 17:03:25 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>VMware ESX の I/O フィルターサービスの解放後使用でメモリを不正に操作される</h3>
-<p><strong>緊急度: 今週中</strong> — 自宅インフラで使っている VMware ESXi に該当する製品の脆弱性で、CVSS 9.8(Critical)。CISA KEV には未追加、EPSS 0.004 で悪用は確認されていないため「今週中」とする。</p>
-<p>ESX の I/O フィルターサービスに、解放済みメモリを使用する(use-after-free)脆弱性がある。影響を受けるバージョンでは、メモリが不正な状態になりクラッシュや想定外の動作につながる可能性がある。入力には攻撃条件の詳細は無い。</p>
-<p><strong>自宅インフラへの該当:</strong> VMware ESXi<br><strong>推奨アクション:</strong> Broadcom のアドバイザリで修正版を確認し、影響バージョンの ESXi を更新する。更新までは ESXi の管理インターフェースを外部に公開しない。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-c4v3-x2v9-w6g6">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] VMware ESXi の XHCI USB の境界外書き込みでメモリを破壊される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-123912.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-123912.html#2026-11-26T17:03:25.088Z</guid>
-            <pubDate>Thu, 26 Nov 2026 17:03:25 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>VMware ESXi の XHCI USB の境界外書き込みでメモリを破壊される</h3>
-<p><strong>緊急度: 今週中</strong> — 自宅インフラで使っている VMware ESXi が影響製品に含まれ、CVSS 9.3(Critical)。CISA KEV には未追加、EPSS 0.004 で悪用の確認が無いため「今週中」とする。</p>
-<p>VMware ESXi、Workstation、Fusion の XHCI USB 実装に、境界外書き込みの脆弱性がある。影響を受けるバージョンでは、境界外のメモリが書き換えられる可能性がある。入力には悪用の確認や攻撃条件の詳細は無い。</p>
-<p><strong>自宅インフラへの該当:</strong> VMware ESXi<br><strong>推奨アクション:</strong> Broadcom のアドバイザリで修正版を確認し、影響バージョンの ESXi(該当すれば Workstation / Fusion も)を更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-4xvg-6m67-6x39">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] Mitel MiCollab の AWV に OS コマンドインジェクション、未認証で任意コマンドを実行される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-133323.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-133323.html#2026-11-26T03:39:46.600Z</guid>
-            <pubDate>Thu, 26 Nov 2026 03:39:46 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Mitel MiCollab の AWV に OS コマンドインジェクション、未認証で任意コマンドを実行される</h3>
-<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-11-25 追加。EPSS 0.025、CVSS は入力に無い。自宅インフラに該当する製品は無いが、KEV 新規追加のため通知する。</p>
-<p>Mitel MiCollab の Audio, Web and Video Conferencing（AWV）コンポーネントに、OS コマンドインジェクションの脆弱性がある。認証されていない攻撃者が、任意のシステムコマンドを実行できる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、CISA KEV の推奨に従って緩和策を適用する。AWV を外部に公開している場合は、管理インターフェースへの到達を制限する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133323">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] Danfoss AK-SM 800A の入力検証不備で遠隔から任意コマンドを実行される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2023-25915.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2023-25915.html#2026-11-26T03:39:46.600Z</guid>
-            <pubDate>Thu, 26 Nov 2026 03:39:46 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Danfoss AK-SM 800A の入力検証不備で遠隔から任意コマンドを実行される</h3>
-<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-11-25 追加。EPSS 0.014、CVSS は入力に無い。自宅インフラに該当する製品は無いが、KEV 新規追加のため通知する。</p>
-<p>Danfoss AK-SM 800A シリーズに、入力検証の不備がある。リモートの攻撃者が、影響を受けるシステム上で任意のコマンドを実行できる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、CISA KEV の推奨に従って緩和策を適用する。当該機器を管理している場合は、外部から到達できないようにする。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2023-25915">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] Vates Xen Orchestra の認証バイパスで管理者権限の操作をされる]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-133469.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-133469.html#2026-11-26T03:39:46.600Z</guid>
-            <pubDate>Thu, 26 Nov 2026 03:39:46 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Vates Xen Orchestra の認証バイパスで管理者権限の操作をされる</h3>
-<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-11-25 追加。EPSS 0.011、CVSS は入力に無い。自宅インフラに該当する製品は無い（仮想化基盤は VMware ESXi を想定）が、KEV 新規追加のため通知する。</p>
-<p>Vates Xen Orchestra に、入力の型検証の不備がある。空の JSON オブジェクトを含む細工された認証トークンにより、未認証の攻撃者が認証をバイパスし、管理者権限で操作を実行できる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、CISA KEV の推奨に従って緩和策を適用する。Xen Orchestra の管理画面を外部に公開している場合は到達を制限する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133469">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] Danfoss AK-SM 800A のパストラバーサルでサーバー上のファイルを読まれる]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2023-25914.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2023-25914.html#2026-11-26T03:39:46.600Z</guid>
-            <pubDate>Thu, 26 Nov 2026 03:39:46 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Danfoss AK-SM 800A のパストラバーサルでサーバー上のファイルを読まれる</h3>
-<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-11-25 追加。EPSS 0.011、CVSS は入力に無い。自宅インフラに該当する製品は無いが、KEV 新規追加のため通知する。</p>
-<p>Danfoss AK-SM 800A シリーズに、パストラバーサルの脆弱性がある。攻撃者が XML インターフェース経由で、サーバーの基盤ファイルにアクセスして読み出せる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、CISA KEV の推奨に従って緩和策を適用する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2023-25914">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] Mitel MiCollab の XML インジェクションで未認証の任意コマンド実行を許す]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-133303.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-133303.html#2026-11-26T03:39:46.600Z</guid>
-            <pubDate>Thu, 26 Nov 2026 03:39:46 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Mitel MiCollab の XML インジェクションで未認証の任意コマンド実行を許す</h3>
-<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-11-25 追加。EPSS 0.005、CVSS は入力に無い。自宅インフラに該当する製品は無いが、KEV 新規追加のため通知する。</p>
-<p>Mitel MiCollab の AWV コンポーネントに、XML インジェクションの脆弱性がある。事前に仕込んだ悪意あるコンテンツを使って、認証されていない攻撃者が任意のコマンドを実行できる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、CISA KEV の推奨に従って緩和策を適用する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133303">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>

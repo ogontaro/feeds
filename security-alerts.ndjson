@@ -2217,3 +2217,51 @@
 {"date":"2026-12-14T14:27:14.107Z","id":"CVE-2026-151155","kev":false,"reported":false}
 {"date":"2026-12-14T14:27:14.107Z","id":"CVE-2026-151184","kev":false,"reported":false}
 {"date":"2026-12-14T14:27:14.107Z","id":"CVE-2026-151181","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-133557","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-133569","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-141742","kev":false,"reported":true,"title":"Google Chrome の Autofill に use after free の脆弱性","urgency":"watch"}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-141700","kev":false,"reported":true,"title":"Google Chrome の Linux Toolkit Theming に use after free の脆弱性","urgency":"watch"}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-141702","kev":false,"reported":true,"title":"Google Chrome の PageInfo に use after free の脆弱性","urgency":"watch"}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-140900","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-141741","kev":false,"reported":true,"title":"Google Chrome の Tint に out of bounds write の脆弱性","urgency":"watch"}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-141714","kev":false,"reported":true,"title":"Google Chrome の FedCM に use after free の脆弱性","urgency":"watch"}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-141707","kev":false,"reported":true,"title":"Google Chrome の Blink AI に use after free の脆弱性","urgency":"watch"}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-141701","kev":false,"reported":true,"title":"Google Chrome の Chromoting に use after free の脆弱性","urgency":"watch"}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-151681","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-151641","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-83529","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-120523","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-145393","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-132473","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-135912","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-151911","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-151302","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-151883","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-151906","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-151915","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-151921","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-151925","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-151973","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-151568","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-151571","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-151621","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-151682","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-119789","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-133833","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-115487","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-151308","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-151342","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-151616","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-151619","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-128787","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-135702","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-107105","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-107101","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-13403","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-147453","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"GHSA-v5f6-vr9p-5pr6","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"GHSA-8294-qrgq-r2pw","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-145514","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-145515","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-144899","kev":false,"reported":false}
+{"date":"2026-12-15T12:05:12.565Z","id":"CVE-2026-142142","kev":false,"reported":false}
