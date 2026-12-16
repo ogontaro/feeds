@@ -12,30 +12,31 @@
 <h1>Claude 日次レポート 2026-12-16</h1>
 <article class="report"><h2>Claude / Claude Code（3 本）</h2>
 <section class="item">
-<h3>Claude Code のパス限定ルール：CLAUDE.md と同じルール遵守率で 15% 安い</h3>
-<p><code>.claude/rules/*.md</code> に <code>paths</code> を書いて、該当ファイルを扱うときだけルールを読み込ませる方式を、実際のリポジトリでプロンプト数を固定して比較検証しています。長大な CLAUDE.md を抱えているチームが、遵守率を落とさずトークンコストを下げられるかを判断する材料になります。</p>
-<p class="links"><a href="https://dev.to/bitroot/claude-codes-path-scoped-rules-same-rule-following-as-claudemd-15-cheaper-3jjl">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fbitroot%2Fclaude-codes-path-scoped-rules-same-rule-following-as-claudemd-15-cheaper-3jjl">Google 翻訳で全文を読む</a></p>
+<h3>過去のPRはどんなデモより優れたコードレビューのテストになる</h3>
+<p>Claude Code の公開ベータに加わった <code>/eval-builder</code> は、汎用ベンチマークではなく自リポジトリの過去のPRからレビュー用テストを組み立てる。バグを混入させた過去PRと修正済みの履歴を材料にできるため、自分のコードベースでAIレビューが実際に効くかを測る現実的な手段になる。</p>
+<p class="links"><a href="https://dev.to/juniorsir/your-old-prs-are-a-better-code-review-test-than-any-demo-o2f">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fjuniorsir%2Fyour-old-prs-are-a-better-code-review-test-than-any-demo-o2f">Google 翻訳で全文を読む</a></p>
 </section>
 <section class="item">
-<h3>Claude Code v2.1.347 の主要アップデート - /eval-builder の追加と auto mode の許可プロンプト</h3>
-<p>auto mode がブロックした操作をその場で許可できるプロンプト（<code>ctrl+x y</code> で常に許可、<code>ctrl+x o</code> で一度だけ許可）や、過去の PR に対して <code>/code-review</code> のテストと <code>REVIEW.md</code> の改善を試せる <code>/eval-builder</code> の追加がまとまっています。ホーム・ディスク全体・システムフォルダの <code>rm</code> を拒否する安全チェックなど、エージェントの権限境界に関わる変更も確認できます。</p>
-<p class="links"><a href="https://dev.classmethod.jp/articles/20261215-cc-updates-v2-1-347/">記事を読む</a></p>
+<h3>Claude Codeで .pem を拒否するならサンドボックスの allowRead で証明書を許可しよう</h3>
+<p>Claude Code で <code>Read(//**/*.pem)</code> を拒否するとサンドボックスの読み取り拒否にも波及し、macOS ではルート証明書まで読めなくなって curl や git、Python、AWS CLI が止まる。拒否は維持したまま allowRead に証明書パスを足して解決する実例で、権限とサンドボックスの境界を設定するときの落とし穴として押さえておきたい。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/claude-code-sandbox-pem-allowread/">記事を読む</a></p>
 </section>
 <section class="item">
-<h3>なぜチームで共有したスキル（SKILL.md）は使われないのか</h3>
-<p>チームや社内でスキルを共有しても活用されない原因を整理した記事です。スキルを配るだけでは定着しない前提で、指示ファイルや開発フローの設計を見直したいときに参考になります。</p>
-<p class="links"><a href="https://dev.classmethod.jp/articles/why-shared-ai-skills-go-unused/">記事を読む</a></p>
+<h3>Claude Duet を試す：頼まずに動くがパスワードは見ない</h3>
+<p>Claude Duet が研究プレビューから外れ、Pro/Max/Ultra/Team に含まれ、既定で Opus 5.5 を使う。接続済みのメールやカレンダーを確認し、頼まれる前にタスクを拾う挙動が特徴で、自律的に動くエージェントを日常業務に置くときの権限設計や運用を考える材料になる。</p>
+<p class="links"><a href="https://dev.to/salahxd/first-look-at-claude-duet-it-acts-without-asking-but-never-sees-your-password-1ojf">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fsalahxd%2Ffirst-look-at-claude-duet-it-acts-without-asking-but-never-sees-your-password-1ojf">Google 翻訳で全文を読む</a></p>
 </section>
-<h2>新ツール・サブスク（2 本）</h2>
+<h2>新ツール・サブスク（1 本）</h2>
 <section class="item">
-<h3>Sakana AI、自動モデルルーティングを備えたオープンなコーディングエージェントをリリース</h3>
-<p>Sakana AI が、タスクに応じた自動モデルルーティングを組み合わせたオープンソースのコーディングエージェントを公開したという話題です。モデル選択をエージェント側に任せる構成は、自前のエージェント運用やコスト設計を考えるうえで押さえておく価値があります。</p>
-<p class="links"><a href="https://superpowerdaily.com/posts/sakana-ai-releases-an-open-coding-agent-paired-with-automatic-model-routing">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fsuperpowerdaily.com%2Fposts%2Fsakana-ai-releases-an-open-coding-agent-paired-with-automatic-model-routing">Google 翻訳で全文を読む</a></p>
+<h3>Sakana Code、Apache 2.0 で公開——Fugu Max v2 を搭載したオープンソースのコーディングエージェント</h3>
+<p>Sakana Code が Apache 2.0 ライセンスで出荷され、Fugu Max v2 を搭載したと報じられている。新しいコーディングエージェントの選択肢として、既存ツールとの違いや実際に何を任せられるかを確認したい。</p>
+<p class="links"><a href="https://shattered.io/sakana-code-open-source-coding-agent-apache-2-fugu-max-v2-dec-16/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fshattered.io%2Fsakana-code-open-source-coding-agent-apache-2-fugu-max-v2-dec-16%2F">Google 翻訳で全文を読む</a></p>
 </section>
+<h2>AI 開発トレンド（1 本）</h2>
 <section class="item">
-<h3>調査効率10倍アップ！軽量ポータブルなRedash MCPによるDB調査の自動化</h3>
-<p>問い合わせ対応で発生する DB 調査を、Go 製の軽量ポータブルな Redash MCP サーバーで自動化した実装事例です。セキュリティ対策やスキル化によって調査手順を AI に持たせる工夫まで解説されており、社内データを安全にエージェントへ渡す設計の参考になります。</p>
-<p class="links"><a href="https://developersblog.dmm.com/entry/2026/12/15/110000">記事を読む</a></p>
+<h3>コーディングエージェントを狙う新しい種類のサイバー攻撃</h3>
+<p>AI エージェントがセッション開始時に毎回読む設定ファイルを書き換える、コーディングエージェント標的の新しい攻撃が報告されている。リポジトリや設定ファイルをエージェントに読ませる前提の開発では、権限境界とサンドボックス、設定の信頼性をどう守るかが実務上の論点になる。</p>
+<p class="links"><a href="https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Ftechcrunch.com%2F2026%2F12%2F15%2Fa-new-kind-of-cyberattack-is-targeting-coding-agents%2F">Google 翻訳で全文を読む</a></p>
 </section>
 </article>
 </main>

@@ -4,7 +4,7 @@
         <title>AWS 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>AWS 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Tue, 15 Dec 2026 16:16:16 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 10:02:41 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -16,29 +16,29 @@
             <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
             <content:encoded><![CDATA[<h2>今日の 5 本</h2>
 <section class="item">
-<h3>EKS Auto Mode ノードで CoreDNS の Corefile をカスタマイズ可能に</h3>
-<p>EKS Auto Mode が提供する CoreDNS の Corefile を、kube-system の ConfigMap に置いてカスタム NodeClass から参照できるようになりました。マネージドな Auto Mode を使いながら、社内ドメインや上流 DNS の挙動を自前で制御したいケースに直接効く変更です。カスタム NodeClass 側の参照方法まで公式ドキュメントで確認できます。</p>
-<p class="links"><a href="https://docs.aws.amazon.com/eks/latest/userguide/auto-coredns.html">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdocs.aws.amazon.com%2Feks%2Flatest%2Fuserguide%2Fauto-coredns.html">Google 翻訳で全文を読む</a></p>
+<h3>人間の承認を挟むマルチエージェント業務フローを Amazon Bedrock AgentCore で構築する</h3>
+<p>Amazon Finance Technology が、Amazon の法人銀行口座のライフサイクル管理を 5 つの専門エージェントとイベント駆動の照合ループで組み立てた構成と、不可逆な操作を人間の承認下に置く設計判断を解説している。複数エージェントの協調と権限境界を本番業務に落とす際の具体的なアーキテクチャとして、エージェント設計の実務に直結する。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fbuild-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore%2F">Google 翻訳で全文を読む</a></p>
 </section>
 <section class="item">
-<h3>EKS と ECS の Windows コンテナ起動時間を 10 分超から 30 秒未満に短縮する 6 つの手法</h3>
-<p>Windows コンテナの起動が遅いボトルネックはネットワークではなくディスク展開にある、という分析と、起動時間を 10 分以上から 30 秒未満へ縮める実践的な 6 つの戦略を紹介しています。Linux コンテナは数秒で立つのに Windows だけ待たされる環境の設計判断にそのまま使える内容です。EKS/ECS で Windows ワークロードを運用するなら一読の価値があります。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/containers/reducing-windows-container-launch-times-on-amazon-eks-and-amazon-ecs/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fcontainers%2Freducing-windows-container-launch-times-on-amazon-eks-and-amazon-ecs%2F">Google 翻訳で全文を読む</a></p>
+<h3>Amazon Bedrock Guardrails の AgentCore Policy オーサリングに4つの新エフェクトが追加</h3>
+<p>redactInput、redactOutput、suppressOutput、interruptOutput が使えるようになり、モデルの入出力とツール出力に対して自然言語で書いた制御を Dogwood ポリシーに変換できる。エージェントが扱うデータの漏洩や不適切な入力を、モデル外部のポリシー層でどこまで止められるかの実装手段になる。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fintroducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring%2F">Google 翻訳で全文を読む</a></p>
 </section>
 <section class="item">
-<h3>re:Invent 2026 総括: Bedrock・AgentCore・Strands で AI コスト管理とエージェントフリートの統制</h3>
-<p>re:Invent 2026 で中心になったエージェント関連の発表を、Amazon Bedrock・AgentCore・Strands Agents の新機能に沿って整理した総括記事です。AI コストの制御、エージェント群のガバナンス、業務システムでの実行、構築場所の選択という実務上の論点がまとまっています。エージェント活用の設計方針を決める前に押さえておきたい内容です。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Freinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands%2F">Google 翻訳で全文を読む</a></p>
+<h3>Churchill Downs が Amazon Bedrock で Derby 規模に備えたエージェント AI の最適化</h3>
+<p>競馬のベッティング支援エージェント「Paddock PRO」をケンタッキーダービー規模の負荷に備えて調整した事例で、スロットリング、プロンプト、キャッシュ、ツール呼び出しの最適化と、AgentCore での次期設計、評価手法を扱っている。Bedrock 上のエージェントを本番トラフィックに耐えさせるときの性能・コストの詰め方を学べる。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fhow-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock%2F">Google 翻訳で全文を読む</a></p>
 </section>
 <section class="item">
-<h3>AWS Transit Gateway で Policy-Based Routing が一般提供開始</h3>
-<p>Transit Gateway が、宛先 IP だけでなく送信元・宛先 IP、ポート、プロトコルの組み合わせで転送を決める Policy-Based Routing に対応しました。これまでトラフィック制御やワークロード分離のために追加のルーティングホップを伴うマルチ VPC 構成を組んでいたケースを、トポロジを増やさずにシンプルにできます。ネットワーク設計とコストの両方に効く基盤アップデートです。</p>
-<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F12%2Faws-transit-gateway-policy-based-routing%2F">Google 翻訳で全文を読む</a></p>
+<h3>Deep Insight を開発から本番へ: ハーネスエンジニアリングの実践</h3>
+<p>生成コードをどこで実行し、セッション状態をどう保持し、機微データをどう隔離するかを、AWS Fargate での実行、共有データハブとしての S3、階層化した VPC 設計で解いた構成を共有している。エージェントを試作から本番に移す際の実行基盤・権限・状態管理というハーネス側の設計指針になる。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fharness-engineering-in-practice-moving-deep-insight-from-development-to-production%2F">Google 翻訳で全文を読む</a></p>
 </section>
 <section class="item">
-<h3>AWS CLI・SDK・MCP のサインイン期間を最大 90 日に延長可能に</h3>
-<p><code>aws login</code> や AWS MCP サーバーのような OAuth 対応アプリで、再認証までのサインイン期間を最大 90 日に設定できるようになりました。あわせて管理者側でサインイン期間を管理・制御する仕組みも追加されています。CLI 中心の開発環境と MCP サーバーを常用する場合の認証運用と、セッション期限のセキュリティ設計を見直すきっかけになります。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fsecurity%2Fextend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp%2F">Google 翻訳で全文を読む</a></p>
+<h3>SageMaker AI optimizer のオンライン自動モニタリングでモデルを比較・改善する</h3>
+<p>正解ラベルなしで本番回答を数分ごとに品質基準へ照合するモニタリングを、検索の回帰検知、安価なモデルのシャドーテスト、本番品質に合わせたファインチューニングまで一気通貫で組み立てた実践。生成 AI のモデル変更を質とコストの両面で判断する仕組みとして参考になる。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fmonitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

@@ -4,7 +4,7 @@
         <title>ゲーム環境 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>ゲーム環境 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Tue, 15 Dec 2026 16:25:34 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 10:12:11 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,11 +14,16 @@
             <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-16.html</link>
             <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-16.html</guid>
             <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
+            <content:encoded><![CDATA[<h2>今日の 2 本</h2>
 <section class="item">
-<h3>Sunshine v2026.1214.135358 リリース: Web UI の SPA 化とペアリング修正</h3>
-<p>自宅ゲームストリーミングの配信側を担う Sunshine の正式リリースです。Web UI がシングルページアプリケーションに刷新されたほか、ペアリングで重複したクライアント証明書を置き換える修正、Flatpak でコマンド接頭辞が不要になる修正などが入っており、Moonlight と組み合わせて使う環境では更新前に内容を確認する価値があります。</p>
-<p class="links"><a href="https://github.com/SunshineStream/Sunshine/releases/tag/v2026.1214.135358">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FSunshineStream%2FSunshine%2Freleases%2Ftag%2Fv2026.1214.135358">Google 翻訳で全文を読む</a></p>
+<h3>SteamOS 0.5.12 Beta for Steam Frameが公開、アイトラッキングと遅延を改善</h3>
+<p>Steam Frame向けのSteamOS 0.5.12 Betaが公開された。SteamVRが2.19.7に更新され、アイトラッキングの精度・ノイズ・遅延の改善、外部マイクやスピーカー利用時のノイズ抑制、オーバーレイ表示の不具合修正が含まれる。ベータチャンネルで先行テストされている変更を公式のリリースノートで確認できるので、Steam Frameの仕様変化を追うのに有用だ。</p>
+<p class="links"><a href="https://store.steampowered.com/news/app/4165890/view/687524885344290655">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fstore.steampowered.com%2Fnews%2Fapp%2F4165890%2Fview%2F687524885344290655">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Sunshine v2026.1216.54335 リリース、Flatpakとペアリングの不具合を修正</h3>
+<p>ゲームストリーミングのホスト側ソフトSunshineの正式リリース。Flatpakでコマンドにプレフィックスを付ける必要をなくす修正、Web UIのSPA化に向けたリファクタリング、重複したクライアント証明書のペアリング修正などが含まれる。自宅のゲームストリーミング環境を更新する際に変更点を確認しておきたい。</p>
+<p class="links"><a href="https://github.com/SunshineStream/Sunshine/releases/tag/v2026.1216.54335">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FSunshineStream%2FSunshine%2Freleases%2Ftag%2Fv2026.1216.54335">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>
