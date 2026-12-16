@@ -4,11 +4,123 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Tue, 15 Dec 2026 12:05:12 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 06:01:07 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[監視] VMware vCenter Server の認証回避で管理者アカウント作成や SSO 情報取得のおそれ]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-123903.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-123903.html#2026-12-16T06:01:07.087Z</guid>
+            <pubDate>Wed, 16 Dec 2026 06:01:07 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>VMware vCenter Server の認証回避で管理者アカウント作成や SSO 情報取得のおそれ</h3>
+<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-15 に追加され実際の悪用が確認されているが、vCenter Server は自宅インフラの構成に該当しない。EPSS 0.207。KEV だが自宅インフラ非該当の基準で今週中とした。</p>
+<p>VMware vCenter Server の VMware Directory Service (vmdir) に認証の不備があり、対象サービスへネットワークアクセスできる未認証のリモート攻撃者が認証を回避できる。管理者アカウントの作成や機微な vCenter SSO 情報へのアクセスにつながる可能性がある。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、適用する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-123903">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] ONLYOFFICE Workspace の認証ページで未認証の任意コマンド実行が可能]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-142119.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-142119.html#2026-12-16T06:01:07.087Z</guid>
+            <pubDate>Wed, 16 Dec 2026 06:01:07 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>ONLYOFFICE Workspace の認証ページで未認証の任意コマンド実行が可能</h3>
+<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-15 に追加され実際の悪用が確認されている。EPSS 0.059。ONLYOFFICE Workspace は自宅インフラの構成に該当しないため、KEV だが非該当の基準で今週中とした。</p>
+<p>Linux 上の Mono で動作する ONLYOFFICE Workspace の認証ページが ViewState データの完全性を検証していない。未認証のリモート攻撃者が、ONLYOFFICE サービスアカウントの権限で任意のコマンドを実行できる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、適用する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-142119">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Google Chrome の Network における Use after free の脆弱性]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-148058.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-148058.html#2026-12-16T06:01:07.087Z</guid>
+            <pubDate>Wed, 16 Dec 2026 06:01:07 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Google Chrome の Network における Use after free の脆弱性</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.0 の Critical。EPSS 0.008 で悪用の兆候は確認されていない。広く使われるブラウザの Critical として監視。</p>
+<p>Google Chrome の Network コンポーネントに Use after free の脆弱性があり、159.0.8154.58 より前のバージョンが影響を受ける。リモート攻撃者が悪用できる可能性がある。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> 159.0.8154.58 以降へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-f82c-mff7-v3pp">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Google Chrome の GPU におけるバッファオーバーフローの脆弱性]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-148031.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-148031.html#2026-12-16T06:01:07.087Z</guid>
+            <pubDate>Wed, 16 Dec 2026 06:01:07 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Google Chrome の GPU におけるバッファオーバーフローの脆弱性</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical。EPSS 0.005 で悪用の兆候は確認されていない。広く使われるブラウザの Critical として監視。</p>
+<p>Google Chrome の GPU コンポーネントにバッファオーバーフローの脆弱性があり、159.0.8154.58 より前のバージョンが影響を受ける。リモート攻撃者が悪用できる可能性がある。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> 159.0.8154.58 以降へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-j4w8-fxc6-qhpr">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Google Chrome の ANGLE における参照解決不備の脆弱性]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-147945.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-147945.html#2026-12-16T06:01:07.087Z</guid>
+            <pubDate>Wed, 16 Dec 2026 06:01:07 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Google Chrome の ANGLE における参照解決不備の脆弱性</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical。EPSS 0.004 で悪用の兆候は確認されていない。広く使われるブラウザの Critical として監視。</p>
+<p>Google Chrome の ANGLE コンポーネントに参照解決の不備があり、159.0.8154.58 より前のバージョンが影響を受ける。リモート攻撃者が悪用できる可能性がある。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> 159.0.8154.58 以降へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-jmm7-32p2-x356">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Google Chrome の ANGLE における範囲外書き込みの脆弱性]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-147941.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-147941.html#2026-12-16T06:01:07.087Z</guid>
+            <pubDate>Wed, 16 Dec 2026 06:01:07 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Google Chrome の ANGLE における範囲外書き込みの脆弱性</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical。EPSS 0.004 で悪用の兆候は確認されていない。広く使われるブラウザの Critical として監視。</p>
+<p>Google Chrome の ANGLE コンポーネントに範囲外書き込みの脆弱性があり、159.0.8154.58 より前のバージョンが影響を受ける。リモート攻撃者が悪用できる可能性がある。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> 159.0.8154.58 以降へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-g6vr-8rjq-9r46">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Google Chrome の ANGLE における範囲外読み取りの脆弱性]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-147916.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-147916.html#2026-12-16T06:01:07.087Z</guid>
+            <pubDate>Wed, 16 Dec 2026 06:01:07 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Google Chrome の ANGLE における範囲外読み取りの脆弱性</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical。EPSS 0.004 で悪用の兆候は確認されていない。広く使われるブラウザの Critical として監視。</p>
+<p>Google Chrome の ANGLE コンポーネントに範囲外読み取りの脆弱性があり、159.0.8154.58 より前のバージョンが影響を受ける。リモート攻撃者が悪用できる可能性がある。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> 159.0.8154.58 以降へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-wgq7-87j9-57x5">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Keycloak の ID プロバイダーブローカーログインフローにおける Critical 脆弱性]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-127227.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-127227.html#2026-12-16T06:01:07.087Z</guid>
+            <pubDate>Wed, 16 Dec 2026 06:01:07 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Keycloak の ID プロバイダーブローカーログインフローにおける Critical 脆弱性</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical。KEV への追加はなく EPSS も不明で、悪用の確認はない。Keycloak は自宅インフラの構成に該当するため、自宅インフラ該当かつ CVSS 9.0 以上の基準で今週中とした。</p>
+<p>Keycloak で ID プロバイダーのブローカーログインフローを完了する際に関する脆弱性が報告されており、CVSS 9.6 の Critical とされている。</p>
+<p><strong>自宅インフラへの該当:</strong> Keycloak<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、早急に更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-rhfc-r2wr-85hh">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[監視] Google Chrome の Autofill に use after free の脆弱性]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141742.html</link>
@@ -734,118 +846,6 @@
 <p>Rejetto HFS は暗号学的に弱い疑似乱数生成器を使用しており、未認証のリモート攻撃者がログイン応答の予測可能な値からセッションクッキーの署名鍵を復元できる。復元した鍵で管理者のセッションクッキーを偽造し、server_code 設定機能を通じて任意のコードを実行できる。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> HFS を使用している場合はベンダーのアドバイザリで修正版を確認し、CISA KEV の推奨に従って緩和策を適用する。使用していない場合は対応不要。</p>
 <p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-61500">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] TYPO3 CMS のエラーメッセージ情報漏えいでアップロード先パスが露出し XSS に発展]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-125160.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-125160.html#2026-12-01T05:53:54.887Z</guid>
-            <pubDate>Tue, 01 Dec 2026 05:53:54 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>TYPO3 CMS のエラーメッセージ情報漏えいでアップロード先パスが露出し XSS に発展</h3>
-<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-11-30 追加され、実際の悪用が確認されている。EPSS は 0.005 と低く、CVSS は不明。TYPO3 は自宅インフラの構成に無いため、基準の「KEV だが自宅インフラには該当しない」に該当し今週中とする。</p>
-<p>TYPO3 CMS が詳細なエラーメッセージを生成するため、未認証のリモート攻撃者がアップロードストレージのパスを特定し、自身がアップロードしたファイルの公開 URL を割り出せる。影響する設定では、これがクロスサイトスクリプティングにつながる可能性がある。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> TYPO3 を使用している場合はベンダーのアドバイザリで修正版を確認する。使用していない場合は対応不要。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-125160">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] D-Link DSL-2640B の IP フィルタ設定で OS コマンドインジェクションを実行される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-138290.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-138290.html#2026-11-30T00:25:53.895Z</guid>
-            <pubDate>Mon, 30 Nov 2026 00:25:53 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>D-Link DSL-2640B の IP フィルタ設定で OS コマンドインジェクションを実行される</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.3 の Critical だが CISA KEV には未収載で、実際の悪用は未確認。ネットワーク機器（ルーター）の Critical として「監視」に分類した。自宅インフラの構成リストに本製品は含まれていない。</p>
-<p>D-Link DSL-2640B 3.0.6.0.41 の IP フィルタ機能（scoutflt/scinflt）で、srcAddr 引数を細工すると OS コマンドを注入できる。認証不要のリモートから攻撃可能とされ、エクスプロイトは公開済みで悪用される可能性がある。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> 自宅で D-Link DSL-2640B を稼働させている場合は、ベンダーのアドバイザリで修正版の有無を確認する。修正版が無い場合は外部からの管理画面アクセスを遮断し、代替機器への置き換えを検討する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138290">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] D-Link R15 のアップロード処理でリモートから OS コマンドを実行される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-138165.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-138165.html#2026-11-29T07:39:47.879Z</guid>
-            <pubDate>Sun, 29 Nov 2026 07:39:47 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>D-Link R15 のアップロード処理でリモートから OS コマンドを実行される</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.3 で Critical のネットワーク機器の脆弱性だが、CISA KEV 未登録で EPSS も不明のため悪用の確認はない。自宅インフラの構成に D-Link 製品は含まれず、該当は断定できないため「監視」とする。</p>
-<p>D-Link R15 の 1.22 以前で、アップロード処理 (/flupl/nodered) の filename 引数を操作すると OS コマンドインジェクションが成立する。攻撃はリモートから実行でき、公開済みのエクスプロイトが存在するとされている。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> D-Link のアドバイザリで修正版ファームウェアを確認する。該当機種を使っている場合は、更新までの間 管理画面を外部に公開しない。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138165">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Drupal コアの露出したインストーラ経由で未認証のサイト乗っ取りが可能]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-136716.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-136716.html#2026-11-27T23:32:08.801Z</guid>
-            <pubDate>Fri, 27 Nov 2026 23:32:08 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Drupal コアの露出したインストーラ経由で未認証のサイト乗っ取りが可能</h3>
-<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-11-27 追加され、実際の悪用が確認されている。CVSS 9.8、EPSS 0.012。自宅インフラの構成に Drupal は含まれないが、KEV 新規追加のため通知対象とした。</p>
-<p>Drupal コアには異常・例外的な状態のチェック不備があり、影響を受ける不安定または未完了なインストール状態のサイトでは、露出したインストーラを通じて未認証のリモート攻撃者がサイトを乗っ取れる。通常稼働中のサイトが常に該当するわけではないが、インストーラに外部から到達できる状態は危険。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認して更新する。更新まではインストーラを外部に公開しない。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-qqvx-wc6h-6prm">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] GeoServer の XML インジェクションで未認証のリモートコード実行に連鎖]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-120705.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-120705.html#2026-11-27T23:32:08.801Z</guid>
-            <pubDate>Fri, 27 Nov 2026 23:32:08 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>GeoServer の XML インジェクションで未認証のリモートコード実行に連鎖</h3>
-<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-11-27 追加済み。CVSS・EPSS は入力に無い。GeoServer は自宅インフラの構成に含まれないが、KEV 新規追加のため通知対象とした。</p>
-<p>OSGeo GeoServer の WFS 2.0 GetFeatureById ストアドクエリで、ID パラメータに細工したリクエストにより、未認証のリモート攻撃者が GeoServer プロセスからアクセス可能なローカルのテキストファイルを読ませたり、攻撃者の指定した HTTP/HTTPS URL を取得させたりできる。CVE-2026-129244・CVE-2026-129243・CVE-2026-129245・CVE-2026-129242 と組み合わせると、影響を受けるインスタンス上で未認証のリモートコード実行に至る。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認して更新する。WFS を外部に公開している場合は、更新まで公開を止める。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-120705">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] RealVNC Server の UDP ベース接続を悪用される脆弱性（7.19.1 で修正）]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-137738.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-137738.html#2026-11-27T12:42:55.390Z</guid>
-            <pubDate>Fri, 27 Nov 2026 12:42:55 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>RealVNC Server の UDP ベース接続を悪用される脆弱性（7.19.1 で修正）</h3>
-<p><strong>緊急度: 監視</strong> — 広く使われるリモートアクセス製品の Critical（CVSS 9.8）だが、CISA KEV への追加や実際の悪用の確認は無く、EPSS も不明。自宅インフラの構成に VNC は含まれていないため「監視」とした。</p>
-<p>RealVNC Server の 7.19.1 より前のバージョンで、UDP ベースの接続を悪用される可能性があるとされる。CVSS は 9.8 で Critical に分類されている。修正版として 7.19.1 が示されている。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> 7.19.1 以降へ更新する。UDP 接続を使っていない場合は、更新までの間 UDP を無効化しておく。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-v49f-q363-3644">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] VMware vCenter の VMware Directory Service の認証バイパス]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-123903.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-123903.html#2026-11-26T17:03:25.088Z</guid>
-            <pubDate>Thu, 26 Nov 2026 17:03:25 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>VMware vCenter の VMware Directory Service の認証バイパス</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.8(Critical)だが CISA KEV には未追加で、EPSS 0.006 と悪用の兆候は低い。vCenter は自宅構成のリストには無く該当は断定できないが、VMware 仮想化基盤は広く使われる製品のため「監視」とする。</p>
-<p>VMware vCenter の VMware Directory Service に認証バイパスの脆弱性がある。認証を経ずに保護された機能へ到達できる可能性がある。入力には影響バージョンや悪用状況の詳細は無い。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> vCenter を運用している場合は Broadcom のアドバイザリで修正版を確認して更新する。運用していなければ対応は不要。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-vcq7-f2fm-h6hj">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] VMware ESX の I/O フィルターサービスの境界外書き込みでメモリを破壊される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-123910.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-123910.html#2026-11-26T17:03:25.088Z</guid>
-            <pubDate>Thu, 26 Nov 2026 17:03:25 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>VMware ESX の I/O フィルターサービスの境界外書き込みでメモリを破壊される</h3>
-<p><strong>緊急度: 今週中</strong> — 自宅インフラで使っている VMware ESXi に該当する製品の脆弱性で、CVSS 9.8(Critical)。CISA KEV には未追加、EPSS 0.004 で悪用の確認が無いため「今週中」とする。</p>
-<p>ESX の I/O フィルターサービスに、ヒープ領域の境界外書き込みの脆弱性がある。Broadcom が評価を公表しており、影響を受けるバージョンでは細工された処理によってヒープ外のメモリが書き換えられる。入力には攻撃条件や悪用状況の詳細は無い。</p>
-<p><strong>自宅インフラへの該当:</strong> VMware ESXi<br><strong>推奨アクション:</strong> Broadcom のアドバイザリで修正版を確認し、影響バージョンの ESXi を更新する。更新までは ESXi の管理インターフェースを外部に公開しない。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-286q-92g9-q2rv">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>
