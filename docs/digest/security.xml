@@ -4,11 +4,25 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Wed, 16 Dec 2026 06:01:07 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 17:23:31 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[監視] Cisco ASA/FTD の VPN Web サーバの脆弱性で未認証の任意コード実行と DoS のおそれ]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-131524.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-131524.html#2026-12-16T17:23:31.533Z</guid>
+            <pubDate>Wed, 16 Dec 2026 17:23:31 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Cisco ASA/FTD の VPN Web サーバの脆弱性で未認証の任意コード実行と DoS のおそれ</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 10.0 の未認証リモート実行だが、CISA KEV への追加はなく EPSS も不明。自宅インフラの構成リストには該当せず、広く使われるネットワーク機器の Critical で悪用の兆候はまだ確認されていないため「監視」。</p>
+<p>Cisco Secure Firewall ASA および FTD ソフトウェアの VPN Web サーバで、内部バッファの不適切な処理による脆弱性がある。未認証のリモート攻撃者が細工した HTTP リクエストを送信すると、クラッシュによる DoS や root 権限での任意コード実行につながる可能性がある。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、Cisco ASA/FTD を更新する。VPN Web サーバを外部に公開している場合は、更新までの間アクセスを制限する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-131524">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[監視] VMware vCenter Server の認証回避で管理者アカウント作成や SSO 情報取得のおそれ]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-123903.html</link>
@@ -832,20 +846,6 @@
 <p>Synology MailPlus Server のリモートサービスに認可の誤りがあり、リモートの攻撃者が DSM 内の任意ファイルを読み書きしたり、サービス妨害を引き起こしたりできる。影響を受けるのは 4.0.1-21663 および 4.0.1-31663 より前のバージョン。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Synology MailPlus Server を 4.0.1-21663 以降（ビルドによっては 4.0.1-31663 以降）へ更新する。MailPlus Server を使っていない場合は導入状況を確認する。</p>
 <p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-13136">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] Rejetto HTTP File Server (HFS) の弱い乱数生成で管理者セッションを偽造され任意コード実行]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-61500.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-61500.html#2026-12-01T05:53:54.887Z</guid>
-            <pubDate>Tue, 01 Dec 2026 05:53:54 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Rejetto HTTP File Server (HFS) の弱い乱数生成で管理者セッションを偽造され任意コード実行</h3>
-<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-11-30 追加され、実際の悪用が確認されている。EPSS は 0.023 と低く、CVSS は不明。Rejetto HFS は自宅インフラの構成に無いため、基準の「KEV だが自宅インフラには該当しない」に該当し今週中とする。</p>
-<p>Rejetto HFS は暗号学的に弱い疑似乱数生成器を使用しており、未認証のリモート攻撃者がログイン応答の予測可能な値からセッションクッキーの署名鍵を復元できる。復元した鍵で管理者のセッションクッキーを偽造し、server_code 設定機能を通じて任意のコードを実行できる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> HFS を使用している場合はベンダーのアドバイザリで修正版を確認し、CISA KEV の推奨に従って緩和策を適用する。使用していない場合は対応不要。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-61500">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>
