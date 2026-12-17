@@ -4,11 +4,95 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Thu, 17 Dec 2026 00:19:37 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 06:13:14 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[監視] Google Chrome の Input に use-after-free の脆弱性]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141685.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141685.html#2026-12-17T06:13:14.634Z</guid>
+            <pubDate>Thu, 17 Dec 2026 06:13:14 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Google Chrome の Input に use-after-free の脆弱性</h3>
+<p><strong>緊急度: 監視</strong> — ブラウザという広く使われる製品の Critical（CVSS 9.6）だが、CISA KEV には未追加で悪用の確認はない。EPSS は 0.007。</p>
+<p>Google Chrome の Input コンポーネントに use-after-free の脆弱性があり、リモートの攻撃者がこれを悪用できる可能性がある。158.0.8127.107 より前のバージョンが影響を受ける。入力の概要は途中で切れているため、攻撃条件の詳細は不明。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome を 158.0.8127.107 以降へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-chhp-6p5j-cq98">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Google Chrome の FileSystem に認可の不備]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141800.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141800.html#2026-12-17T06:13:14.634Z</guid>
+            <pubDate>Thu, 17 Dec 2026 06:13:14 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Google Chrome の FileSystem に認可の不備</h3>
+<p><strong>緊急度: 監視</strong> — ブラウザという広く使われる製品の Critical（CVSS 9.6）だが、CISA KEV には未追加で悪用の確認はない。EPSS は 0.007。</p>
+<p>Google Chrome の FileSystem コンポーネントに不適切な認可の脆弱性があり、リモートの攻撃者がこれを悪用できる可能性がある。158.0.8127.107 より前のバージョンが影響を受ける。入力の概要は途中で切れているため、具体的な攻撃条件と影響は不明。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome を 158.0.8127.107 以降へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-29v9-fp6f-7qpq">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Google Chrome の FileSystem に認可の不備]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141806.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141806.html#2026-12-17T06:13:14.634Z</guid>
+            <pubDate>Thu, 17 Dec 2026 06:13:14 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Google Chrome の FileSystem に認可の不備</h3>
+<p><strong>緊急度: 監視</strong> — ブラウザという広く使われる製品の Critical（CVSS 9.6）だが、CISA KEV には未追加で悪用の確認はない。EPSS は 0.007。</p>
+<p>Google Chrome の FileSystem コンポーネントに不適切な認可の脆弱性があり、リモートの攻撃者がこれを悪用できる可能性がある。158.0.8127.107 より前のバージョンが影響を受ける。入力の概要は途中で切れているため、具体的な攻撃条件と影響は不明。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome を 158.0.8127.107 以降へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-g8v6-gxgv-x7hr">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Google Chrome の Dawn に領域外書き込みの脆弱性]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141803.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141803.html#2026-12-17T06:13:14.634Z</guid>
+            <pubDate>Thu, 17 Dec 2026 06:13:14 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Google Chrome の Dawn に領域外書き込みの脆弱性</h3>
+<p><strong>緊急度: 監視</strong> — ブラウザという広く使われる製品の Critical（CVSS 9.6）だが、CISA KEV には未追加で悪用の確認はない。EPSS は 0.004。</p>
+<p>Google Chrome の Dawn コンポーネントに領域外書き込みの脆弱性があり、リモートの攻撃者がこれを悪用できる可能性がある。158.0.8127.107 より前のバージョンが影響を受ける。入力の概要は途中で切れているため、攻撃条件の詳細は不明。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome を 158.0.8127.107 以降へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-rx3x-fm5p-6v63">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Android 版 Google Chrome の Selection に use-after-free の脆弱性]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141805.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141805.html#2026-12-17T06:13:14.634Z</guid>
+            <pubDate>Thu, 17 Dec 2026 06:13:14 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Android 版 Google Chrome の Selection に use-after-free の脆弱性</h3>
+<p><strong>緊急度: 監視</strong> — ブラウザという広く使われる製品の Critical（CVSS 9.6）だが、CISA KEV には未追加で悪用の確認はない。EPSS は 0.004。</p>
+<p>Android 版 Google Chrome の Selection コンポーネントに use-after-free の脆弱性があり、リモートの攻撃者がこれを悪用できる可能性がある。158.0.8127.107 より前のバージョンが影響を受ける。入力の概要は途中で切れているため、攻撃条件の詳細は不明。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Android 版 Google Chrome を 158.0.8127.107 以降へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-659w-pf8m-pxmm">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] kubernetes client-node の認証プロバイダーが ExecCredentialPluginPolicy をバイパスできる]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-153332.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-153332.html#2026-12-17T06:13:14.634Z</guid>
+            <pubDate>Thu, 17 Dec 2026 06:13:14 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>kubernetes client-node の認証プロバイダーが ExecCredentialPluginPolicy をバイパスできる</h3>
+<p><strong>緊急度: 監視</strong> — Kubernetes 公式の情報源で、自宅クラスタで使う Kubernetes 関連ライブラリに該当する。CVSS・EPSS・CISA KEV の情報は入力に無く、悪用の確認もないため監視とする。</p>
+<p>@kubernetes/client-node のレガシーな GCP・Azure 認証プロバイダーが ExecCredentialPluginPolicy をバイパスできる問題が、Kubernetes 公式 Issue で報告されている。入力には影響バージョンや悪用状況の記載がない。</p>
+<p><strong>自宅インフラへの該当:</strong> Kubernetes<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、kubernetes client-node の利用有無と影響バージョンかを確認する。</p>
+<p class="links"><a href="https://github.com/kubernetes/kubernetes/issues/145015">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[監視] Cisco Secure Firewall ASA/FTD のヒープバッファオーバーフローで未認証リモートコード実行]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-131524.html</link>
@@ -762,90 +846,6 @@
 <p>D-Link DIR-816 1.01CNB04 の /cgi-bin/upload.cgi（ファームウェア更新ハンドラ）で、データの真正性の検証が不十分。遠隔から細工したデータを受け入れさせられるおそれがある。エクスプロイトは公開済みで、悪用される可能性がある。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> DIR-816 を利用している場合は、D-Link のアドバイザリで修正版を確認して適用する。修正版が提供されていない場合は、当該機器の管理画面をインターネットに直接公開しない。</p>
 <p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-148954">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] .NET Framework の ASP.NET 動的コンパイルで未認証のリモートコード実行]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-142748.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-142748.html#2026-12-09T21:17:57.914Z</guid>
-            <pubDate>Wed, 09 Dec 2026 21:17:57 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>.NET Framework の ASP.NET 動的コンパイルで未認証のリモートコード実行</h3>
-<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-12-09 追加され、実際の悪用が確認されている。CVSS 9.8、EPSS 0.092（0.1 未満）。.NET Framework は自宅インフラの構成には含まれないため該当は未確認。</p>
-<p>Microsoft .NET Framework の ASP.NET 動的コンパイル処理にコードインジェクションの脆弱性がある。未認証の攻撃者が細工した HTTP リクエストパスを影響を受けるアプリケーションに送ることで、任意のコードを実行できる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認して適用する。ASP.NET アプリケーションを外部に公開している場合は、修正版適用までの緩和を検討する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-w9qr-77fg-vpph">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] WhatsApp の入力検証不備で標的の IP 情報が漏えい]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-23871.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-23871.html#2026-12-09T21:17:57.914Z</guid>
-            <pubDate>Wed, 09 Dec 2026 21:17:57 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>WhatsApp の入力検証不備で標的の IP 情報が漏えい</h3>
-<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-09 追加。EPSS は 0.005 と低く、CVSS は入力に無い。WhatsApp は自宅インフラの構成には含まれず、影響は IP 情報の漏えいに限られる。</p>
-<p>WhatsApp の入力検証不備により、攻撃者が管理する URL からメディアを送り、細工した Click to WhatsApp 広告返信メッセージがメッセージスレッドに表示されると、標的の端末が IP 情報を攻撃者に開示する可能性がある。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> WhatsApp をベンダーの修正版に更新する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-23871">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[即時対応] Linux カーネル BPF reuseport の競合状態でローカル権限昇格]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-52910.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-52910.html#2026-12-09T21:17:57.914Z</guid>
-            <pubDate>Wed, 09 Dec 2026 21:17:57 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Linux カーネル BPF reuseport の競合状態でローカル権限昇格</h3>
-<p><strong>緊急度: 即時対応</strong> — CISA KEV に 2026-12-09 追加され、実際の悪用が確認されている。Linux カーネルは Kubernetes / Talos Linux ノードの基盤であり自宅インフラに該当する。EPSS は 0.002 と低いが、KEV かつ自宅インフラ該当のため即時対応とする。</p>
-<p>Linux カーネルの BPF reuseport 機構で、cBPF プログラムを切り離す際の同期不備による競合状態がある。既存のリーダーがまだ参照している間に解放されることで use-after-free とメモリ破壊が生じ、ローカルアクセスを持つ攻撃者が権限昇格して root 相当の実行を得る可能性がある。</p>
-<p><strong>自宅インフラへの該当:</strong> Linux カーネル, Talos Linux<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版カーネルを確認し、Talos Linux のノードを更新する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-52910">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] F5 BIG-IP APM の未認証リモートコード実行]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-145717.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-145717.html#2026-12-09T21:17:57.914Z</guid>
-            <pubDate>Wed, 09 Dec 2026 21:17:57 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>F5 BIG-IP APM の未認証リモートコード実行</h3>
-<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-12-09 追加され、実際の悪用が確認されている。CVSS・EPSS は入力に無い。F5 BIG-IP は自宅インフラの構成には含まれない。</p>
-<p>F5 BIG-IP Access Policy Manager (APM) で、APM がプロビジョニングされ VDI プロファイルが構成されている場合に、動的評価コードの命令中和不備がある。未認証のリモート攻撃者が細工したリクエストを送ることで、Traffic Management Microkernel (TMM) に攻撃者のコードを実行させられる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認して適用する。APM と VDI プロファイルの構成状況を確認する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145717">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] F5 AI Guardrails / Red Team の SSRF でローカルネットワークへ到達]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-144435.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-144435.html#2026-12-09T21:17:57.914Z</guid>
-            <pubDate>Wed, 09 Dec 2026 21:17:57 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>F5 AI Guardrails / Red Team の SSRF でローカルネットワークへ到達</h3>
-<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-09 追加。CVSS・EPSS は入力に無い。非デフォルト設定かつ高い管理者権限が必要で、自宅インフラには該当しない。</p>
-<p>F5 AI Guardrails と F5 AI Red Team にサーバーサイドリクエストフォージェリ（SSRF）の脆弱性がある。非デフォルトの CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL が有効な場合、高い管理者権限を持つ認証済み攻撃者が、影響を受けるシステムからローカルネットワーク上のサービスへ HTTP リクエストを送らせることができる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認する。CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL を有効にした構成を見直す。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-144435">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] Cisco Secure Email Gateway でメール経由の未認証ルート実行]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-131530.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-131530.html#2026-12-09T21:17:57.914Z</guid>
-            <pubDate>Wed, 09 Dec 2026 21:17:57 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Cisco Secure Email Gateway でメール経由の未認証ルート実行</h3>
-<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-12-09 追加され、実際の悪用が確認されている。CVSS・EPSS は入力に無い。Cisco Secure Email Gateway は自宅インフラの構成には含まれない。</p>
-<p>Cisco AsyncOS（Cisco Secure Email Gateway）のアンチスパムエンジンのメールヘッダー解析に、動的評価コードの命令中和不備がある。未認証のリモート攻撃者が特定の SMTP ヘッダーに任意コードを含むメールを送ると、基盤 OS 上で root 権限のコマンド実行につながる可能性がある。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正済みの AsyncOS を確認して適用する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-131530">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>

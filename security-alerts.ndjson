@@ -2443,3 +2443,17 @@
 {"date":"2026-12-17T00:19:37.034Z","id":"CVE-2026-140986","kev":false,"reported":false}
 {"date":"2026-12-17T00:19:37.034Z","id":"CVE-2026-122034","kev":false,"reported":false}
 {"date":"2026-12-17T00:19:37.034Z","id":"CVE-2026-122002","kev":false,"reported":false}
+{"date":"2026-12-17T06:13:14.634Z","id":"CVE-2026-141685","kev":false,"reported":true,"title":"Google Chrome の Input に use-after-free の脆弱性","urgency":"watch"}
+{"date":"2026-12-17T06:13:14.634Z","id":"CVE-2026-141800","kev":false,"reported":true,"title":"Google Chrome の FileSystem に認可の不備","urgency":"watch"}
+{"date":"2026-12-17T06:13:14.634Z","id":"CVE-2026-141806","kev":false,"reported":true,"title":"Google Chrome の FileSystem に認可の不備","urgency":"watch"}
+{"date":"2026-12-17T06:13:14.634Z","id":"CVE-2026-141803","kev":false,"reported":true,"title":"Google Chrome の Dawn に領域外書き込みの脆弱性","urgency":"watch"}
+{"date":"2026-12-17T06:13:14.634Z","id":"CVE-2026-141805","kev":false,"reported":true,"title":"Android 版 Google Chrome の Selection に use-after-free の脆弱性","urgency":"watch"}
+{"date":"2026-12-17T06:13:14.634Z","id":"CVE-2026-149334","kev":false,"reported":false}
+{"date":"2026-12-17T06:13:14.634Z","id":"CVE-2026-149330","kev":false,"reported":false}
+{"date":"2026-12-17T06:13:14.634Z","id":"CVE-2026-146805","kev":false,"reported":false}
+{"date":"2026-12-17T06:13:14.634Z","id":"CVE-2026-149327","kev":false,"reported":false}
+{"date":"2026-12-17T06:13:14.634Z","id":"CVE-2026-146801","kev":false,"reported":false}
+{"date":"2026-12-17T06:13:14.634Z","id":"CVE-2026-151754","kev":false,"reported":false}
+{"date":"2026-12-17T06:13:14.634Z","id":"CVE-2026-153354","kev":false,"reported":false}
+{"date":"2026-12-17T06:13:14.634Z","id":"CVE-2026-151314","kev":false,"reported":false}
+{"date":"2026-12-17T06:13:14.634Z","id":"CVE-2026-153332","kev":false,"reported":true,"title":"kubernetes client-node の認証プロバイダーが ExecCredentialPluginPolicy をバイパスできる","urgency":"watch"}
