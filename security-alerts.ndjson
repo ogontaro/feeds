@@ -2407,3 +2407,39 @@
 {"date":"2026-12-16T17:23:31.533Z","id":"CVE-2026-95505","kev":false,"reported":false}
 {"date":"2026-12-16T17:23:31.533Z","id":"CVE-2026-154161","kev":false,"reported":false}
 {"date":"2026-12-16T17:23:31.533Z","id":"CVE-2026-142108","kev":false,"reported":false}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2025-29927","kev":true,"reported":true,"title":"Vercel Next.js の認可バイパスで保護されたリソースへ不正アクセスされる","urgency":"watch"}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2025-4123","kev":true,"reported":true,"title":"Grafana の XSS とオープンリダイレクトでブラウザ上で任意の JavaScript を実行される","urgency":"immediate"}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2022-0342","kev":true,"reported":true,"title":"Zyxel ファイアウォールの CGI 認証バイパスで管理者権限を取得される","urgency":"watch"}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2026-145705","kev":true,"reported":true,"title":"Microsoft Windows の HTTP.sys 領域外読み取りで機密メモリが漏えいする","urgency":"watch"}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2023-45648","kev":true,"reported":true,"title":"Apache Tomcat のトレーラーヘッダー処理不備で HTTP リクエストスマグリングが可能になる","urgency":"watch"}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2025-4388","kev":true,"reported":true,"title":"Liferay Portal/DXP の Marketplace App Manager の XSS で任意の JavaScript を実行される","urgency":"watch"}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2026-142383","kev":true,"reported":true,"title":"Fortinet FortiWeb の GUI パストラバーサルで認証をバイパスされ管理者として操作される","urgency":"watch"}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2024-38474","kev":true,"reported":true,"title":"Apache HTTP Server の mod_rewrite で URL から直接到達できないスクリプトを実行される","urgency":"watch"}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2024-37152","kev":true,"reported":true,"title":"Argo CD の認証不備で未認証の攻撃者が設定情報を取得できる","urgency":"immediate"}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2025-54249","kev":true,"reported":true,"title":"Adobe Experience Manager の SSRF で低権限攻撃者がサーバー内部へ不正アクセスする","urgency":"watch"}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2022-32793","kev":true,"reported":true,"title":"Apple OS の GPU ドライバ脆弱性でアプリからカーネルメモリが漏えいする","urgency":"watch"}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2022-26771","kev":true,"reported":true,"title":"Apple OS の IOSurfaceAccelerator 脆弱性で悪意あるアプリがカーネル権限で任意コード実行","urgency":"watch"}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2024-25608","kev":true,"reported":true,"title":"Liferay Portal/DXP のオープンリダイレクトで任意の外部 URL へ誘導される","urgency":"watch"}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2024-3157","kev":true,"reported":true,"title":"Google Chromium の領域外書き込みで GPU プロセス侵害後にサンドボックスを脱出される","urgency":"watch"}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2025-46337","kev":true,"reported":true,"title":"ADOdb の SQL インジェクションで任意の SQL が実行される","urgency":"watch"}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2025-4576","kev":true,"reported":true,"title":"Liferay Portal/DXP のブログコンポーネントの XSS で任意の JavaScript を実行される","urgency":"watch"}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2026-58072","kev":true,"reported":true,"title":"Veeam Service Provider Console のパストラバーサルで管理サーバーに任意ファイルを書き込まれる","urgency":"watch"}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2026-120017","kev":true,"reported":true,"title":"SAP NetWeaver AS ABAP の署名検証不備で認証をバイパスされ特権アカウントを偽装される","urgency":"watch"}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2026-41225","kev":true,"reported":true,"title":"F5 BIG-IP の iControl REST で Manager 権限の攻撃者が任意コマンドを実行する","urgency":"watch"}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2026-58073","kev":true,"reported":true,"title":"Veeam Service Provider Console の認証バイパスで管理エージェントの認証情報を窃取される","urgency":"watch"}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2026-86934","kev":true,"reported":true,"title":"Claris FileMaker Server の認可バイパスで無効化された XML Web Publishing にアクセスされる","urgency":"watch"}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2026-131524","kev":true,"reported":true,"title":"Cisco Secure Firewall ASA/FTD のヒープバッファオーバーフローで未認証リモートコード実行","urgency":"watch"}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2026-153107","kev":false,"reported":true,"title":"Google Chrome の ServiceWorker のユースアフターフリーで任意コード実行につながる可能性","urgency":"watch"}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2026-153271","kev":false,"reported":true,"title":"Google Chrome の Sessions のユースアフターフリーで任意コード実行につながる可能性","urgency":"watch"}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2026-153153","kev":false,"reported":true,"title":"Google Chrome の Sessions のユースアフターフリーで任意コード実行につながる可能性","urgency":"watch"}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2026-153263","kev":false,"reported":true,"title":"Google Chrome の Desktop の参照解決不備で任意コード実行につながる可能性","urgency":"watch"}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2026-154632","kev":false,"reported":false}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2026-154160","kev":false,"reported":false}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2026-28706","kev":false,"reported":false}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2026-154140","kev":false,"reported":false}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2026-154143","kev":false,"reported":false}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2026-88821","kev":false,"reported":false}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2026-86568","kev":false,"reported":false}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2026-140986","kev":false,"reported":false}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2026-122034","kev":false,"reported":false}
+{"date":"2026-12-17T00:19:37.034Z","id":"CVE-2026-122002","kev":false,"reported":false}
