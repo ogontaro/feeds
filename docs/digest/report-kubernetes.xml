@@ -4,11 +4,39 @@
         <title>Kubernetes 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Kubernetes 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Wed, 16 Dec 2026 09:57:30 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 02:17:43 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Kubernetes 日次レポート 2026-12-17]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-17.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-17.html</guid>
+            <pubDate>Thu, 17 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 4 本</h2>
+<section class="item">
+<h3>Argo CD v3.7 のリリース告知</h3>
+<p>GitOps の中核ツールである Argo CD の v3.7 リリース告知です。自宅クラスタを Argo CD で同期している構成にとって、アップグレード判断の出発点として本文の変更点を確認する価値があります。</p>
+<p class="links"><a href="https://blog.argoproj.io/argo-cd-v3-7-the-gitops-singularity-492ac33aaf44?source=rss----21be29067291---4">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fblog.argoproj.io%2Fargo-cd-v3-7-the-gitops-singularity-492ac33aaf44%3Fsource%3Drss----21be29067291---4">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Kubernetes 週次まとめ（2026年12月13日週）: 2件のセキュリティ勧告と SIG Multicluster の体制強化</h3>
+<p>12月9日に公開された CVE-2026-126533（細工した owner references によりガベージコレクタのサービスアカウントトークンが漏洩しうる）と CVE-2026-124275（データ競合による kube-apiserver のリモートコード実行）の2件の勧告がまとめられ、いずれも12月のパッチリリースで修正済みとされています。SIG Multicluster には3名の Tech Lead が追加されたことも報じられており、クラスタ運用者としてパッチ適用の状況確認とマルチクラスタ領域の動向把握に役立ちます。</p>
+<p class="links"><a href="https://lwkd.info/2026/20261216">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Flwkd.info%2F2026%2F20261216">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>CVE-2026-153332: @kubernetes/client-node の旧 GCP・Azure 認証プロバイダが ExecCredentialPluginPolicy を回避</h3>
+<p>Kubernetes 公式の CVE フィードに登録された、@kubernetes/client-node の旧 gcp・azure 認証プロバイダに関する脆弱性です。クライアント側の認証プラグインポリシーを回避できる問題で、CI やツールから client-node を使っている場合は影響有無と対応版の確認が必要です。</p>
+<p class="links"><a href="https://github.com/kubernetes/kubernetes/issues/145015">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fkubernetes%2Fkubernetes%2Fissues%2F145015">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Kubernetes 1.38 の条件付き認可を Cedar で解説</h3>
+<p>Kubernetes 1.38 の条件付き認可の仕組みを、ポリシー言語 Cedar を用いて解説した記事です。ロールでデプロイボットにアプリ更新を許可する場面を例に、単純な権限付与では済まない論点を扱っており、最小権限の設計やマルチテナント環境の認可設計を見直す材料になります。</p>
+<p class="links"><a href="https://thenewstack.io/kubernetes-conditional-authorization-cedar/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Fkubernetes-conditional-authorization-cedar%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Kubernetes 日次レポート 2026-12-16]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-16.html</link>
@@ -705,29 +733,6 @@
 <h3>llm-d 1.0、Kubernetes 上での本番 AI 推論を狙う</h3>
 <p>Kubernetes 上で大規模な LLM 推論を運用するための llm-d が 1.0 に到達した。1.0 は「実験的な構成」から本番運用を意識した区切りになるので、推論基盤を Kubernetes に寄せるかどうかの比較対象として見ておく価値がある。モデル配信とスケーリングを同じクラスタの運用に乗せられるかは、リソース要求の適正化やイベント駆動のスケールと直結する論点になる。</p>
 <p class="links"><a href="https://itbrief.asia/story/llm-d-1-0-aims-to-ease-production-ai-inference-at-scale">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fitbrief.asia%2Fstory%2Fllm-d-1-0-aims-to-ease-production-ai-inference-at-scale">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Kubernetes 日次レポート 2026-11-12]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-11-12.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-11-12.html</guid>
-            <pubDate>Thu, 12 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 3 本</h2>
-<section class="item">
-<h3>Kubernetes 上の OpenShell: プラットフォームエンジニア向けガイド</h3>
-<p>AI エージェントは API 呼び出しだけでなく、シェルの実行、パッケージの導入、ファイルの読み書き、ネットワーク接続まで行い、しかも直前にネットから拾ったテキストを材料にすることがあります。そうしたエージェントを Kubernetes 上でどう隔離して動かすかを、基盤を提供する側の視点で解説した記事です。自宅クラスタでエージェントを動かすなら、権限境界とサンドボックスの設計を具体化する材料になります。</p>
-<p class="links"><a href="https://www.cncf.io/blog/2026/11/11/openshell-on-kubernetes-a-guide-for-platform-engineers/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F11%2F11%2Fopenshell-on-kubernetes-a-guide-for-platform-engineers%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>OpenTelemetry Collector の Batch Processor が非推奨に</h3>
-<p>Collector の batch processor は、送信リクエストを適切なサイズにまとめて圧縮効率とレイテンシを稼ぐ部品で、性能・信頼性・コストの三つに同時に効いてきます。その batch processor を非推奨にするというアナウンスと、移行に関する説明です。Collector の設定を自分で持っている場合、いま動いていても今後のアップグレードで詰まるため、設定を見直す時期を判断するために読む価値があります。</p>
-<p class="links"><a href="https://opentelemetry.io/blog/2026/collector-batching-migration/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fopentelemetry.io%2Fblog%2F2026%2Fcollector-batching-migration%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>CNCF の Kubernetes AI Conformance バッジが 40 プラットフォームに到達</h3>
-<p>Kubernetes 上で AI ワークロードを動かすための適合性バッジに、対応を表明するプラットフォームが 40 に達したという話です。一方で、テストスイートが NVIDIA の GPU しか名指ししていない点が指摘されています。「AI 対応 Kubernetes」の定義が特定ベンダーの前提に寄っていないかを見る材料になり、アクセラレータの選択肢やポータビリティを気にするなら押さえておきたい動きです。</p>
-<p class="links"><a href="https://www.techtimes.com/articles/330454/20261111/kubernetes-ai-conformance-badge-cncf-hits-40-platforms-test-suite-names-only-nvidia-gpus.htm">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.techtimes.com%2Farticles%2F330454%2F20261111%2Fkubernetes-ai-conformance-badge-cncf-hits-40-platforms-test-suite-names-only-nvidia-gpus.htm">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

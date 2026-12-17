@@ -4,11 +4,44 @@
         <title>AWS 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>AWS 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Wed, 16 Dec 2026 10:02:41 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 02:22:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[AWS 日次レポート 2026-12-17]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-17.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-17.html</guid>
+            <pubDate>Thu, 17 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 5 本</h2>
+<section class="item">
+<h3>Amazon Bedrock で自律型サイバー防御エージェントを構築する Sevii の事例</h3>
+<p>脅威の捜索・調査・封じ込めをエージェントに任せる「Autonomous Defense and Remediation」を Bedrock 上に構築した Sevii の AWS 構成と導入事例。自律的に修復まで踏み込む際のセキュリティ上の制御まで論じており、エージェントにどこまで権限を渡すかを設計する際の参考になる。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fhow-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Trust in Depth: エージェントに仕事を任せるための4つの問いと AWS の仕組み</h3>
+<p>取り消しの難しい操作をエージェントに任せるには何を確認すべきかを、航空会社の再予約ルールを例に4つの問いへ分解した記事。AWS Greenlight と IAM for agents、エージェント外部での強制という多層の制御を紹介しており、エージェントの権限境界とサンドボックスを考える際の枠組みとして使える。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Ftrust-in-depth-at-work-let-agents-do-more-on-your-terms%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>AWS IAM に Cross Organization Delegation and Access(CODA)が登場</h3>
+<p>MSP やパートナー、中央 IT チームが、複数の顧客 AWS アカウントへのアクセスを一度の依頼で得て、顧客側が共有範囲と期間を承認できる新機能。従来はアカウントごとに IAM ロールを手作業で設定していた運用が、監視・パッチ適用・インシデント対応といった日常業務まで含めて一元的に扱えるようになる。</p>
+<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F12%2Faws-iam-crossorgdelegationaccess%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>AWS でのポスト量子暗号(PQC)移行を加速する動き</h3>
+<p>AI 支援の暗号研究の進展を受け、Amazon が Anthropic や OpenAI などとともに、米国政府の PQC 採用加速の指針を支持したことを背景にした解説。移行のスケジュール感と、AWS 上で現実的にどこから標準化された耐量子方式へ切り替えるかの指針を知っておく価値がある。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fsecurity%2Faccelerating-pqc-migration-on-aws%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>AWS Quick と Listen Labs でつくるエージェント型カスタマーリサーチのワークフロー</h3>
+<p>Listen Labs の MCP サーバーを AWS Quick に接続し、インタビュー設計から発見事項の整理までを会話の中で完結させる構成の解説。人間の承認ステップを挟む設計や、手順を再利用可能な Skill として残す方法まで示しており、業務向けエージェントの組み立て方の実例として参考になる。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fbuild-agentic-customer-research-workflows-with-aws-quick-and-listen-labs%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[AWS 日次レポート 2026-12-16]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-16.html</link>
@@ -859,39 +892,6 @@
 <h3>Bedrock と LiteLLM でセルフサービスな LLM ゲートウェイを組む</h3>
 <p>Bedrock の基盤モデルを OpenAI 互換 API の背後に置き、AWS Fargate 上で動かす構成が紹介されている。開発者には 1 つの API キーで即座に開放しつつ、プラットフォーム側はユーザー単位のコスト管理・クォータ分離・可観測性を保てるのが狙いで、モデルへのアクセスを各利用者やエージェントに配る前段の作り方として具体的だ。ゲートウェイ層を自前で持つかどうかの判断に使える。</p>
 <p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/building-a-self-service-llm-gateway-with-amazon-bedrock-and-litellm/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fbuilding-a-self-service-llm-gateway-with-amazon-bedrock-and-litellm%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[AWS 日次レポート 2026-11-12]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-12.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-12.html</guid>
-            <pubDate>Thu, 12 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 5 本</h2>
-<section class="item">
-<h3>Amazon EKS Auto Mode が Pod 単位のセキュリティグループに対応</h3>
-<p>Auto Mode のノードでも Pod ごとに EC2 セキュリティグループを割り当てられるようになり、アプリごとにノードプールを分けずにネットワークを分離できる。RDS や ElastiCache への到達範囲を Pod 単位で絞れるので、マルチテナントや本番・検証が混在するクラスタの設計にそのまま効く。Terraform で EKS を管理しているなら、ノードプール分割の前提を見直すきっかけになる。</p>
-<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-eks-auto-mode-security-groups-for-pods/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Famazon-eks-auto-mode-security-groups-for-pods%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>[アップデート] Amazon EKS Auto Mode で Kubernetes Gateway API が使えるようになりました</h3>
-<p>Auto Mode のクラスタ設定で Gateway API を有効にすると、AWS Load Balancer Controller を自分で入れなくても Gateway / HTTPRoute から ALB が作られる。重み付けルーティングや ACM 証明書の自動検出を実際に試した結果までまとまっており、Ingress 周りのアドオン運用をどこまで減らせるか判断する材料になる。</p>
-<p class="links"><a href="https://dev.classmethod.jp/articles/eks-auto-mode-kubernetes-gateway-api/">記事を読む</a></p>
-</section>
-<section class="item">
-<h3>Amazon Bedrock AgentCore に Web Search API が登場</h3>
-<p>署名付き API コール1回で Web 検索ができ、ゲートウェイもリソース作成も要らない。エージェントループやデータパイプラインに検索を組み込むとき、検索基盤を自前で持たずに済む選択肢になる。エージェントのグラウンディングをどう確保するかを考える材料として読む価値がある。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/introducing-the-web-search-api-on-amazon-bedrock-agentcore/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fintroducing-the-web-search-api-on-amazon-bedrock-agentcore%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>DeepSeek-V4-Pro / V4-Flash / V4.1-Flash が Amazon SageMaker JumpStart で利用可能に</h3>
-<p>MIT ライセンスのオープンウェイト MoE モデル3種が JumpStart に追加された。推論・コーディング・エージェント用途でフロンティア級とされる性能を、トークンあたり少数のパラメータ活性で出すのが特徴。オープンウェイトモデルを検証に使い、コストと性能の当たりを取るときの比較対象が増える。</p>
-<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/01/deepseek-v4-pro-v4-flash-v4.1-flash-on-sagemaker-jumpstart/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F01%2Fdeepseek-v4-pro-v4-flash-v4.1-flash-on-sagemaker-jumpstart%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Amazon Bedrock で OpenAI Codex を動かす</h3>
-<p>Codex を Bedrock バックエンドで全社展開する際の、アクセス経路・ガバナンス・コストの論点をプラットフォーム・セキュリティ・財務の担当者向けに整理している。コーディングエージェントの導入を、個人のツール選びではなく組織の統制の話として詰めるときの叩き台になる。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/openai-codex-on-amazon-bedrock/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fopenai-codex-on-amazon-bedrock%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

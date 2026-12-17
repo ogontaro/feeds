@@ -4,11 +4,46 @@
         <title>Claude 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Claude 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Wed, 16 Dec 2026 09:45:26 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 02:06:58 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Claude 日次レポート 2026-12-17]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-17.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-17.html</guid>
+            <pubDate>Thu, 17 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>Claude / Claude Code（3 本）</h2>
+<section class="item">
+<h3>許可の確認、1 つの作業で何回出ていますか？ Claude Code の設定 4 通り×10 回で、確認の数と通った rm -rf を数えた</h3>
+<p>Claude Code の許可設定を 4 通り用意し、同じ作業を 10 回ずつ実行して確認プロンプトの回数と <code>rm -rf</code> が通るケースを実測した記録です。設定の違いが確認の煩わしさと危険なコマンドの通しやすさの両方にどう効くかが数字で見え、サンドボックスや許可ルールを見直すときの具体的な判断材料になります。</p>
+<p class="links"><a href="https://qiita.com/solo-ai-team/items/427a0eded43e0f8c087e">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>【徹底解説】Addy Osmani「How I use Claude Code to build apps」── AIに&quot;自分で検証させる&quot;アプリ開発ワークフロー</h3>
+<p>Addy Osmani 氏が公開した Claude Code でのアプリ開発手法を、日本語で背景から手順まで読み解いた解説です。AI に実装だけでなく検証まで自分で回させるワークフローの組み立て方が整理されており、Claude Code を開発の中心に置く際の設計指針として読めます。</p>
+<p class="links"><a href="https://qiita.com/Simon_Zhang/items/69c7b9098c16c23de959">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Tool Use Streaming: One 64 KB Call Got Parsed 5,343 Times</h3>
+<p>Anthropic の TypeScript SDK で 64 KB のツール呼び出しをストリーミングしたところ、1 回の呼び出しの JSON が 5,343 回も再パースされていた検証記事です。SDK のバージョンによって挙動が変わる問題として報告されており、Claude の tool use をストリーミングで使う際のレイテンシとコストを点検するきっかけになります。</p>
+<p class="links"><a href="https://dev.to/ji_ai/claude-tool-use-streaming-one-64-kb-call-got-parsed-5343-times-4f8o">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fji_ai%2Fclaude-tool-use-streaming-one-64-kb-call-got-parsed-5343-times-4f8o">Google 翻訳で全文を読む</a></p>
+</section>
+<h2>新ツール・サブスク（1 本）</h2>
+<section class="item">
+<h3>How to Add MCP Servers to Claude Code (HTTP, stdio and scopes)</h3>
+<p>Google Search Console 用に著者が作った MCP サーバー「ClickHound」を実例に、Claude Code へ MCP サーバーを HTTP・stdio の両方式で追加する手順を解説しています。スコープの選び方や「Failed to connect」と表示されたときの確認ポイントまで踏み込んでおり、MCP サーバーを初めて接続するときのつまずきを減らせます。</p>
+<p class="links"><a href="https://dev.to/nilansaha/how-to-add-mcp-servers-to-claude-code-http-stdio-and-scopes-4d7b">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fnilansaha%2Fhow-to-add-mcp-servers-to-claude-code-http-stdio-and-scopes-4d7b">Google 翻訳で全文を読む</a></p>
+</section>
+<h2>AI 開発トレンド（1 本）</h2>
+<section class="item">
+<h3>mise の [skills] で Agent Skills を管理してみた</h3>
+<p>mise の v2026.12 系で実験的に追加された <code>[skills]</code> 機能を使い、Agent Skills をグローバル・プロジェクト単位で同期する方法をまとめた記事です。<code>mise.lock</code> でのバージョン固定や exclude・frontmatter の上書きにも触れており、Agent Skills を開発環境の宣言的な管理に載せたい場合に役立ちます。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/mise-skills-version-management/">記事を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Claude 日次レポート 2026-12-16]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-16.html</link>
@@ -1173,40 +1208,6 @@
 <h3>cc-sdd v3 で何が変わったか — 仕様駆動開発が「自律実装」までつながった</h3>
 <p>仕様駆動開発ツール cc-sdd の v3 で、仕様から「自律実装」までがつながったという変更点の解説。仕様を先に書き、それをエージェントへの入力と検証基準にする進め方について、ツール側がどこまで担うようになったかが分かる。Spec-Driven Development を試すかどうかの判断材料になる。</p>
 <p class="links"><a href="https://sreake.com/blog/what-has-changed-in-cc-sdd-v3/">記事を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Claude 日次レポート 2026-11-12]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-12.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-12.html</guid>
-            <pubDate>Thu, 12 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>Claude / Claude Code（3 本）</h2>
-<section class="item">
-<h3>Claude Code Skills の使い分け: インラインとフォーク（サブエージェント）</h3>
-<p>同じ Skill でも、メイン会話の履歴を共有して続けるインラインと、<code>context: fork</code> で独立したコンテキスト・ツール境界を持つサブエージェントに切り出すフォークでは、向く作業がはっきり違う。継続的な対話が要る知識作業と、長く自己完結した作業を要約して返したい場面をどう分けるかは、Skills を増やすほど迷うところで、その判断の物差しになる。サブエージェントの並行実行を試しているなら、どの Skill を fork すべきかを見直すきっかけにもなる。</p>
-<p class="links"><a href="https://dev.to/_94be737e156beb4d74df2/claude-code-skills-deep-dive-6-from-inline-to-forked-subagents-bhk">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2F_94be737e156beb4d74df2%2Fclaude-code-skills-deep-dive-6-from-inline-to-forked-subagents-bhk">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Claude Code v2.1.321: Fable 5.2 の既定モデル化と権限チェックの修正</h3>
-<p>Fable 5.2 が新しい既定モデルになり、100万トークンのコンテキストと $8/$40（キャッシュ読み取り $0.20/Mtok）という条件は、日常のコスト設計に直接効く。同じリリースには、<code>cp</code>/<code>mv</code> でディレクトリに置いたファイルに deny ルールが効かない、読み取り専用 Bash が確認なしでサンドボックス外に出る、MCP OAuth のリダイレクトでリフレッシュトークンが別ホストに渡る、といった権限・秘密情報の抜けの修正も含まれる。deny ルールやサンドボックスでエージェントの権限境界を運用しているなら、更新内容を確認しておきたい。</p>
-<p class="links"><a href="https://claude-code-log.com/changelog/v2.1.321#item-a2f942ea09a7">記事を読む</a></p>
-</section>
-<section class="item">
-<h3><code>--effort</code> を打ち間違えても Claude Code は止まらない、という実測</h3>
-<p>cron などで Claude Code を自動実行していると、フラグの綴り違いがエラーにならず「設定したつもり」のまま走るのは厄介だ。著者が実際に打ち間違えて処理が止まらないことを確認しており、自動化スクリプトで引数をどう検証するかを考える材料になる。</p>
-<p class="links"><a href="https://qiita.com/phibi-soon/items/127572cab26cc8a004ec">記事を読む</a></p>
-</section>
-<h2>新ツール・サブスク（2 本）</h2>
-<section class="item">
-<h3>App Store / Google Play のレビューを Claude から直接読む MCP サーバー</h3>
-<p>モデルの学習データではなく「今週のレビュー」を根拠に答えさせるため、両ストアを読む MCP サーバーを自作した話。5つのツールに分け、生テキストではなく圧縮した要約をモデルに渡す設計は、コンテキストを消費せずに外部データを扱う MCP サーバーを書くときの参考になる。</p>
-<p class="links"><a href="https://dev.to/rasareka/i-gave-claude-live-app-store-and-google-play-reviews-with-one-mcp-server-46jl">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Frasareka%2Fi-gave-claude-live-app-store-and-google-play-reviews-with-one-mcp-server-46jl">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Pomerado: 任意の Web サイトをエージェント向け MCP に変える</h3>
-<p>API を持たない航空会社・銀行・通販・行政ポータルを、決定的で自己修復する API（MCP）に数分で変えるという Launch HN。ブラウザ操作に頼らずエージェントの行動範囲を広げる発想で、社内のレガシーポータルをエージェントに触らせたいときの選択肢になる。セルフサービスで試せるので、自前で MCP を書くコストと比べてみたい。</p>
-<p class="links"><a href="https://news.ycombinator.com/item?id=50455811">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fnews.ycombinator.com%2Fitem%3Fid%3D50455811">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

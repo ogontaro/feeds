@@ -4,11 +4,29 @@
         <title>ガジェット 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>ガジェット 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Wed, 16 Dec 2026 10:04:22 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 02:24:39 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[ガジェット 日次レポート 2026-12-17]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-12-17.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/gadget/2026-12-17.html</guid>
+            <pubDate>Thu, 17 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 2 本</h2>
+<section class="item">
+<h3>Samsung、Galaxy UnpackedでGalaxyグラスを発表</h3>
+<p>サムスンがGalaxy Unpackedの場でスマートグラス「Galaxy Glasses」を披露した。XRグラス市場に新たな選択肢が加わる発表であり、正式な発売時期・価格・対応エコシステムの続報を追う価値がある。</p>
+<p class="links"><a href="https://mashable.com/tech/samsung-galaxy-unpacked-galaxy-glasses-revealed">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fmashable.com%2Ftech%2Fsamsung-galaxy-unpacked-galaxy-glasses-revealed">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Meta、Ray-BanとOakleyのスマートグラスにAIエージェント「Muse」を米国で展開</h3>
+<p>MetaのAIエージェント「Muse」が米国でRay-Ban・Oakleyのスマートグラスに展開を始めた。現時点ではいくつかのトレードオフが指摘されているが、グラスの使い方を変える主要機能の追加であり、何ができるようになり何が制約になるのかを確認する価値がある。</p>
+<p class="links"><a href="https://www.digitaltrends.com/wearables/metas-muse-ai-agent-has-arrived-on-its-smart-glasses-though-with-a-few-trade-offs-for-now/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.digitaltrends.com%2Fwearables%2Fmetas-muse-ai-agent-has-arrived-on-its-smart-glasses-though-with-a-few-trade-offs-for-now%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[ガジェット 日次レポート 2026-12-16]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-12-16.html</link>
@@ -362,19 +380,6 @@
 <h3>Warby Parker / Gentle Monster の Android XR スマートグラス、12月10日発売で予約開始</h3>
 <p>Google・Samsung と組んだ Warby Parker と Gentle Monster の Android XR スマートグラスが、12月10日の発売に向けて予約受付を開始した。価格は395ドルからで、カメラと耳をふさがないスピーカーを備える構成は Meta の Ray-Ban 系と同じ方向だが、価格帯は Meta より下に置かれる。Android XR のメガネ型端末が実際に店頭に並ぶ最初の例であり、Meta 一強だったスマートグラス市場で選択肢が増えるかを見極める分岐点になる。</p>
 <p class="links"><a href="https://roadtovr.com/android-xr-warby-parker-gentle-monster-release-date-price/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Froadtovr.com%2Fandroid-xr-warby-parker-gentle-monster-release-date-price%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[ガジェット 日次レポート 2026-11-12]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-11-12.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/gadget/2026-11-12.html</guid>
-            <pubDate>Thu, 12 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
-<section class="item">
-<h3>Disney+、Meta Quest に 3D 映画と没入型環境を追加</h3>
-<p>Quest の Disney+ アプリが 3D 映画の再生と没入型環境に対応し、60 本以上の 3D タイトルが視聴できるようになった。3D テレビや 3D ブルーレイの再生環境を用意しなくても、ヘッドセット単体で 3D 作品をまとめて見られるようになる変化は大きく、Quest を映像視聴に使っている人ほど影響を受ける。Star Wars 作品の 3D 配信や Horizon+ 特典の可能性にも触れられており、今後のラインナップ拡充を見極める材料になる。</p>
-<p class="links"><a href="https://www.uploadvr.com/disney-app-update-brings-3d-movies-immersive-environments-to-quest-vr-glasses/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.uploadvr.com%2Fdisney-app-update-brings-3d-movies-immersive-environments-to-quest-vr-glasses%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

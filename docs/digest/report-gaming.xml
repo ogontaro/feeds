@@ -4,11 +4,24 @@
         <title>ゲーム環境 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>ゲーム環境 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Wed, 16 Dec 2026 10:12:11 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 02:32:30 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[ゲーム環境 日次レポート 2026-12-17]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-17.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-17.html</guid>
+            <pubDate>Thu, 17 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
+<section class="item">
+<h3>OpenNOW v1.0.8、Linux 向け Flatpak が復帰し Wayland の HDR 対応を改善</h3>
+<p>GeForce NOW 互換のクライアント OpenNOW の正式版が、Qt Quick と Rust 製ストリーミングエンジンへの刷新を含めて更新されました。Linux x64・ARM64 向け Flatpak が KDE 6.11 ベースで復帰し、Wayland での KWin HDR ディスプレイ認識と HDR10 優先再生、4K120 HDR のフレーム重複や HEVC のデコード破綻修正が入っており、自宅の Linux 環境でストリーミングを組む読者は更新を検討する価値があります。</p>
+<p class="links"><a href="https://github.com/OpenCloudGaming/OpenNOW/releases/tag/v1.0.8">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FOpenCloudGaming%2FOpenNOW%2Freleases%2Ftag%2Fv1.0.8">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[ゲーム環境 日次レポート 2026-12-16]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-16.html</link>
@@ -567,24 +580,6 @@
 <h3>Steam Deck クライアント更新 — Steam Achievement Sets と Remote Play の HDR 対応</h3>
 <p>Steam Deck のクライアント更新で Steam Achievement Sets と Remote Play の HDR 対応が入った。据え置き PC のゲームを Deck へストリーミングする構成では HDR が通るかどうかで見え方が変わるため、自宅のストリーミング環境を組み直す判断材料になる。更新後に表示や設定がどう変わったかも含めて確認しておきたい。</p>
 <p class="links"><a href="https://steamdeckhq.com/news/steam-deck-client-update-steam-achievement-sets/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fsteamdeckhq.com%2Fnews%2Fsteam-deck-client-update-steam-achievement-sets%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[ゲーム環境 日次レポート 2026-11-12]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-12.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-12.html</guid>
-            <pubDate>Thu, 12 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 2 本</h2>
-<section class="item">
-<h3>OpenNOW v1.0.5</h3>
-<p>Qt Quick と Rust 製のネイティブストリーミングエンジンへ移行した正式リリースで、UI と描画基盤そのものが入れ替わる。画面遷移や全画面切り替えを素早く繰り返したときに起きていたフォーカス・入力由来のエラーが修正され、設定画面の余白やストア/ライブラリのレイアウトも広がった。GeForce NOW 側が情報を省略したときの接続ストア状態の表示も直っており、常用しているなら更新して挙動を確かめる価値がある。</p>
-<p class="links"><a href="https://github.com/OpenCloudGaming/OpenNOW/releases/tag/v1.0.5">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FOpenCloudGaming%2FOpenNOW%2Freleases%2Ftag%2Fv1.0.5">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Sunshine v2026.1112.13541</h3>
-<p>依存更新が多い回だが、flatpak でコマンドに接頭辞を付けなくてよくなる修正と、ペアリング時に重複したクライアント証明書を置き換える修正が入っており、どちらも運用中のトラブルに直結する。Web UI を単一ページアプリケーションへ作り直すリファクタも含まれるので、設定画面の操作感が変わっていないか確認しておきたい。</p>
-<p class="links"><a href="https://github.com/SunshineStream/Sunshine/releases/tag/v2026.1112.13541">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FSunshineStream%2FSunshine%2Freleases%2Ftag%2Fv2026.1112.13541">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>
