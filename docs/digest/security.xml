@@ -4,11 +4,81 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Thu, 17 Dec 2026 06:13:14 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 19:48:34 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[監視] Barracuda Email Security Gateway の OS コマンドインジェクションで root 権限を取得される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-151754.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-151754.html#2026-12-17T19:48:34.758Z</guid>
+            <pubDate>Thu, 17 Dec 2026 19:48:34 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Barracuda Email Security Gateway の OS コマンドインジェクションで root 権限を取得される</h3>
+<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-17 に追加されており、実際の悪用が確認されている。EPSS は 0.011、CVSS は不明。自宅インフラの構成には該当しないため「今週中」とした。</p>
+<p>Barracuda Email Security Gateway (ESG) に OS コマンドインジェクションの脆弱性があり、Web インターフェースにアクセスできる未認証のリモート攻撃者が任意の OS コマンドを実行できる。攻撃が成功すると、アプライアンスの root 権限を取得される可能性がある。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、軽減策を適用する。Web インターフェースを外部に公開しない。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-8xmx-7x96-g4qg">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Drupal Core の JSON:API で認可不備により未認証の情報漏えい]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-154269.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-154269.html#2026-12-17T19:48:34.758Z</guid>
+            <pubDate>Thu, 17 Dec 2026 19:48:34 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Drupal Core の JSON:API で認可不備により未認証の情報漏えい</h3>
+<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-17 に追加されている。CVSS と EPSS は入力に無い。自宅インフラの構成には該当しないため「今週中」とした。</p>
+<p>Drupal Core の JSON:API コンポーネントに認可不備の脆弱性があり、特定のデータや値に対するアクセス制限が十分に強制されない。未認証のリモート攻撃者がこれを悪用し、本来制限されるべき情報を取得・開示できる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認して更新する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154269">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Google Chrome の ANGLE で境界外書き込みにより攻撃を受ける]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141692.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141692.html#2026-12-17T19:48:34.758Z</guid>
+            <pubDate>Thu, 17 Dec 2026 19:48:34 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Google Chrome の ANGLE で境界外書き込みにより攻撃を受ける</h3>
+<p><strong>緊急度: 監視</strong> — 広く使われるブラウザの CVSS 9.6 の Critical だが、KEV 未追加で悪用の確認は無く、EPSS も 0.004 と低いため「監視」とした。</p>
+<p>Google Chrome 158.0.8127.107 より前のバージョンに、ANGLE コンポーネントでの境界外書き込みの脆弱性がある。リモートの攻撃者がこれを悪用できるとされる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome を 158.0.8127.107 以降へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-5w97-5gwc-gjh6">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Google Chrome の Navigation で use-after-free により攻撃を受ける]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141711.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141711.html#2026-12-17T19:48:34.758Z</guid>
+            <pubDate>Thu, 17 Dec 2026 19:48:34 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Google Chrome の Navigation で use-after-free により攻撃を受ける</h3>
+<p><strong>緊急度: 監視</strong> — 広く使われるブラウザの CVSS 9.6 の Critical だが、KEV 未追加で悪用の確認は無く、EPSS も 0.004 と低いため「監視」とした。</p>
+<p>Google Chrome 158.0.8127.107 より前のバージョンに、Navigation での use-after-free の脆弱性がある。リモートの攻撃者がこれを悪用できるとされる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome を 158.0.8127.107 以降へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-fvhw-3hh6-wjrg">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] VMware ESX などのヒープ境界外アクセスにより悪用される可能性]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-149556.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-149556.html#2026-12-17T19:48:34.758Z</guid>
+            <pubDate>Thu, 17 Dec 2026 19:48:34 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>VMware ESX などのヒープ境界外アクセスにより悪用される可能性</h3>
+<p><strong>緊急度: 監視</strong> — 自宅インフラの VMware ESXi に該当し得るが、影響バージョンかは入力に無いため確認が必要。CVSS 9.3 で 9.0 以上、KEV 未追加・悪用の確認なし、EPSS は不明のため「今週中」とした。</p>
+<p>VMware ESX、Workstation、Fusion に、ヒープの境界外メモリにアクセスする脆弱性がある。悪用の確認はまだ無い。</p>
+<p><strong>自宅インフラへの該当:</strong> VMware ESXi<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、ESXi が影響バージョンか確認する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-54pm-gfpw-9q4v">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[監視] Google Chrome の Input に use-after-free の脆弱性]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141685.html</link>
@@ -776,76 +846,6 @@
 <p>SAML 認証における暗号署名の検証不備により、未認証の攻撃者がファイアウォールをサービス拒否状態にしたり、影響を受けるファイアウォールから内部サービスへ不正なリクエストを送らせたりできる。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認して適用する。KEV の推奨に従い、ベンダー手順の緩和策も併せて適用する。</p>
 <p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-0342">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Windows IIS のパス等価解決の不備で未認証のリモートコード実行をされる]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-105519.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-105519.html#2026-12-11T05:58:49.255Z</guid>
-            <pubDate>Fri, 11 Dec 2026 05:58:49 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Windows IIS のパス等価解決の不備で未認証のリモートコード実行をされる</h3>
-<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-10 追加され、実際の悪用が確認されている。EPSS と CVSS は入力になし。自宅インフラの構成に IIS は含まれないため「今週中」とする。</p>
-<p>IIS のパス等価解決の不備により、未認証の攻撃者がネットワーク経由でコードを実行できる。悪用には、保護対象エンドポイントで ASP.NET Forms 認証と構成ベースのアクセス制限を使っているアプリケーションが必要とされる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認して適用する。KEV の推奨に従い、ベンダー手順の緩和策も併せて適用する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-105519">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Google Chrome の複数コンポーネントに Critical な use-after-free、159.0.8154.58 で修正]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-148083.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-148083.html#2026-12-10T09:50:37.373Z</guid>
-            <pubDate>Thu, 10 Dec 2026 09:50:37 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Google Chrome の複数コンポーネントに Critical な use-after-free、159.0.8154.58 で修正</h3>
-<p><strong>緊急度: 監視</strong> — CISA KEV への追加は無く、EPSS も 0.003〜0.005 と低い。ただしブラウザは広く使われる製品で、Critical が同一修正版にまとまって公表されたため「監視」として更新を促す。</p>
-<p>Google Chrome の 159.0.8154.58 より前の版に、Core・ANGLE・Extensions・WebView・Media など複数コンポーネントの use-after-free や境界外書き込みなど Critical（CVSS 9.0〜9.6）が 25 件まとめて公表された。細工したページを閲覧させるとメモリ破壊を引き起こされる。加えて 158.0.8127.107 より前を対象とする Critical も 2 件ある。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Chrome を 159.0.8154.58 以降へ更新する。自動更新が無効な環境では手動で更新を確認する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-gv5j-7mhq-2rv5">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] D-Link DIR-2150 の wfa_dut に OS コマンドインジェクション、遠隔から任意コマンドを実行される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-148955.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-148955.html#2026-12-10T09:50:37.373Z</guid>
-            <pubDate>Thu, 10 Dec 2026 09:50:37 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>D-Link DIR-2150 の wfa_dut に OS コマンドインジェクション、遠隔から任意コマンドを実行される</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.3 の Critical で、公開されたエクスプロイトがある。CISA KEV には未追加、EPSS は入力に無い。自宅インフラでの利用は未確認だが、ネットワーク機器の Critical として「監視」とする。</p>
-<p>D-Link DIR-2150 1.06B01 の /sbin/wfa_dut の wfaStaCliCommand に OS コマンドインジェクションがある。遠隔から細工した入力で任意の OS コマンドを実行される。エクスプロイトは公開済みで、攻撃に悪用されるおそれがある。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> DIR-2150 を利用している場合は、D-Link のアドバイザリで修正版を確認して適用する。修正版が提供されていない場合は、当該機器の管理画面をインターネットに直接公開しない。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-148955">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] D-Link DIR-685 の cm.cgi にスタックバッファオーバーフロー、遠隔から攻撃可能]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-148952.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-148952.html#2026-12-10T09:50:37.373Z</guid>
-            <pubDate>Thu, 10 Dec 2026 09:50:37 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>D-Link DIR-685 の cm.cgi にスタックバッファオーバーフロー、遠隔から攻撃可能</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 8.6。CISA KEV には未追加、EPSS は入力に無い。公開エクスプロイトがあるネットワーク機器の脆弱性のため「監視」とする。自宅インフラでの利用は未確認。</p>
-<p>D-Link DIR-685 1.01/2.02b02 の /usr/sbin/cm.cgi の is_valid_DT_TIME で、starttime 引数の処理にスタックベースのバッファオーバーフローがある。遠隔から細工したリクエストで攻撃でき、エクスプロイトは公開済み。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> DIR-685 を利用している場合は、D-Link のアドバイザリで修正版を確認して適用する。修正版が提供されていない場合は、当該機器の管理画面をインターネットに直接公開しない。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-148952">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] D-Link DIR-816 のファームウェア更新処理でデータの真正性を検証せず、遠隔から攻撃される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-148954.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-148954.html#2026-12-10T09:50:37.373Z</guid>
-            <pubDate>Thu, 10 Dec 2026 09:50:37 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>D-Link DIR-816 のファームウェア更新処理でデータの真正性を検証せず、遠隔から攻撃される</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 8.5。CISA KEV には未追加、EPSS は入力に無い。公開エクスプロイトがあるネットワーク機器の脆弱性のため「監視」とする。自宅インフラでの利用は未確認。</p>
-<p>D-Link DIR-816 1.01CNB04 の /cgi-bin/upload.cgi（ファームウェア更新ハンドラ）で、データの真正性の検証が不十分。遠隔から細工したデータを受け入れさせられるおそれがある。エクスプロイトは公開済みで、悪用される可能性がある。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> DIR-816 を利用している場合は、D-Link のアドバイザリで修正版を確認して適用する。修正版が提供されていない場合は、当該機器の管理画面をインターネットに直接公開しない。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-148954">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>

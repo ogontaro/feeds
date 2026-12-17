@@ -2457,3 +2457,56 @@
 {"date":"2026-12-17T06:13:14.634Z","id":"CVE-2026-153354","kev":false,"reported":false}
 {"date":"2026-12-17T06:13:14.634Z","id":"CVE-2026-151314","kev":false,"reported":false}
 {"date":"2026-12-17T06:13:14.634Z","id":"CVE-2026-153332","kev":false,"reported":true,"title":"kubernetes client-node の認証プロバイダーが ExecCredentialPluginPolicy をバイパスできる","urgency":"watch"}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-151754","kev":true,"reported":true,"title":"Barracuda Email Security Gateway の OS コマンドインジェクションで root 権限を取得される","urgency":"watch"}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-154269","kev":true,"reported":true,"title":"Drupal Core の JSON:API で認可不備により未認証の情報漏えい","urgency":"watch"}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-110683","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-154729","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-154719","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-154738","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-154827","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-154822","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-154730","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-154890","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-154844","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-141692","kev":false,"reported":true,"title":"Google Chrome の ANGLE で境界外書き込みにより攻撃を受ける","urgency":"watch"}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-141711","kev":false,"reported":true,"title":"Google Chrome の Navigation で use-after-free により攻撃を受ける","urgency":"watch"}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-145989","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-146174","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-145952","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-154724","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-146045","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-146029","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-154142","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-155139","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-119541","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-74910","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-152219","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-138352","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-155113","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-154860","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2022-51036","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-149556","kev":false,"reported":true,"title":"VMware ESX などのヒープ境界外アクセスにより悪用される可能性","urgency":"watch"}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-149557","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-149558","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-150536","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-137380","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-137661","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-103947","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-127226","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-127225","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-155018","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-154998","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-119540","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-150549","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-150532","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-150531","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-150523","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-155172","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-155010","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-150537","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-153824","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-133146","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-116373","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-153857","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-149344","kev":false,"reported":false}
+{"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-115432","kev":false,"reported":false}
