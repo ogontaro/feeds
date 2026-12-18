@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kubernetes 日次レポート 2026-12-18</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Kubernetes 日次レポート 2026-12-18</h1>
+<article class="report"><h2>今日の 3 本</h2>
+<section class="item">
+<h3>Kubernetes v1.38: Workload-Aware Scheduling の中核が Beta に</h3>
+<p>AI/ML 学習やバッチ処理のように Pod 群を 1 つの単位として扱うワークロード向けに、トポロジー認識スケジューリングと CompositePodGroup API が Beta へ昇格しました。v1.35 から段階的に kube-scheduler へ組み込まれてきた機能で、全部置くか全部置かないか・ネットワーク的に近くにまとめる・まとめて横取りするといった制御が聖域ではなくなります。自宅クラスタでも大規模ジョブのスケジューリングを設計する際の前提として押さえておきたいリリースです。</p>
+<p class="links"><a href="https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fkubernetes.io%2Fblog%2F2026%2F12%2F17%2Fkubernetes-v1-38-workload-aware-scheduling%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>信頼性とセキュリティは同じシグナルを共有している</h3>
+<p>キューが伸びてリクエストが遅くなり worker の CPU が上がる——同じ振る舞いを、信頼性チームは容量問題と、セキュリティチームはサービスへの不要な処理の氾濫と見ています。OpenTelemetry で同じシステムを観測する連載の第 2 回として、どちらの視点もキュー長だけでは決められない現実を扱っています。Grafana LGTM 系の可観測性を運用する側として、メトリクスの解釈を単一チームの都合に閉じさせないための視点として読む価値があります。</p>
+<p class="links"><a href="https://opentelemetry.io/blog/2026/reliability-and-security-share-more-signals/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fopentelemetry.io%2Fblog%2F2026%2Freliability-and-security-share-more-signals%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Spring Boot 4 を OpenTelemetry starter と Micrometer で計装する</h3>
+<p>Spring Boot の <code>spring-boot-starter-opentelemetry</code> と OpenTelemetry コミュニティの <code>opentelemetry-spring-boot-starter</code> は異なる計装経路を設定するため、依存関係やプロパティをコピーする前にどちらを使うか決める必要があります。アプリ側の操作には Micrometer Observation を使うなど、Spring の管理する可観測性セットアップでの使い分けが整理されています。OpenTelemetry でアプリのテレメトリを収集している環境で、フレームワーク側の計装が二重にならないようにするための実務的な指針になります。</p>
+<p class="links"><a href="https://www.cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F12%2F17%2Finstrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer%2F">Google 翻訳で全文を読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

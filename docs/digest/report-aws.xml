@@ -4,11 +4,44 @@
         <title>AWS 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>AWS 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Thu, 17 Dec 2026 02:22:36 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 01:35:59 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[AWS 日次レポート 2026-12-18]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-18.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-18.html</guid>
+            <pubDate>Fri, 18 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 5 本</h2>
+<section class="item">
+<h3>Amazon Bedrock AgentCore でデータレジデンシーに準拠した AI アシスタントを構築する</h3>
+<p>プロンプト・モデル出力・クエリ結果をすべて単一の AWS リージョン内で処理しながら、データベースに自然言語で質問できるアシスタントを組み立てる構成例。データレジデンシーが要件になる案件で、Bedrock AgentCore に何を任せ、どこでリージョン境界を保つかの設計判断を具体的に掴める。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fsecurity%2Fbuild-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>SageMaker AI optimizer でベースラインモデルを最良モデルに育てる: モデルのカスタマイズとホスティング</h3>
+<p>タスクと品質基準を伝えると、エージェントがプロンプト最適化からファインチューニング、リーダーボード評価、モデルのホスティングまでを自走する新しい体験。生成 AI のモデル改善を人手の試行錯誤に頼らず回したいとき、エージェント駆動の開発フローをどう組みるかの参考になる。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Ffrom-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>GS Caltex のエージェント駆動 MLOps: Amazon SageMaker AI と Amazon Bedrock（パート2）</h3>
+<p>既存の機械学習モデルを標準テンプレートと単一の Jenkins パイプラインに寄せ、Claude Code と Amazon Bedrock のエージェントで多数の ML プロジェクトを回した実践例。新モデルのオンボーディングが 1 週間から中央値 4.3 時間に短縮されたという数字は、社内 MLOps にコーディングエージェントを組み込む効果を測る現実的な目安になる。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fagent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>GPU ノードをまたぐ大規模モデルの分割配置（パート1: トレーニング）</h3>
+<p>マルチノード学習でモデルの分割位置を誤るとスループットを半分近く失う問題に対し、EFA 転送の確認、ネットワークトポロジーの読み取り、レイアウト選択、ランク順とスケジュールの決定までを手順化している。Amazon EKS と SageMaker HyperPod 上で大規模モデルの学習基盤を組むときの、配置設計の指針として読む価値がある。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fwhere-to-split-large-models-across-gpu-nodes-part-1-training%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>AWS IAM Cross Organization Delegation and Access（CODA）で顧客アカウントへの期間限定アクセスを管理する</h3>
+<p>サービスプロバイダーが組織外の顧客 AWS アカウントへ、IAM ロールを手作業で量産せずに期間限定アクセスを付与できる新しい IAM 機能。オプトインで追加料金なしのため、マルチアカウントの委託運用や、権限境界を絞ったゼロトラスト寄りのアクセス設計を検討する材料になる。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/security/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fsecurity%2Fmanage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[AWS 日次レポート 2026-12-17]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-17.html</link>
@@ -859,39 +892,6 @@
 <h3>Bedrock AgentCore Identity が OAuth 2.0 の discovery URL に対応</h3>
 <p>これまで AgentCore Identity は OIDC の discovery URL しか受け付けず、OIDC を使わない OAuth 2.0 認可サーバーはメタデータの公開パスが違うため設定できなかった。今回、受信側の JWT 認可と送信側の OAuth 資格情報プロバイダの両方で OAuth 2.0 の discovery URL を指定できる。社内 IdP が OIDC 非対応でも、エージェントに資格情報を持たせず認可サーバーへ委ねる構成を組める。</p>
 <p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-agentcore-oauth2-discovery/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Fbedrock-agentcore-oauth2-discovery%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[AWS 日次レポート 2026-11-13]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-13.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-13.html</guid>
-            <pubDate>Fri, 13 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 5 本</h2>
-<section class="item">
-<h3>AgentCore ランタイムの次世代版 — ハードウェア分離セッションと使用量ベース課金</h3>
-<p>エージェントが数時間にわたり複数ステップの処理をユーザーの代理で実行するようになり、実行環境の隔離と課金の粒度が運用上の制約になってきている。次世代の AgentCore ランタイムはセッションをハードウェアレベルで分離し、起動の高速化・割り当てリソースの増加・使用量ベース課金・データにまで及ぶ分離を打ち出している。自作のサンドボックスでエージェントを動かしているなら、隔離の境界をどこに置き、実行時間に対してどう課金されるかの比較材料になる。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/run-agents-securely-and-efficiently-with-the-next-generation-agentcore-runtime/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Frun-agents-securely-and-efficiently-with-the-next-generation-agentcore-runtime%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>SGLang-Neuron が公開 — Trainium 上で SGLang のインターフェースのままモデルを配信</h3>
-<p>SGLang-Neuron が AWS Deep Learning Container として公開され、使い慣れた SGLang のインターフェースのまま Trainium 上でモデルの配信と強化学習のロールアウト生成ができるようになった。ネイティブ PyTorch 上で動くため、SGLang 前提で組んだ構成を大きく変えずに GPU 以外の推論基盤を試せる。オープンウェイトモデルの自前配信をどこに載せるかを比べる際、実装の作り直しを伴わない選択肢として押さえておきたい。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/deploy-frontier-ai-models-on-aws-trainium-with-sglang-neuron/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fdeploy-frontier-ai-models-on-aws-trainium-with-sglang-neuron%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Cognito が OAuth 2.0 トークン交換(RFC 8693)に対応</h3>
-<p>ユーザーの代理で動くサービスや AI エージェントが、元のトークンをそのまま転送したり独自のトークン発行基盤を維持したりせず、下流サービス向けに絞り込んだトークンへ交換できるようになった。呼び出し先ごとに権限の範囲を狭められるので、エージェントに何を持たせるか、どこで権限を落とすかの設計に直接効く。標準仕様に沿うぶん自前実装を減らせるため、代理実行の権限設計を見直す材料になる。</p>
-<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/cognito-token-exchange/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Fcognito-token-exchange%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Bedrock の支出を IAM プリンシパル単位で可視化し、上限をかけられるようにする</h3>
-<p>IAM プリンシパルのタグで支出を帰属させ、CUR 2.0 や Cost Explorer で報告し、AWS Budgets のアクションでしきい値超過時に Deny ポリシーを適用する構成を、アプリ側のコードなしで共通ケースまで賄えるのが要点。エージェントやチームごとに使える額の上限を引きたいときに、そのまま流用できる。モデル単価ではなく「誰がいくら使ったか」で統制する型として読んでおく価値がある。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/tokenomics-at-scale-track-and-cap-amazon-bedrock-spend-per-iam-principal-with-cur-2-0-and-aws-budgets/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Ftokenomics-at-scale-track-and-cap-amazon-bedrock-spend-per-iam-principal-with-cur-2-0-and-aws-budgets%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Bedrock と LiteLLM でセルフサービスな LLM ゲートウェイを組む</h3>
-<p>Bedrock の基盤モデルを OpenAI 互換 API の背後に置き、AWS Fargate 上で動かす構成が紹介されている。開発者には 1 つの API キーで即座に開放しつつ、プラットフォーム側はユーザー単位のコスト管理・クォータ分離・可観測性を保てるのが狙いで、モデルへのアクセスを各利用者やエージェントに配る前段の作り方として具体的だ。ゲートウェイ層を自前で持つかどうかの判断に使える。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/building-a-self-service-llm-gateway-with-amazon-bedrock-and-litellm/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fbuilding-a-self-service-llm-gateway-with-amazon-bedrock-and-litellm%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

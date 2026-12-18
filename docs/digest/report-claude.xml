@@ -4,11 +4,51 @@
         <title>Claude 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Claude 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Thu, 17 Dec 2026 02:06:58 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 01:19:58 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Claude 日次レポート 2026-12-18]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-18.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-18.html</guid>
+            <pubDate>Fri, 18 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>Claude / Claude Code（2 本）</h2>
+<section class="item">
+<h3>Claude Code v2.1.349〜v2.1.351 の主要アップデート：Web 検索モデルの選択とサブエージェント上限の拡大</h3>
+<p>Web 検索に使うモデルを選べるようになり、同時に実行できるサブエージェントの既定の上限が 20 から 64 に増えた。更新前に確認したい破壊的変更 12 件もまとめられており、日常的に Claude Code を使う読者がバージョンアップ前に見ておく価値がある。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/20261216-cc-updates-v2-1-351/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code の「ベストプラクティス再考」：長時間セッション時代のリポジトリ設計</h3>
+<p>Claude Code 公式（@ClaudeDevs）が、モデルの性能向上でセッションが長時間化するのに伴うベストプラクティスの変化を深掘りした記事を公開した。リポジトリをどう整えれば返ってくる作業を信頼できるようになるかが実践ベースでまとめられており、指示ファイルや検証の設計を見直したい読者に直結する。</p>
+<ul>
+<li><a href="https://x.com/ClaudeDevs/status/2133677663692947473">@ClaudeDevs のポスト（原文）</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fx.com%2FClaudeDevs%2Fstatus%2F2133677663692947473">Google 翻訳で読む</a></li>
+<li><a href="https://claude.dev/blog/rethinking-claude-code-best-practices/">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fclaude.dev%2Fblog%2Frethinking-claude-code-best-practices%2F">Google 翻訳で全文を読む</a></li>
+</ul>
+</section>
+<h2>新ツール・サブスク（3 本）</h2>
+<section class="item">
+<h3>Sakana Code を Claude Code と比べてみた：第4のコーディングエージェントは使えるか</h3>
+<p>Claude Code・Codex・Gemini CLI が定番のコーディングエージェント市場に、Sakana AI の「Sakana Code」が加わった。Claude Code との比較を通じて、何の課題を解くツールか、どこで使えるかを検討しており、新しい候補を試す際の判断材料になる。</p>
+<p class="links"><a href="https://qiita.com/ryunosukefujie/items/51f4e798facae607d3b2">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code から Codex デスクトップアプリの画像生成を呼ぶ MCP サーバー「claude-codex-mcp」</h3>
+<p>Claude Code でアイコンや画像の生成・編集が必要になるたびにフローから離れてしまう課題を、同じ PC の Codex デスクトップアプリの画像モデルを MCP 経由で呼び出して解決する MCP サーバー。画像仕様を英文で渡して生成・編集し、実サイズや透過を検証してプレビューを返すなど、Claude Code の日常ワークフローに画像生成を組み込みたい人向けの実装例になっている。</p>
+<p class="links"><a href="https://dev.to/x0doit/how-i-taught-claude-to-draw-an-mcp-bridge-to-the-openai-codex-desktop-app-276e">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fx0doit%2Fhow-i-taught-claude-to-draw-an-mcp-bridge-to-the-openai-codex-desktop-app-276e">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Perplexity、タスク途中でモデルを切り替えるマルチモデル・コーディングエージェントを発表</h3>
+<p>Perplexity が、タスクの途中で最適なフロンティアモデルへ切り替えられるマルチモデル・コーディングエージェント「Perplexity for Engineering」を発表した。Mac アプリやコマンドラインから使え、Artificial Analysis の Coding Agent Index では 60.2 で首位と報じられている。Claude Code や Codex と並ぶ新しい選択肢として、モデル固定に縛られないエージェント設計の参考になる。</p>
+<p class="links"><a href="https://mlq.ai/news/perplexity-launches-a-coding-agent-that-switches-models-mid-task/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fmlq.ai%2Fnews%2Fperplexity-launches-a-coding-agent-that-switches-models-mid-task%2F">Google 翻訳で全文を読む</a></p>
+<ul>
+<li><a href="https://x.com/jongolde/status/2133673678974144750">@jongolde のポスト（原文）</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fx.com%2Fjongolde%2Fstatus%2F2133673678974144750">Google 翻訳で読む</a></li>
+</ul>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Claude 日次レポート 2026-12-17]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-17.html</link>
@@ -1174,40 +1214,6 @@
 <h3>Anthropic のエージェント評価フレームワーク——配備前にエージェントをどうテストするか</h3>
 <p>Anthropic の Engineering Blog のガイドを基に、コーディング・会話・調査・computer-use の各エージェントへ適用できる9ステップの評価プログラムを紹介している。デモを数回見ただけでは品質は判断できないという前提から、再現可能なテスト、スコアリング、継続的な監視をどう組むかに踏み込む。自作エージェントの受け入れ基準を持てていないなら、その型としてそのまま使える。</p>
 <p class="links"><a href="https://dev.to/alifar/anthropics-ai-agent-evaluation-framework-explains-how-to-test-agents-before-deployment-3ea4">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Falifar%2Fanthropics-ai-agent-evaluation-framework-explains-how-to-test-agents-before-deployment-3ea4">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Claude 日次レポート 2026-11-13]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-13.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-13.html</guid>
-            <pubDate>Fri, 13 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>Claude / Claude Code（4 本）</h2>
-<section class="item">
-<h3>Claude Code v2.1.322〜v2.1.323 の主要アップデート — Code Mode の追加と Bash 権限チェック・サンドボックスの修正</h3>
-<p>v2.1.323 は 294 件の変更を含む大型アップデートで、ツール呼び出しを JavaScript で書く実験的な Code Mode が加わった。Bash の権限チェックとサンドボックスの不具合がまとめて修正されており、エージェントに何を許すかの設計を見直す材料になる。未知モデルの想定コンテキストの 1M 化など破壊的変更も 20 件あるので、更新前に内容を確認しておきたい。</p>
-<p class="links"><a href="https://dev.classmethod.jp/articles/20261113-cc-updates-v2-1-323/">記事を読む</a></p>
-</section>
-<section class="item">
-<h3>Claude Opus 5.5 と Fable 5.2、結局どっちを使う？違いと使い分けを整理</h3>
-<p>2026年11月9日に出た Fable 5.2 と、9月22日に出た Opus 5.5 の違いを、公式ドキュメント・公式発表・第三者のベンチマーク集計から整理した比較。日々のコーディングでどちらを既定にするかを決める材料になる。モデルが増えるたびに同じ迷いが起きるので、比較の観点を押さえておく価値がある。</p>
-<p class="links"><a href="https://qiita.com/kazutoyamaura/items/c6c77ee9f989d0bd5e4f">記事を読む</a></p>
-</section>
-<section class="item">
-<h3>Claude Code Skills 詳解(7): 起動から安全な実行まで</h3>
-<p>Skills の安全性を、起動できる人・使えるツール・承認を飛ばせる呼び出し・コマンドが実際に届く範囲の 4 層に分けて整理している。allowed-tools は恒久的な許可リストではなく一時的な事前承認で、disallowed-tools も OS のサンドボックスではない、という区別が実務では効く。高リスクの Skills には指示・権限・フック・サンドボックス・人の確認を組み合わせるべきだという結論は、そのまま権限設計のチェックリストになる。</p>
-<p class="links"><a href="https://dev.to/_94be737e156beb4d74df2/claude-code-skills-deep-dive-7-from-invocation-to-safe-execution-4pii">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2F_94be737e156beb4d74df2%2Fclaude-code-skills-deep-dive-7-from-invocation-to-safe-execution-4pii">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Claude Code のプロンプトキャッシュで週次上限を伸ばす方法</h3>
-<p>自分の 10,000 リクエストを測った記録で、キャッシュが切れたあとの最初の 1 回は温まっているときの 12〜80 倍のコストがかかると報告している。100k トークン未満のセッションではコールドリロードが約 2 割、600k を超えると 60〜66% を占めるという内訳は、長いセッションを続けるかの判断に効く。記事が挙げる 3 つのルールのうち、休憩前の compact と新しいセッションの開始はすぐに試せる。</p>
-<p class="links"><a href="https://dev.to/dinesh_rajendran_46fc29b4/the-hidden-cost-of-a-cold-session-why-your-claude-code-bill-spikes-after-lunch-4n8c">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fdinesh_rajendran_46fc29b4%2Fthe-hidden-cost-of-a-cold-session-why-your-claude-code-bill-spikes-after-lunch-4n8c">Google 翻訳で全文を読む</a></p>
-</section>
-<h2>新ツール・サブスク（1 本）</h2>
-<section class="item">
-<h3>cc-sdd v3 で何が変わったか — 仕様駆動開発が「自律実装」までつながった</h3>
-<p>仕様駆動開発ツール cc-sdd の v3 で、仕様から「自律実装」までがつながったという変更点の解説。仕様を先に書き、それをエージェントへの入力と検証基準にする進め方について、ツール側がどこまで担うようになったかが分かる。Spec-Driven Development を試すかどうかの判断材料になる。</p>
-<p class="links"><a href="https://sreake.com/blog/what-has-changed-in-cc-sdd-v3/">記事を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>
