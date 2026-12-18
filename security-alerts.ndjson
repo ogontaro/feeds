@@ -2510,3 +2510,26 @@
 {"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-153857","kev":false,"reported":false}
 {"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-149344","kev":false,"reported":false}
 {"date":"2026-12-17T19:48:34.758Z","id":"CVE-2026-115432","kev":false,"reported":false}
+{"date":"2026-12-18T00:45:06.953Z","id":"CVE-2026-133146","kev":true,"reported":true,"title":"PingAM で予約済み ID と一致するユーザー名を登録され、一時的に権限を昇格される","urgency":"week"}
+{"date":"2026-12-18T00:45:06.953Z","id":"CVE-2026-141885","kev":false,"reported":true,"title":"Google Chrome の ANGLE でバッファオーバーフローにより遠隔攻撃者に影響が及ぶ","urgency":"watch"}
+{"date":"2026-12-18T00:45:06.953Z","id":"CVE-2026-141884","kev":false,"reported":true,"title":"Google Chrome の FedCM の use-after-free により遠隔攻撃者に影響が及ぶ","urgency":"watch"}
+{"date":"2026-12-18T00:45:06.953Z","id":"CVE-2026-149288","kev":false,"reported":false}
+{"date":"2026-12-18T00:45:06.953Z","id":"CVE-2026-144285","kev":false,"reported":false}
+{"date":"2026-12-18T00:45:06.953Z","id":"CVE-2026-131888","kev":false,"reported":false}
+{"date":"2026-12-18T00:45:06.953Z","id":"CVE-2026-119314","kev":false,"reported":false}
+{"date":"2026-12-18T00:45:06.953Z","id":"CVE-2026-155066","kev":false,"reported":false}
+{"date":"2026-12-18T00:45:06.953Z","id":"CVE-2026-125148","kev":false,"reported":false}
+{"date":"2026-12-18T00:45:06.953Z","id":"CVE-2026-134905","kev":false,"reported":false}
+{"date":"2026-12-18T00:45:06.953Z","id":"CVE-2026-147536","kev":false,"reported":false}
+{"date":"2026-12-18T00:45:06.953Z","id":"CVE-2026-123793","kev":false,"reported":false}
+{"date":"2026-12-18T00:45:06.953Z","id":"CVE-2026-143945","kev":false,"reported":true,"title":"Node.js 同梱の V8 の JSON パーサーの use-after-free により遠隔から影響が及ぶ","urgency":"watch"}
+{"date":"2026-12-18T00:45:06.953Z","id":"CVE-2026-138228","kev":false,"reported":false}
+{"date":"2026-12-18T00:45:06.953Z","id":"CVE-2026-155242","kev":false,"reported":true,"title":"Google Chrome の FileAPI の use-after-free により遠隔攻撃者に影響が及ぶ","urgency":"watch"}
+{"date":"2026-12-18T00:45:06.953Z","id":"CVE-2026-122186","kev":false,"reported":false}
+{"date":"2026-12-18T00:45:06.953Z","id":"CVE-2026-131889","kev":false,"reported":false}
+{"date":"2026-12-18T00:45:06.953Z","id":"CVE-2026-131897","kev":false,"reported":false}
+{"date":"2026-12-18T00:45:06.953Z","id":"CVE-2026-147761","kev":false,"reported":false}
+{"date":"2026-12-18T00:45:06.953Z","id":"CVE-2026-155178","kev":false,"reported":false}
+{"date":"2026-12-18T00:45:06.953Z","id":"CVE-2026-150239","kev":false,"reported":false}
+{"date":"2026-12-18T00:45:06.953Z","id":"CVE-2026-154293","kev":false,"reported":false}
+{"date":"2026-12-18T00:45:06.953Z","id":"CVE-2026-138442","kev":false,"reported":false}

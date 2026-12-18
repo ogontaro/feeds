@@ -4,11 +4,81 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Thu, 17 Dec 2026 19:48:34 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 00:45:06 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[今週中] PingAM で予約済み ID と一致するユーザー名を登録され、一時的に権限を昇格される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-133146.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-133146.html#2026-12-18T00:45:06.953Z</guid>
+            <pubDate>Fri, 18 Dec 2026 00:45:06 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>PingAM で予約済み ID と一致するユーザー名を登録され、一時的に権限を昇格される</h3>
+<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-12-17 に追加された。自宅インフラで使っているコンポーネントには該当しないため、今週中の対応とする。</p>
+<p>Ping Identity PingAM に、禁止入力リストの不完全さによる脆弱性がある。攻撃者が予約済み ID と一致するユーザー名を登録すると、一時的かつ意図しない昇格したアクセスを得られる。デフォルト設定の未強化セルフホスト環境で、トップレベルレルムのセルフサービス登録が公開されている場合に影響する。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認する。自宅環境では該当しないが、必要ならセルフサービス登録の公開範囲を見直す。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-7v3v-cq43-xpw8">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Google Chrome の ANGLE でバッファオーバーフローにより遠隔攻撃者に影響が及ぶ]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141885.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141885.html#2026-12-18T00:45:06.953Z</guid>
+            <pubDate>Fri, 18 Dec 2026 00:45:06 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Google Chrome の ANGLE でバッファオーバーフローにより遠隔攻撃者に影響が及ぶ</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical で、広く使われるブラウザの脆弱性だが、CISA KEV への追加はなく EPSS 0.005 と低いため監視とする。</p>
+<p>Google Chrome 158.0.8127.107 未満の ANGLE にバッファオーバーフローの脆弱性があり、リモートの攻撃者が悪用できるとされている。入力の説明はここで途切れており、具体的な攻撃条件と利用者の影響までは示されていない。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome を 158.0.8127.107 以降に更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-5685-9m6q-r5mj">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Google Chrome の FedCM の use-after-free により遠隔攻撃者に影響が及ぶ]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141884.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141884.html#2026-12-18T00:45:06.953Z</guid>
+            <pubDate>Fri, 18 Dec 2026 00:45:06 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Google Chrome の FedCM の use-after-free により遠隔攻撃者に影響が及ぶ</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical で、広く使われるブラウザの脆弱性だが、CISA KEV への追加はなく EPSS 0.004 と低いため監視とする。</p>
+<p>Google Chrome 158.0.8127.107 未満の FedCM に use-after-free の脆弱性があり、リモートの攻撃者が悪用できるとされている。入力の説明はここで途切れており、具体的な攻撃条件と利用者の影響までは示されていない。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome を 158.0.8127.107 以降に更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-qqfc-j4q9-phvv">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Node.js 同梱の V8 の JSON パーサーの use-after-free により遠隔から影響が及ぶ]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-143945.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-143945.html#2026-12-18T00:45:06.953Z</guid>
+            <pubDate>Fri, 18 Dec 2026 00:45:06 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Node.js 同梱の V8 の JSON パーサーの use-after-free により遠隔から影響が及ぶ</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.8 の Critical で、広く使われる Node.js の脆弱性だが、CISA KEV への追加はなく EPSS も不明のため監視とする。</p>
+<p>Node.js に同梱される JavaScript エンジン V8 の JSON パーサーに use-after-free の脆弱性がある。入力の説明はここで途切れており、攻撃条件や影響の詳細までは示されていない。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-x786-6gw9-p85p">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Google Chrome の FileAPI の use-after-free により遠隔攻撃者に影響が及ぶ]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-155242.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-155242.html#2026-12-18T00:45:06.953Z</guid>
+            <pubDate>Fri, 18 Dec 2026 00:45:06 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Google Chrome の FileAPI の use-after-free により遠隔攻撃者に影響が及ぶ</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical で、広く使われるブラウザの脆弱性だが、CISA KEV への追加はなく EPSS も不明のため監視とする。</p>
+<p>Google Chrome 159.0.8154.112 未満の FileAPI に use-after-free の脆弱性があり、リモートの攻撃者が悪用できるとされている。入力の説明はここで途切れており、具体的な攻撃条件と利用者の影響までは示されていない。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome を 159.0.8154.112 以降に更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-8vvp-349f-4432">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[監視] Barracuda Email Security Gateway の OS コマンドインジェクションで root 権限を取得される]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-151754.html</link>
@@ -776,76 +846,6 @@
 <p>Google Chrome for Windows の Media にメモリ破壊の脆弱性があり、159.0.8154.58 より前のバージョンが影響を受ける。リモートから到達できる不具合だが、入力の概要は途中で切れており、攻撃条件や影響の詳細は読み取れない。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Chrome for Windows を 159.0.8154.58 以降へ更新する。</p>
 <p class="links"><a href="https://github.com/advisories/GHSA-g6rw-3wq9-cgv6">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] External Secrets Operator の権限昇格でクラスタ管理者権限を取得される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-130877.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-130877.html#2026-12-13T06:00:11.037Z</guid>
-            <pubDate>Sun, 13 Dec 2026 06:00:11 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>External Secrets Operator の権限昇格でクラスタ管理者権限を取得される</h3>
-<p><strong>緊急度: 今週中</strong> — 自宅クラスタで稼働している External Secrets Operator に該当し、CVSS 9.9 と高い。CISA KEV には未追加、EPSS は不明で悪用の確認はないため「今週中」と判断した。影響バージョンか確認する。</p>
-<p>Secret リソースを管理できる認証済みの利用者が、プロバイダ設定を細工してコントローラの内部サービスアカウントトークンを攻撃者の制御する送信先へ送らせることができる。奪われたトークンを使うと機密データにアクセスされ、最終的にクラスタの管理者権限まで取得される。</p>
-<p><strong>自宅インフラへの該当:</strong> External Secrets Operator<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、影響バージョンなら速やかに更新する。更新までは Secret を管理できる権限を信頼できる利用者に限定する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-130877">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] Vite の出力エンコーディング不備で未認証のリモートコード実行]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-140097.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-140097.html#2026-12-11T23:42:26.470Z</guid>
-            <pubDate>Fri, 11 Dec 2026 23:42:26 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Vite の出力エンコーディング不備で未認証のリモートコード実行</h3>
-<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-12-11 付けで追加され、実際の悪用が確認されている。EPSS 0.023。Vite は自宅インフラの構成には含まれないため、KEV だが該当なしとして今週中とした。</p>
-<p>Vite に出力のエンコーディング／エスケープ不備があり、未認証のリモート攻撃者が細工したモジュール識別子を介してコードを注入できる。攻撃が成功すると任意コード実行に至る。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、Vite を使うビルド環境や開発サーバーを更新する。該当する構成がなければ対応は不要。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-140097">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] JetBrains TeamCity On-Premises の認可バイパスでビルドエージェントを乗っ取られる]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-136858.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-136858.html#2026-12-11T05:58:49.255Z</guid>
-            <pubDate>Fri, 11 Dec 2026 05:58:49 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>JetBrains TeamCity On-Premises の認可バイパスでビルドエージェントを乗っ取られる</h3>
-<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-10 追加され、実際の悪用が確認されている。EPSS 0.017、CVSS は入力になし。自宅インフラの構成に TeamCity は含まれないため「今週中」とする。</p>
-<p>ビルドエージェント登録時の認可バイパスにより、未認証のリモート攻撃者が正規のビルドエージェントになりすまして乗っ取ることができる。乗っ取られるとビルドの傍受、ビルドシークレットへのアクセス、ビルド結果や成果物の改ざんが可能になる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認して適用する。KEV の推奨に従い、ベンダー手順の緩和策も併せて適用する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136858">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Fortinet FortiAnalyzer / FortiManager の認証不備で管理者コマンドを実行される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-147577.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-147577.html#2026-12-11T05:58:49.255Z</guid>
-            <pubDate>Fri, 11 Dec 2026 05:58:49 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Fortinet FortiAnalyzer / FortiManager の認証不備で管理者コマンドを実行される</h3>
-<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-10 追加され、実際の悪用が確認されている。EPSS 0.010、CVSS は入力になし。自宅インフラの構成に該当製品は無いため「今週中」とする。</p>
-<p>認証不備により、未認証の攻撃者が細工した HTTP または HTTPS リクエストを送るだけで、影響を受ける機器上で管理者コマンドを実行できる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認して適用する。KEV の推奨に従い、ベンダー手順の緩和策も併せて適用する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-147577">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Palo Alto PAN-OS の SAML 署名検証不備でサービス拒否や内部サービスへの不正リクエストを引き起こされる]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-0342.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-0342.html#2026-12-11T05:58:49.255Z</guid>
-            <pubDate>Fri, 11 Dec 2026 05:58:49 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Palo Alto PAN-OS の SAML 署名検証不備でサービス拒否や内部サービスへの不正リクエストを引き起こされる</h3>
-<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-10 追加され、実際の悪用が確認されている。EPSS 0.004、CVSS は入力になし。自宅インフラの構成に PAN-OS は含まれないため「今週中」とする。</p>
-<p>SAML 認証における暗号署名の検証不備により、未認証の攻撃者がファイアウォールをサービス拒否状態にしたり、影響を受けるファイアウォールから内部サービスへ不正なリクエストを送らせたりできる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認して適用する。KEV の推奨に従い、ベンダー手順の緩和策も併せて適用する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-0342">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>
