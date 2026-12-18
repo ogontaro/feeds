@@ -2575,3 +2575,21 @@
 {"date":"2026-12-18T17:45:37.387Z","id":"CVE-2026-132058","kev":false,"reported":false}
 {"date":"2026-12-18T17:45:37.387Z","id":"CVE-2026-149350","kev":false,"reported":false}
 {"date":"2026-12-18T17:45:37.387Z","id":"CVE-2026-137925","kev":false,"reported":false}
+{"date":"2026-12-18T22:09:15.821Z","id":"CVE-2026-152079","kev":true,"reported":true,"title":"Acronis Backup の cPanel & WHM 向けプラグインで OS コマンドインジェクションによりローカル権限昇格","urgency":"week"}
+{"date":"2026-12-18T22:09:15.821Z","id":"CVE-2026-152070","kev":true,"reported":true,"title":"Acronis Backup の cPanel & WHM 向けプラグインの認可不備によりローカル権限昇格","urgency":"week"}
+{"date":"2026-12-18T22:09:15.821Z","id":"CVE-2026-146868","kev":true,"reported":true,"title":"Mitel MiCollab の任意ファイルアップロードにより Web サーバー権限で任意コード実行","urgency":"week"}
+{"date":"2026-12-18T22:09:15.821Z","id":"CVE-2026-146888","kev":true,"reported":true,"title":"Mitel MiCollab の AWV コンポーネントで OS コマンドインジェクションにより任意コマンド実行","urgency":"week"}
+{"date":"2026-12-18T22:09:15.821Z","id":"CVE-2026-146879","kev":true,"reported":true,"title":"Mitel MiCollab の AWV コンポーネントにハードコードされた認証情報があり未認証で会議機能にアクセス可能","urgency":"week"}
+{"date":"2026-12-18T22:09:15.821Z","id":"CVE-2026-146859","kev":true,"reported":true,"title":"Mitel MiCollab の AWV コンポーネントで OS コマンドインジェクションにより任意コマンド実行","urgency":"week"}
+{"date":"2026-12-18T22:09:15.821Z","id":"CVE-2026-146857","kev":true,"reported":true,"title":"Mitel MiCollab の AWV コンポーネントで SQL インジェクションにより OS コマンド実行の恐れ","urgency":"week"}
+{"date":"2026-12-18T22:09:15.821Z","id":"CVE-2026-155117","kev":true,"reported":true,"title":"Mitel MiCollab の NuPoint で信頼されない検索パスにより権限昇格","urgency":"week"}
+{"date":"2026-12-18T22:09:15.821Z","id":"CVE-2026-155111","kev":true,"reported":true,"title":"Mitel MiCollab の AWV コンポーネントで安全でない既定設定により未認証で任意コード実行","urgency":"week"}
+{"date":"2026-12-18T22:09:15.821Z","id":"CVE-2026-155112","kev":true,"reported":true,"title":"Mitel MiCollab の AWV コンポーネントで OS コマンドインジェクションにより任意コマンド実行","urgency":"week"}
+{"date":"2026-12-18T22:09:15.821Z","id":"CVE-2026-145774","kev":false,"reported":false}
+{"date":"2026-12-18T22:09:15.821Z","id":"CVE-2026-128891","kev":false,"reported":false}
+{"date":"2026-12-18T22:09:15.821Z","id":"CVE-2026-155908","kev":false,"reported":false}
+{"date":"2026-12-18T22:09:15.821Z","id":"CVE-2026-155911","kev":false,"reported":false}
+{"date":"2026-12-18T22:09:15.821Z","id":"CVE-2026-155912","kev":false,"reported":false}
+{"date":"2026-12-18T22:09:15.821Z","id":"CVE-2026-155920","kev":false,"reported":false}
+{"date":"2026-12-18T22:09:15.821Z","id":"CVE-2026-155114","kev":false,"reported":false}
+{"date":"2026-12-18T22:09:15.821Z","id":"CVE-2026-155706","kev":false,"reported":false}

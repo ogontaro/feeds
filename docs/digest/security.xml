@@ -4,11 +4,151 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Fri, 18 Dec 2026 17:45:37 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 22:09:15 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[今週中] Acronis Backup の cPanel & WHM 向けプラグインで OS コマンドインジェクションによりローカル権限昇格]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-152079.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-152079.html#2026-12-18T22:09:15.821Z</guid>
+            <pubDate>Fri, 18 Dec 2026 22:09:15 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Acronis Backup の cPanel &amp; WHM 向けプラグインで OS コマンドインジェクションによりローカル権限昇格</h3>
+<p><strong>緊急度: 今週中</strong> — CISA KEV に追加済み（2026-12-18）で実際の悪用が確認されている。EPSS 0.008。自宅インフラの構成には該当しない。</p>
+<p>Acronis Backup の cPanel &amp; WHM 向けプラグインに OS コマンドインジェクションの脆弱性があり、ローカル権限昇格が可能。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、cPanel &amp; WHM 環境で該当する場合は更新する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152079">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[今週中] Acronis Backup の cPanel & WHM 向けプラグインの認可不備によりローカル権限昇格]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-152070.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-152070.html#2026-12-18T22:09:15.821Z</guid>
+            <pubDate>Fri, 18 Dec 2026 22:09:15 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Acronis Backup の cPanel &amp; WHM 向けプラグインの認可不備によりローカル権限昇格</h3>
+<p><strong>緊急度: 今週中</strong> — CISA KEV に追加済み（2026-12-18）で実際の悪用が確認されている。EPSS 0.001。自宅インフラの構成には該当しない。</p>
+<p>Acronis Backup の cPanel &amp; WHM 向けプラグインのシステムログ収集機能に認可不備があり、ローカル権限昇格が可能。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、cPanel &amp; WHM 環境で該当する場合は更新する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152070">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[今週中] Mitel MiCollab の任意ファイルアップロードにより Web サーバー権限で任意コード実行]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-146868.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-146868.html#2026-12-18T22:09:15.821Z</guid>
+            <pubDate>Fri, 18 Dec 2026 22:09:15 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Mitel MiCollab の任意ファイルアップロードにより Web サーバー権限で任意コード実行</h3>
+<p><strong>緊急度: 今週中</strong> — CISA KEV に追加済み（2026-12-18）で実際の悪用が確認されている。CVSS 9.9。自宅インフラの構成には該当しない。</p>
+<p>Mitel MiCollab の MiCollab Client Service コンポーネントに、アップロード内容の検証不足による任意ファイルアップロードの脆弱性がある。認証済みのリモート攻撃者が細工したファイルをアップロードすると、Web サーバーの権限で任意コードが実行され、機密情報の取得や設定・データの改ざん、サービス停止につながる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、該当する MiCollab を更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-wf9p-fvgv-m7hg">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[今週中] Mitel MiCollab の AWV コンポーネントで OS コマンドインジェクションにより任意コマンド実行]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-146888.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-146888.html#2026-12-18T22:09:15.821Z</guid>
+            <pubDate>Fri, 18 Dec 2026 22:09:15 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Mitel MiCollab の AWV コンポーネントで OS コマンドインジェクションにより任意コマンド実行</h3>
+<p><strong>緊急度: 今週中</strong> — CISA KEV に追加済み（2026-12-18）で実際の悪用が確認されている。CVSS 9.0。自宅インフラの構成には該当しない。</p>
+<p>Mitel MiCollab の Audio, Web, and Video (AWV) 会議コンポーネントで、攻撃者が制御する入力の検証不足による OS コマンドインジェクションの脆弱性がある。認証なしのリモート攻撃者が任意のコマンドを実行できる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、該当する MiCollab を更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-wjqc-vj25-j9cw">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[今週中] Mitel MiCollab の AWV コンポーネントにハードコードされた認証情報があり未認証で会議機能にアクセス可能]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-146879.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-146879.html#2026-12-18T22:09:15.821Z</guid>
+            <pubDate>Fri, 18 Dec 2026 22:09:15 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Mitel MiCollab の AWV コンポーネントにハードコードされた認証情報があり未認証で会議機能にアクセス可能</h3>
+<p><strong>緊急度: 今週中</strong> — CISA KEV に追加済み（2026-12-18）で実際の悪用が確認されている。自宅インフラの構成には該当しない。</p>
+<p>Mitel MiCollab の AWV コンポーネントにサービスアカウントの認証情報が埋め込まれている。認証なしのリモート攻撃者が会議の作成・予約や会議メタデータへのアクセスが可能になる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、該当する MiCollab を更新する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146879">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[今週中] Mitel MiCollab の AWV コンポーネントで OS コマンドインジェクションにより任意コマンド実行]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-146859.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-146859.html#2026-12-18T22:09:15.821Z</guid>
+            <pubDate>Fri, 18 Dec 2026 22:09:15 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Mitel MiCollab の AWV コンポーネントで OS コマンドインジェクションにより任意コマンド実行</h3>
+<p><strong>緊急度: 今週中</strong> — CISA KEV に追加済み（2026-12-18）で実際の悪用が確認されている。自宅インフラの構成には該当しない。</p>
+<p>Mitel MiCollab の Audio, Web and Video Conferencing (AWV) コンポーネントに OS コマンドインジェクションの脆弱性がある。管理者権限を持つ認証済みリモート攻撃者が、ユーザー制御入力の不適切な扱いにより任意のコマンドを実行できる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、該当する MiCollab を更新する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146859">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[今週中] Mitel MiCollab の AWV コンポーネントで SQL インジェクションにより OS コマンド実行の恐れ]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-146857.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-146857.html#2026-12-18T22:09:15.821Z</guid>
+            <pubDate>Fri, 18 Dec 2026 22:09:15 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Mitel MiCollab の AWV コンポーネントで SQL インジェクションにより OS コマンド実行の恐れ</h3>
+<p><strong>緊急度: 今週中</strong> — CISA KEV に追加済み（2026-12-18）で実際の悪用が確認されている。自宅インフラの構成には該当しない。</p>
+<p>Mitel MiCollab の AWV コンポーネントで入力検証不足による SQL インジェクションが可能。管理者権限を持つ認証済みリモート攻撃者が任意の OS コマンドを実行できる恐れがある。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、該当する MiCollab を更新する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146857">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[今週中] Mitel MiCollab の NuPoint で信頼されない検索パスにより権限昇格]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-155117.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-155117.html#2026-12-18T22:09:15.821Z</guid>
+            <pubDate>Fri, 18 Dec 2026 22:09:15 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Mitel MiCollab の NuPoint で信頼されない検索パスにより権限昇格</h3>
+<p><strong>緊急度: 今週中</strong> — CISA KEV に追加済み（2026-12-18）で実際の悪用が確認されている。自宅インフラの構成には該当しない。</p>
+<p>Mitel MiCollab の NuPoint Unified Messaging (NPM) コンポーネントに信頼されない検索パスの脆弱性がある。外部から供給された設定ファイルの検証不備により、認証済みローカル攻撃者が昇格した権限で任意のコマンドを実行できる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、該当する MiCollab を更新する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155117">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[今週中] Mitel MiCollab の AWV コンポーネントで安全でない既定設定により未認証で任意コード実行]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-155111.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-155111.html#2026-12-18T22:09:15.821Z</guid>
+            <pubDate>Fri, 18 Dec 2026 22:09:15 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Mitel MiCollab の AWV コンポーネントで安全でない既定設定により未認証で任意コード実行</h3>
+<p><strong>緊急度: 今週中</strong> — CISA KEV に追加済み（2026-12-18）で実際の悪用が確認されている。自宅インフラの構成には該当しない。</p>
+<p>Mitel MiCollab の AWV コンポーネントに、安全でない Web サーバー設定に起因する脆弱性がある。認証なしの攻撃者が事前に用意された悪意あるコンテンツを実行できるようになり、Web サーバーの権限で任意コード実行や機密情報の取得、設定・データの改ざん、サービス停止につながる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、該当する MiCollab を更新する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155111">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[今週中] Mitel MiCollab の AWV コンポーネントで OS コマンドインジェクションにより任意コマンド実行]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-155112.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-155112.html#2026-12-18T22:09:15.821Z</guid>
+            <pubDate>Fri, 18 Dec 2026 22:09:15 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Mitel MiCollab の AWV コンポーネントで OS コマンドインジェクションにより任意コマンド実行</h3>
+<p><strong>緊急度: 今週中</strong> — CISA KEV に追加済み（2026-12-18）で実際の悪用が確認されている。自宅インフラの構成には該当しない。</p>
+<p>Mitel MiCollab の AWV コンポーネントでパラメータのサニタイズ不足による OS コマンドインジェクションの脆弱性がある。認証済み攻撃者が任意のコマンドを実行できる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、該当する MiCollab を更新する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155112">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[監視] Tenda HG9/HG10 ルーターの OS コマンドインジェクションで遠隔から任意コマンドを実行される]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-155217.html</link>
@@ -706,146 +846,6 @@
 <p>Google Chrome の ANGLE コンポーネントに範囲外読み取りの脆弱性があり、159.0.8154.58 より前のバージョンが影響を受ける。リモート攻撃者が悪用できる可能性がある。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> 159.0.8154.58 以降へ更新する。</p>
 <p class="links"><a href="https://github.com/advisories/GHSA-wgq7-87j9-57x5">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Keycloak の ID プロバイダーブローカーログインフローにおける Critical 脆弱性]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-127227.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-127227.html#2026-12-16T06:01:07.087Z</guid>
-            <pubDate>Wed, 16 Dec 2026 06:01:07 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Keycloak の ID プロバイダーブローカーログインフローにおける Critical 脆弱性</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical。KEV への追加はなく EPSS も不明で、悪用の確認はない。Keycloak は自宅インフラの構成に該当するため、自宅インフラ該当かつ CVSS 9.0 以上の基準で今週中とした。</p>
-<p>Keycloak で ID プロバイダーのブローカーログインフローを完了する際に関する脆弱性が報告されており、CVSS 9.6 の Critical とされている。</p>
-<p><strong>自宅インフラへの該当:</strong> Keycloak<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、早急に更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-rhfc-r2wr-85hh">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Google Chrome の Autofill に use after free の脆弱性]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141742.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141742.html#2026-12-15T12:05:12.565Z</guid>
-            <pubDate>Tue, 15 Dec 2026 12:05:12 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Google Chrome の Autofill に use after free の脆弱性</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical だが CISA KEV なし、EPSS 0.008 で悪用の兆候はまだ無い。広く使われるブラウザの Critical として監視対象。</p>
-<p>Google Chrome 158.0.8127.107 より前のバージョンの Autofill に use after free の脆弱性がある。遠隔の攻撃者がこの脆弱性を悪用できるとされているが、入力の概要は省略されており具体的な攻撃条件は記載されていない。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome 158.0.8127.107 以降へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-9p67-pq2v-5f29">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Google Chrome の Linux Toolkit Theming に use after free の脆弱性]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141700.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141700.html#2026-12-15T12:05:12.565Z</guid>
-            <pubDate>Tue, 15 Dec 2026 12:05:12 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Google Chrome の Linux Toolkit Theming に use after free の脆弱性</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical だが CISA KEV なし、EPSS 0.007 で悪用の兆候はまだ無い。広く使われるブラウザの Critical として監視対象。</p>
-<p>Google Chrome 158.0.8127.107 より前のバージョンの Linux Toolkit Theming に use after free の脆弱性がある。遠隔の攻撃者がこの脆弱性を悪用できるとされているが、入力の概要は省略されており具体的な攻撃条件は記載されていない。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome 158.0.8127.107 以降へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-ff4j-mf22-chv3">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Google Chrome の PageInfo に use after free の脆弱性]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141702.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141702.html#2026-12-15T12:05:12.565Z</guid>
-            <pubDate>Tue, 15 Dec 2026 12:05:12 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Google Chrome の PageInfo に use after free の脆弱性</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical だが CISA KEV なし、EPSS 0.007 で悪用の兆候はまだ無い。広く使われるブラウザの Critical として監視対象。</p>
-<p>Google Chrome 158.0.8127.107 より前のバージョンの PageInfo に use after free の脆弱性がある。遠隔の攻撃者がこの脆弱性を悪用できるとされているが、入力の概要は省略されており具体的な攻撃条件は記載されていない。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome 158.0.8127.107 以降へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-59fm-qgjj-v3jp">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Google Chrome の Tint に out of bounds write の脆弱性]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141741.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141741.html#2026-12-15T12:05:12.565Z</guid>
-            <pubDate>Tue, 15 Dec 2026 12:05:12 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Google Chrome の Tint に out of bounds write の脆弱性</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical だが CISA KEV なし、EPSS 0.004 で悪用の兆候はまだ無い。広く使われるブラウザの Critical として監視対象。</p>
-<p>Google Chrome 158.0.8127.107 より前のバージョンの Tint に out of bounds write の脆弱性がある。遠隔の攻撃者がこの脆弱性を悪用できるとされているが、入力の概要は省略されており具体的な攻撃条件は記載されていない。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome 158.0.8127.107 以降へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-7383-c728-4g78">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Google Chrome の FedCM に use after free の脆弱性]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141714.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141714.html#2026-12-15T12:05:12.565Z</guid>
-            <pubDate>Tue, 15 Dec 2026 12:05:12 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Google Chrome の FedCM に use after free の脆弱性</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical だが CISA KEV なし、EPSS 0.004 で悪用の兆候はまだ無い。広く使われるブラウザの Critical として監視対象。</p>
-<p>Google Chrome 158.0.8127.107 より前のバージョンの FedCM に use after free の脆弱性がある。遠隔の攻撃者がこの脆弱性を悪用できるとされているが、入力の概要は省略されており具体的な攻撃条件は記載されていない。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome 158.0.8127.107 以降へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-r5q8-rx8f-f7vv">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Google Chrome の Blink AI に use after free の脆弱性]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141707.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141707.html#2026-12-15T12:05:12.565Z</guid>
-            <pubDate>Tue, 15 Dec 2026 12:05:12 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Google Chrome の Blink AI に use after free の脆弱性</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical だが CISA KEV なし、EPSS 0.004 で悪用の兆候はまだ無い。広く使われるブラウザの Critical として監視対象。</p>
-<p>Google Chrome 158.0.8127.107 より前のバージョンの Blink AI に use after free の脆弱性がある。遠隔の攻撃者がこの脆弱性を悪用できるとされているが、入力の概要は省略されており具体的な攻撃条件は記載されていない。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome 158.0.8127.107 以降へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-3vxc-mpm6-wj4q">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Google Chrome の Chromoting に use after free の脆弱性]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141701.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141701.html#2026-12-15T12:05:12.565Z</guid>
-            <pubDate>Tue, 15 Dec 2026 12:05:12 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Google Chrome の Chromoting に use after free の脆弱性</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical だが CISA KEV なし、EPSS 0.004 で悪用の兆候はまだ無い。広く使われるブラウザの Critical として監視対象。</p>
-<p>Google Chrome 158.0.8127.107 より前のバージョンの Chromoting に use after free の脆弱性がある。遠隔の攻撃者がこの脆弱性を悪用できるとされているが、入力の概要は省略されており具体的な攻撃条件は記載されていない。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome 158.0.8127.107 以降へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-3wcf-c45g-jhw3">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Google Chrome for Android の ANGLE にバッファオーバーフロー、159.0.8154.58 未満が影響]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-147933.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-147933.html#2026-12-14T14:27:14.107Z</guid>
-            <pubDate>Mon, 14 Dec 2026 14:27:14 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Google Chrome for Android の ANGLE にバッファオーバーフロー、159.0.8154.58 未満が影響</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical。CISA KEV 未登録、EPSS 0.005 で実際の悪用は確認されていない。基準の「広く使われるブラウザの Critical で悪用の兆候がまだ無い」に該当するため監視。自宅クラスタのコンポーネントには該当しない。</p>
-<p>Google Chrome for Android の ANGLE にバッファオーバーフローがあり、159.0.8154.58 より前のバージョンが影響を受ける。リモートから到達できる不具合で、メモリ破壊を引き起こす。入力の概要は途中で切れており、攻撃条件や影響の詳細は読み取れない。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Chrome for Android を 159.0.8154.58 以降へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-jvp7-96m2-5gjx">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Google Chrome for Android の WebGL にバッファオーバーフロー、159.0.8154.58 未満が影響]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-148023.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-148023.html#2026-12-14T14:27:14.107Z</guid>
-            <pubDate>Mon, 14 Dec 2026 14:27:14 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Google Chrome for Android の WebGL にバッファオーバーフロー、159.0.8154.58 未満が影響</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical。CISA KEV 未登録、EPSS 0.004 で実際の悪用は確認されていない。基準の「広く使われるブラウザの Critical で悪用の兆候がまだ無い」に該当するため監視。自宅クラスタのコンポーネントには該当しない。</p>
-<p>Google Chrome for Android の WebGL にバッファオーバーフローがあり、159.0.8154.58 より前のバージョンが影響を受ける。リモートから到達できる不具合で、メモリ破壊を引き起こす。入力の概要は途中で切れており、攻撃条件や影響の詳細は読み取れない。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Chrome for Android を 159.0.8154.58 以降へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-w3qj-52p6-h3vf">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>
