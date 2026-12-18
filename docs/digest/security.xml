@@ -4,11 +4,25 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Fri, 18 Dec 2026 00:45:06 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 09:48:54 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[監視] Tenda HG9/HG10 ルーターの OS コマンドインジェクションで遠隔から任意コマンドを実行される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-155217.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-155217.html#2026-12-18T09:48:54.600Z</guid>
+            <pubDate>Fri, 18 Dec 2026 09:48:54 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Tenda HG9/HG10 ルーターの OS コマンドインジェクションで遠隔から任意コマンドを実行される</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.3 の Critical で、リモートからの OS コマンド注入でありエクスプロイトが公開されている。CISA KEV への追加はなく EPSS は不明。家庭向けネットワーク機器の Critical として監視する。</p>
+<p>Tenda HG9 および HG10 のファームウェア 3.3.0-250113 で、/bin/ate の ATE Factory Service コンポーネントにある generic_ate 関数に OS コマンドインジェクションの脆弱性がある。リモートから攻撃可能で、公開されたエクスプロイトが使用されるおそれがある。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、ファームウェアを更新する。更新までは管理画面を外部に公開しない。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155217">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[今週中] PingAM で予約済み ID と一致するユーザー名を登録され、一時的に権限を昇格される]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-133146.html</link>
@@ -832,20 +846,6 @@
 <p>Google Chrome for Android の WebGL にバッファオーバーフローがあり、159.0.8154.58 より前のバージョンが影響を受ける。リモートから到達できる不具合で、メモリ破壊を引き起こす。入力の概要は途中で切れており、攻撃条件や影響の詳細は読み取れない。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Chrome for Android を 159.0.8154.58 以降へ更新する。</p>
 <p class="links"><a href="https://github.com/advisories/GHSA-w3qj-52p6-h3vf">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Google Chrome for Windows の Media にメモリ破壊、159.0.8154.58 未満が影響]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-147938.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-147938.html#2026-12-14T14:27:14.107Z</guid>
-            <pubDate>Mon, 14 Dec 2026 14:27:14 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Google Chrome for Windows の Media にメモリ破壊、159.0.8154.58 未満が影響</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical。CISA KEV 未登録、EPSS 0.004 で実際の悪用は確認されていない。基準の「広く使われるブラウザの Critical で悪用の兆候がまだ無い」に該当するため監視。自宅クラスタのコンポーネントには該当しない。</p>
-<p>Google Chrome for Windows の Media にメモリ破壊の脆弱性があり、159.0.8154.58 より前のバージョンが影響を受ける。リモートから到達できる不具合だが、入力の概要は途中で切れており、攻撃条件や影響の詳細は読み取れない。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Chrome for Windows を 159.0.8154.58 以降へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-g6rw-3wq9-cgv6">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>

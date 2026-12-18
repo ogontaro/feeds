@@ -2533,3 +2533,17 @@
 {"date":"2026-12-18T00:45:06.953Z","id":"CVE-2026-150239","kev":false,"reported":false}
 {"date":"2026-12-18T00:45:06.953Z","id":"CVE-2026-154293","kev":false,"reported":false}
 {"date":"2026-12-18T00:45:06.953Z","id":"CVE-2026-138442","kev":false,"reported":false}
+{"date":"2026-12-18T09:48:54.600Z","id":"CVE-2026-152461","kev":false,"reported":false}
+{"date":"2026-12-18T09:48:54.600Z","id":"CVE-2026-149933","kev":false,"reported":false}
+{"date":"2026-12-18T09:48:54.600Z","id":"CVE-2026-149934","kev":false,"reported":false}
+{"date":"2026-12-18T09:48:54.600Z","id":"CVE-2026-149932","kev":false,"reported":false}
+{"date":"2026-12-18T09:48:54.600Z","id":"CVE-2026-152319","kev":false,"reported":false}
+{"date":"2026-12-18T09:48:54.600Z","id":"CVE-2026-134911","kev":false,"reported":false}
+{"date":"2026-12-18T09:48:54.600Z","id":"CVE-2026-155217","kev":false,"reported":true,"title":"Tenda HG9/HG10 ルーターの OS コマンドインジェクションで遠隔から任意コマンドを実行される","urgency":"watch"}
+{"date":"2026-12-18T09:48:54.600Z","id":"CVE-2026-152597","kev":false,"reported":false}
+{"date":"2026-12-18T09:48:54.600Z","id":"CVE-2026-149936","kev":false,"reported":false}
+{"date":"2026-12-18T09:48:54.600Z","id":"CVE-2026-155181","kev":false,"reported":false}
+{"date":"2026-12-18T09:48:54.600Z","id":"CVE-2026-155182","kev":false,"reported":false}
+{"date":"2026-12-18T09:48:54.600Z","id":"CVE-2026-155183","kev":false,"reported":false}
+{"date":"2026-12-18T09:48:54.600Z","id":"CVE-2026-155218","kev":false,"reported":false}
+{"date":"2026-12-18T09:48:54.600Z","id":"CVE-2026-155219","kev":false,"reported":false}
