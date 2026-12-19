@@ -4,11 +4,39 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Fri, 18 Dec 2026 22:09:15 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 05:24:59 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[監視] Android 版 Google Chrome の ANGLE に use-after-free の脆弱性]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141691.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141691.html#2026-12-19T05:24:59.947Z</guid>
+            <pubDate>Sat, 19 Dec 2026 05:24:59 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Android 版 Google Chrome の ANGLE に use-after-free の脆弱性</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.6 で Critical だが、CISA KEV への追加はなく、EPSS 0.004（percentile 0.370）と悪用の兆候が無い広く使われるブラウザの Critical のため監視。</p>
+<p>Android 版 Google Chrome の ANGLE コンポーネントに use-after-free の脆弱性があり、リモートの攻撃者が影響を及ぼせる。影響を受けるのは 158.0.8127.107 より前のバージョン。悪用の確認はまだ無い。</p>
+<p><strong>自宅インフラへの該当:</strong> Google Chrome<br><strong>推奨アクション:</strong> Google Chrome を 158.0.8127.107 以降へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-r3hf-8f58-85fm">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Windows 版 Google Chrome の SurfaceCapture に use-after-free の脆弱性]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141710.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141710.html#2026-12-19T05:24:59.947Z</guid>
+            <pubDate>Sat, 19 Dec 2026 05:24:59 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Windows 版 Google Chrome の SurfaceCapture に use-after-free の脆弱性</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.6 で Critical だが、CISA KEV への追加はなく、EPSS 0.004（percentile 0.370）と悪用の兆候が無い広く使われるブラウザの Critical のため監視。</p>
+<p>Windows 版 Google Chrome の SurfaceCapture コンポーネントに use-after-free の脆弱性があり、リモートの攻撃者が影響を及ぼせる。影響を受けるのは 158.0.8127.107 より前のバージョン。悪用の確認はまだ無い。</p>
+<p><strong>自宅インフラへの該当:</strong> Google Chrome<br><strong>推奨アクション:</strong> Google Chrome を 158.0.8127.107 以降へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-jv53-3q23-wv4f">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[今週中] Acronis Backup の cPanel & WHM 向けプラグインで OS コマンドインジェクションによりローカル権限昇格]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-152079.html</link>
@@ -818,34 +846,6 @@
 <p>Google Chrome の ANGLE コンポーネントに参照解決の不備があり、159.0.8154.58 より前のバージョンが影響を受ける。リモート攻撃者が悪用できる可能性がある。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> 159.0.8154.58 以降へ更新する。</p>
 <p class="links"><a href="https://github.com/advisories/GHSA-jmm7-32p2-x356">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Google Chrome の ANGLE における範囲外書き込みの脆弱性]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-147941.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-147941.html#2026-12-16T06:01:07.087Z</guid>
-            <pubDate>Wed, 16 Dec 2026 06:01:07 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Google Chrome の ANGLE における範囲外書き込みの脆弱性</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical。EPSS 0.004 で悪用の兆候は確認されていない。広く使われるブラウザの Critical として監視。</p>
-<p>Google Chrome の ANGLE コンポーネントに範囲外書き込みの脆弱性があり、159.0.8154.58 より前のバージョンが影響を受ける。リモート攻撃者が悪用できる可能性がある。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> 159.0.8154.58 以降へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-g6vr-8rjq-9r46">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Google Chrome の ANGLE における範囲外読み取りの脆弱性]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-147916.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-147916.html#2026-12-16T06:01:07.087Z</guid>
-            <pubDate>Wed, 16 Dec 2026 06:01:07 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Google Chrome の ANGLE における範囲外読み取りの脆弱性</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical。EPSS 0.004 で悪用の兆候は確認されていない。広く使われるブラウザの Critical として監視。</p>
-<p>Google Chrome の ANGLE コンポーネントに範囲外読み取りの脆弱性があり、159.0.8154.58 より前のバージョンが影響を受ける。リモート攻撃者が悪用できる可能性がある。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> 159.0.8154.58 以降へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-wgq7-87j9-57x5">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>
