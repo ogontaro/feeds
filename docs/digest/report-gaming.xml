@@ -4,11 +4,24 @@
         <title>ゲーム環境 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>ゲーム環境 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Fri, 18 Dec 2026 01:48:25 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 01:31:13 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[ゲーム環境 日次レポート 2026-12-19]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-19.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-19.html</guid>
+            <pubDate>Sat, 19 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
+<section class="item">
+<h3>SteamOS に新しい Preview / Beta アップデート、一部機器で GPU 性能が改善</h3>
+<p>SteamOS の Preview と Beta に新しいアップデートが入り、多数の不具合修正に加えて一部機器で GPU 性能が改善した。手元の Steam Deck を Preview / Beta チャンネルに切り替えるか、安定版を待つかを判断する材料になる。</p>
+<p class="links"><a href="https://steamdeckhq.com/news/steamos-new-preview-and-beta-improved-gpu/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fsteamdeckhq.com%2Fnews%2Fsteamos-new-preview-and-beta-improved-gpu%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[ゲーム環境 日次レポート 2026-12-18]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-18.html</link>
@@ -572,29 +585,6 @@
 <h3>Wine 11.22 が ARM64 対応を改善</h3>
 <p>Wine 11.22 が公開され、ARM64 対応の改善と MSXML、アドレス空間ランダム化の修正が入った。Proton の土台である Wine の ARM64 側の前進は、SteamOS の ARM 版で動くゲームの範囲に関わる。個々のゲームの修正ではなく、互換レイヤー自体の変化として押さえておきたい。</p>
 <p class="links"><a href="https://www.gamingonlinux.com/2026/11/wine-11-22-brings-improved-support-for-arm64-msxml-and-address-space-randomisation/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.gamingonlinux.com%2F2026%2F11%2Fwine-11-22-brings-improved-support-for-arm64-msxml-and-address-space-randomisation%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[ゲーム環境 日次レポート 2026-11-14]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-14.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-14.html</guid>
-            <pubDate>Sat, 14 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 3 本</h2>
-<section class="item">
-<h3>SteamOS 0.5.9 ベータ（Steam Frame 向け）、PC ストリーミングにクロマキー対応</h3>
-<p>Steam Frame のベータチャンネルに SteamOS 0.5.9 が配信された。PC ストリーミングのカメラパススルーにクロマキーが入り、Room View を VR コンテンツに重ねて表示できるようになった。PC 側の Camera 設定に Protect Content / Key Content の切り替えが追加されており、デスクトップ PC から Steam Frame へ配信する構成を組む人は設定項目の変化を先に把握しておきたい。</p>
-<p class="links"><a href="https://store.steampowered.com/news/app/4165890/view/687522235410285323">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fstore.steampowered.com%2Fnews%2Fapp%2F4165890%2Fview%2F687522235410285323">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>SteamOS 3.10.0 プレビュー公開、3.9 安定版からの変更点をまとめた最初の 3.10 系</h3>
-<p>Steam Deck の Preview チャンネルに、SteamOS 3.10 系としては最初のプレビューが出た。3.9 安定版からの変更点の概要がまとめられているが、すべてを網羅するものではないと注記されている。3.10 系で何が変わるのかを一次情報で押さえておきたい人は、Preview チャンネルに切り替える前に目を通しておきたい。</p>
-<p class="links"><a href="https://store.steampowered.com/news/app/1675200/view/687522235410285333">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fstore.steampowered.com%2Fnews%2Fapp%2F1675200%2Fview%2F687522235410285333">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Sunshine の新ビルド、Web UI をシングルページアプリケーションに刷新</h3>
-<p>Sunshine の最新ビルドで、Web UI がシングルページアプリケーションとして作り直された。ペアリング時に重複したクライアント証明書を置き換える修正や、flatpak でコマンドに @ を付けずに済むようにする修正も入っている。ホスト側の設定画面の作りが変わるため、ブラウザから設定を触っている自宅ストリーミング環境では更新後の挙動を確認しておきたい。</p>
-<p class="links"><a href="https://github.com/SunshineStream/Sunshine/releases/tag/v2026.1113.231225">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FSunshineStream%2FSunshine%2Freleases%2Ftag%2Fv2026.1113.231225">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AWS 日次レポート 2026-12-19</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>AWS 日次レポート 2026-12-19</h1>
+<article class="report"><h2>今日の 5 本</h2>
+<section class="item">
+<h3>Amazon Bedrock で GLM 5.4 が利用可能に</h3>
+<p>Z.ai の最新フラッグシップモデル GLM 5.4 が Amazon Bedrock のモデルに加わった。マネージドサービス側のモデル選択肢が増えるだけでなく、Python API から呼び出す手順や OpenCode につないで AI 支援コーディングに使う方法まで示されているため、コーディングエージェントに使うモデルを見直す材料になる。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fintroducing-glm-5-4-on-amazon-bedrock%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Amazon Bedrock AgentCore でエージェント単位のコストを可視化する</h3>
+<p>AI エージェントは実行時に経路を決めるためコストが読みにくい。Bedrock AgentCore Observability で、推定コストをエージェント・セッション・トレース・スパン単位に帰属させ、CloudWatch のコストアラームやタスク成功率との比較まで扱う設計が説明されているので、エージェントを本番運用する際のコスト管理の土台として参考になる。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Funderstanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Amazon SageMaker AI の推論レコメンデーションで数値目標を指定できるように</h3>
+<p>これまでは「最低コスト」「最低レイテンシ」といった方向性での最適化だったが、レイテンシ・スループット・コストの目標値を数値で指定し、MET / NOT_MET の判定付きでデプロイ可能な推論構成の候補を出せるようになった。性能とコストのトレードオフを具体的な数値で詰めたいときに使えるアップデート。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fset-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>AWS 環境で AI エージェント型攻撃（ARTEX）を検知・防御する方法</h3>
+<p>国家関連や金銭目的の脅威アクターが、侵入作業を「プランナーとワーカーの AI エージェントを束ねるオーケストレーター」に委ねる動きを前提に、AWS 環境での検知と防御を解説している。エージェントが攻撃側にも使われる時代に、アカウントやクラスタのログ・権限・検知のどこを見るべきかを整理するのに役立つ。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fsecurity%2Fhow-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Amazon Aurora DSQL が 3 アクティブのマルチリージョンクラスタピアリングに対応</h3>
+<p>これまでは 2 つのピアリージョンとデータアクセスを持たない証人リージョンという構成だったのが、3 リージョンすべてがエンドポイントとデータの完全なコピーを持ち、単一の強整合データベースとして読み書きできるようになった。マルチリージョンでの可用性・障害時の書き込み継続を設計するうえで押さえておきたい変更。</p>
+<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F12%2Faurora-dsql-three-active-multi-region-cluster-peering%2F">Google 翻訳で全文を読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

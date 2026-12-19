@@ -4,11 +4,44 @@
         <title>AWS 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>AWS 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Fri, 18 Dec 2026 01:35:59 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 01:21:54 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[AWS 日次レポート 2026-12-19]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-19.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-19.html</guid>
+            <pubDate>Sat, 19 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 5 本</h2>
+<section class="item">
+<h3>Amazon Bedrock で GLM 5.4 が利用可能に</h3>
+<p>Z.ai の最新フラッグシップモデル GLM 5.4 が Amazon Bedrock のモデルに加わった。マネージドサービス側のモデル選択肢が増えるだけでなく、Python API から呼び出す手順や OpenCode につないで AI 支援コーディングに使う方法まで示されているため、コーディングエージェントに使うモデルを見直す材料になる。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fintroducing-glm-5-4-on-amazon-bedrock%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Amazon Bedrock AgentCore でエージェント単位のコストを可視化する</h3>
+<p>AI エージェントは実行時に経路を決めるためコストが読みにくい。Bedrock AgentCore Observability で、推定コストをエージェント・セッション・トレース・スパン単位に帰属させ、CloudWatch のコストアラームやタスク成功率との比較まで扱う設計が説明されているので、エージェントを本番運用する際のコスト管理の土台として参考になる。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Funderstanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Amazon SageMaker AI の推論レコメンデーションで数値目標を指定できるように</h3>
+<p>これまでは「最低コスト」「最低レイテンシ」といった方向性での最適化だったが、レイテンシ・スループット・コストの目標値を数値で指定し、MET / NOT_MET の判定付きでデプロイ可能な推論構成の候補を出せるようになった。性能とコストのトレードオフを具体的な数値で詰めたいときに使えるアップデート。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fset-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>AWS 環境で AI エージェント型攻撃（ARTEX）を検知・防御する方法</h3>
+<p>国家関連や金銭目的の脅威アクターが、侵入作業を「プランナーとワーカーの AI エージェントを束ねるオーケストレーター」に委ねる動きを前提に、AWS 環境での検知と防御を解説している。エージェントが攻撃側にも使われる時代に、アカウントやクラスタのログ・権限・検知のどこを見るべきかを整理するのに役立つ。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fsecurity%2Fhow-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Amazon Aurora DSQL が 3 アクティブのマルチリージョンクラスタピアリングに対応</h3>
+<p>これまでは 2 つのピアリージョンとデータアクセスを持たない証人リージョンという構成だったのが、3 リージョンすべてがエンドポイントとデータの完全なコピーを持ち、単一の強整合データベースとして読み書きできるようになった。マルチリージョンでの可用性・障害時の書き込み継続を設計するうえで押さえておきたい変更。</p>
+<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F12%2Faurora-dsql-three-active-multi-region-cluster-peering%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[AWS 日次レポート 2026-12-18]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-18.html</link>
@@ -860,39 +893,6 @@
             <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-15.html</guid>
             <pubDate>Sun, 15 Nov 2026 22:00:00 GMT</pubDate>
             <content:encoded><![CDATA[<p>本日の対象記事はありませんでした</p>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[AWS 日次レポート 2026-11-14]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-14.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-14.html</guid>
-            <pubDate>Sat, 14 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 5 本</h2>
-<section class="item">
-<h3>コーディングエージェントのリクエストをタスクごとに最適なモデルへ振り分ける（Bedrock + NVIDIA NeMo Switchyard）</h3>
-<p>コーディングエージェントは「タスク単位」で動くため、指標にすべきはトークン単価ではなく解決したタスクあたりのコストだという前提から始まる。AWS CDK で LiteLLM と NeMo Switchyard のルーティングプラグインを Bedrock 上に配備し、ルーティングしたモデル群と単一モデルのベースラインを同じ指標で比較する。モデルルーティングや LLM ゲートウェイをこれから試す立場にとって、評価軸の置き方ごと持ち帰れる。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/route-coding-agent-requests-to-the-right-model-on-amazon-bedrock-with-nvidia-nemo-switchyard/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Froute-coding-agent-requests-to-the-right-model-on-amazon-bedrock-with-nvidia-nemo-switchyard%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Bedrock AgentCore ランタイムでセッション起動を速くする 4 つのアーキテクチャパターン</h3>
-<p>AgentCore ランタイム V2 は初期化済みの環境をスナップショットし、新しいセッションごとに復元するため、起動時間がイメージサイズに比例しなくなった。記事は V2 の起動の仕組み、起動時間の測り方、初回リクエストに処理を寄せないための 4 パターンを示す。エージェントを本番に置くとき、利用者を待たせない構成をどう決めるかの判断材料になる。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/architecture-patterns-for-fast-session-startup-on-amazon-bedrock-agentcore-runtime/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Farchitecture-patterns-for-fast-session-startup-on-amazon-bedrock-agentcore-runtime%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Bedrock の AI 開発・生産性ツール利用をユーザー単位でコスト配賦し、上限まで制御する</h3>
-<p>Bedrock は計装なしで、推論呼び出しを発行した IAM プリンシパルまで遡ってコストを追跡できる。IAM Identity Center とセッションタグ、CUR 2.0 を使ってユーザー別の利用額を集計し、ユーザーごとの利用上限を強制する方法を解説する。社内にコーディング支援ツールを配るほど「誰がいくら使ったか」の説明と歯止めが要るので、その設計をそのまま流用できる。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/cost-attribution-and-controls-for-ai-developer-and-productivity-tools-on-amazon-bedrock/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fcost-attribution-and-controls-for-ai-developer-and-productivity-tools-on-amazon-bedrock%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>AWS Batch on EKS が Linux capabilities・seccomp・Pod 単位の設定に対応</h3>
-<p>EKS のジョブ定義で Kubernetes の securityContext を細かく指定できるようになり、Linux capabilities、seccomp プロファイル、Pod 単位の設定を扱える。Pod Security Standards の restricted プロファイルを強制しているクラスタでも、ジョブに必要な権限とシステムコールだけを与えて Batch を動かせる。restricted 運用を緩めずにバッチ基盤を同居させたいときの制約が 1 つ外れる。</p>
-<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-batch-eks-security-context/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Faws-batch-eks-security-context%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Bedrock AgentCore Identity が OAuth 2.0 の discovery URL に対応</h3>
-<p>これまで AgentCore Identity は OIDC の discovery URL しか受け付けず、OIDC を使わない OAuth 2.0 認可サーバーはメタデータの公開パスが違うため設定できなかった。今回、受信側の JWT 認可と送信側の OAuth 資格情報プロバイダの両方で OAuth 2.0 の discovery URL を指定できる。社内 IdP が OIDC 非対応でも、エージェントに資格情報を持たせず認可サーバーへ委ねる構成を組める。</p>
-<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-agentcore-oauth2-discovery/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Fbedrock-agentcore-oauth2-discovery%2F">Google 翻訳で全文を読む</a></p>
-</section>
 ]]></content:encoded>
         </item>
     </channel>

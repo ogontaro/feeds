@@ -4,11 +4,24 @@
         <title>ガジェット 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>ガジェット 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Fri, 18 Dec 2026 01:40:34 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 01:23:45 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[ガジェット 日次レポート 2026-12-19]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-12-19.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/gadget/2026-12-19.html</guid>
+            <pubDate>Sat, 19 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
+<section class="item">
+<h3>Meta、Ray-Ban Displayの「Hologram」を紹介——最も強力なつながり方の仕組み</h3>
+<p>Metaが公式ブログで、Meta Ray-Ban Displayを使った「最も強力なつながり方」と位置づける「Hologram」を紹介し、その構築方法を公開した。新しい体験の狙いと実装の裏側が公式の一次情報として読めるため、Ray-Ban Displayの今後の使い道を考える材料になる。</p>
+<p class="links"><a href="https://www.meta.com/blog/introducing-hologram-most-powerful-way-connect-using-meta-ray-ban-display/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.meta.com%2Fblog%2Fintroducing-hologram-most-powerful-way-connect-using-meta-ray-ban-display%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[ガジェット 日次レポート 2026-12-18]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-12-18.html</link>
@@ -362,19 +375,6 @@
 <h3>Google、Android XR スマートグラスは顔を Gemini に見せず、リアルタイム顔認識も禁止へ</h3>
 <p>Android Police と PhoneArena が同じ方針を報じている。カメラ付きグラスで最大の懸念になる周囲の人のプライバシーについて、プラットフォーム側が先に線を引いた形で、発売後にどのアプリが何を作れるかを左右する。購入判断の材料としても、街で見かける側の安心材料としても押さえておく価値がある。</p>
 <p class="links"><a href="https://www.androidpolice.com/android-xr-smart-glasses-will-hide-faces-from-gemini-ban-real-time-facial-recognition/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.androidpolice.com%2Fandroid-xr-smart-glasses-will-hide-faces-from-gemini-ban-real-time-facial-recognition%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[ガジェット 日次レポート 2026-11-14]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-11-14.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/gadget/2026-11-14.html</guid>
-            <pubDate>Sat, 14 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
-<section class="item">
-<h3>Google 初の Gemini 搭載スマートグラスが 395 ドルから予約開始</h3>
-<p>Android XR の「最後のピース」とされる Google のスマートグラスが、395 ドルからの予約受付を開始した。価格が正式に示されたことで、Meta の Ray-Ban Display と同じ土俵で比較できる段階に入っている。Gemini 連携とプライバシー面を対 Meta の差別化に掲げており、Android XR が発表済みのプラットフォームから実際に購入できる製品へ移ったことを示す一本。</p>
-<p class="links"><a href="https://www.technology.org/2026/11/13/google-gemini-smart-glasses-preorder-warby-parker-gentle-monster/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.technology.org%2F2026%2F11%2F13%2Fgoogle-gemini-smart-glasses-preorder-warby-parker-gentle-monster%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kubernetes 日次レポート 2026-12-19</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Kubernetes 日次レポート 2026-12-19</h1>
+<article class="report"><h2>今日の 3 本</h2>
+<section class="item">
+<h3>Kubernetes v1.38: ボリュームファイルの所有者設定がベータへ</h3>
+<p>ConfigMap・Secret・downwardAPI・projected ボリュームのファイル UID 所有権フィールドが v1.38 でベータに昇格し、AtomicWriteVolumeUserFields フィーチャーゲートでデフォルト有効になった。従来は root 所有で作られていたため、MongoDB レプリカセットのキーファイルや SSHD ホストキーなど厳密な所有者を要求するソフトウェアへの対応が必要だったが、ステートフルなワークロードのキー・設定ファイル権限を PodSecurity と両立させたい運用に効く。</p>
+<p class="links"><a href="https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fkubernetes.io%2Fblog%2F2026%2F12%2F18%2Fkubernetes-v1-38-atomic-write-volume-user-fields-beta%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Keycloak のアイデンティティブローカリング脆弱性で任意ユーザーとしてログイン可能に</h3>
+<p>アイデンティティブローカリングの脆弱性（CVE-2026-127227）により、攻撃者が任意のユーザーとしてログインできるアカウント乗っ取りが起き得るとして、26.8.3 へのアップグレードが求められている。Kubernetes 上の認証基盤として Keycloak をシングルサインオンやマルチテナントの ID 連携に使っている構成は、影響範囲と緩和策を早急に確認したい。</p>
+<p class="links"><a href="https://www.rescana.com/post/keycloak-cve-2026-127227-identity-brokering-account-takeover-upgrade-now">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.rescana.com%2Fpost%2Fkeycloak-cve-2026-127227-identity-brokering-account-takeover-upgrade-now">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Istio PQC Update — NSA 勧告を受けたポスト量子暗号への対応方針</h3>
+<p>NSA のポスト量子暗号（PQC）に関する勧告を受け、Istio の Product Security Working Group・Steering Committee・Technical Oversight Committee が影響と対応方針を示した。サービスメッシュの mTLS をゼロトラスト境界の一部として運用している場合、暗号アルゴリズムの移行計画をどう進めるか検討する材料になる。</p>
+<p class="links"><a href="https://www.cncf.io/blog/2026/12/18/istio-pqc-update/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F12%2F18%2Fistio-pqc-update%2F">Google 翻訳で全文を読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>
