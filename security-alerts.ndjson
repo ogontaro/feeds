@@ -2596,3 +2596,8 @@
 {"date":"2026-12-19T05:24:59.947Z","id":"CVE-2026-77039","kev":false,"reported":false}
 {"date":"2026-12-19T05:24:59.947Z","id":"CVE-2026-141691","kev":false,"reported":true,"title":"Android 版 Google Chrome の ANGLE に use-after-free の脆弱性","urgency":"watch"}
 {"date":"2026-12-19T05:24:59.947Z","id":"CVE-2026-141710","kev":false,"reported":true,"title":"Windows 版 Google Chrome の SurfaceCapture に use-after-free の脆弱性","urgency":"watch"}
+{"date":"2026-12-19T12:27:02.344Z","id":"CVE-2026-129697","kev":false,"reported":false}
+{"date":"2026-12-19T12:27:02.344Z","id":"CVE-2026-153061","kev":false,"reported":false}
+{"date":"2026-12-19T12:27:02.344Z","id":"CVE-2026-153060","kev":false,"reported":false}
+{"date":"2026-12-19T12:27:02.344Z","id":"CVE-2026-153059","kev":false,"reported":false}
+{"date":"2026-12-19T12:27:02.344Z","id":"CVE-2026-150035","kev":false,"reported":false}
