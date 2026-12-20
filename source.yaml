@@ -208,6 +208,12 @@ feeds:
     domain: claude
     kind: content
     addedAt: "2026-12-06"
+  # 日本語の Claude / Claude Code 実装記事を補う（Qiita・DevelopersIO にはない話題を拾う）。
+  - url: https://zenn.dev/topics/claude/feed
+    name: Zenn — Claude
+    domain: claude
+    kind: content
+    addedAt: "2026-12-20"
 
   # ================= kubernetes / content =================
   - url: https://kubernetes.io/feed.xml
@@ -299,15 +305,25 @@ feeds:
     domain: kubernetes
     kind: content
   # サプライチェーンセキュリティ（依存関係・ビルド供給網）の動向を追う。
+  # ただし GitHub エコシステム全般（npm / Actions 等）の話題が中心で、kubernetes ドメインの関心
+  # （Kubernetes / CNCF・GitOps・Platform Engineering）からは外れ、採用実績もゼロのため無効化
+  # （2026-12 の監査）。
   - url: https://github.blog/security/supply-chain-security/feed/
     name: GitHub Blog — Supply chain security
     domain: kubernetes
     kind: content
+    enabled: false
   # オブザーバビリティ（OpenTelemetry）の動向を追う。既存フィードには observability 系ソースがない。
   - url: https://opentelemetry.io/blog/index.xml
     name: OpenTelemetry Blog
     domain: kubernetes
     kind: content
+  # Platform Engineering / IaC / GitOps の設計・運用論を補うエンジニアリングブログ。
+  - url: https://www.thoughtworks.com/rss/insights.xml
+    name: Thoughtworks Insights
+    domain: kubernetes
+    kind: content
+    addedAt: "2026-12-20"
 
   # ================= aws / content（EKS・AI/Bedrock を重点）=================
   - url: https://aws.amazon.com/blogs/aws/feed/
@@ -492,6 +508,12 @@ feeds:
     name: terraform-aws-eks
     domain: aws
     kind: release
+  # EKS 向け IaC の選択肢である AWS CDK 本体のリリースを追う（interests.yaml の「IaC」）。
+  - url: https://github.com/aws/aws-cdk/releases.atom
+    name: AWS CDK
+    domain: aws
+    kind: release
+    addedAt: "2026-12-20"
 
   # ================= kubernetes / release =================
   # Kubernetes 本体のリリース。パッチ版の頻度が高く、既存の周辺ツールのリリースでは拾えない
@@ -676,6 +698,12 @@ feeds:
     name: stern
     domain: kubernetes
     kind: release
+  # GitOps の参照実装である Flux 本体のリリース（Flux Blog では拾えない変更を追う）。
+  - url: https://github.com/fluxcd/flux2/releases.atom
+    name: Flux
+    domain: kubernetes
+    kind: release
+    addedAt: "2026-12-20"
 
   # ================= devtools / release =================
   # 手元で使っている開発ツール（devbox global / mise / brew）。
@@ -758,6 +786,18 @@ feeds:
     domain: devtools
     kind: release
     addedAt: "2026-11-01"
+  # AI エディタ・開発環境として使われている Zed のリリース（interests.yaml の「AIエディタ」「開発環境」）。
+  - url: https://github.com/zed-industries/zed/releases.atom
+    name: Zed
+    domain: devtools
+    kind: release
+    addedAt: "2026-12-20"
+  # コンテナ開発・CI パイプラインのツールである Dagger のリリース（interests.yaml の「コンテナ開発」）。
+  - url: https://github.com/dagger/dagger/releases.atom
+    name: Dagger
+    domain: devtools
+    kind: release
+    addedAt: "2026-12-20"
 
   # Meta のスマートグラス・Quest と XR 業界全体の新製品・価格・発売地域を追う（gadget ドメイン）。
   - url: https://www.uploadvr.com/rss/
@@ -883,3 +923,15 @@ feeds:
     domain: gaming
     kind: content
     addedAt: "2026-12-06"
+  # Steam Frame・SteamOS ARM 版の報道を検索の網で拾う（専用の公式 RSS だけでは拾えない話題を補う）。
+  - url: https://news.google.com/rss/search?q=%22Steam%20Frame%22&hl=en-US&gl=US&ceid=US:en
+    name: Google News — Steam Frame
+    domain: gaming
+    kind: content
+    addedAt: "2026-12-20"
+  # Linux / SteamOS ゲーミングの専門媒体。Phoronix よりゲーム向けの話題を補う。
+  - url: https://boilingsteam.com/feed/
+    name: Boiling Steam
+    domain: gaming
+    kind: content
+    addedAt: "2026-12-20"
