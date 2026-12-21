@@ -4,11 +4,95 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Mon, 21 Dec 2026 10:48:22 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 21:09:30 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[監視] Linksys Velop の BLE プロビジョニング機能で OS コマンド注入により任意コマンド実行]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-156256.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-156256.html#2026-12-21T21:09:30.825Z</guid>
+            <pubDate>Mon, 21 Dec 2026 21:09:30 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Linksys Velop の BLE プロビジョニング機能で OS コマンド注入により任意コマンド実行</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.3 の Critical だが、CISA KEV 追加なし・EPSS 0.042 で実際の悪用確認はまだ無い。広く使われるネットワーク機器の Critical のため監視対象。</p>
+<p>Linksys Velop LN1100 の BLE プロビジョニングサービス（/usr/bin/btsetup）で、X-JNAP-Authorization 引数の操作により OS コマンド注入が可能になる。リモートから攻撃を開始でき、公開されたエクスプロイトが利用可能とされている。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認する（ベンダーは連絡に応答していない）。修正版が適用できるまで、BLE プロビジョニングを信頼できないネットワークから到達できないようにする。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156256">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Google Chrome（Android）の Skia の use-after-free で任意コード実行のおそれ]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141778.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141778.html#2026-12-21T21:09:30.825Z</guid>
+            <pubDate>Mon, 21 Dec 2026 21:09:30 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Google Chrome（Android）の Skia の use-after-free で任意コード実行のおそれ</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical だが、CISA KEV 追加なし・EPSS 0.007 で悪用の兆候はまだ無い。広く使われるブラウザの Critical のため監視対象。</p>
+<p>Android 版 Google Chrome の Skia に use-after-free の脆弱性がある。158.0.8127.107 より前のバージョンが影響を受け、リモートから悪用される可能性がある。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome を 158.0.8127.107 以降へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-73xx-856p-vvx3">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Google Chrome（Windows）の Dawn の境界外書き込みで任意コード実行のおそれ]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141777.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141777.html#2026-12-21T21:09:30.825Z</guid>
+            <pubDate>Mon, 21 Dec 2026 21:09:30 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Google Chrome（Windows）の Dawn の境界外書き込みで任意コード実行のおそれ</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical だが、CISA KEV 追加なし・EPSS 0.007 で悪用の兆候はまだ無い。広く使われるブラウザの Critical のため監視対象。</p>
+<p>Windows 版 Google Chrome の Dawn に境界外書き込みの脆弱性がある。158.0.8127.107 より前のバージョンが影響を受け、リモートから悪用される可能性がある。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome を 158.0.8127.107 以降へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-fv47-vhvr-f2c5">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Google Chrome の GPU の入力検証不備で任意コード実行のおそれ]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141809.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141809.html#2026-12-21T21:09:30.825Z</guid>
+            <pubDate>Mon, 21 Dec 2026 21:09:30 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Google Chrome の GPU の入力検証不備で任意コード実行のおそれ</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical だが、CISA KEV 追加なし・EPSS 0.004 で悪用の兆候はまだ無い。広く使われるブラウザの Critical のため監視対象。</p>
+<p>Google Chrome の GPU コンポーネントに improper input validation の脆弱性がある。158.0.8127.107 より前のバージョンが影響を受け、リモートから悪用される可能性がある。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome を 158.0.8127.107 以降へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-725r-hm2j-mvg9">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Google Chrome（Android）の Skia の use-after-free で任意コード実行のおそれ]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141796.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141796.html#2026-12-21T21:09:30.825Z</guid>
+            <pubDate>Mon, 21 Dec 2026 21:09:30 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Google Chrome（Android）の Skia の use-after-free で任意コード実行のおそれ</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical だが、CISA KEV 追加なし・EPSS 0.004 で悪用の兆候はまだ無い。広く使われるブラウザの Critical のため監視対象。</p>
+<p>Android 版 Google Chrome の Skia に use-after-free の脆弱性がある。158.0.8127.107 より前のバージョンが影響を受け、リモートから悪用される可能性がある。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome を 158.0.8127.107 以降へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-39xh-wj5p-ghwm">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Google Chrome（Android）の ANGLE の use-after-free で任意コード実行のおそれ]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141785.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141785.html#2026-12-21T21:09:30.825Z</guid>
+            <pubDate>Mon, 21 Dec 2026 21:09:30 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Google Chrome（Android）の ANGLE の use-after-free で任意コード実行のおそれ</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical だが、CISA KEV 追加なし・EPSS 0.004 で悪用の兆候はまだ無い。広く使われるブラウザの Critical のため監視対象。</p>
+<p>Android 版 Google Chrome の ANGLE に use-after-free の脆弱性がある。158.0.8127.107 より前のバージョンが影響を受け、リモートから悪用される可能性がある。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome を 158.0.8127.107 以降へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-vc62-xp68-3gv8">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[監視] Android 版 Google Chrome の ANGLE に use-after-free の脆弱性]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141691.html</link>
@@ -762,90 +846,6 @@
 <p>Google Chrome 159.0.8154.107 より前のバージョンの Sessions にユースアフターフリーの脆弱性がある。入力の説明は「remote attacker」の後で途切れており、具体的な攻撃条件や影響は記載されていない。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome を 159.0.8154.107 以降へ更新する。</p>
 <p class="links"><a href="https://github.com/advisories/GHSA-9hqx-v9f2-5wh7">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Google Chrome の Desktop の参照解決不備で任意コード実行につながる可能性]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-153263.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-153263.html#2026-12-17T00:19:37.034Z</guid>
-            <pubDate>Thu, 17 Dec 2026 00:19:37 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Google Chrome の Desktop の参照解決不備で任意コード実行につながる可能性</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.0 の Critical。CISA KEV への追加はなく、EPSS 0.004 で悪用の兆候は確認されていない。Chrome は広く使われるブラウザのため監視対象とする。</p>
-<p>Google Chrome 159.0.8154.107 より前のバージョンの Desktop に参照解決の不備がある。入力の説明は「allowed a」の後で途切れており、具体的な攻撃条件や影響は記載されていない。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome を 159.0.8154.107 以降へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-v3fh-7hxf-g22p">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] VMware vCenter Server の認証回避で管理者アカウント作成や SSO 情報取得のおそれ]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-123903.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-123903.html#2026-12-16T06:01:07.087Z</guid>
-            <pubDate>Wed, 16 Dec 2026 06:01:07 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>VMware vCenter Server の認証回避で管理者アカウント作成や SSO 情報取得のおそれ</h3>
-<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-15 に追加され実際の悪用が確認されているが、vCenter Server は自宅インフラの構成に該当しない。EPSS 0.207。KEV だが自宅インフラ非該当の基準で今週中とした。</p>
-<p>VMware vCenter Server の VMware Directory Service (vmdir) に認証の不備があり、対象サービスへネットワークアクセスできる未認証のリモート攻撃者が認証を回避できる。管理者アカウントの作成や機微な vCenter SSO 情報へのアクセスにつながる可能性がある。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、適用する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-123903">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] ONLYOFFICE Workspace の認証ページで未認証の任意コマンド実行が可能]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-142119.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-142119.html#2026-12-16T06:01:07.087Z</guid>
-            <pubDate>Wed, 16 Dec 2026 06:01:07 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>ONLYOFFICE Workspace の認証ページで未認証の任意コマンド実行が可能</h3>
-<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-15 に追加され実際の悪用が確認されている。EPSS 0.059。ONLYOFFICE Workspace は自宅インフラの構成に該当しないため、KEV だが非該当の基準で今週中とした。</p>
-<p>Linux 上の Mono で動作する ONLYOFFICE Workspace の認証ページが ViewState データの完全性を検証していない。未認証のリモート攻撃者が、ONLYOFFICE サービスアカウントの権限で任意のコマンドを実行できる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、適用する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-142119">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Google Chrome の Network における Use after free の脆弱性]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-148058.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-148058.html#2026-12-16T06:01:07.087Z</guid>
-            <pubDate>Wed, 16 Dec 2026 06:01:07 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Google Chrome の Network における Use after free の脆弱性</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.0 の Critical。EPSS 0.008 で悪用の兆候は確認されていない。広く使われるブラウザの Critical として監視。</p>
-<p>Google Chrome の Network コンポーネントに Use after free の脆弱性があり、159.0.8154.58 より前のバージョンが影響を受ける。リモート攻撃者が悪用できる可能性がある。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> 159.0.8154.58 以降へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-f82c-mff7-v3pp">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Google Chrome の GPU におけるバッファオーバーフローの脆弱性]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-148031.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-148031.html#2026-12-16T06:01:07.087Z</guid>
-            <pubDate>Wed, 16 Dec 2026 06:01:07 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Google Chrome の GPU におけるバッファオーバーフローの脆弱性</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical。EPSS 0.005 で悪用の兆候は確認されていない。広く使われるブラウザの Critical として監視。</p>
-<p>Google Chrome の GPU コンポーネントにバッファオーバーフローの脆弱性があり、159.0.8154.58 より前のバージョンが影響を受ける。リモート攻撃者が悪用できる可能性がある。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> 159.0.8154.58 以降へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-j4w8-fxc6-qhpr">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Google Chrome の ANGLE における参照解決不備の脆弱性]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-147945.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-147945.html#2026-12-16T06:01:07.087Z</guid>
-            <pubDate>Wed, 16 Dec 2026 06:01:07 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Google Chrome の ANGLE における参照解決不備の脆弱性</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical。EPSS 0.004 で悪用の兆候は確認されていない。広く使われるブラウザの Critical として監視。</p>
-<p>Google Chrome の ANGLE コンポーネントに参照解決の不備があり、159.0.8154.58 より前のバージョンが影響を受ける。リモート攻撃者が悪用できる可能性がある。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> 159.0.8154.58 以降へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-jmm7-32p2-x356">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>
