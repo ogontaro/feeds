@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude 日次レポート 2026-12-21</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Claude 日次レポート 2026-12-21</h1>
+<article class="report"><h2>Claude / Claude Code（3 本）</h2>
+<section class="item">
+<h3>Claude Code が CLAUDE.md を無視する理由と、ルールを守らせる hook</h3>
+<p>CLAUDE.md はモデルに渡す文脈であって強制ではなく、書いたルールが spawn されたタスクに引き継がれず破られる例を挙げ、ルールを拒否できるのは PreToolUse hook だと整理しています。あわせて Claude Code・Codex・OpenCode で共有できるメモリをまとめた OSS も紹介されており、指示ファイルとフックの役割分担を設計するときに直接参考になります。</p>
+<p class="links"><a href="https://dev.to/atlasatakahraman/why-claude-code-ignores-your-claudemd-and-the-hook-that-makes-a-rule-stick-4ak7">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fatlasatakahraman%2Fwhy-claude-code-ignores-your-claudemd-and-the-hook-that-makes-a-rule-stick-4ak7">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code の使用量を自分で見張る：ステータスライン・hook・ガードで上限の手前で止める</h3>
+<p>5時間枠や1週間枠を使い切って作業が止まるのを防ぐため、公式の使用量をステータスラインに表示し、hook とガードで上限の手前で止める仕組みを追加サービスなしで組む手順です。日々の Claude Code 運用のコスト管理を自分でコントロールできるので、長時間走らせる前に確認したい記事です。</p>
+<p class="links"><a href="https://qiita.com/A-nkt/items/26450d68aaa3d742484f">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Rust のリリースビルドではオーバーフローするダメージ計算を Rattle ではビルドエラーで検出できた</h3>
+<p>Anthropic が公開した検証付きのプログラミング言語 Rattle と Rust で同じ戦闘ゲームをビルドし、ダメージ計算の不具合を検出できるタイミングを比べています。Rust のリリースビルドでは通ってしまう計算を、Rattle 本来の書き方にするとテストなしでビルド時に検出できたといい、検証付き言語が実務で何を防ぐのかを具体的に把握できます。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/rattle-vs-rust-dungeon-damage-overflow/">記事を読む</a></p>
+</section>
+<h2>新ツール・サブスク（1 本）</h2>
+<section class="item">
+<h3>チャットで計画を立て、リポジトリで実行する Mission Kit の MCP コネクタ</h3>
+<p>Claude や ChatGPT のチャットで立てた計画はチャットに閉じがちですが、Mission Kit のコネクタを使うと計画ファイルを依頼してリポジトリ上のコーディングエージェントに実行させられます。アカウントや API キーなしの1つの URL で MCP として追加でき、計画から実装への受け渡しをどうつなぐかの新しい選択肢になります。</p>
+<p class="links"><a href="https://dev.to/dadado/plan-in-chat-run-in-your-repo-k90">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fdadado%2Fplan-in-chat-run-in-your-repo-k90">Google 翻訳で全文を読む</a></p>
+</section>
+<h2>AI 開発トレンド（1 本）</h2>
+<section class="item">
+<h3>AI エージェントに人間の認証情報を渡すと、ログ上は人間の操作として残る</h3>
+<p>ID 管理企業 Ory が委託した技術・セキュリティ幹部向けの調査を題材に、開発者がエージェントに人間の認証情報を渡してしまい、監査ログでは人間が操作したように見える問題を扱っています。エージェントごとに権限を分ける設計や監査の考え方を検討する際の材料になります。</p>
+<p class="links"><a href="https://thenewstack.io/ory-ai-agent-permissions/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Fory-ai-agent-permissions%2F">Google 翻訳で全文を読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

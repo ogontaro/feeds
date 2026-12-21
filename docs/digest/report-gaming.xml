@@ -4,11 +4,24 @@
         <title>ゲーム環境 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>ゲーム環境 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Sat, 19 Dec 2026 01:31:13 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 01:17:48 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[ゲーム環境 日次レポート 2026-12-21]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-21.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-21.html</guid>
+            <pubDate>Mon, 21 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
+<section class="item">
+<h3>Sunshine v2026.1220.234147</h3>
+<p>Sunshine の新リリースで、flatpak 版でコマンドにプレフィックスを付ける必要がなくなった点や、ペアリング時に重複するクライアント証明書を置き換える修正が含まれます。Web UI のシングルページアプリケーション化や Boost 1.92 への更新など、構成そのものに関わる変更もまとまっており、自宅の Moonlight 環境で更新するか判断する材料になります。</p>
+<p class="links"><a href="https://github.com/SunshineStream/Sunshine/releases/tag/v2026.1220.234147">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FSunshineStream%2FSunshine%2Freleases%2Ftag%2Fv2026.1220.234147">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[ゲーム環境 日次レポート 2026-12-19]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-19.html</link>
@@ -544,47 +557,6 @@
 <h3>SteamOS 3.10.1 Preview が Steam Deck の Preview チャンネルに配信</h3>
 <p>SteamOS 3.10 系の Preview ビルドが Steam Deck 向けに配信された。設定 &gt; システム &gt; システムアップデートチャンネルで Preview を選ぶと受け取れるが、検証中の機能を含む初期ビルドで、予期しない不具合や安定性の問題が起こり得るため、問題があれば SteamOS の Issue トラッカーへの報告が求められている。安定版 3.9 からの変更点がこのノートにすべて載るわけではないので、3.10 系への移行を考えているなら一次情報として目を通しておきたい。</p>
 <p class="links"><a href="https://store.steampowered.com/news/app/1675200/view/687522235410285838">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fstore.steampowered.com%2Fnews%2Fapp%2F1675200%2Fview%2F687522235410285838">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[ゲーム環境 日次レポート 2026-11-16]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-16.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-16.html</guid>
-            <pubDate>Mon, 16 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
-<section class="item">
-<h3>Sunshine v2026.1115.211404 — Web UI の SPA 化とペアリング不具合の修正</h3>
-<p>自宅のゲーム PC を配信元にするときに使う Sunshine の新ビルド。Flatpak 版でコマンドに接頭辞を付けなくてよくなり、ペアリング時に重複したクライアント証明書が残る問題も修正されるので、Linux ホストをそのまま配信元にしている構成ほど更新の実利がある。Web UI はシングルページアプリケーションへ作り替えられてテストとカバレッジが追加されており、管理画面まわりの操作感が変わる点は上げる前に確認しておきたい。同日 19:34 の v2026.1115.163045 と変更履歴が同一のため、新しいこちらの1本にまとめた。</p>
-<p class="links"><a href="https://github.com/SunshineStream/Sunshine/releases/tag/v2026.1115.211404">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FSunshineStream%2FSunshine%2Freleases%2Ftag%2Fv2026.1115.211404">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[ゲーム環境 日次レポート 2026-11-15]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-15.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-15.html</guid>
-            <pubDate>Sun, 15 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 4 本</h2>
-<section class="item">
-<h3>SteamOS 3.10.0 Preview 公開、AMD 向け HDMI 2.1 の VRR・FRL・ALLM に対応</h3>
-<p>次期 SteamOS 3.10.0 が Preview チャンネルで公開され、AMD GPU で HDMI 2.1 の VRR・FRL・ALLM が使えるようになった。NVIDIA 向けの改善とカーネル更新、Xbox Ally X20 への対応も含む。テレビに直結したリビング環境を組んでいるなら、正式版を待つか Preview で先に試すかの判断材料になる。</p>
-<p class="links"><a href="https://www.gamingonlinux.com/2026/11/steamos-3-10-0-preview-brings-hdmi-2-1-vrr-frl-and-allm-for-amd-and-improvements-for-nvidia/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.gamingonlinux.com%2F2026%2F11%2Fsteamos-3-10-0-preview-brings-hdmi-2-1-vrr-frl-and-allm-for-amd-and-improvements-for-nvidia%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Steam Frame 向け SteamOS 0.5.9 ベータと SteamVR 2.19.3 ベータが配信</h3>
-<p>Steam Frame 向けの SteamOS が 0.5.9 ベータに上がり、通常の SteamVR も 2.19.3 ベータが同時に配信された。Steam Frame は OS と SteamVR の両方が揃って動くため、追うならこの 2 つの版番号を押さえておきたい。仕様や価格の確定を待つ間も、実装がどこまで進んでいるかを確認できる。</p>
-<p class="links"><a href="https://www.gamingonlinux.com/2026/11/steamvr-2-19-3-beta-and-steamos-0-5-9-beta-for-steam-frame-released/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.gamingonlinux.com%2F2026%2F11%2Fsteamvr-2-19-3-beta-and-steamos-0-5-9-beta-for-steam-frame-released%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Sunshine v2026.1114.155648 リリース、Web UI の SPA 化とペアリング修正</h3>
-<p>ゲームストリーミングのホスト側である Sunshine が正式リリースを出した。Web UI のシングルページアプリケーション化と、重複したクライアント証明書を置き換えるペアリング修正が入り、Flatpak 版はコマンドの接頭辞指定が不要になった。ホストを更新するとペアリングや Web UI の挙動が変わるため、更新前に内容を確認しておきたい。</p>
-<p class="links"><a href="https://github.com/SunshineStream/Sunshine/releases/tag/v2026.1114.155648">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FSunshineStream%2FSunshine%2Freleases%2Ftag%2Fv2026.1114.155648">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Wine 11.22 が ARM64 対応を改善</h3>
-<p>Wine 11.22 が公開され、ARM64 対応の改善と MSXML、アドレス空間ランダム化の修正が入った。Proton の土台である Wine の ARM64 側の前進は、SteamOS の ARM 版で動くゲームの範囲に関わる。個々のゲームの修正ではなく、互換レイヤー自体の変化として押さえておきたい。</p>
-<p class="links"><a href="https://www.gamingonlinux.com/2026/11/wine-11-22-brings-improved-support-for-arm64-msxml-and-address-space-randomisation/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.gamingonlinux.com%2F2026%2F11%2Fwine-11-22-brings-improved-support-for-arm64-msxml-and-address-space-randomisation%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

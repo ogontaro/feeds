@@ -4,11 +4,24 @@
         <title>AWS 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>AWS 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Sat, 19 Dec 2026 01:21:54 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 01:09:12 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[AWS 日次レポート 2026-12-21]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-21.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-21.html</guid>
+            <pubDate>Mon, 21 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
+<section class="item">
+<h3>会話から「経験」と「教訓」を抽出する！AgentCore Memory の Episodic ストラテジーの挙動を確認してみた</h3>
+<p>Amazon Bedrock AgentCore の Memory 機能の中でも、Episodic ストラテジーが会話ログからエピソードとリフレクションをどう生成するのかを実際に動かして確かめた検証記事です。エージェントに過去の経験を踏まえた応答をさせたいとき、どの粒度で記憶が抽出・保存されるかを把握しておくと、メモリ設計や想起の幅を決める判断材料になります。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/agentcore-memory-episodic-strategy-behavior/">記事を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[AWS 日次レポート 2026-12-19]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-19.html</link>
@@ -877,22 +890,6 @@
 <p>S3 Vectors で、ベクトル類似検索と全文検索を 1 つのクエリ内で組み合わせ、意味の近さと語の一致の両方を反映した単一のランキングを返せるようになった。RAG やエージェントの記憶の検索品質を、別の検索基盤を足さずに上げられる点が実務に効く。既存の S3 Vectors API のままでサブ秒のレイテンシを維持するとあり、移行の手間も小さい。</p>
 <p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/s3-vectors-hybrid-search/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Fs3-vectors-hybrid-search%2F">Google 翻訳で全文を読む</a></p>
 </section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[AWS 日次レポート 2026-11-16]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-16.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-16.html</guid>
-            <pubDate>Mon, 16 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p>本日の対象記事はありませんでした</p>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[AWS 日次レポート 2026-11-15]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-15.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-15.html</guid>
-            <pubDate>Sun, 15 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p>本日の対象記事はありませんでした</p>
 ]]></content:encoded>
         </item>
     </channel>

@@ -4,11 +4,46 @@
         <title>Claude 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Claude 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Sat, 19 Dec 2026 01:05:52 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 00:59:06 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Claude 日次レポート 2026-12-21]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-21.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-21.html</guid>
+            <pubDate>Mon, 21 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>Claude / Claude Code（3 本）</h2>
+<section class="item">
+<h3>Claude Code が CLAUDE.md を無視する理由と、ルールを守らせる hook</h3>
+<p>CLAUDE.md はモデルに渡す文脈であって強制ではなく、書いたルールが spawn されたタスクに引き継がれず破られる例を挙げ、ルールを拒否できるのは PreToolUse hook だと整理しています。あわせて Claude Code・Codex・OpenCode で共有できるメモリをまとめた OSS も紹介されており、指示ファイルとフックの役割分担を設計するときに直接参考になります。</p>
+<p class="links"><a href="https://dev.to/atlasatakahraman/why-claude-code-ignores-your-claudemd-and-the-hook-that-makes-a-rule-stick-4ak7">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fatlasatakahraman%2Fwhy-claude-code-ignores-your-claudemd-and-the-hook-that-makes-a-rule-stick-4ak7">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code の使用量を自分で見張る：ステータスライン・hook・ガードで上限の手前で止める</h3>
+<p>5時間枠や1週間枠を使い切って作業が止まるのを防ぐため、公式の使用量をステータスラインに表示し、hook とガードで上限の手前で止める仕組みを追加サービスなしで組む手順です。日々の Claude Code 運用のコスト管理を自分でコントロールできるので、長時間走らせる前に確認したい記事です。</p>
+<p class="links"><a href="https://qiita.com/A-nkt/items/26450d68aaa3d742484f">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Rust のリリースビルドではオーバーフローするダメージ計算を Rattle ではビルドエラーで検出できた</h3>
+<p>Anthropic が公開した検証付きのプログラミング言語 Rattle と Rust で同じ戦闘ゲームをビルドし、ダメージ計算の不具合を検出できるタイミングを比べています。Rust のリリースビルドでは通ってしまう計算を、Rattle 本来の書き方にするとテストなしでビルド時に検出できたといい、検証付き言語が実務で何を防ぐのかを具体的に把握できます。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/rattle-vs-rust-dungeon-damage-overflow/">記事を読む</a></p>
+</section>
+<h2>新ツール・サブスク（1 本）</h2>
+<section class="item">
+<h3>チャットで計画を立て、リポジトリで実行する Mission Kit の MCP コネクタ</h3>
+<p>Claude や ChatGPT のチャットで立てた計画はチャットに閉じがちですが、Mission Kit のコネクタを使うと計画ファイルを依頼してリポジトリ上のコーディングエージェントに実行させられます。アカウントや API キーなしの1つの URL で MCP として追加でき、計画から実装への受け渡しをどうつなぐかの新しい選択肢になります。</p>
+<p class="links"><a href="https://dev.to/dadado/plan-in-chat-run-in-your-repo-k90">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fdadado%2Fplan-in-chat-run-in-your-repo-k90">Google 翻訳で全文を読む</a></p>
+</section>
+<h2>AI 開発トレンド（1 本）</h2>
+<section class="item">
+<h3>AI エージェントに人間の認証情報を渡すと、ログ上は人間の操作として残る</h3>
+<p>ID 管理企業 Ory が委託した技術・セキュリティ幹部向けの調査を題材に、開発者がエージェントに人間の認証情報を渡してしまい、監査ログでは人間が操作したように見える問題を扱っています。エージェントごとに権限を分ける設計や監査の考え方を検討する際の材料になります。</p>
+<p class="links"><a href="https://thenewstack.io/ory-ai-agent-permissions/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Fory-ai-agent-permissions%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Claude 日次レポート 2026-12-19]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-19.html</link>
@@ -1144,82 +1179,6 @@
 <h3>AI に書かせたテストはどれだけ穴を見つけるのか——変異テストで 48 回採点した結果</h3>
 <p>Claude Code・Codex・Gemini CLI が書いたテストを変異テストで採点し、95% 以上を見抜いた一方で、仕様を渡すと点が下がったという結果が興味深い。「テストが通った」をどこまで信じるかの判断材料になり、AI にテストを書かせる際の渡し方を見直すきっかけになる。</p>
 <p class="links"><a href="https://qiita.com/suwa_nobu/items/faf0d787a602cc5ec74c">記事を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Claude 日次レポート 2026-11-16]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-16.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-16.html</guid>
-            <pubDate>Mon, 16 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>Claude / Claude Code（3 本）</h2>
-<section class="item">
-<h3>Claude Code の Code Mode、ツール結果を読む小さなプログラムを Claude 自身が書く</h3>
-<p>Code Mode を有効にすると、Claude はツールの実行結果をそのままコンテキストに積む代わりに、結果を読んで要点だけ返す小さなプログラムを書くようになる。著者のリサーチ作業ではトークンが 63% 減り、完了も 29% 速かったという。ツールが大量の結果を返す大きな作業ほど効くので、セットアップ手順とプロンプトを押さえておきたい。</p>
-<p class="links"><a href="https://dev.to/shreyshah/claude-code-has-a-code-mode-now-31mm">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fshreyshah%2Fclaude-code-has-a-code-mode-now-31mm">Google 翻訳で全文を読む</a></p>
-<ul>
-<li><a href="https://x.com/nyatinte/status/2121577812138266721">@nyatinte のポスト</a></li>
-</ul>
-</section>
-<section class="item">
-<h3>Claude Code の settings.json 権限ルール、効かない書き方とその直し方</h3>
-<p>allow / ask / deny の権限ルールは単純に見えて、typo したモード、<code>Write(...)</code> ルール、先頭の <code>/</code> をファイルシステムのルートと誤解した指定、広い deny の下に置いた allow などは、パーサーに受理されても何も効かない。記事はチェッカー用のコマンドを実際に走らせて、どの書き方が無言で無効になるかを検証している。権限設定でエージェントの操作範囲を担保したいなら、先に知っておきたい落とし穴。</p>
-<p class="links"><a href="https://dev.to/cryptomoneymakr/claude-code-settingsjson-permissions-allowdeny-rules-that-dont-break-your-workflow-1hoa">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fcryptomoneymakr%2Fclaude-code-settingsjson-permissions-allowdeny-rules-that-dont-break-your-workflow-1hoa">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>AI エージェントに「目と手」を与えるスキルの設計と実装</h3>
-<p>サーバの環境構築を Claude Code で自動化する連載の第 3 回で、エージェントに対象を見る手段と実行する手段をスキルとして与える設計・実装を扱う。実際の環境構築という題材だけに、何をエージェントに渡し、どこまで実行させるかをスキル単位で切り出す具体例として読める。</p>
-<p class="links"><a href="https://qiita.com/dsol_y_matsuda/items/a7db4c91a7f2568c4493">記事を読む</a></p>
-</section>
-<h2>新ツール・サブスク（1 本）</h2>
-<section class="item">
-<h3>2 つ目のバグのコピーをプログラムで見つける Claude Code プラグイン「Ockham」</h3>
-<p>同じ比較が <code>src/loyalty/redeem.js</code> と <code>src/emails/points.js</code> の両方にあるのに、エージェントは片方だけ直して「修正済み」と報告した。ツールなしでは 5 回中 0 回だった 2 つ目の修正が、編集の時点で注意書きを 1 つ出すだけで 15 回中 15 回になった、という計測が出発点になっている。作者はこの検出を Claude Code のプラグイン Ockham として作っており、プロンプトの言い回しではなくハーネス側に仕組みを足す発想と、その効果の測り方が参考になる。</p>
-<p class="links"><a href="https://dev.to/crbro/a-prompt-cant-see-the-second-copy-of-a-bug-a-program-can-1okj">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fcrbro%2Fa-prompt-cant-see-the-second-copy-of-a-bug-a-program-can-1okj">Google 翻訳で全文を読む</a></p>
-</section>
-<h2>AI 開発トレンド（1 本）</h2>
-<section class="item">
-<h3>AI エージェントを部下として並列に回すための指示書チェック項目</h3>
-<p>「業務SEのための仕様駆動開発」の最終回。AI を使っても自分の仕事が思ったほど減らないという実感を出発点に、複数のエージェントを並列に動かす前提で指示書をどう点検するかをまとめている。並列実行は前提がずれると手戻りが増えるため、着手前のチェックリストとしてそのまま使える。</p>
-<p class="links"><a href="https://qiita.com/sha44444/items/48cf2d6b82b16a99dd79">記事を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Claude 日次レポート 2026-11-15]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-15.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-15.html</guid>
-            <pubDate>Sun, 15 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>Claude / Claude Code（3 本）</h2>
-<section class="item">
-<h3>Claude Code v2.1.324〜v2.1.325 の主要アップデート — サンドボックス内 Bash の権限フロー変更と Code Mode</h3>
-<p>サンドボックス内の Bash が既定で通常の権限フローに従うようになった点は、エージェントの権限境界を設計する側にとって影響が大きい。従来動作に戻す設定も示されており、自宅やチームの実行環境で挙動が変わっていないか確認しておきたい。あわせて実験的機能「Code Mode」を同じタスクで検証し、モデルへのリクエストが3回から2回に減った結果も報告されている。</p>
-<p class="links"><a href="https://dev.classmethod.jp/articles/20261114-cc-updates-v2-1-325/">記事を読む</a></p>
-<ul>
-<li><a href="https://x.com/nyatinte/status/2121577812138266721">@nyatinte のポスト</a></li>
-</ul>
-</section>
-<section class="item">
-<h3>CLAUDE.md のルールは「強制する仕組み」があって初めて効く</h3>
-<p>1人と複数の Claude Code セッションでプロダクトを運用してきた経験から、36KB まで膨らんだルートの CLAUDE.md を分析した記事。効いたルールは必ず失敗の物語を伴い、言葉だけのルールは機能しなかったという指摘は、AGENTS.md で指示を共通化するときの判断材料になる。ルールを書くことと、それを守らせる仕組みを用意することを分けて考えさせられる。</p>
-<p class="links"><a href="https://dev.to/james_boone/claudemd-rules-only-work-when-something-enforces-them-4mcb">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fjames_boone%2Fclaudemd-rules-only-work-when-something-enforces-them-4mcb">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>バックスラッシュは何個届くか、bash と Python の16経路で測った</h3>
-<p>AI エージェントに bash のヒアドキュメント経由で Python のパッチを流させると、バックスラッシュが減って書き換え先のファイルが壊れることがある。どの経路で何個残るかを16通り実測しており、エージェントにパッチを書かせるワークフローを見直す直接の手掛かりになる。パッチが壊れたときに疑う場所を先に知っておける点が実用的だ。</p>
-<p class="links"><a href="https://qiita.com/ai_jarvis/items/ca6cc5510a5a3a173235">記事を読む</a></p>
-</section>
-<h2>新ツール・サブスク（1 本）</h2>
-<section class="item">
-<h3>ccretro — 先月の提案を実行したかを確認する Claude Code の月次振り返りツール</h3>
-<p><code>/insights</code> は毎回提案の一覧を出すだけで、前回の提案に手を付けたかを教えてくれない。ccretro は期間とその前の期間を比較するローカル Web ページで、前回の提案を覚えておいて実行状況を確認し、提案を実際の設定に落とすスキルも備える。トランスクリプトが既定30日で消えるため四半期単位の振り返りができない、という制約への現実的な対処になっている。</p>
-<p class="links"><a href="https://dev.to/kanywst/ccretro-a-monthly-claude-code-retro-that-checks-last-months-suggestions-27gd">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fkanywst%2Fccretro-a-monthly-claude-code-retro-that-checks-last-months-suggestions-27gd">Google 翻訳で全文を読む</a></p>
-</section>
-<h2>AI 開発トレンド（1 本）</h2>
-<section class="item">
-<h3>AI コーディングエージェントを専用の Mac で動かす理由と、その作り方</h3>
-<p>エージェントは「オフライン対応を入れて、テストを書いて、ビルドを通して」のような長いタスクで力を発揮するが、メインのノート PC で動かすとスリープで止まり、自分の実マシン上で何を触るか分からない不安が残る。専用機に逃がす構成と設定手順がまとまっており、エージェントの実行環境をサンドボックス的に分離したいときの叩き台になる。</p>
-<p class="links"><a href="https://dev.to/anna_skokova_9ca00a251bad/why-i-run-ai-coding-agents-on-a-separate-mac-and-how-to-set-one-up-44d4">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fanna_skokova_9ca00a251bad%2Fwhy-i-run-ai-coding-agents-on-a-separate-mac-and-how-to-set-one-up-44d4">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>
