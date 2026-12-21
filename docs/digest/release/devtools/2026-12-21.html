@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>開発ツール リリースレポート 2026-12-21</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>開発ツール リリースレポート 2026-12-21</h1>
+<article class="report"><h2>今週のリリース</h2>
+<section class="item">
+<h3>mise v2026.12.13–v2026.12.14(vfox / mise-util / mise-ui / mise-system 2026.12.16–17 を含む)</h3>
+<p><strong>破壊的変更</strong>: <code>http.credentials</code> はグローバル設定専用で、プロジェクトの <code>mise.toml</code> に書いても無視される。<code>[upgrade_prs]</code> を定義している間は、グループが制御するフラグ(<code>--bump</code> / <code>--pin</code> / <code>--deps</code> / <code>--pr-branch</code> など)が拒否される(experimental)。<br><code>http.credentials</code> でプライベートミラーや PyPI インデックスの認証情報をコマンド実行または <code>git credential fill</code> から取得できるようになり、<code>~/.netrc</code> に保存せずに済む。Basic 認証は <code>uv</code> にも環境変数経由で渡され、ミラー越しの <code>mise install</code> / <code>mise lock</code> の 401 を解消する。<code>prompt = false</code>(<code>MISE_PROMPT=0</code>)は確認待ちで止まらず未回答を拒否として扱うため、Claude Code など PTY 上でコマンドを実行する AI エージェント運用で信頼ダイアログにハングしなくなる。<br>実験的な <code>upgrade_prs</code> が <code>mise.toml</code> でのグループ宣言、<code>mise deps upgrade --pr</code> による任意プロバイダーの PR 作成、古くなった PR の自動クローズ、PR 本文のリベース用チェックボックスに対応。<code>exclude_packages</code> / <code>source_urls</code>(cargo のリポジトリ指定)も追加された。<code>mise upgrade</code> / <code>outdated</code> / <code>run</code> に <code>-g</code> の短縮形を追加し、クレデンシャルヘルパーのデッドロックや <code>mise upgrade</code> 後のプルーニング不具合も修正。vfox / mise-util / mise-ui / mise-system の 2026.12.16–17 はバージョン同期のみ。</p>
+<p class="links"><a href="https://github.com/jdx/mise/releases/tag/v2026.12.14">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fjdx%2Fmise%2Freleases%2Ftag%2Fv2026.12.14">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Devbox 0.23.1</h3>
+<p><strong>破壊的変更</strong>: なし<br><code>devbox skill</code> コマンドを追加し、<code>devbox init</code> で導入を提案するように。スキルをバージョン管理してインストール済みコピーを最新に保つ仕組みも入った。Nix の空・切り詰め store path でのパニック修正、mariadb プラグインの警告修正、process-compose のログを <code>.devbox/process-compose.log</code> へリダイレクト、設定ファイル配列からのパッケージ削除修正などのバグ修正と依存更新を含む。</p>
+<p class="links"><a href="https://github.com/jetify-com/devbox/releases/tag/0.23.1">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fjetify-com%2Fdevbox%2Freleases%2Ftag%2F0.23.1">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Bun v1.5</h3>
+<p><strong>破壊的変更</strong>: リリースノートには記載なし(詳細はブログ記事を参照)<br>v1.4 以来の大型リリースで、リリースノート本文はインストール手順とコントリビューター一覧のみだが、変更点は別途公開のブログ記事にまとまっている。<code>bun upgrade</code> で更新可能。</p>
+<p class="links"><a href="https://github.com/oven-sh/bun/releases/tag/bun-v1.5.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Foven-sh%2Fbun%2Freleases%2Ftag%2Fbun-v1.5.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>uv 0.13.16–0.14.0</h3>
+<p><strong>破壊的変更</strong>: 0.14.0 でキャッシュが既定で content-addressed になり、同じ出力パスへの複数エントリを含む wheel(大文字小文字違いのファイルを含む)は ZIP 検証が有効な限り拒否される。macOS と Windows はバンドル証明書ではなくシステム証明書を既定で使う。パッケージインデックスが通知するファイルサイズがダウンロードの上限として強制される(<code>ignore-file-sizes = true</code> で迂回可)。<br>content-addressed キャッシュの既定化で、複数インデックス由来の同一 wheel を 1 コピーに集約し、ハードリンク対応 FS ではファイル跨ぎで共有してディスク使用量を削減する。既存キャッシュはそのまま再利用でき、クリアは不要。TLS は <code>--tls-ca-store</code> で bundled / system / 両方から選べる(Linux は既定で引き続き bundled)。0.13.16–17 では PEP 838 の <code>python-version</code> を <code>pyvenv.cfg</code> に書き出す変更、PEP 832 の <code>.venv</code> リダイレクトファイル対応、各種ヒント表示の強化、ハードリンク/シンボリックリンク経由でキャッシュを書き換えるインストールの防止修正を含む。</p>
+<p class="links"><a href="https://github.com/astral-sh/uv/releases/tag/0.14.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fastral-sh%2Fuv%2Freleases%2Ftag%2F0.14.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Node.js v26.15.1(LTS「Lithium」)/ v27.0.0-alpha.0.4.0</h3>
+<p><strong>破壊的変更</strong>: なし(27 系は alpha であり、環境変数ファイルを Node.js のオプションからのみ読む変更などが入っている)<br>v26.15.1 は LTS のバグ修正と依存更新が中心。バッファ・fs・crypto・dgram 周りの境界値修正やエラーのスタックトレース復元、V8 / ada / sqlite などの依存更新を含む。v27.0.0-alpha では permission モデルのドロップがデフォルト Worker に伝播する変更(SEMVER-MINOR)、ルート証明書の NSS 3.134 更新、JSON コメント除去ユーティリティの追加など。</p>
+<p class="links"><a href="https://github.com/nodejs/node/releases/tag/v26.15.1">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fnodejs%2Fnode%2Freleases%2Ftag%2Fv26.15.1">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Neovim nightly(v0.14.0-dev)</h3>
+<p><strong>破壊的変更</strong>: なし(nightly ビルド)<br>v0.14.0-dev 系の nightly ビルドで、LuaJIT を同梱。リリースノートに個別の変更点一覧はなく、<code>:help news</code> や changelog を参照する形。安定版を使う場合はタグ付きリリースを推奨。</p>
+<p class="links"><a href="https://github.com/neovim/neovim/releases/tag/nightly">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fneovim%2Fneovim%2Freleases%2Ftag%2Fnightly">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>fzf 0.76.0</h3>
+<p><strong>破壊的変更</strong>: 事前合成された文字(ü やハングル音節など)のクエリが分解形(NFD)にも一致するようになった。分解形と合成形が混在する候補は一致しない場合があり、ランキングも等しくならないことがある。<code>--literal</code> で無効化可能。<br><code>--height</code> 領域と全画面を切り替える <code>toggle-zoom</code> アクションを追加し、<code>alt-z</code> に既定でバインド。alternate screen を使うため元の画面内容を壊さず、tmux 3.7 以降の <code>--popup</code> や Zellij ではペインをウィンドウ全体に拡大する。<code>--spinner=CHARS</code> / <code>--no-spinner</code> でスピナー表示を制御可能。<br>--height モードでのマウス誤選択、CTRL-Z 復帰後の入力不具合、preview の追従、fish の CTRL-R 改善、fzf-tmux やハイパーリンク制御文字のセキュリティ修正など多数の修正を含む。</p>
+<p class="links"><a href="https://github.com/junegunn/fzf/releases/tag/v0.76.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fjunegunn%2Ffzf%2Freleases%2Ftag%2Fv0.76.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Yazi nightly</h3>
+<p><strong>破壊的変更</strong>: なし(nightly ビルド)<br>nightly ビルドのみで、リリースノートには個別の変更点の記載がない(変更は CHANGELOG の Unreleased を参照)。バグ修正と依存更新。</p>
+<p class="links"><a href="https://github.com/sxyazi/yazi/releases/tag/nightly">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fsxyazi%2Fyazi%2Freleases%2Ftag%2Fnightly">Google 翻訳で読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

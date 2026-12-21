@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kubernetes リリースレポート 2026-12-21</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Kubernetes リリースレポート 2026-12-21</h1>
+<article class="report"><h2>今週のリリース</h2>
+<section class="item">
+<h3>Kubernetes v1.38.0</h3>
+<p><strong>破壊的変更</strong>: なし（リリースノートには CHANGELOG 参照のみ記載）<br>Kubernetes の新マイナーリリース。リリースページのノートはアナウンスと CHANGELOG へのリンクだけのため、具体的な変更点・非推奨 API は CHANGELOG で確認が必要。自宅クラスタの Talos Linux が同梱する k8s バージョン（現在 1.36 系）を上げるときの基準になる。</p>
+<p class="links"><a href="https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fkubernetes%2Fkubernetes%2Freleases%2Ftag%2Fv1.38.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>cert-manager v1.22.0 / v1.22.0-beta.0 / v1.21.4</h3>
+<p><strong>破壊的変更</strong>: ECDSA 秘密鍵のデフォルト曲線が P-256 → P-384 に変更。ECDSA/Ed25519 証明書で spec.usages 未指定なら key encipherment を要求しなくなる（外部 issuer が更新必要になる場合あり）。dnsNames/ipAddresses の重複、renewBeforePercentage と実効 renewBefore の不整合（5 分未満）、spec.nameConstraints の不正 CIDR、DNS-01 solver での acmeDNS 併用などを webhook が拒否。literalSubject は RFC 4514 準拠が厳格化され、既存証明書も更新できない場合がある<br>アルファの ML-DSA（ポスト量子）秘密鍵対応（MLDSAPrivateKeys ゲート、SelfSigned/CA issuer）、ACME ARI の issuer 単位制御と certID、DNS-01 solver の nameservers 指定を追加。v1.21.4 は v1.22 からのロールバックを安全にする修正（P-384 鍵の受け入れ）と ACME/CVE 修正を含むパッチ。自宅クラスタの証明書自動管理のため、1.22 への移行前に Upgrading from v1.21 to v1.22 と既存 Certificate の spec.usages を確認したい。</p>
+<p class="links"><a href="https://github.com/cert-manager/cert-manager/releases/tag/v1.22.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fcert-manager%2Fcert-manager%2Freleases%2Ftag%2Fv1.22.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>external-secrets v3.0.0 / helm-chart 3.0.0</h3>
+<p><strong>破壊的変更</strong>: v1beta1 API を削除（CRD・コードから撤廃）。kubeconfig 系のローカル認証情報フィールドを拒否するセキュリティ修正、MFA generator が spec.algorithm を尊重する修正、BeyondTrust の retrievalType 変更など複数の <code>!</code> 付き変更あり。Go 1.27.4 への更新（CVE-2026-97054）<br>メジャー v3 のリリースで、シークレットの外部管理（external-secrets）を v1beta1 の SecretStore/ClusterSecretStore/ExternalSecret 等で組んでいる場合は v1beta1 API の移行が必須。あわせて webhook のターゲット描画・所有権チェック・削除処理の強化、PushSecret 削除中の push 抑止、Vault/DVLS/Akeyless/Infisical の機能追加が入る。Upgrade ガイドの確認後に上げたい。</p>
+<p class="links"><a href="https://github.com/external-secrets/external-secrets/releases/tag/v3.0.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fexternal-secrets%2Fexternal-secrets%2Freleases%2Ftag%2Fv3.0.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>KEDA v2.21.2</h3>
+<p><strong>破壊的変更</strong>: MySQL スケーラーの connectionString で allowAllFiles=true を拒否。KEDA_RESTRICT_SECRET_ACCESS=true 時は ClusterTriggerAuthentication か KEDA namespace の TriggerAuthentication 以外で Secret を解決しなくなる。メトリクスサービスの内部 gRPC は Secret の ca.crt で信頼する CA のみ許容（システム CA を使うには KEDA_SERVICE_TRUST_SYSTEM_CA_POOL=true、非推奨）<br>3 件のセキュリティアドバイザリ（MySQL スケーラーのファイル読み取り、制限付き Secret アクセスの越境、メトリクスサービスの任意 CA 信頼）を修正するセキュリティリリース。ScaledObject/ScaledJob/TriggerAuthentication を非管理者が作成できる環境では早急なアップグレードを推奨。あわせて DynamoDB スケーラーのページネーション修正や HPA 名の DNS-1123 検証なども入る。</p>
+<p class="links"><a href="https://github.com/kedacore/keda/releases/tag/v2.21.2">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fkedacore%2Fkeda%2Freleases%2Ftag%2Fv2.21.2">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Argo CD v3.7.0-rc1 / v3.6.7 / v3.5.13 / v3.4.19</h3>
+<p><strong>破壊的変更</strong>: v3.7.0-rc1 で controller の resource.selectors による除外が対象リソースに適用されるよう修正、未使用の公開関数を削除。安定版 3.6.7/3.5.13/3.4.19 はバグ修正・セキュリティ修正のみ<br>3.6.7 / 3.5.13 / 3.4.19 は共通の修正を含むパッチ: ステータスバッジ SVG のエスケープ、extension がクライアント由来の Argo CD ヘッダーを転送しない、暗黙の bare リポジトリを拒否、PodLogs の循環 parentRefs によるスタックオーバーフロー防止、ARGOCD_GPG_ENABLED=false 時の検証スキップ修正、kustomize helm ラッパーでの post-renderer 拒否。3.7.0-rc1 は App Diff のマニフェスト比較、app events / cluster invalidate-cache コマンド、各種 health check、hydrator の metadata 拡張などを追加。自宅クラスタの GitOps 基盤なのでパッチ 3 本は適用推奨。</p>
+<p class="links"><a href="https://github.com/argoproj/argo-cd/releases/tag/v3.6.7">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fargoproj%2Fargo-cd%2Freleases%2Ftag%2Fv3.6.7">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Cilium 1.20.6 / 1.19.12 / 1.18.18</h3>
+<p><strong>破壊的変更</strong>: なし<br>1.20/1.19/1.18 のパッチリリースで、いずれも共通のバックポート修正を含む。StateDB 起因でロードバランサーの BPF 状態が一時的に削られサービス通信が短時間乱れる問題、不正なポリシー CIDR による cilium-agent クラッシュ、identity-management-mode=operator/both の identity 誤割り当て、Envoy のポリシー NACK とポート範囲検証、Hubble の L7 フィールド残留、HTTP サーバーのタイムアウト/ヘッダー制限を修正。CNI は自宅クラスタの通信基盤なのでパッチ追従しておきたい。</p>
+<p class="links"><a href="https://github.com/cilium/cilium/releases/tag/1.19.12">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fcilium%2Fcilium%2Freleases%2Ftag%2F1.19.12">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Longhorn v1.13.1</h3>
+<p><strong>破壊的変更</strong>: v1.12.0 以前由来の V2 linked clone ボリュームは legacy 扱いで、アタッチ解除と削除以外操作不可（再作成が必要）。networkPolicies.restrictInternalTraffic=true のデフォルト InstanceManager NetworkPolicy から V1 iSCSI の TCP/3260 ルールが削除され、NAT/メッシュで送信元が書き換わる環境では networkPolicies.v1DataEngineInitiatorSourceCIDRs への追加が必要<br>V1 レプリカ再構築中の非整列並行書き込みによるデータ欠損、fast replica rebuild 後のデータ欠損を修正。V2 では v1.13.0 の live upgrade で消えたユーザー作成スナップショットの修正や、スナップショット削除失敗時に blobstore メタデータが不整合となり V2 ボリュームが破損し得る既知問題（定期的なバックアップ推奨）が記載されている。ストレージ基盤のパッチとして適用価値が高い。</p>
+<p class="links"><a href="https://github.com/longhorn/longhorn/releases/tag/v1.13.1">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Flonghorn%2Flonghorn%2Freleases%2Ftag%2Fv1.13.1">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Grafana Alloy v1.23.0</h3>
+<p><strong>破壊的変更</strong>: otelcol.receiver 各種の keep_alives_enabled=false が設定エラーに。otelcol.receiver.fluentforward の max_connections デフォルト 100。alloy convert が平坦な keepalive キーを拒否。prometheus.remote_write の metadata 系メトリクスは Remote Write 1.0 キューのみ報告。clustering の --cluster.wait-for-size は起動時のみ適用<br>Azure Blob exporter の追加、database_observability の Postgres/MySQL/SQL Server 向けメトリクス収集強化、Beyla 更新、--config.base64.from-env フラグなど。可観測性スタック（LGTM）の収集エージェントとして、OTLP レシーバー設定と Remote Write 2.0 を使うダッシュボード・アラートの確認が必要。</p>
+<p class="links"><a href="https://github.com/grafana/alloy/releases/tag/v1.23.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fgrafana%2Falloy%2Freleases%2Ftag%2Fv1.23.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Backstage v1.58.0</h3>
+<p><strong>破壊的変更</strong>: バックエンドロガーが Winston 直接依存をやめ DefaultRootLoggerService/DefaultRootAuditorService に（printf 補間廃止）。OpenID の id_token 分離と静的 client ID &quot;backstage&quot; の予約（同名クライアントは名前変更が必要）。sign-in resolver のオプションスキーマが Standard Schema 必須化。awsalb は signer に ALB の ARN 必須。ライブラリ/プラグインのビルド入口の解決順変更。Rspack 2 移行<br>開発者ポータル（IDP）の基盤として、認証バックエンド設定と awsalb 設定、カスタム resolver を使っている場合はアップグレード前の対応が必要。本リリースでは他に複数のプラグイン・バックエンド修正が含まれる。</p>
+<p class="links"><a href="https://github.com/backstage/backstage/releases/tag/v1.58.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fbackstage%2Fbackstage%2Freleases%2Ftag%2Fv1.58.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Talos Linux v1.13.14</h3>
+<p><strong>破壊的変更</strong>: なし<br>Linux 6.18.68 / runc 1.4.4 / Go 1.26.12 と Kubernetes 1.36 系コンポーネントのセキュリティ更新を含むパッチ。コンテナログ open を /var/log/pods に限定、ルート外パス解決の封じ込め、イメージ検証マッチングの強化、SafeUnmount の fsync 上限、TPM 暗号化ボリューム待ちの修正などが入る。イミュータブル OS ノードの定期更新として適用したい。</p>
+<p class="links"><a href="https://github.com/siderolabs/talos/releases/tag/v1.13.14">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fsiderolabs%2Ftalos%2Freleases%2Ftag%2Fv1.13.14">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Pomerium v0.34.4</h3>
+<p><strong>破壊的変更</strong>: なし<br>セキュリティ修正: 引用符内に余分な @ を含むメールアドレスで domain rules / allowed_domains が実際とは違うドメインにマッチし得た問題を修正（IdP がそのようなアドレスを許可している場合のみ影響）。あわせて x-pomerium-set-cookie リクエストヘッダーを Set-Cookie にコピーする残存コードを削除。ゼロトラストアクセス制御のため適用推奨。</p>
+<p class="links"><a href="https://github.com/pomerium/pomerium/releases/tag/v0.34.4">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fpomerium%2Fpomerium%2Freleases%2Ftag%2Fv0.34.4">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>HolmesGPT 0.50.0</h3>
+<p><strong>破壊的変更</strong>: なし<br>AI SRE としての権限境界を強化する更新: Helm テスト付きで Holmes の ServiceAccount を読み取り専用 RBAC に固定し、Holmes Pod 向けの ingress NetworkPolicy を追加。複数の CVE（Go 1.26.11、go-jose、dnspython、oauthlib 等）修正、Argo CD 依存の CVE 修正、chat API 向けのツール承認設定 ENABLE_CHAT_API_TOOL_APPROVAL を追加。</p>
+<p class="links"><a href="https://github.com/HolmesGPT/holmesgpt/releases/tag/0.50.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FHolmesGPT%2Fholmesgpt%2Freleases%2Ftag%2F0.50.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Argo Workflows v4.1.8 / v4.0.17</h3>
+<p><strong>破壊的変更</strong>: なし（詳細は CHANGELOG 参照）<br>4.1 系・4.0 系のパッチリリース。ノートはほぼインストール手順のみで個別の変更内容は CHANGELOG を参照。</p>
+<p class="links"><a href="https://github.com/argoproj/argo-workflows/releases/tag/v4.1.8">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fargoproj%2Fargo-workflows%2Freleases%2Ftag%2Fv4.1.8">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Istio 1.32.2 / 1.31.6 / 1.30.10</h3>
+<p><strong>破壊的変更</strong>: なし（詳細はリリースノート参照）<br>3 ブランチのパッチリリース。ページ上の記載は Release Notes へのリンクのみで、個別の変更内容はリンク先で確認が必要。サービスメッシュのパッチ追従として。</p>
+<p class="links"><a href="https://github.com/istio/istio/releases/tag/1.32.2">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fistio%2Fistio%2Freleases%2Ftag%2F1.32.2">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>metrics-server v0.9.2</h3>
+<p><strong>破壊的変更</strong>: なし<br>Go 1.26.12 / Kubernetes 依存 v0.36.8 への更新と複数の依存ライブラリのセキュリティ更新、Go 1.27 ビルド時の OpenAPI スキーマ破損修正。バグ修正と依存更新が中心。</p>
+<p class="links"><a href="https://github.com/kubernetes-sigs/metrics-server/releases/tag/v0.9.2">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fkubernetes-sigs%2Fmetrics-server%2Freleases%2Ftag%2Fv0.9.2">Google 翻訳で読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

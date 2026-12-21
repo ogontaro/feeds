@@ -4,11 +4,29 @@
         <title>AWS リリースレポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>AWS 系ツールの週次リリースまとめ（Claude が注目リリースを選定）</description>
-        <lastBuildDate>Mon, 14 Dec 2026 10:30:16 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 01:30:52 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各リリースノートの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[AWS リリースレポート 2026-12-21]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/release/aws/2026-12-21.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/release/aws/2026-12-21.html</guid>
+            <pubDate>Mon, 21 Dec 2026 22:30:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今週のリリース</h2>
+<section class="item">
+<h3>Karpenter (aws) v1.15.1〜v1.15.5</h3>
+<p><strong>破壊的変更</strong>: v1.15.3 から、EC2NodeClass の selector terms で空の <code>tags</code> map・<code>name</code>・<code>ssmParameter</code> が無視されるようになりました。アップグレード前に空の値を削除してください。全 term が空だと EC2NodeClass が NotReady になり、既存ノードも自動置換されないため、修正後に手動で置き換えが必要です。一部 term だけ空の場合も選択範囲が狭まり、対象外になったノードはドリフトとして置換されます。owner 付きで値が空の AMI term は何も選択しないので、ある owner の全 AMI を選ぶには <code>name: &quot;*&quot;</code> を併用します(CRD 更新は不要)。また v1.15.2 の既知問題として、AMI エイリアスに <code>@</code> が 2 つ以上ある場合(例: <code>al2023@latest@foo</code>)にコントローラがクラッシュループし全 NodePool のプロビジョニングが止まります(該当 EC2NodeClass を削除すれば復旧)。<br>v1.15.2 は alpha の DRA 機能(settings.awsFeatureGates.draNVIDIAGPU / draEFA または settings.enableDRA)を有効にしていなければ影響しないメタデータ更新で、g7/g7e の NVIDIA GPU 情報や既存 GPU のメモリ属性、EFA DRA の対象を 29 種から 302 インスタンスタイプへ拡充しました(g6f/gr6f の fractional GPU は NVIDIA DRA メタデータを持たなくなりました)。<br>v1.15.4 ではコントローラ自身が作成した起動テンプレートからのみ起動するよう修正され、v1.15.1 では予約が埋まった際の preference 緩和や NodeRepair キューの改善が入り、v1.15.5 は依存更新とバックポートのみです。EKS の Karpenter を運用している場合は v1.15.3 の selector term 挙動変更の確認が必須です。</p>
+<p class="links"><a href="https://github.com/aws/karpenter-provider-aws/releases/tag/v1.15.5">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Faws%2Fkarpenter-provider-aws%2Freleases%2Ftag%2Fv1.15.5">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>aws-load-balancer-controller v3.8.0</h3>
+<p><strong>破壊的変更</strong>: CRD を最新に更新する必要があります(<code>kubectl apply -k</code> の aws-vended CRD と Gateway API CRD の両方)。Gateway API の managed security group で、v3.8 から <code>securityGroupPrefixes</code> のみを設定して <code>sourceRanges</code> を未設定にすると、0.0.0.0/0・::/0 の既定ルールは適用されず prefix list のみに制限され、既存の既定ルールは reconcile で削除されます。public アクセスも併用したい場合は <code>sourceRanges</code> に <code>[0.0.0.0/0, ::/0]</code> を明示してください(旧バージョンでは <code>sourceRanges: []</code> で同等の制限が可能)。NLB の QUIC CID 暗号化を使う場合、IAM に <code>secretsmanager:CreateSecret</code>(<code>elasticloadbalancing-nlb*</code> スコープ)の権限追加が必要です(商業・中国・GovCloud のポリシーに追加済み)。Gateway API の graduation はなく、CRD v1.6.0 のままです。<br>目玉は NLB の QUIC 接続 ID(CID)暗号化で、NLB が Secrets Manager で暗号化キーを作成・管理し、コントローラが Secrets Store CSI ドライバ用の SecretProviderClass を作ってターゲット Pod に届けます(<code>LBCManaged</code> が既定、<code>CustomerManaged</code> はキー ARN を <code>TargetGroupBinding.status.quicCidEncryption</code> から読んで自前配布)。暗号化はターゲットグループ作成時に固定で後から変更不可、QUIC 有効ポートと CSI ドライバ(AWS プロバイダ)が必要です。Service の <code>quic-cid-encryption</code> 系アノテーションと Gateway の <code>quicCidEncryption</code> / <code>quicCidEncryptionKeyDelivery</code> で設定します。<br>ほかに Envoy Gateway 向けの新オファリング <code>elb-envoy-remote-infra-provider</code>、ALB のユニークなターゲットグループ上限到達時の復旧修正、Gateway の managed SG 修正、メトリクス修正が含まれます。自宅クラスタの Ingress/NLB で使っている場合、Gateway API の SG 挙動変更と CRD 更新に注意してください。</p>
+<p class="links"><a href="https://github.com/kubernetes-sigs/aws-load-balancer-controller/releases/tag/v3.8.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fkubernetes-sigs%2Faws-load-balancer-controller%2Freleases%2Ftag%2Fv3.8.0">Google 翻訳で読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[AWS リリースレポート 2026-12-14]]></title>
             <link>https://ogontaro.github.io/feeds/digest/release/aws/2026-12-14.html</link>

@@ -1210,3 +1210,29 @@
 {"date":"2026-12-21","domain":"aws","sourceName":"Amazon Bedrock | DevelopersIO"}
 {"date":"2026-12-21","domain":"gadget","sourceName":"Google News — Meta グラス・XR"}
 {"date":"2026-12-21","domain":"gaming","sourceName":"Sunshine releases"}
+{"date":"2026-12-21","domain":"claude","sourceName":"Claude Code releases"}
+{"date":"2026-12-21","domain":"aws","sourceName":"Karpenter (aws)"}
+{"date":"2026-12-21","domain":"aws","sourceName":"aws-load-balancer-controller"}
+{"date":"2026-12-21","domain":"kubernetes","sourceName":"Kubernetes"}
+{"date":"2026-12-21","domain":"kubernetes","sourceName":"Argo CD"}
+{"date":"2026-12-21","domain":"kubernetes","sourceName":"Argo Workflows"}
+{"date":"2026-12-21","domain":"kubernetes","sourceName":"Backstage"}
+{"date":"2026-12-21","domain":"kubernetes","sourceName":"cert-manager"}
+{"date":"2026-12-21","domain":"kubernetes","sourceName":"Cilium"}
+{"date":"2026-12-21","domain":"kubernetes","sourceName":"external-secrets"}
+{"date":"2026-12-21","domain":"kubernetes","sourceName":"Grafana Alloy"}
+{"date":"2026-12-21","domain":"kubernetes","sourceName":"HolmesGPT"}
+{"date":"2026-12-21","domain":"kubernetes","sourceName":"KEDA"}
+{"date":"2026-12-21","domain":"kubernetes","sourceName":"Longhorn"}
+{"date":"2026-12-21","domain":"kubernetes","sourceName":"metrics-server"}
+{"date":"2026-12-21","domain":"kubernetes","sourceName":"Pomerium"}
+{"date":"2026-12-21","domain":"kubernetes","sourceName":"Istio"}
+{"date":"2026-12-21","domain":"kubernetes","sourceName":"Talos Linux"}
+{"date":"2026-12-21","domain":"devtools","sourceName":"mise"}
+{"date":"2026-12-21","domain":"devtools","sourceName":"Devbox"}
+{"date":"2026-12-21","domain":"devtools","sourceName":"Bun"}
+{"date":"2026-12-21","domain":"devtools","sourceName":"uv"}
+{"date":"2026-12-21","domain":"devtools","sourceName":"Node.js"}
+{"date":"2026-12-21","domain":"devtools","sourceName":"Neovim"}
+{"date":"2026-12-21","domain":"devtools","sourceName":"fzf"}
+{"date":"2026-12-21","domain":"devtools","sourceName":"Yazi"}

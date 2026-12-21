@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude リリースレポート 2026-12-21</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Claude リリースレポート 2026-12-21</h1>
+<article class="report"><h2>今週のリリース</h2>
+<section class="item">
+<h3>Claude Code releases v2.1.347–v2.1.353</h3>
+<p><strong>破壊的変更</strong>: なし。ただし Opus 4.1 は Vertex で廃止済み・Bedrock は 2027年1月8日に廃止予定のため、<code>/model</code> での切り替えが必要。2.1.352 の managed <code>sandbox.enabled: false</code> 不具合（macOS で全サイトがブロックされる回帰）の修正を含むため 2.1.352 利用中は更新推奨。v2.1.350・v2.1.351 はバグ修正と依存更新のみ。<br>MCP サーバーのスキルが GA、MCP サーバーからのイベント購読（Pro/Max/Ultra のオプトイン β）、MCP ツールのパラメータ単位の deny/ask ルール、MCP 認証時のサインインプロンプトなど MCP 連携が大きく前進。<code>/code-review --stack</code>（スタックしたブランチを一括レビュー）、<code>/eval-builder</code>（過去の PR で REVIEW.md の効果を検証）、<code>/desktop</code> と Claude Platform プラグイン、<code>/fast</code> の Google Cloud 対応も追加された。<br>制御面では、auto モードでブロックされた操作を <code>ctrl+x y</code> で常に許可、<code>ctrl+x d</code> でブロック対象を拒否して次へ進む、ホームディレクトリやディスク全体への <code>rm</code> を拒否するチェック、<code>pluginRedirects</code> による組織管理のプラグイン移行などを追加。<code>earlier_results</code> の <code>-p --output-format json</code> 出力や <code>CLAUDE_CODE_WEB_SEARCH_MODEL</code>、<code>OTEL_LOG_TOOL_NAMES</code> は自動化・可観測性の運用に効く。<br>多数の回帰修正（HTTP MCP サーバーのツール欠落、ゲートウェイの 403、<code>/rewind</code> の復元、<code>claude purge</code> の誤削除、長大セッションでのトランスクリプト肥大化など）を含む。サンドボックス・サブエージェント・並行実行・コードレビューを常用する利用者に直接効く内容。</p>
+<p class="links"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.353">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fanthropics%2Fclaude-code%2Freleases%2Ftag%2Fv2.1.353">Google 翻訳で読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>
