@@ -4,11 +4,39 @@
         <title>Kubernetes 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Kubernetes 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Mon, 21 Dec 2026 01:04:40 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 03:14:27 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Kubernetes 日次レポート 2026-12-22]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-22.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-22.html</guid>
+            <pubDate>Tue, 22 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 4 本</h2>
+<section class="item">
+<h3>Kubernetes v1.38: kubectl のユーザー設定（kuberc）が安定版に</h3>
+<p>kubectl のユーザー設定を担う kuberc が v1.38 で安定版（stable）になった。kubectl は後方互換性を重視してきたため、利用者ごとの好みや既定値をどう切り出すかは長く課題だった。日々の kubectl 運用の設定をバージョン間で揃えたい人や、クラスタ運用の標準化を進めているチームは押さえておきたい。</p>
+<p class="links"><a href="https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fkubernetes.io%2Fblog%2F2026%2F12%2F21%2Fkubernetes-v1-38-kubectl-kuberc-stable%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>AI エージェントを 1 Pod に閉じ込めない: Kubernetes 上の Agent Substrate</h3>
+<p>自律的な AI エージェントは、ステートレスなマイクロサービスとも長命なデータベースとも振る舞いが異なり、従来の「1 Pod 1 エージェント」では扱いにくい。CNCF の記事が、Kubernetes 上でエージェントを動かすための Agent Substrate の設計を解説している。AI エージェントをプラットフォームの利用者として迎える「Platform Engineering 2.0」的な関心に直結する内容で、自宅クラスタでエージェント基盤を考える際の設計の参考になる。</p>
+<p class="links"><a href="https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F12%2F21%2Fbeyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Kubernetes CAPZ に CVE-2026-153059 と CVE-2026-153060、公開 PoC あり</h3>
+<p>Cluster API Provider Azure（CAPZ）に関する 2 件の CVE、CVE-2026-153059 と CVE-2026-153060 が公開 PoC 付きで報じられている。公開された PoC がある脆弱性は攻撃の再現ハードルが下がるため、Cluster API 経由で Azure を管理している環境は影響範囲を早急に確認し、修正版への更新を検討したい。詳細な影響条件は原文で確認する必要がある。</p>
+<p class="links"><a href="https://meteoraweb.com/en/news/kubernetes-capz-cve-2026-153059-and-cve-2026-153060-with-public-pocs">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fmeteoraweb.com%2Fen%2Fnews%2Fkubernetes-capz-cve-2026-153059-and-cve-2026-153060-with-public-pocs">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Fluid-Sinapis: Kubernetes で賢くキャッシュを管理するクラウドネイティブな仕組み</h3>
+<p>CNCF の Fluid プロジェクトによる、クラウドネイティブなキャッシュ管理の取り組み「Fluid-Sinapis」の解説記事。リモートストレージのデータをローカルの Kubernetes クラスタにキャッシュし、キャッシュ資源を統一的に管理することでアプリのデータアクセス性能を高める。データ処理や AI ワークロードでストレージアクセスがボトルネックになる場面の設計選択肢として、CNCF プロジェクトの動向とあわせて知っておく価値がある。</p>
+<p class="links"><a href="https://www.cncf.io/blog/2026/12/21/fluid-sinapis-intelligent-cloud-native-cache-management/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F12%2F21%2Ffluid-sinapis-intelligent-cloud-native-cache-management%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Kubernetes 日次レポート 2026-12-21]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-21.html</link>
@@ -691,19 +719,6 @@
 <li><a href="https://x.com/amsy810/status/2122875915621593461">amsy810 のポスト</a></li>
 <li><a href="https://sanposhiho.showcase.cloudnativedays.jp/">リンク先を読む</a></li>
 </ul>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Kubernetes 日次レポート 2026-11-17]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-11-17.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-11-17.html</guid>
-            <pubDate>Tue, 17 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
-<section class="item">
-<h3>kube-proxy の IPVS バックエンド、削除スケジュールが公式ブログで示される</h3>
-<p>ipvs バックエンドは iptables より性能の高い Service 実装を目指した実験で、性能面では目的を果たしたものの、カーネルの IPVS API が Kubernetes の Services API と噛み合わず、Service のエッジケースを最後まで正しく実装できなかった、と公式が総括している。後継として 1.29 で nftables バックエンドが導入され 1.33 で GA になっており、削除までの道筋がここで明示された形だ。kube-proxy のバックエンドに ipvs を選んでいる構成は移行計画の起点になるし、kube-proxy 置き換え型の CNI を使っていても、Service 実装の選択肢が一つ消える影響は押さえておきたい。</p>
-<p class="links"><a href="https://kubernetes.io/blog/2026/11/16/ipvs-removal/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fkubernetes.io%2Fblog%2F2026%2F11%2F16%2Fipvs-removal%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

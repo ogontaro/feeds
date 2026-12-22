@@ -4,11 +4,46 @@
         <title>Claude 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Claude 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Mon, 21 Dec 2026 00:59:06 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 03:08:26 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Claude 日次レポート 2026-12-22]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-22.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-22.html</guid>
+            <pubDate>Tue, 22 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>Claude / Claude Code（2 本）</h2>
+<section class="item">
+<h3>Claude Code v2.1.354 の主要アップデート — Opus 5.6・Sonnet 5.6 の追加と既定モデルの変更</h3>
+<p>Claude Opus 5.6 と Sonnet 5.6 が追加され、多くのプランで既定モデルが切り替わった。5.5 に固定する方法や Amazon Bedrock 東京リージョンの対応状況、変更前後の例付きで紹介される破壊的変更 19 件まで確認できるので、更新前に影響範囲を押さえるのに役立つ。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/20261222-cc-updates-v2-1-354/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code の長い会話を --resume すると、1時間の前と後で費用が約10倍ちがった</h3>
+<p>約14万トークンの会話を再開したときの費用が、10分後は約0.058ドル、70分後は約0.567ドルだったという実測。差の原因は prompt cache の TTL（この環境では1時間）で、切れた長い会話を再開せず短い引き継ぎで新しいセッションを始める判断材料になる。</p>
+<p class="links"><a href="https://zenn.dev/imochuhai/articles/0ccc6b91d1c0d5">記事を読む</a></p>
+</section>
+<h2>新ツール・サブスク（1 本）</h2>
+<section class="item">
+<h3>Excel 編集を Claude Code 自身に監査させる、2ツールのローカル MCP サーバー「formulaguard-mcp」</h3>
+<p>AI やスクリプトが Excel の数式を静かに壊す問題（例: <code>=SUM(C6:C9)</code> が固定値に上書きされる）に対し、ローカルのワークブック差分エンジンを 2 ツールの MCP サーバーに包んで自己監査させる取り組み。Claude Code や Cursor、Codex、Claude Desktop から使える構成で、エージェントにファイル編集を任せるときのガードレールの作り方として参考になる。</p>
+<p class="links"><a href="https://dev.to/jun_yin_6302a0bd8ff9871c1/how-i-wired-a-2-tool-local-mcp-guardrail-so-claude-code-audits-its-own-excel-edits-4lg2">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fjun_yin_6302a0bd8ff9871c1%2Fhow-i-wired-a-2-tool-local-mcp-guardrail-so-claude-code-audits-its-own-excel-edits-4lg2">Google 翻訳で全文を読む</a></p>
+</section>
+<h2>AI 開発トレンド（2 本）</h2>
+<section class="item">
+<h3>Anthropic の社内データが示す、AI エージェントチームによる研究開発の変化</h3>
+<p>2026年10月時点で、Anthropic の最も使われている社内エージェント基盤では約43,000のエージェントが同時に動作し、その約4分の3が10体以上のチームで協働していたという。複数エージェントの並行実行が実際にどの規模で運用され始めているかを掴む材料になる一方、エージェント自身が研究開発をどれだけ加速したかは未解決だとしている点も押さえておきたい。</p>
+<p class="links"><a href="https://dev.to/alifar/anthropic-data-shows-how-ai-agent-teams-changed-its-research-and-development-lcf">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Falifar%2Fanthropic-data-shows-how-ai-agent-teams-changed-its-research-and-development-lcf">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>主要クラウドはすべて MCP サーバーを持つが、エージェント操作の記録方法はそれぞれ違う</h3>
+<p>読み取り専用の MCP サーバーを6か月レビューした記事で、セキュリティチームがエージェントの識別情報・権限範囲・承認・監査ログを重視する理由を整理している。クラウドごとに MCP サーバーの操作ログの残り方が異なるため、エージェントにクラウド操作を任せる際の権限設計と監査の確認に使える。</p>
+<p class="links"><a href="https://thenewstack.io/mcp-server-security-checks/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Fmcp-server-security-checks%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Claude 日次レポート 2026-12-21]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-21.html</link>
@@ -1142,43 +1177,6 @@
 <h3>毎月6,000 AI Agentsを捌くためにキーボードを捨てた話</h3>
 <p>git worktree と orca workspace を組み合わせ、Claude と Codex を中心に月 6,000 セッション規模でエージェントを動かす運用に移行した実践談です。複数エージェントを並行して走らせるとき、作業ディレクトリやセッションをどう分け、人間がどこで介入するかという現実的な設計判断が詰まっています。エージェント前提で開発環境を作り直す際の具体的な出発点になります。</p>
 <p class="links"><a href="https://zenn.dev/andoshin11/articles/ba68b39ef9a8ce">記事を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Claude 日次レポート 2026-11-17]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-17.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-17.html</guid>
-            <pubDate>Tue, 17 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>Claude / Claude Code（3 本）</h2>
-<section class="item">
-<h3>Agent Skills が Linux Foundation 傘下に——手持ちの 27 スキルを仕様で検査したら 6 本が不合格</h3>
-<p>Agent Skills の仕様が Agentic AI Foundation（AAIF）へ寄贈され、SKILL.md の形式が特定ベンダー依存でなくなる方向が固まった。記事は自分の 27 スキルを仕様に照らして検査し、6 本が不合格だったという実測付きで、どこが引っかかりやすいかを示している。Skills を資産として増やしているなら、寄贈後の仕様に合わせた棚卸しの観点として読む価値がある。</p>
-<p class="links"><a href="https://qiita.com/sakutto-panda/items/308bcb354f3527d03b09">記事を読む</a></p>
-</section>
-<section class="item">
-<h3>Claude Code v2.1.326 の主要アップデート - auto mode の allow ルールとサンドボックスの書き込み先の変更</h3>
-<p>auto mode の allow ルールとサンドボックスの書き込み先が変わる、動作に影響する変更を before/after で追える。権限設定やサンドボックス前提でエージェントを回している場合、更新後に許可範囲や書き込み先が意図せず変わり得るので、適用前に一度確認しておきたい。</p>
-<p class="links"><a href="https://dev.classmethod.jp/articles/20261117-cc-updates-v2-1-326/">記事を読む</a></p>
-</section>
-<section class="item">
-<h3>Claude Code の「Code Mode」を実験機能として試した所感</h3>
-<p>ツールを 1 つずつ呼ぶ代わりに JavaScript を書いて複数ツールをプログラムとして操作する Code Mode を、実際に触った範囲で整理している。並列実行や中間出力を読ませない利点が効くユースケースと、既存の Mods・Agent Teams とぶつかって起動しづらい落とし穴、回避用の設定が具体的で、試す前の判断材料になる。</p>
-<ul>
-<li><a href="https://x.com/oikon48/status/2122447935338365368">@oikon48 のポスト</a></li>
-</ul>
-</section>
-<h2>新ツール・サブスク（1 本）</h2>
-<section class="item">
-<h3>JS レンダリング後のページを読める Web fetch を Claude Code / Cursor に与える「webfetch.run」</h3>
-<p>コーディングエージェント内蔵の fetch は静的ページには強くても、JavaScript で描画されるページや cookie バナー、後から書き込まれる検索結果には弱い。webfetch.run はその穴を埋めるホステッド MCP サーバーで、エージェントが「ページが空」と答える場面が多いなら試す価値がある。</p>
-<p class="links"><a href="https://dev.to/kafkaqueueuee/giving-claude-code-and-cursor-a-web-fetch-that-can-read-js-rendered-pages-1lml">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fkafkaqueueuee%2Fgiving-claude-code-and-cursor-a-web-fetch-that-can-read-js-rendered-pages-1lml">Google 翻訳で全文を読む</a></p>
-</section>
-<h2>AI 開発トレンド（1 本）</h2>
-<section class="item">
-<h3>AI に書かせたテストはどれだけ穴を見つけるのか——変異テストで 48 回採点した結果</h3>
-<p>Claude Code・Codex・Gemini CLI が書いたテストを変異テストで採点し、95% 以上を見抜いた一方で、仕様を渡すと点が下がったという結果が興味深い。「テストが通った」をどこまで信じるかの判断材料になり、AI にテストを書かせる際の渡し方を見直すきっかけになる。</p>
-<p class="links"><a href="https://qiita.com/suwa_nobu/items/faf0d787a602cc5ec74c">記事を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

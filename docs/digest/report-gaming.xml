@@ -4,11 +4,39 @@
         <title>ゲーム環境 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>ゲーム環境 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Mon, 21 Dec 2026 01:17:48 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 03:29:24 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[ゲーム環境 日次レポート 2026-12-22]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-22.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-22.html</guid>
+            <pubDate>Tue, 22 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 4 本</h2>
+<section class="item">
+<h3>SteamOS 3.10.3 Beta、Steam Frame の無線検出とスループット・レイテンシを改善</h3>
+<p>SteamOS 3.10 系の Beta チャンネル向けビルド。Arch Linux ベースの更新に加え、Steam Frame の無線地域検出とスループット・レイテンシの改善、サスペンド復帰後の Wi-Fi 接続時間の改善（特定環境）が含まれる。Steam Frame を試す環境や、ベータチャンネルを追っているなら版の位置づけを押さえておきたい。</p>
+<p class="links"><a href="https://store.steampowered.com/news/app/1675200/view/562550611789219396">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fstore.steampowered.com%2Fnews%2Fapp%2F1675200%2Fview%2F562550611789219396">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>SteamOS 3.9.10 安定版、不要な「slow charger」警告と Victrix コントローラーの不具合を修正</h3>
+<p>全ユーザー向けに配信された SteamOS 3.9.10 の安定版リリース。充電制限時や出力に余裕のないアダプター使用時に出ていた不要な「slow charger」警告を複数修正し、3.9.8 で生じた Xbox 向け特定の Victrix コントローラーの不具合や、セキュリティ・安定性の更新も含む。安定版を使っていて充電周りやコントローラーに不満があるなら、更新で解消するか確認する価値がある。</p>
+<p class="links"><a href="https://store.steampowered.com/news/app/1675200/view/562550611789219398">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fstore.steampowered.com%2Fnews%2Fapp%2F1675200%2Fview%2F562550611789219398">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Sunshine v2026.1222.2918 — Web UI の SPA 化とペアリング修正を反映</h3>
+<p>自宅ゲームストリーミングの配信側である Sunshine の正式リリース。Flatpak 版でコマンドの接頭辞を不要にする修正、ペアリング時に重複するクライアント証明書を置き換える修正、Web UI のシングルページアプリケーション化とテスト追加が含まれる。同日 15:09 のビルドと変更履歴の冒頭が同じため、新しいこちらの1本にまとめた。配信ホストを Flatpak で運用していたり、ペアリングが安定しない環境なら更新の判断に直結する。</p>
+<p class="links"><a href="https://github.com/SunshineStream/Sunshine/releases/tag/v2026.1222.2918">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FSunshineStream%2FSunshine%2Freleases%2Ftag%2Fv2026.1222.2918">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Steam Frame 向け Quest エミュレーター Venture、Meta サインインの不具合を修正</h3>
+<p>Steam Frame 上で Quest 向けタイトルを動かすためのエミュレーター「Venture」で、Meta アカウントのサインインに関する不具合が修正されたと報じられている。Steam Frame で Quest ライブラリを扱う構成を考えている場合、サインイン周りが通るかどうかは前提条件になるため、修正内容を確認しておきたい。</p>
+<p class="links"><a href="https://space4games.com/en/virtual-reality-en/steam-frame-venture-quest-emulator-meta-sign-in-fix/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fspace4games.com%2Fen%2Fvirtual-reality-en%2Fsteam-frame-venture-quest-emulator-meta-sign-in-fix%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[ゲーム環境 日次レポート 2026-12-21]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-21.html</link>
@@ -544,19 +572,6 @@
 <h3>Sunshine v2026.1117.42813 — Flatpak のコマンド接頭辞が不要に</h3>
 <p>ゲームストリーミングの配信側である Sunshine の新しいビルドが公開された。Flatpak 版でコマンドに接頭辞を付ける必要がなくなったほか、Web UI のシングルページアプリケーション化や、ペアリング時に重複したクライアント証明書を置き換える修正が含まれる。自宅の配信ホストを Flatpak で運用しているなら、更新の判断に直結する。</p>
 <p class="links"><a href="https://github.com/SunshineStream/Sunshine/releases/tag/v2026.1117.42813">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FSunshineStream%2FSunshine%2Freleases%2Ftag%2Fv2026.1117.42813">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[ゲーム環境 日次レポート 2026-11-17]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-17.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-17.html</guid>
-            <pubDate>Tue, 17 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
-<section class="item">
-<h3>SteamOS 3.10.1 Preview が Steam Deck の Preview チャンネルに配信</h3>
-<p>SteamOS 3.10 系の Preview ビルドが Steam Deck 向けに配信された。設定 &gt; システム &gt; システムアップデートチャンネルで Preview を選ぶと受け取れるが、検証中の機能を含む初期ビルドで、予期しない不具合や安定性の問題が起こり得るため、問題があれば SteamOS の Issue トラッカーへの報告が求められている。安定版 3.9 からの変更点がこのノートにすべて載るわけではないので、3.10 系への移行を考えているなら一次情報として目を通しておきたい。</p>
-<p class="links"><a href="https://store.steampowered.com/news/app/1675200/view/687522235410285838">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fstore.steampowered.com%2Fnews%2Fapp%2F1675200%2Fview%2F687522235410285838">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

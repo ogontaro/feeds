@@ -4,11 +4,19 @@
         <title>ガジェット 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>ガジェット 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Mon, 21 Dec 2026 01:10:44 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 03:21:53 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[ガジェット 日次レポート 2026-12-22]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-12-22.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/gadget/2026-12-22.html</guid>
+            <pubDate>Tue, 22 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<p>本日の対象記事はありませんでした</p>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[ガジェット 日次レポート 2026-12-21]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-12-21.html</link>
@@ -360,14 +368,6 @@
 <p>Reality Labs がウェアラブルと AI に軸足を移したとされる中でも、Quest 向けの外部ゲーム投資を止めていないことを示す数字。VR グラス発売を控えたタイミングの予算コミットは、発売後のコンテンツ供給と開発者支援の勢いを読む材料になる。</p>
 <p class="links"><a href="https://roadtovr.com/meta-commits-120m-vr-glasses-games/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Froadtovr.com%2Fmeta-commits-120m-vr-glasses-games%2F">Google 翻訳で全文を読む</a></p>
 </section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[ガジェット 日次レポート 2026-11-17]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-11-17.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/gadget/2026-11-17.html</guid>
-            <pubDate>Tue, 17 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p>本日の対象記事はありませんでした</p>
 ]]></content:encoded>
         </item>
     </channel>
