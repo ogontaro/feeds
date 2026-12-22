@@ -4,11 +4,53 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Tue, 22 Dec 2026 02:43:50 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 10:26:23 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[監視] TOTOLINK X6000R の cloudupdate_check に OS コマンドインジェクション]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-156603.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-156603.html#2026-12-22T10:26:23.703Z</guid>
+            <pubDate>Tue, 22 Dec 2026 10:26:23 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>TOTOLINK X6000R の cloudupdate_check に OS コマンドインジェクション</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.3 の Critical だが、CISA KEV には未追加で EPSS も不明。ネットワーク機器の Critical で、悪用確認はまだ無いため監視。自宅インフラで該当モデルを使っているかは不明。</p>
+<p>TOTOLINK X6000R 9.4.0cu.1360_B20241207 の /usr/sbin/cloudupdate_check に OS コマンドインジェクションの脆弱性がある。リモートから攻撃が可能で、エクスプロイトは公開済みとされている。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> TOTOLINK X6000R を使用している場合は、ベンダーのアドバイザリで修正版を確認する。修正版が出るまでは管理画面を外部に公開しない。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156603">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] TOTOLINK A3700R の Web 管理画面にバックドアを仕込まれる脆弱性]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-156605.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-156605.html#2026-12-22T10:26:23.703Z</guid>
+            <pubDate>Tue, 22 Dec 2026 10:26:23 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>TOTOLINK A3700R の Web 管理画面にバックドアを仕込まれる脆弱性</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.3 の Critical だが、CISA KEV には未追加で EPSS も不明。ネットワーク機器の Critical で、悪用確認はまだ無いため監視。自宅インフラで該当モデルを使っているかは不明。</p>
+<p>TOTOLINK A3700R 9.1.2u.6322_20220609 の /cgi-bin/cstecgi.cgi に、Web 管理画面を通じたバックドアに関わる脆弱性がある。リモートから攻撃が可能で、エクスプロイトは公開済みとされている。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> TOTOLINK A3700R を使用している場合は、ベンダーのアドバイザリで修正版を確認する。修正版が出るまでは Web 管理画面を外部に公開しない。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156605">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] D-Link DIR-882 の TR-069 クライアントにスタックベースのバッファオーバーフロー]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-156833.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-156833.html#2026-12-22T10:26:23.703Z</guid>
+            <pubDate>Tue, 22 Dec 2026 10:26:23 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>D-Link DIR-882 の TR-069 クライアントにスタックベースのバッファオーバーフロー</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.3 の Critical だが、CISA KEV には未追加で EPSS も不明。ネットワーク機器の広く使われる製品の Critical で、悪用確認はまだ無いため監視。自宅インフラで該当モデルを使っているかは不明。</p>
+<p>D-Link DIR-882 4.0.1 の /sbin/tr069 にある stun_udp_conn_req_handle に、スタックベースのバッファオーバーフローの脆弱性がある。リモートから攻撃が可能で、公開されたエクスプロイトが存在するとされている。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> D-Link DIR-882 を使用している場合は、ベンダーのアドバイザリで修正版を確認する。修正版が出るまでは TR-069 関連の管理機能を外部に露出させない。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156833">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[監視] Google Chrome (macOS) の Tint に境界外書き込みの脆弱性]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141825.html</link>
@@ -804,48 +846,6 @@
 <p>Argo CD に認証の不備があり、未認証の攻撃者が /api/v1/settings エンドポイントを通じて設定へアクセスできる。通常は隠される設定のうち passwordPattern の設定が応答で露出する。</p>
 <p><strong>自宅インフラへの該当:</strong> Argo CD<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版・緩和策を確認し、影響バージョンか確認のうえ適用する。</p>
 <p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-37152">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Adobe Experience Manager の SSRF で低権限攻撃者がサーバー内部へ不正アクセスする]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2025-54249.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2025-54249.html#2026-12-17T00:19:37.034Z</guid>
-            <pubDate>Thu, 17 Dec 2026 00:19:37 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Adobe Experience Manager の SSRF で低権限攻撃者がサーバー内部へ不正アクセスする</h3>
-<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-16 追加済みで実際の悪用が確認されている。EPSS 0.022。自宅インフラの構成には含まれない製品だが、KEV 追加済みのため通知する。</p>
-<p>Adobe Experience Manager にサーバーサイドリクエストフォージェリ（SSRF）の脆弱性がある。低権限の攻撃者がサーバー側のリクエストを操作し、セキュリティ制御をバイパスして不正な読み取りアクセスを得られる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版・緩和策を確認し、影響バージョンか確認のうえ適用する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-54249">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Apple OS の GPU ドライバ脆弱性でアプリからカーネルメモリが漏えいする]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2022-32793.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2022-32793.html#2026-12-17T00:19:37.034Z</guid>
-            <pubDate>Thu, 17 Dec 2026 00:19:37 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Apple OS の GPU ドライバ脆弱性でアプリからカーネルメモリが漏えいする</h3>
-<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-16 追加済みで実際の悪用が確認されている。EPSS 0.012。自宅インフラの構成には含まれない製品だが、KEV 追加済みのため通知する。</p>
-<p>Apple の iOS、iPadOS、macOS、tvOS、watchOS の GPU Drivers コンポーネントに領域外書き込みの脆弱性がある。アプリケーションからカーネルメモリを漏えいさせられる可能性がある。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版・緩和策を確認し、影響バージョンか確認のうえ適用する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2022-32793">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Apple OS の IOSurfaceAccelerator 脆弱性で悪意あるアプリがカーネル権限で任意コード実行]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2022-26771.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2022-26771.html#2026-12-17T00:19:37.034Z</guid>
-            <pubDate>Thu, 17 Dec 2026 00:19:37 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Apple OS の IOSurfaceAccelerator 脆弱性で悪意あるアプリがカーネル権限で任意コード実行</h3>
-<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-16 追加済みで実際の悪用が確認されている。EPSS 0.011。自宅インフラの構成には含まれない製品だが、KEV 追加済みのため通知する。</p>
-<p>Apple の iOS、iPadOS、watchOS、tvOS の IOSurfaceAccelerator コンポーネントにメモリ破壊の脆弱性がある。悪意あるアプリケーションがカーネル権限で任意のコードを実行できる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版・緩和策を確認し、影響バージョンか確認のうえ適用する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2022-26771">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>
