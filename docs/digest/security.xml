@@ -4,11 +4,39 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Tue, 22 Dec 2026 10:26:23 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 19:27:05 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[今週中] ServiceNow AI Platform の unsafe reflection により未認証で任意コード実行される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-138442.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-138442.html#2026-12-22T19:27:05.501Z</guid>
+            <pubDate>Tue, 22 Dec 2026 19:27:05 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>ServiceNow AI Platform の unsafe reflection により未認証で任意コード実行される</h3>
+<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-12-22 追加され、実際の悪用が確認されている。EPSS 0.016。ServiceNow は自宅インフラの構成には該当しないが、KEV 追加項目のため通知する。</p>
+<p>ServiceNow AI Platform で、外部から制御可能な入力をクラスやコードの選択に使う unsafe reflection の脆弱性がある。未認証のリモート攻撃者がスクリプトサンドボックスの制限を回避し、影響を受けるインスタンス上で任意のコードを実行できる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、ベンダー指示に従って緩和策を適用する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138442">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[今週中] Apple iOS/iPadOS の MobileBackup に SQL インジェクション、バックアップ処理で任意コード実行される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-145459.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-145459.html#2026-12-22T19:27:05.501Z</guid>
+            <pubDate>Tue, 22 Dec 2026 19:27:05 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Apple iOS/iPadOS の MobileBackup に SQL インジェクション、バックアップ処理で任意コード実行される</h3>
+<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-12-22 追加され、実際の悪用が確認されている。EPSS 0.004。OS 製品として広く使われているが自宅インフラの構成には該当しないため、KEV 追加項目として通知する。</p>
+<p>Apple iOS および iPadOS の MobileBackup に SQL インジェクションの脆弱性がある。細工された SQLite データベースをバックアップ処理させると、任意のコードが実行される可能性がある。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、iOS/iPadOS を更新する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145459">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[監視] TOTOLINK X6000R の cloudupdate_check に OS コマンドインジェクション]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-156603.html</link>
@@ -818,34 +846,6 @@
 <p>Fortinet FortiWeb の GUI にパストラバーサルの脆弱性がある。未認証のリモート攻撃者が認証をバイパスし、管理者としてリクエストを実行できる。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版・緩和策を確認し、影響バージョンか確認のうえ適用する。</p>
 <p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-142383">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Apache HTTP Server の mod_rewrite で URL から直接到達できないスクリプトを実行される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2024-38474.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2024-38474.html#2026-12-17T00:19:37.034Z</guid>
-            <pubDate>Thu, 17 Dec 2026 00:19:37 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Apache HTTP Server の mod_rewrite で URL から直接到達できないスクリプトを実行される</h3>
-<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-16 追加済みで実際の悪用が確認されている。EPSS 0.025。自宅インフラの構成には含まれない製品だが、KEV 追加済みのため通知する。</p>
-<p>Apache HTTP Server の mod_rewrite に出力のエンコーディング・エスケープの不備がある。攻撃者はサーバー設定で許可されているが URL から直接は到達できないディレクトリのスクリプトを実行したり、CGI として実行するつもりのスクリプトのソースを漏えいさせたりできる。悪用可否はサーバーのリライトルールと設定に依存する。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版・緩和策を確認し、影響バージョンか確認のうえ適用する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-38474">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[即時対応] Argo CD の認証不備で未認証の攻撃者が設定情報を取得できる]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2024-37152.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2024-37152.html#2026-12-17T00:19:37.034Z</guid>
-            <pubDate>Thu, 17 Dec 2026 00:19:37 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Argo CD の認証不備で未認証の攻撃者が設定情報を取得できる</h3>
-<p><strong>緊急度: 即時対応</strong> — CISA KEV に 2026-12-16 追加済みで実際の悪用が確認されている。EPSS 0.023。Argo CD は自宅クラスタで稼働している。</p>
-<p>Argo CD に認証の不備があり、未認証の攻撃者が /api/v1/settings エンドポイントを通じて設定へアクセスできる。通常は隠される設定のうち passwordPattern の設定が応答で露出する。</p>
-<p><strong>自宅インフラへの該当:</strong> Argo CD<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版・緩和策を確認し、影響バージョンか確認のうえ適用する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-37152">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>
