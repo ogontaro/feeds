@@ -2686,3 +2686,33 @@
 {"date":"2026-12-21T21:09:30.825Z","id":"CVE-2026-154683","kev":false,"reported":false}
 {"date":"2026-12-21T21:09:30.825Z","id":"CVE-2026-154684","kev":false,"reported":false}
 {"date":"2026-12-21T21:09:30.825Z","id":"CVE-2026-154392","kev":false,"reported":false}
+{"date":"2026-12-22T02:43:50.582Z","id":"CVE-2026-141825","kev":false,"reported":true,"title":"Google Chrome (macOS) の Tint に境界外書き込みの脆弱性","urgency":"watch"}
+{"date":"2026-12-22T02:43:50.582Z","id":"CVE-2026-141908","kev":false,"reported":true,"title":"Google Chrome の FedCM に use-after-free の脆弱性","urgency":"watch"}
+{"date":"2026-12-22T02:43:50.582Z","id":"CVE-2026-148045","kev":false,"reported":true,"title":"Google Chrome (Android) の Dawn にバッファオーバーフローの脆弱性","urgency":"watch"}
+{"date":"2026-12-22T02:43:50.582Z","id":"CVE-2026-141755","kev":false,"reported":true,"title":"Google Chrome (Android) の ANGLE に型混同の脆弱性","urgency":"watch"}
+{"date":"2026-12-22T02:43:50.582Z","id":"CVE-2026-141887","kev":false,"reported":true,"title":"Google Chrome (Android) の ANGLE に状態検証不備の脆弱性","urgency":"watch"}
+{"date":"2026-12-22T02:43:50.582Z","id":"CVE-2026-141753","kev":false,"reported":true,"title":"Google Chrome (Android) の Dawn に境界外書き込みの脆弱性","urgency":"watch"}
+{"date":"2026-12-22T02:43:50.582Z","id":"CVE-2026-92292","kev":false,"reported":false}
+{"date":"2026-12-22T02:43:50.582Z","id":"CVE-2026-141898","kev":false,"reported":true,"title":"Google Chrome の FileSystem に use-after-free の脆弱性","urgency":"watch"}
+{"date":"2026-12-22T02:43:50.582Z","id":"CVE-2026-141844","kev":false,"reported":true,"title":"Google Chrome (Android) の QUIC に use-after-free の脆弱性","urgency":"watch"}
+{"date":"2026-12-22T02:43:50.582Z","id":"CVE-2026-141874","kev":false,"reported":true,"title":"Google Chrome (Windows) の Views に use-after-free の脆弱性","urgency":"watch"}
+{"date":"2026-12-22T02:43:50.582Z","id":"CVE-2026-141889","kev":false,"reported":true,"title":"Google Chrome の Plugins に use-after-free の脆弱性","urgency":"watch"}
+{"date":"2026-12-22T02:43:50.582Z","id":"CVE-2026-141823","kev":false,"reported":true,"title":"Google Chrome の Accessibility に use-after-free の脆弱性","urgency":"watch"}
+{"date":"2026-12-22T02:43:50.582Z","id":"CVE-2026-141841","kev":false,"reported":true,"title":"Google Chrome (Android) の ANGLE に境界外書き込みの脆弱性","urgency":"watch"}
+{"date":"2026-12-22T02:43:50.582Z","id":"CVE-2026-87751","kev":false,"reported":false}
+{"date":"2026-12-22T02:43:50.582Z","id":"CVE-2026-86704","kev":false,"reported":false}
+{"date":"2026-12-22T02:43:50.582Z","id":"CVE-2026-152738","kev":false,"reported":false}
+{"date":"2026-12-22T02:43:50.582Z","id":"CVE-2026-156925","kev":false,"reported":false}
+{"date":"2026-12-22T02:43:50.582Z","id":"CVE-2026-156935","kev":false,"reported":false}
+{"date":"2026-12-22T02:43:50.582Z","id":"CVE-2026-156964","kev":false,"reported":false}
+{"date":"2026-12-22T02:43:50.582Z","id":"CVE-2026-156587","kev":false,"reported":false}
+{"date":"2026-12-22T02:43:50.582Z","id":"CVE-2026-156588","kev":false,"reported":false}
+{"date":"2026-12-22T02:43:50.582Z","id":"CVE-2026-156589","kev":false,"reported":false}
+{"date":"2026-12-22T02:43:50.582Z","id":"CVE-2026-156590","kev":false,"reported":false}
+{"date":"2026-12-22T02:43:50.582Z","id":"CVE-2026-156581","kev":false,"reported":false}
+{"date":"2026-12-22T02:43:50.582Z","id":"CVE-2026-156584","kev":false,"reported":false}
+{"date":"2026-12-22T02:43:50.582Z","id":"CVE-2026-156586","kev":false,"reported":false}
+{"date":"2026-12-22T02:43:50.582Z","id":"CVE-2026-156591","kev":false,"reported":false}
+{"date":"2026-12-22T02:43:50.582Z","id":"CVE-2026-156583","kev":false,"reported":false}
+{"date":"2026-12-22T02:43:50.582Z","id":"CVE-2026-70625","kev":false,"reported":false}
+{"date":"2026-12-22T02:43:50.582Z","id":"CVE-2026-85269","kev":false,"reported":false}
