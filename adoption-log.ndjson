@@ -1250,3 +1250,17 @@
 {"date":"2026-12-22","domain":"gaming","sourceName":"Sunshine releases"}
 {"date":"2026-12-22","domain":"gaming","sourceName":"Steam Deck news (SteamOS)"}
 {"date":"2026-12-22","domain":"gaming","sourceName":"Google News — Steam Frame"}
+{"date":"2026-12-23","domain":"claude","sourceName":"DEV Community — Claude"}
+{"date":"2026-12-23","domain":"claude","sourceName":"Zenn — Claude"}
+{"date":"2026-12-23","domain":"kubernetes","sourceName":"Kubernetes Blog"}
+{"date":"2026-12-23","domain":"kubernetes","sourceName":"Google News — Kubernetes"}
+{"date":"2026-12-23","domain":"kubernetes","sourceName":"CNCF Blog"}
+{"date":"2026-12-23","domain":"aws","sourceName":"AWS Machine Learning Blog"}
+{"date":"2026-12-23","domain":"aws","sourceName":"AWS AI Blog"}
+{"date":"2026-12-23","domain":"aws","sourceName":"Amazon EKS Document History"}
+{"date":"2026-12-23","domain":"aws","sourceName":"Amazon EKS | DevelopersIO"}
+{"date":"2026-12-23","domain":"aws","sourceName":"Amazon Bedrock | DevelopersIO"}
+{"date":"2026-12-23","domain":"gadget","sourceName":"Road to VR"}
+{"date":"2026-12-23","domain":"gaming","sourceName":"Google News — Steam Frame"}
+{"date":"2026-12-23","domain":"gaming","sourceName":"SteamDeckHQ"}
+{"date":"2026-12-23","domain":"gaming","sourceName":"GamingOnLinux"}

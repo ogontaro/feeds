@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AWS 日次レポート 2026-12-23</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>AWS 日次レポート 2026-12-23</h1>
+<article class="report"><h2>今日の 5 本</h2>
+<section class="item">
+<h3>Amazon Bedrock で提供開始された Claude Opus 5.6 と Sonnet 5.6 を試してみた</h3>
+<p>Bedrock で新しい Claude モデルが使えるようになった際の実測レビュー。Converse API と InvokeModel API での呼び出しや、Opus 5.6 でデータ保持モードを <code>aws_review</code> にする必要がある点まで書かれており、モデル更新時にそのまま踏む落とし穴が分かる。Claude を API から使う構成の検証として読む価値がある。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/claude-opus-5-6-sonnet-5-6-bedrock/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Zuora、本番トレースだけでエージェントを改善 — Bedrock AgentCore と SageMaker AI の強化学習で P2 検知率を 45.3% → 93.3% に</h3>
+<p>本番のトレースをそのまま AgentCore optimization と SageMaker AI のマルチターン強化学習に回し、人手ラベルなしで Qwen3.6-27B のオープンウェイトモデルへ移行して精度を上げた実装事例。運用中のエージェントを評価データの整備なしで改善するループの現実的な作り方が分かり、エージェント運用のコストと精度のどちらにも効く。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fzuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>AWS サポートが取得できる Amazon EKS クラスタのメタデータを整理したドキュメント</h3>
+<p>EKS のサポートケースを開いた際に AWS サポートが読める Kubernetes オブジェクトのメタデータと、その範囲・制限が明文化された。障害対応で何を共有してよいかを事前に把握でき、EKS を Terraform で運用する際のサポート連携の設計に役立つ。</p>
+<p class="links"><a href="https://docs.aws.amazon.com/eks/latest/userguide/support-metadata-access.html">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdocs.aws.amazon.com%2Feks%2Flatest%2Fuserguide%2Fsupport-metadata-access.html">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>GPT-2 XL の学習に必要な GPU メモリを式で見積もり、EKS の A10G 2枚（ZeRO-1）で答え合わせ</h3>
+<p>GPU メモリの見積もり式を立て、EKS 上の A10G 2枚構成で実測してずれを確認している。勾配蓄積の設定では単純な足し算の式の方が正しかったという結論は、EKS 上で学習ジョブのインスタンスサイズを決める際の見積もりの精度に直結する。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/gpt2-xl-gpu-memory-estimate-eks-zero1/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>コーディングエージェントから Amazon Bedrock AgentCore の Dogwood ポリシーを作成する</h3>
+<p>自然言語のポリシー規則を、コーディングエージェント内で検証済みの Dogwood ポリシーに変換する skill の解説。ルールの文言が生成されるポリシーをどう変えるかまで示されており、エージェントに与える権限境界をコードとして管理する際の具体的な手段になる。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fauthor-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore%2F">Google 翻訳で全文を読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

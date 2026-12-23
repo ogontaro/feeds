@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kubernetes 日次レポート 2026-12-23</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Kubernetes 日次レポート 2026-12-23</h1>
+<article class="report"><h2>今日の 5 本</h2>
+<section class="item">
+<h3>Kubernetes v1.38: OCI レジストリからの seccomp プロファイル（アルファ）</h3>
+<p>seccomp プロファイルをコンテナイメージと同じように OCI レジストリから取得できるアルファ機能。取得したプロファイルはノード側のベースプロファイルとマージされ、ワークロードをより厳しく制限できる。プロファイルの配布・更新をレジストリ経由に寄せられるため、ノードの権限境界やマルチテナント設計を見直す材料になる。</p>
+<p class="links"><a href="https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fkubernetes.io%2Fblog%2F2026%2F12%2F22%2Fkubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>runc、コンテナがホストのファイルを読み書きできるボリューム競合を修正</h3>
+<p>コンテナランタイム runc が、ボリューム周りの競合状態によってコンテナからホストのファイルを読み書きできてしまう問題を修正した。ノード上の全コンテナの隔離に関わるため、稼働中クラスタのランタイム更新を判断する材料になる。影響範囲や対象バージョンは原文で確認したい。</p>
+<p class="links"><a href="https://buttondown.com/thedailyreconcile/archive/the-daily-reconcile-tuesday-december-22-runc-fixes/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fbuttondown.com%2Fthedailyreconcile%2Farchive%2Fthe-daily-reconcile-tuesday-december-22-runc-fixes%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Red Hat OpenShift AI の脆弱性でクラスター管理者権限への昇格が可能に（CVE-2026-11599、CVE-2026-134857）</h3>
+<p>OpenShift AI に、クラスター管理者権限へ昇格できる脆弱性が 2 件報告されている。Kubernetes 上で AI/ML ワークロードを共有する環境では権限境界が崩れうるため、対象バージョンとアップグレード要否を早急に確認したい。</p>
+<p class="links"><a href="https://www.rescana.com/post/red-hat-openshift-ai-cve-2026-11599-cve-2026-134857-cluster-admin-escalation-upgrade-now">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.rescana.com%2Fpost%2Fred-hat-openshift-ai-cve-2026-11599-cve-2026-134857-cluster-admin-escalation-upgrade-now">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>KubeCon NA 2026 振り返り: マルチクラスター GPU スケジューリングの潮流（発表資料）</h3>
+<p>Kubernetes Meetup Tokyo #75 で共有された、KubeCon NA 2026 のマルチクラスター GPU スケジューリングに関する発表資料。GPU を複数クラスターでどう割り当てるかはスケーリングとコスト最適化に直結する論点で、最新の潮流を短時間で把握できる。</p>
+<ul>
+<li><a href="https://x.com/amsy810/status/2135373998188073181">@amsy810 のポスト</a></li>
+<li><a href="https://speakerdeck.com/everpeace/kubernetes-meetup-tokyo-75-kubecon-na-2026-recap">リンク先を読む</a></li>
+</ul>
+</section>
+<section class="item">
+<h3>KubeCon + CloudNativeCon North America 2026: オブザーバビリティの現地メモ</h3>
+<p>KubeCon + CloudNativeCon North America 2026 のオブザーバビリティに関する参加記録。CNCF コミュニティが今どこに関心を寄せているかを俯瞰でき、自宅クラスタの可観測性スタックを見直す際の参考になる。</p>
+<p class="links"><a href="https://www.cncf.io/blog/2026/12/22/kubecon-cloudnativecon-north-america-2026-observability-notes-from-a-13000-kilometer-journey-to-salt-lake-city/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F12%2F22%2Fkubecon-cloudnativecon-north-america-2026-observability-notes-from-a-13000-kilometer-journey-to-salt-lake-city%2F">Google 翻訳で全文を読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

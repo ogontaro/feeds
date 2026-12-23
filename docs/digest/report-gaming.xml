@@ -4,11 +4,39 @@
         <title>ゲーム環境 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>ゲーム環境 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Tue, 22 Dec 2026 03:29:24 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 02:21:20 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[ゲーム環境 日次レポート 2026-12-23]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-23.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-23.html</guid>
+            <pubDate>Wed, 23 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 4 本</h2>
+<section class="item">
+<h3>Steam Frame の「RAM 危機」を解説する動画</h3>
+<p>Steam Frame を巡る RAM 事情（RAM crisis）について解説する Yahoo Tech の動画。概要欄には詳細がないため内容は動画で確認する必要があるが、Steam Frame の仕様・価格・発売時期を追っている読者にとって、メモリを巡る状況は購入判断に直結する話題になる。</p>
+<p class="links"><a href="https://tech.yahoo.com/videos/steam-frame-ram-crisis-know-180000464.html">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Ftech.yahoo.com%2Fvideos%2Fsteam-frame-ram-crisis-know-180000464.html">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>SteamOS 3.10.3 がベータ版に到達、次のメジャー更新が近づく</h3>
+<p>SteamOS 3.10.3 がベータブランチに投入され、次のメジャー SteamOS アップデートが近いことが見えてきた。SteamOS を常用している読者は、ベータ時点での変更点を確認し、安定版への更新を待つ判断材料にできる。</p>
+<p class="links"><a href="https://steamdeckhq.com/news/steamos-3-10-3-heads-to-beta/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fsteamdeckhq.com%2Fnews%2Fsteamos-3-10-3-heads-to-beta%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Lossless Scaling のフレーム生成 4.0 が lsfg-vk の大型アップデートで Linux に登場</h3>
+<p>Windows 向けの Lossless Scaling 4.0 のフレーム生成機能が、lsfg-vk の更新で Linux に持ち込まれた。Steam Deck や Linux デスクトップでフレーム生成を組み合わせたい読者は、対応モデルとアップデート内容を確認しておく価値がある。</p>
+<p class="links"><a href="https://www.gamingonlinux.com/2026/12/lossless-scaling-frame-generation-4-0-arrives-on-linux-with-a-big-upgrade-to-lsfg-vk/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.gamingonlinux.com%2F2026%2F12%2Flossless-scaling-frame-generation-4-0-arrives-on-linux-with-a-big-upgrade-to-lsfg-vk%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Mesa 26.3.3 が公開、「これまでで最大級の安定版リリース」に</h3>
+<p>Linux のグラフィックスドライバ Mesa の安定版 26.3.3 がリリースされ、多数のバグ修正を含む「これまでで最大級の安定版リリース」とされている。SteamOS や Linux でのゲーム環境の土台になるため、年末の更新として適用前に内容を確認しておきたい。</p>
+<p class="links"><a href="https://www.gamingonlinux.com/2026/12/mesa-26-3-3-linux-graphics-drivers-out-now-as-possibly-the-largest-mesa-stable-release-ever/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.gamingonlinux.com%2F2026%2F12%2Fmesa-26-3-3-linux-graphics-drivers-out-now-as-possibly-the-largest-mesa-stable-release-ever%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[ゲーム環境 日次レポート 2026-12-22]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-22.html</link>
@@ -554,24 +582,6 @@
 <h3>Framework のワイヤレスタッチパッドキーボードが予約開始、2027 年発売予定</h3>
 <p>リビングで PC を操作するためのワイヤレスタッチパッド付きキーボードで、2027 年発売に向けて予約が始まりました。Steam Machine のような据え置き型のリビングゲーム環境を組むとき、手元の入力手段として候補に入れておける製品です。</p>
 <p class="links"><a href="https://www.gamingonlinux.com/2026/11/pre-orders-now-open-for-the-framework-wireless-touchpad-keyboard/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https://www.gamingonlinux.com/2026/11/pre-orders-now-open-for-the-framework-wireless-touchpad-keyboard/">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[ゲーム環境 日次レポート 2026-11-18]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-18.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-18.html</guid>
-            <pubDate>Wed, 18 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 2 本</h2>
-<section class="item">
-<h3>SteamOS 3.10.1 Preview、外部ディスプレイが使えなくなる不具合を修正</h3>
-<p>3.10.0 Preview の直後に、外部ディスプレイが使用不能になる問題を修正する 3.10.1 Preview が配信された。ドック経由で外部モニターをつなぐ構成なら、この修正が入ったビルドへ上げておきたい。Preview チャンネルを追う際に、どこまで不具合修正が回っているかの判断材料にもなる。</p>
-<p class="links"><a href="https://steamdeckhq.com/news/steamos-3-10-1-preview-fixes-display-issues/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fsteamdeckhq.com%2Fnews%2Fsteamos-3-10-1-preview-fixes-display-issues%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Sunshine v2026.1117.42813 — Flatpak のコマンド接頭辞が不要に</h3>
-<p>ゲームストリーミングの配信側である Sunshine の新しいビルドが公開された。Flatpak 版でコマンドに接頭辞を付ける必要がなくなったほか、Web UI のシングルページアプリケーション化や、ペアリング時に重複したクライアント証明書を置き換える修正が含まれる。自宅の配信ホストを Flatpak で運用しているなら、更新の判断に直結する。</p>
-<p class="links"><a href="https://github.com/SunshineStream/Sunshine/releases/tag/v2026.1117.42813">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FSunshineStream%2FSunshine%2Freleases%2Ftag%2Fv2026.1117.42813">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

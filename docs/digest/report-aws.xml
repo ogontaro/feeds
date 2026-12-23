@@ -4,11 +4,44 @@
         <title>AWS 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>AWS 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Tue, 22 Dec 2026 03:19:36 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 02:11:56 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[AWS 日次レポート 2026-12-23]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-23.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-23.html</guid>
+            <pubDate>Wed, 23 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 5 本</h2>
+<section class="item">
+<h3>Amazon Bedrock で提供開始された Claude Opus 5.6 と Sonnet 5.6 を試してみた</h3>
+<p>Bedrock で新しい Claude モデルが使えるようになった際の実測レビュー。Converse API と InvokeModel API での呼び出しや、Opus 5.6 でデータ保持モードを <code>aws_review</code> にする必要がある点まで書かれており、モデル更新時にそのまま踏む落とし穴が分かる。Claude を API から使う構成の検証として読む価値がある。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/claude-opus-5-6-sonnet-5-6-bedrock/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Zuora、本番トレースだけでエージェントを改善 — Bedrock AgentCore と SageMaker AI の強化学習で P2 検知率を 45.3% → 93.3% に</h3>
+<p>本番のトレースをそのまま AgentCore optimization と SageMaker AI のマルチターン強化学習に回し、人手ラベルなしで Qwen3.6-27B のオープンウェイトモデルへ移行して精度を上げた実装事例。運用中のエージェントを評価データの整備なしで改善するループの現実的な作り方が分かり、エージェント運用のコストと精度のどちらにも効く。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fzuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>AWS サポートが取得できる Amazon EKS クラスタのメタデータを整理したドキュメント</h3>
+<p>EKS のサポートケースを開いた際に AWS サポートが読める Kubernetes オブジェクトのメタデータと、その範囲・制限が明文化された。障害対応で何を共有してよいかを事前に把握でき、EKS を Terraform で運用する際のサポート連携の設計に役立つ。</p>
+<p class="links"><a href="https://docs.aws.amazon.com/eks/latest/userguide/support-metadata-access.html">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdocs.aws.amazon.com%2Feks%2Flatest%2Fuserguide%2Fsupport-metadata-access.html">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>GPT-2 XL の学習に必要な GPU メモリを式で見積もり、EKS の A10G 2枚（ZeRO-1）で答え合わせ</h3>
+<p>GPU メモリの見積もり式を立て、EKS 上の A10G 2枚構成で実測してずれを確認している。勾配蓄積の設定では単純な足し算の式の方が正しかったという結論は、EKS 上で学習ジョブのインスタンスサイズを決める際の見積もりの精度に直結する。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/gpt2-xl-gpu-memory-estimate-eks-zero1/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>コーディングエージェントから Amazon Bedrock AgentCore の Dogwood ポリシーを作成する</h3>
+<p>自然言語のポリシー規則を、コーディングエージェント内で検証済みの Dogwood ポリシーに変換する skill の解説。ルールの文言が生成されるポリシーをどう変えるかまで示されており、エージェントに与える権限境界をコードとして管理する際の具体的な手段になる。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fauthor-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[AWS 日次レポート 2026-12-22]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-22.html</link>
@@ -852,43 +885,6 @@
 <h3>Amazon OpenSearch Memory が一般提供、エージェントに長期記憶を持たせる</h3>
 <p>エージェントとのやり取りを検索可能なイベントとして保存し、セッションをまたいで関連する文脈を引き出すサーバーレス機能が GA になった。会話履歴を毎回まるごとモデルに流し直す代わりに記憶を引く構成は、コーディングエージェントのハーネス設計やコンテキスト管理のコストに効いてくる。</p>
 <p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-opensearch-memory-generally-available/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Famazon-opensearch-memory-generally-available%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[AWS 日次レポート 2026-11-18]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-18.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-18.html</guid>
-            <pubDate>Wed, 18 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 5 本</h2>
-<section class="item">
-<h3>Bedrock で OpenAI GPT-6.2 Astra / Sol が一般提供に</h3>
-<p>Bedrock に OpenAI の新モデルが入ったことで、SigV4 の一時認証情報という既存の呼び出し経路を変えずにモデルだけ差し替えられる。Converse・InvokeModel・OpenAI 互換 API・OpenAI SDK のどれからでも呼べるため、マルチモデル前提の設計では移植コストの見積もりが小さくなる。OpenAI の公式価格では Astra が GPT-6 Astra より入出力で2割、キャッシュ入力で6割安いとされ、コスト最適化の選択肢としても押さえておきたい。</p>
-<p class="links"><a href="https://dev.classmethod.jp/articles/openai-gpt-6-2-astra-sol-bedrock/">記事を読む</a></p>
-<ul>
-<li><a href="https://x.com/oikon48/status/2122859524398977447">oikon48 のポスト</a></li>
-<li><a href="https://openai.com/index/introducing-gpt-6-2-astra-sol">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fopenai.com%2Findex%2Fintroducing-gpt-6-2-astra-sol">Google 翻訳で全文を読む</a></li>
-</ul>
-</section>
-<section class="item">
-<h3>SageMaker HyperPod Inference で NVIDIA Dynamo がマネージド提供に</h3>
-<p>大規模モデルを複数ノードに配るときに自前で組んでいたオーケストレーション層(マルチノード・分離サービング・KV を意識したルーティング・障害時の自動復旧)が、マネージドで賄えるようになった。推論基盤を自作するかマネージドに寄せるかの判断で、運用コストと引き換えに失う制御を具体的に比較する材料になる。EKS 上に推論スタックを積んでいる構成の比較対象として読む価値がある。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/managed-nvidia-dynamo-on-amazon-sagemaker-hyperpod-inference/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fmanaged-nvidia-dynamo-on-amazon-sagemaker-hyperpod-inference%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>SageMaker AI のリアルタイムエンドポイントが KV キャッシュ認識ルーティングに対応</h3>
-<p>プロンプトのキャッシュが最も長く一致するインスタンスへリクエストを振る方式で、記事の主題は既存の prefix-aware ルーティングとどう使い分けるかにある。共通の長いプレフィックスを持つエージェント用途では TTFT とコストに直結するので、エンドポイント設計の選択肢として押さえておきたい。単一モデルと inference component の両方で有効化・検証の手順まで書かれている。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-real-time-endpoints-now-support-kv-cache-aware-routing/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Famazon-sagemaker-ai-real-time-endpoints-now-support-kv-cache-aware-routing%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Bedrock AgentCore Observability でツール呼び出しを追跡できるか検証</h3>
-<p>エージェントの不具合は「誰が、どのツールを、どの引数で呼んだか」が見えないと追えない。ログ・トレース・CloudTrail という3つの記録方法を比較し、リクエスト ID で突き合わせる手順まで検証しているのが実務的だ。エージェントの実行を可観測性の側に引き寄せる最初の一歩として、AI SRE の下地づくりに直結する。</p>
-<p class="links"><a href="https://dev.classmethod.jp/articles/agentcore-observability-claude-gateway-tracking/">記事を読む</a></p>
-</section>
-<section class="item">
-<h3>API Gateway の REST API が JWT オーソライザーに対応</h3>
-<p>REST API で JWT を検証するには Lambda オーソライザーを自作するのが定石だったが、API Gateway 自身が OIDC 準拠の IdP のトークンを検証できるようになった。メソッド単位のスコープを与え、Cognito ユーザープールを2つ目の issuer として足す構成まで踏み込んでおり、認証の責務をゲートウェイに寄せるかアプリに残すかの設計判断が変わる。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/compute/securing-rest-apis-with-jwt-authorizers-in-amazon-api-gateway/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fcompute%2Fsecuring-rest-apis-with-jwt-authorizers-in-amazon-api-gateway%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

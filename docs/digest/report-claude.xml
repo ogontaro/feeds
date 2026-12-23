@@ -4,11 +4,48 @@
         <title>Claude 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Claude 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Tue, 22 Dec 2026 03:08:26 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 02:01:09 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Claude 日次レポート 2026-12-23]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-23.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-23.html</guid>
+            <pubDate>Wed, 23 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>Claude / Claude Code（3 本）</h2>
+<section class="item">
+<h3>Claude Opus 5.6 / Sonnet 5.6 は前モデルから何が変わったか</h3>
+<p>2026年12月21日に公開された Claude Opus 5.6 と Sonnet 5.6 について、9月の 5.5 系からの変更点を整理した記事です。性能は伸びている一方で単価は変わらず、点数が下がった項目や、5.5 向けに書いた API のプログラムが 5.6 でエラーになる可能性にも触れており、移行前に確認しておきたい点がまとまっています。</p>
+<p class="links"><a href="https://zenn.dev/takuharu/articles/afb2b6e845fd7f">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code と Codex の「auto」権限モードは同じものではない</h3>
+<p>Claude Code と Codex にはどちらも「auto」に見える権限モードがありますが、両者のドキュメントを複数時点で読み直した筆者が、承認の有無や操作範囲など複数の問いへの答えとして設計が異なると整理しています。モード名を1対1で対応させると誤解が生じるため、Claude Code と Codex を行き来するチームや、権限境界・サンドボックスを設計する際の比較材料になります。</p>
+<p class="links"><a href="https://dev.to/timwsh/claude-code-vs-codex-permission-modes-two-auto-settings-two-different-contracts-fon">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Ftimwsh%2Fclaude-code-vs-codex-permission-modes-two-auto-settings-two-different-contracts-fon">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code の auto mode、内蔵安全チェック終了の影響と移行チェック</h3>
+<p>Claude Code の auto mode はツール呼び出しの承認を分類器モデルに任せる権限モードですが、クライアント側で動いていた「内蔵安全チェック」を終了する方針が2026年12月7日の変更で告知され、対象セッションに警告が出るようになりました。Anthropic API 直結やゲートウェイ経由で auto mode を常用している人、ツール入力を書き換える PreToolUse フックを使っている人は影響を受けるため、<code>/status</code> での影響判定と移行チェックを確認する価値があります。</p>
+<p class="links"><a href="https://zenn.dev/miyan/articles/claude-code-auto-mode-safety-check-ending">記事を読む</a></p>
+</section>
+<h2>新ツール・サブスク（1 本）</h2>
+<section class="item">
+<h3>Tidy Byte Tools MCP: データ整形と文書処理を Claude Code のツールに</h3>
+<p>Tidy Byte Tools の MCP サーバーを使うと、壊れた JSON の修復、SQL の整形、日付の正規化、YAML/JSON 変換、PDF から Markdown への変換や表の抽出、RAG 向けの Markdown 分割といった小作業を、スクリプトを書かずに Claude Code から呼び出せます。リモート版はインストール不要で19種のテキスト・データツールを提供し、ローカル版は文書処理向けとのことです。日常の定型処理や RAG の前処理を MCP に寄せたい人にとって試しやすい選択肢です。</p>
+<p class="links"><a href="https://dev.to/tidybytetools/tidy-byte-tools-mcp-with-claude-code-add-small-data-tools-and-document-tools-1j8f">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Ftidybytetools%2Ftidy-byte-tools-mcp-with-claude-code-add-small-data-tools-and-document-tools-1j8f">Google 翻訳で全文を読む</a></p>
+</section>
+<h2>AI 開発トレンド（1 本）</h2>
+<section class="item">
+<h3>skills.sh のトレンド上位がマルウェア入りスキルに乗っ取られる</h3>
+<p>JFrog が12月21日に公表した「LeaderboardCoup」で、skills.sh のトレンド上位1〜3,237位が偽のAIエージェントスキルに乗っ取られ、少なくとも5,050件の悪意あるスキルが公開されていたと報告されています。33の無料ホスティングと106の新規GitHubリポジトリに分散して1億回超のインストール数を偽装したとされ、CLI でスキルを入れたりコーディングエージェントに取得させたりした環境は点検すべきです。</p>
+<ul>
+<li><a href="https://x.com/oukayuka/status/2135538938458906842">@oukayuka のポスト（原文）</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fx.com%2Foukayuka%2Fstatus%2F2135538938458906842">Google 翻訳で読む</a></li>
+</ul>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Claude 日次レポート 2026-12-22]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-22.html</link>
@@ -1138,45 +1175,6 @@
 <h3>AI コーディングのコストと成果を観測する — Preflight で始める AI トークノミクス</h3>
 <p>AI コーディングのコストは測っていても、成果を定量的に説明できる人は少ない——という問題意識から、AI コーディング環境のさまざまな情報を観測する Preflight を紹介する記事です。支払った額と実際に出た価値を並べて見られるようにする発想は、AI コーディングをチームの運用に組み込むときの説明材料になります。</p>
 <p class="links"><a href="https://qiita.com/kobadain/items/7ff26c584cd9b83f7a5a">記事を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Claude 日次レポート 2026-11-18]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-18.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-18.html</guid>
-            <pubDate>Wed, 18 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>Claude / Claude Code（3 本）</h2>
-<section class="item">
-<h3>Claude Code v2.1.327 の主要アップデート — MCP 設定の標準入力対応と権限チェックの厳格化</h3>
-<p>MCP サーバーを登録するとき、トークンをコマンドラインに残さず標準入力から渡せるようになったのは、秘密情報の扱いを見直す実務的な改善です。さらに <code>/status</code> が壊れた設定ファイルや無視されている権限設定を一覧するようになり、「設定したつもりが効いていない」という Claude Code で起きがちな落とし穴に気づきやすくなります。バージョンを上げる前に、自チームの MCP 設定と権限の実効性を確認しておきたい一本です。</p>
-<p class="links"><a href="https://dev.classmethod.jp/articles/20261118-cc-updates-v2-1-327/">記事を読む</a></p>
-</section>
-<section class="item">
-<h3>Claude Code チームは「検証」をどう考えているか</h3>
-<p>エージェントが書いたコードをどこまで、どう検証するかは、導入後に必ず突き当たる設計課題です。Claude Code を作っているチーム自身が検証をどう位置づけているかが語られており、テスト・レビュー・確認の自動化を組むときの前提を揃えられます。HN でも大きく議論されているので、チーム内で方針を話すときの共通の参照点になります。</p>
-<p class="links"><a href="https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fclaude.dev%2Fblog%2Fhow-the-claude-code-team-thinks-about-verification%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>コーディングエージェントは「特権的な自動化」— Claude Code のワークステーション基準</h3>
-<p>コーディングエージェントは開発者の権限でシェルを実行し、コードを編集し、外部ツールを呼び出します。本番から遠い開発機ほど統制が緩みがちですが、本番への経路はそこに残っています。規制業種で Claude Code を Windows/WSL2・Linux・ホスト型 CI で使う前提のベースラインとして、権限境界とサンドボックスの設計を点検する材料になります。</p>
-<p class="links"><a href="https://dev.to/deixei/your-coding-agent-is-privileged-automation-a-workstation-baseline-for-claude-code-ddf">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fdeixei%2Fyour-coding-agent-is-privileged-automation-a-workstation-baseline-for-claude-code-ddf">Google 翻訳で全文を読む</a></p>
-</section>
-<h2>新ツール・サブスク（1 本）</h2>
-<section class="item">
-<h3>Google Colab の API と MCP エンドポイント — エージェントから Python 実行環境を用意する</h3>
-<p>Google が Colab に新しい API と MCP エンドポイントを追加し、AI エージェントからランタイムの用意と Python のヘッドレス実行を設定だけで行えるようになりました。ノートブック環境をエージェントの実行基盤にしたいとき、自前でサンドボックスを組む手間を減らせます。npaka による日本語の概要記事で、機能・使い方・Colab CLI との違いがまとまっており、導入判断の入口になります。</p>
-<ul>
-<li><a href="https://x.com/npaka123/status/2122838806244299101">@npaka123 のポスト</a></li>
-<li><a href="https://note.com/npaka/n/ne69e426d97e9">リンク先を読む</a></li>
-<li><a href="https://medium.com/google-colab/the-google-colab-api-and-mcp-endpoint-for-developers-and-agents-65cfef497056">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fmedium.com%2Fgoogle-colab%2Fthe-google-colab-api-and-mcp-endpoint-for-developers-and-agents-65cfef497056">Google 翻訳で全文を読む</a></li>
-</ul>
-</section>
-<h2>AI 開発トレンド（1 本）</h2>
-<section class="item">
-<h3>毎月6,000 AI Agentsを捌くためにキーボードを捨てた話</h3>
-<p>git worktree と orca workspace を組み合わせ、Claude と Codex を中心に月 6,000 セッション規模でエージェントを動かす運用に移行した実践談です。複数エージェントを並行して走らせるとき、作業ディレクトリやセッションをどう分け、人間がどこで介入するかという現実的な設計判断が詰まっています。エージェント前提で開発環境を作り直す際の具体的な出発点になります。</p>
-<p class="links"><a href="https://zenn.dev/andoshin11/articles/ba68b39ef9a8ce">記事を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>
