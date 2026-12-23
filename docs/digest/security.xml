@@ -4,11 +4,67 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Wed, 23 Dec 2026 01:28:23 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 10:24:33 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[監視] Movable Type のコードインジェクションで未認証のリモート攻撃者に悪用される可能性]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-139968.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-139968.html#2026-12-23T10:24:33.179Z</guid>
+            <pubDate>Wed, 23 Dec 2026 10:24:33 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Movable Type のコードインジェクションで未認証のリモート攻撃者に悪用される可能性</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.8 の Critical。CISA KEV への追加は無く、EPSS も入力に無い。Movable Type は広く使われる CMS で、未認証のリモート攻撃者を許す Critical のため「監視」とする。自宅インフラの構成には該当せず、影響バージョンは入力に無いため確認が必要。</p>
+<p>Movable Type にコードインジェクションの脆弱性があり、未認証のリモート攻撃者に悪用される可能性がある。入力の説明は途中で途切れており、攻撃条件や影響範囲の詳細は入力からは判明していない。CVSS は 9.8。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版と影響バージョンを確認し、該当する場合は更新する。使用していない場合は対応不要。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-m759-hc5f-gxw9">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Linux カーネルの SMB クライアントに修正された脆弱性（CVSS 9.8）]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-146269.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-146269.html#2026-12-23T10:24:33.179Z</guid>
+            <pubDate>Wed, 23 Dec 2026 10:24:33 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Linux カーネルの SMB クライアントに修正された脆弱性（CVSS 9.8）</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.8 の Critical。CISA KEV への追加は無く、EPSS も入力に無いため悪用は確認されていない。Linux カーネルは自宅インフラの構成に含まれるが、入力から攻撃条件や影響バージョンを判断できないため「監視」とした。</p>
+<p>Linux カーネルの smb: client に関する脆弱性が修正された。入力で分かるのは修正内容の見出し「smb: client: don&#39;t use...」までで、攻撃条件や具体的な影響は入力からは判明していない。CVSS は 9.8。</p>
+<p><strong>自宅インフラへの該当:</strong> Linux カーネル<br><strong>推奨アクション:</strong> 利用中のカーネルが影響バージョンか確認し、修正を含むリリース（Talos Linux の更新など）へ更新する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-3gw3-769r-76wv">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] WooCommerce Multiple Email Recipients プラグインで権限昇格・アカウント乗っ取り]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-144413.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-144413.html#2026-12-23T10:24:33.179Z</guid>
+            <pubDate>Wed, 23 Dec 2026 10:24:33 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>WooCommerce Multiple Email Recipients プラグインで権限昇格・アカウント乗っ取り</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.1 の Critical。CISA KEV への追加は無く、EPSS も入力に無い。自宅インフラの構成に WordPress や WooCommerce は含まれないが、広く使われる WordPress 向けプラグインの Critical で攻撃内容が具体的なため「監視」とする。影響バージョンは 1.2.16 以前と入力にある。</p>
+<p>WooCommerce Multiple Email Recipients プラグインの 1.2.16 以前の全バージョンに、権限昇格によるアカウント乗っ取りの脆弱性がある。add_multiple_email_recipients() が、対象ユーザーに <em>wmep_email</em>* のユーザーメタが無い場合に $_REQUEST の _wmep_email_2 を能力確認や所有確認なしで読み取り、wp_mail() の送信先に攻撃者が制御するアドレスを追加できる。防護は WooCommerce の lost-password nonce のみとされる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、1.2.16 以前を使用している場合は更新する。使用していない場合はプラグインを無効化・削除する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-144413">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Panabit Smart Application Gateway の ajax_terminal に OS コマンドインジェクション、公開エクスプロイトあり]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-158145.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-158145.html#2026-12-23T10:24:33.179Z</guid>
+            <pubDate>Wed, 23 Dec 2026 10:24:33 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Panabit Smart Application Gateway の ajax_terminal に OS コマンドインジェクション、公開エクスプロイトあり</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 8.6 で Critical の基準（9.0 以上）には届かず、CISA KEV への追加は無く、EPSS も入力に無い。公開エクスプロイトがあるネットワーク機器のリモート OS コマンドインジェクションであり、悪用の可能性があるため「監視」とする。自宅インフラの構成には該当しない。</p>
+<p>Panabit Smart Application Gateway TANGr7p10 の admin/cgi-bin/system/ajax_terminal で、cmd 引数の操作により OS コマンドインジェクションが可能。リモートからの悪用が可能で、エクスプロイトは公開済みとされる。ベンダーには早期に連絡されたが応答が無いとされる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認する。ベンダーは応答していないとされるため、修正版が確認できるまで管理画面を外部に公開しない。該当機器を使用している場合は代替・緩和策を検討する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158145">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[監視] Grafana の SQL expressions 機能の競合状態でサーバーのメモリが破損する可能性]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-142621.html</link>
@@ -790,62 +846,6 @@
 <p>クライアントサイドのパストラバーサルを伴う XSS とオープンリダイレクトの脆弱性。攻撃者はユーザーを悪意あるフロントエンドプラグインを配信するサイトへリダイレクトさせ、ユーザーのブラウザ上で任意の JavaScript を実行できる。Grafana Image Renderer プラグインがインストールされている場合、オープンリダイレクトから SSRF とリソースの不正読み取りも可能になる。</p>
 <p><strong>自宅インフラへの該当:</strong> Grafana<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版・緩和策を確認し、影響バージョンか確認のうえ適用する。</p>
 <p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-4123">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Zyxel ファイアウォールの CGI 認証バイパスで管理者権限を取得される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2022-0342.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2022-0342.html#2026-12-17T00:19:37.034Z</guid>
-            <pubDate>Thu, 17 Dec 2026 00:19:37 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Zyxel ファイアウォールの CGI 認証バイパスで管理者権限を取得される</h3>
-<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-16 追加済みで実際の悪用が確認されている。EPSS 0.949。自宅インフラの構成には含まれない製品だが、KEV 追加済みのため通知する。</p>
-<p>Zyxel の USG/ZyWALL、USG FLEX、ATP、VPN、NSG シリーズの CGI プログラムに、アクセス制御の不備による認証バイパスの脆弱性がある。未認証のリモート攻撃者が Web 認証をバイパスし、影響を受ける機器の管理者アクセスを取得できる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版・緩和策を確認し、影響バージョンか確認のうえ適用する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2022-0342">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Microsoft Windows の HTTP.sys 領域外読み取りで機密メモリが漏えいする]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-145705.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-145705.html#2026-12-17T00:19:37.034Z</guid>
-            <pubDate>Thu, 17 Dec 2026 00:19:37 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Microsoft Windows の HTTP.sys 領域外読み取りで機密メモリが漏えいする</h3>
-<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-16 追加済みで実際の悪用が確認されている。EPSS 0.769。自宅インフラの構成には含まれない製品だが、KEV 追加済みのため通知する。</p>
-<p>Windows の HTTP.sys に領域外読み取りの脆弱性がある。未認証のリモート攻撃者が細工した HTTP リクエストを送信することで、機密性の高いメモリの内容を漏えいさせられる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版・緩和策を確認し、影響バージョンか確認のうえ適用する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145705">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Apache Tomcat のトレーラーヘッダー処理不備で HTTP リクエストスマグリングが可能になる]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2023-45648.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2023-45648.html#2026-12-17T00:19:37.034Z</guid>
-            <pubDate>Thu, 17 Dec 2026 00:19:37 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Apache Tomcat のトレーラーヘッダー処理不備で HTTP リクエストスマグリングが可能になる</h3>
-<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-16 追加済みで実際の悪用が確認されている。EPSS 0.059。自宅インフラの構成には含まれない製品だが、KEV 追加済みのため通知する。</p>
-<p>Apache Tomcat の HTTP トレーラーヘッダーの解析に不適切な入力検証の脆弱性がある。未認証のリモート攻撃者が細工した不正なトレーラーヘッダーを送ることで、1 つのリクエストを複数のリクエストとして扱わせ、リバースプロキシ配下に Tomcat を置いている場合に HTTP リクエストスマグリングを引き起こせる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版・緩和策を確認し、影響バージョンか確認のうえ適用する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2023-45648">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Liferay Portal/DXP の Marketplace App Manager の XSS で任意の JavaScript を実行される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2025-4388.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2025-4388.html#2026-12-17T00:19:37.034Z</guid>
-            <pubDate>Thu, 17 Dec 2026 00:19:37 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Liferay Portal/DXP の Marketplace App Manager の XSS で任意の JavaScript を実行される</h3>
-<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-16 追加済みで実際の悪用が確認されている。EPSS 0.039。自宅インフラの構成には含まれない製品だが、KEV 追加済みのため通知する。</p>
-<p>Liferay Portal と Liferay DXP の Marketplace App Manager コンポーネントに反射型 XSS の脆弱性がある。未認証のリモート攻撃者がユーザーのブラウザ上で実行される JavaScript を注入できる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版・緩和策を確認し、影響バージョンか確認のうえ適用する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-4388">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>

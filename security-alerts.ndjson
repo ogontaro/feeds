@@ -2818,3 +2818,10 @@
 {"date":"2026-12-23T01:28:23.437Z","id":"CVE-2026-113805","kev":false,"reported":false}
 {"date":"2026-12-23T01:28:23.437Z","id":"CVE-2026-142621","kev":false,"reported":true,"title":"Grafana の SQL expressions 機能の競合状態でサーバーのメモリが破損する可能性","urgency":"watch"}
 {"date":"2026-12-23T01:28:23.437Z","id":"CVE-2026-149110","kev":false,"reported":false}
+{"date":"2026-12-23T10:24:33.179Z","id":"CVE-2026-133008","kev":false,"reported":false}
+{"date":"2026-12-23T10:24:33.179Z","id":"CVE-2026-139968","kev":false,"reported":true,"title":"Movable Type のコードインジェクションで未認証のリモート攻撃者に悪用される可能性","urgency":"watch"}
+{"date":"2026-12-23T10:24:33.179Z","id":"CVE-2026-146269","kev":false,"reported":true,"title":"Linux カーネルの SMB クライアントに修正された脆弱性（CVSS 9.8）","urgency":"watch"}
+{"date":"2026-12-23T10:24:33.179Z","id":"CVE-2026-157121","kev":false,"reported":false}
+{"date":"2026-12-23T10:24:33.179Z","id":"CVE-2026-157122","kev":false,"reported":false}
+{"date":"2026-12-23T10:24:33.179Z","id":"CVE-2026-144413","kev":false,"reported":true,"title":"WooCommerce Multiple Email Recipients プラグインで権限昇格・アカウント乗っ取り","urgency":"watch"}
+{"date":"2026-12-23T10:24:33.179Z","id":"CVE-2026-158145","kev":false,"reported":true,"title":"Panabit Smart Application Gateway の ajax_terminal に OS コマンドインジェクション、公開エクスプロイトあり","urgency":"watch"}
