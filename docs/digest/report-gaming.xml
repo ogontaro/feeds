@@ -4,11 +4,29 @@
         <title>ゲーム環境 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>ゲーム環境 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Wed, 23 Dec 2026 02:21:20 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 02:39:50 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[ゲーム環境 日次レポート 2026-12-24]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-24.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-24.html</guid>
+            <pubDate>Thu, 24 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 2 本</h2>
+<section class="item">
+<h3>Proton Experimental が Steam Frame と Metro Redux などの修正を投入</h3>
+<p>Steam Frame 向けの一部ゲームの不具合と Metro Redux の修正を含む Proton Experimental の更新。Steam Frame で Windows ゲームを動かす際の互換性は本体の実用度に直結するので、どのタイトルが改善したかを確認しておく価値がある。</p>
+<p class="links"><a href="https://www.gamingonlinux.com/2026/12/proton-experimental-gets-fixes-for-steam-frame-metro-redux-and-more/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.gamingonlinux.com%2F2026%2F12%2Fproton-experimental-gets-fixes-for-steam-frame-metro-redux-and-more%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Quest 用エミュレータ Venture が Steam Frame 上で直接動作、ただし 150 本超の対応数は PC 向け</h3>
+<p>Venture が Steam Frame 上で Quest 向けゲームを直接動かせるようになったという報告。ただし「150 本以上プレイ可能」という数字は PC 側のもので、Steam Frame 単体での対応範囲と混同しないよう読み分ける必要がある。</p>
+<p class="links"><a href="https://mixed-news.com/en/venture-quest-emulator-steam-frame-standalone-pc-compatibility/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fmixed-news.com%2Fen%2Fventure-quest-emulator-steam-frame-standalone-pc-compatibility%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[ゲーム環境 日次レポート 2026-12-23]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-23.html</link>
@@ -559,29 +577,6 @@
 <h3>GeForce NOW がブラックフライデー施策、6 か月プランの初回が 30% オフ</h3>
 <p>GeForce NOW がブラックフライデーに合わせて 6 か月メンバーシップを期間限定で復活させ、Performance / Ultimate とも最初の 6 か月分を 30% オフで提供する。長期で使う前提なら、この機会に 6 か月プランへ切り替えるのが最も安い。割引が効くのは最初の 6 か月分だけなので、ティアを上げるかどうかはその前提で判断したい。</p>
 <p class="links"><a href="https://blogs.nvidia.com/blog/geforce-now-thursday-black-friday-2026/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fblogs.nvidia.com%2Fblog%2Fgeforce-now-thursday-black-friday-2026%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[ゲーム環境 日次レポート 2026-11-19]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-19.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-19.html</guid>
-            <pubDate>Thu, 19 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 3 本</h2>
-<section class="item">
-<h3>Sunshine が新リリース、ペアリングの重複証明書と Flatpak の修正を投入</h3>
-<p>自宅ゲームストリーミングの配信側として使う Sunshine の正式リリース。ペアリング時にクライアント証明書が重複する問題の修正に加え、Web UI のシングルページアプリ化とテスト追加、boost の CPM 移行が含まれます。クライアント接続が不安定だったり、Flatpak 版でコマンドの接頭辞を意識させられていた環境は、更新で解消するか確認する価値があります。</p>
-<p class="links"><a href="https://github.com/SunshineStream/Sunshine/releases/tag/v2026.1118.30014">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https://github.com/SunshineStream/Sunshine/releases/tag/v2026.1118.30014">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Steam Deck のカクつきを減らす Linux カーネルパッチが登場</h3>
-<p>Valve のグラフィックスドライバーチームによる Linux カーネル向けのパッチで、最新タイトルのスタッタリング（カクつき）を減らすことを狙うものです。SteamOS 側に入る前の段階ですが、フレームタイムの安定性は体感に直結するため、Steam Deck を常用しているなら今後の取り込み先を把握しておきたい話題です。</p>
-<p class="links"><a href="https://steamdeckhq.com/news/linux-kernel-patch-targets-stuttering/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https://steamdeckhq.com/news/linux-kernel-patch-targets-stuttering/">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Framework のワイヤレスタッチパッドキーボードが予約開始、2027 年発売予定</h3>
-<p>リビングで PC を操作するためのワイヤレスタッチパッド付きキーボードで、2027 年発売に向けて予約が始まりました。Steam Machine のような据え置き型のリビングゲーム環境を組むとき、手元の入力手段として候補に入れておける製品です。</p>
-<p class="links"><a href="https://www.gamingonlinux.com/2026/11/pre-orders-now-open-for-the-framework-wireless-touchpad-keyboard/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https://www.gamingonlinux.com/2026/11/pre-orders-now-open-for-the-framework-wireless-touchpad-keyboard/">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

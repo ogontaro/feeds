@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kubernetes 日次レポート 2026-12-24</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Kubernetes 日次レポート 2026-12-24</h1>
+<article class="report"><h2>今日の 5 本</h2>
+<section class="item">
+<h3>Kubernetes v1.38、Pod ごとの PID 上限設定がアルファで登場</h3>
+<p>ノード全体で 1 つの上限に縛られていた PID 制限を、Pod 単位で設定できるようにするアルファ機能。多様なワークロードが同居するクラスタで、プロセスを大量に使う Pod の暴走を他テナントに波及させない設計に効く。まだアルファ段階だが、マルチテナンシーとリソース保護の API を早めに押さえておく価値がある。</p>
+<p class="links"><a href="https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fkubernetes.io%2Fblog%2F2026%2F12%2F23%2Fkubernetes-v1-38-per-pod-pid-limits%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Kyverno のメンテナー疲弊と戦う — 自動化を先に、AI を次に、OpenShell サンドボックスで囲う</h3>
+<p>AI でコードが安く書けるようになり、Issue から数分で PR を立てられる時代に、Kyverno が PR・Issue・セキュリティ報告の急増によるメンテナー疲弊にどう向き合うかを述べる記事。自動化を先、AI はその次、さらに OpenShell のサンドボックスで囲うという順序は、AI エージェントを開発フローに取り込む際の権限境界と境界設計の実践例として読める。</p>
+<p class="links"><a href="https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F12%2F23%2Ffighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Kubernetes 環境の各層にまたがる CVE の修復手順</h3>
+<p>複数の CVE が立て続けに公表されると、影響コンポーネントの特定・修正の検証・上流リリースの追跡・本番へのパッチ適用が一気に積み上がる。Kubernetes 環境では脆弱性が複数のレイヤーに及ぶため、1 件ずつ場当たり的に対応せず、環境全体を棚卸しして展開までを組み立てる進め方を確認できる。</p>
+<p class="links"><a href="https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F12%2F23%2Fremediating-cves-across-the-stack%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>APISIX Ingress Controller にスコア 8.5 の脆弱性 2 件、ポータルのシークレットが露出</h3>
+<p>APISIX の Ingress Controller で、スコア 8.5 の脆弱性 2 件によりポータルのシークレットが露出する問題が報じられた。クラスタの入口に Ingress Controller を置いている構成では影響範囲と修正バージョンを確認しておきたい。</p>
+<p class="links"><a href="https://www.secnews.gr/en/761596/apisix-ingress-controller-eupatheies-secrets/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.secnews.gr%2Fen%2F761596%2Fapisix-ingress-controller-eupatheies-secrets%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Workload-aware Scheduling — 分散学習のために Pod 単位スケジューリングを超える</h3>
+<p>CloudNative Days Winter 2026 での Kubernetes SIG-Scheduling テックリードのキーノートを報じるレポート。Pod を 1 つずつ配置していては、複数 Pod が揃って初めて動く分散学習ワークロードは動き出さないという課題に対し、Gang Scheduling・Topology-aware Scheduling・Workload-aware Preemption・CompositePodGroup の 4 機能と、Workload／PodGroup という基本リソースの設計を示している。機能自体はまだアルファ・ベータ段階とされるが、次期スケジューラの考え方を俯瞰できる。</p>
+<ul>
+<li><a href="https://x.com/amsy810/status/2135901583670210927">@amsy810 のポスト</a></li>
+<li><a href="https://thinkit.co.jp/article/39848">リンク先を読む</a></li>
+</ul>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

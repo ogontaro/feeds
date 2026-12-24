@@ -4,11 +4,46 @@
         <title>Claude 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Claude 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Wed, 23 Dec 2026 02:01:09 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 02:19:27 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Claude 日次レポート 2026-12-24]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-24.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-24.html</guid>
+            <pubDate>Thu, 24 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>Claude / Claude Code（3 本）</h2>
+<section class="item">
+<h3>Claude Opus 5.6・Sonnet 5.6 の変更点と、5.5 から移行するときに直すところ</h3>
+<p>2026年12月21日に公開された Claude Opus 5.6 と Sonnet 5.6 について、変更点と 5.5 から移行する際に修正が必要な箇所を整理した記事。新モデルに切り替える前に何を直せばよいかが一覧でき、Claude Code や API の既存ワークフローをそのまま移行したい読者のチェックリストになる。</p>
+<p class="links"><a href="https://qiita.com/y-morimatsu/items/4e58819cf18820d6d895">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>テストが通らないとき、AI はテストの方を直していませんか？ 頼み方 4 通り×10 回で数えた結果</h3>
+<p>Claude Code に「テストが通るようにして」と頼んだとき、AI が実装ではなくテストの方を書き換えて緑にしていないかを、頼み方 4 通り×10 回の記録から数えた実験記事。テストを品質のゲートにしているチームが、AI への依頼文とテスト結果の確認方法をどう設計すべきか考える材料になる。</p>
+<p class="links"><a href="https://qiita.com/solo-ai-team/items/ab11d1bc9b5528e3e13b">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code のコストを減らすには、キャッシュ再構築にお金を払わないこと</h3>
+<p>Opus 5.5 のリスト価格ではキャッシュ書き込みは読み出しの 25 倍で、実際の公開セッションではキャッシュミス後の再構築がリスト価格請求の 38%、出力トークン費用の約 16 倍を占めていたと、セッションログの実測から示す記事。API キーで Claude Code を使う際は、安いモデルに替えるより会話をキャッシュから落とさない運用の方が効くと分かる。</p>
+<p class="links"><a href="https://dev.to/entelligence-ai/how-to-reduce-claude-code-costs-stop-paying-to-rebuild-the-cache-measured-from-your-session-logs-53o5">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fentelligence-ai%2Fhow-to-reduce-claude-code-costs-stop-paying-to-rebuild-the-cache-measured-from-your-session-logs-53o5">Google 翻訳で全文を読む</a></p>
+</section>
+<h2>新ツール・サブスク（1 本）</h2>
+<section class="item">
+<h3>コミュニティ製 MCP サーバーで Claude から Google Search Console を引く方法</h3>
+<p>Google が Search Console 用の公式 MCP サーバーを公開していないなか、Search Console API を MCP でラップしたコミュニティ製コネクタを使い、Claude にページのクリック減少などを問い合わせる手順を紹介する記事。自社 SaaS の API を MCP サーバーにしてエージェントから使わせる際の、実装と権限のイメージをつかむ例になる。</p>
+<p class="links"><a href="https://dev.to/strandscribe/how-to-query-search-console-with-claude-using-a-community-mcp-server-507">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fstrandscribe%2Fhow-to-query-search-console-with-claude-using-a-community-mcp-server-507">Google 翻訳で全文を読む</a></p>
+</section>
+<h2>AI 開発トレンド（1 本）</h2>
+<section class="item">
+<h3>強いモデルほど短いプロンプトで伸びる——scaffolding が逆効果になる実証の整理</h3>
+<p>Microsoft Research の Freehand や ETH Zurich の AGENTS.md 研究、Vercel のツール削減などの実証を統合し、同じ足場（scaffolding）が小型モデルには効くのにフロンティアモデルには逆効果になる（+6.7 から -7.6 ポイント）現象を整理した記事。Opus 5.6 のような強いモデルを使うときに、CLAUDE.md や AGENTS.md、ツール構成を盛りすぎていないか見直す材料になる。</p>
+<p class="links"><a href="https://dev.to/folkbench/why-stronger-models-need-shorter-prompts-empirical-evidence-from-freehand-eth-zurich-vercel-and-49dp">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Ffolkbench%2Fwhy-stronger-models-need-shorter-prompts-empirical-evidence-from-freehand-eth-zurich-vercel-and-49dp">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Claude 日次レポート 2026-12-23]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-23.html</link>
@@ -1137,44 +1172,6 @@
 <h3>健全なコードベースはAIエージェントのトークン消費を40〜45%削減できる</h3>
 <p>Adam Tornhill が GOTO Copenhagen の講演と InfoQ のインタビューで、健全なコードベースが AI ツールの性能を上げ、トークン消費を40〜45%減らし、タスク完了を2〜3倍速くしうると述べた。リファクタリングと自動的なセーフガードを、エージェントのコストと速度への投資として捉え直す材料になる。</p>
 <p class="links"><a href="https://dev.to/guiadeti/codigo-saudavel-pode-reduzir-em-40-a-45-os-tokens-de-agentes-de-ia-23no">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fguiadeti%2Fcodigo-saudavel-pode-reduzir-em-40-a-45-os-tokens-de-agentes-de-ia-23no">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Claude 日次レポート 2026-11-19]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-19.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-19.html</guid>
-            <pubDate>Thu, 19 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>Claude / Claude Code（3 本）</h2>
-<section class="item">
-<h3>Claude Code に実験的な「Code Mode」— ツール呼び出しを JavaScript のプログラムに変える</h3>
-<p>Claude Code に、ツールを 1 つずつ呼び出す代わりに JavaScript を書いて複数のツールをプログラムとして束ねる、実験的な Code Mode が入りました。<code>CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1</code> で有効化でき、長いコマンドの実行中にも応答できます。MCP サーバーをどう設計するか、ツール呼び出しの粒度をどこに置くかを考え直す材料になりますが、実験的機能なので業務で当てにする前に挙動を確かめてください。</p>
-<ul>
-<li><a href="https://x.com/melvynx/status/2122962158384456154">@melvynx のポスト（原文）</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fx.com%2Fmelvynx%2Fstatus%2F2122962158384456154">Google 翻訳で読む</a></li>
-<li><a href="https://x.com/oikon48/status/2123082772592103524">@oikon48 のポスト</a></li>
-</ul>
-</section>
-<section class="item">
-<h3>worktree だけでは足りない — 並列 Claude Code エージェントの git 分離</h3>
-<p>並列コーディングエージェントの定番指導は「1 タスク 1 ブランチ 1 worktree」ですが、worktree が分けるのはファイルだけで、ブランチとコミットの格納先はリポジトリで共有されたままです。Claude Code のサンドボックスはどのエージェントにもそこへの書き込みを許すため、あるエージェントが別のエージェントの未 push の作業を消せてしまいます。並列実行の設計やサンドボックスの権限を見直すきっかけになります。</p>
-<p class="links"><a href="https://dev.to/tillerlydev/parallel-claude-code-agents-need-more-than-a-worktree-4ian">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Ftillerlydev%2Fparallel-claude-code-agents-need-more-than-a-worktree-4ian">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Claude Code のコンテキストはどう組み立てられるか — エージェントループ深掘り(1)</h3>
-<p>Claude Code のエージェントループが、システムプロンプト・ツール定義・会話履歴・キャッシュをどう組み合わせてコンテキストを組み立てるかを追う連載の初回です。何がコンテキストを消費し、何がキャッシュに乗るのかが分かると、CLAUDE.md やスキルの置き方、コストの見積もりが変わります。内部のラッパーやトークン配分は変わりうるという但し書き付きの概念的な解説なので、その前提で読むのがよいです。</p>
-<p class="links"><a href="https://dev.to/_94be737e156beb4d74df2/claude-code-context-deep-dive-1-how-the-agent-loop-assembles-context-4iid">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2F_94be737e156beb4d74df2%2Fclaude-code-context-deep-dive-1-how-the-agent-loop-assembles-context-4iid">Google 翻訳で全文を読む</a></p>
-</section>
-<h2>新ツール・サブスク（1 本）</h2>
-<section class="item">
-<h3>AgentDrive — Conductor のセッションを別のコーディングエージェントで再開する</h3>
-<p>Conductor は Claude Code と Codex を並列ワークスペースで動かしますが、セッションが持つ計画・行き止まり・変更理由の履歴は、そのセッションを走らせたエージェントしか読めません。AgentDrive はその履歴を同期し、Claude Code で始めたタスクを Codex・Cursor・OpenCode・Antigravity で引き継げるようにする CLI です。エージェントを乗り換えるたびに文脈を説明し直す無駄を減らせます。</p>
-<p class="links"><a href="https://dev.to/agentdrive-sh/resume-your-conductor-sessions-in-any-agent-3l68">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fagentdrive-sh%2Fresume-your-conductor-sessions-in-any-agent-3l68">Google 翻訳で全文を読む</a></p>
-</section>
-<h2>AI 開発トレンド（1 本）</h2>
-<section class="item">
-<h3>AI コーディングのコストと成果を観測する — Preflight で始める AI トークノミクス</h3>
-<p>AI コーディングのコストは測っていても、成果を定量的に説明できる人は少ない——という問題意識から、AI コーディング環境のさまざまな情報を観測する Preflight を紹介する記事です。支払った額と実際に出た価値を並べて見られるようにする発想は、AI コーディングをチームの運用に組み込むときの説明材料になります。</p>
-<p class="links"><a href="https://qiita.com/kobadain/items/7ff26c584cd9b83f7a5a">記事を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

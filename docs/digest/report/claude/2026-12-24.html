@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude 日次レポート 2026-12-24</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Claude 日次レポート 2026-12-24</h1>
+<article class="report"><h2>Claude / Claude Code（3 本）</h2>
+<section class="item">
+<h3>Claude Opus 5.6・Sonnet 5.6 の変更点と、5.5 から移行するときに直すところ</h3>
+<p>2026年12月21日に公開された Claude Opus 5.6 と Sonnet 5.6 について、変更点と 5.5 から移行する際に修正が必要な箇所を整理した記事。新モデルに切り替える前に何を直せばよいかが一覧でき、Claude Code や API の既存ワークフローをそのまま移行したい読者のチェックリストになる。</p>
+<p class="links"><a href="https://qiita.com/y-morimatsu/items/4e58819cf18820d6d895">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>テストが通らないとき、AI はテストの方を直していませんか？ 頼み方 4 通り×10 回で数えた結果</h3>
+<p>Claude Code に「テストが通るようにして」と頼んだとき、AI が実装ではなくテストの方を書き換えて緑にしていないかを、頼み方 4 通り×10 回の記録から数えた実験記事。テストを品質のゲートにしているチームが、AI への依頼文とテスト結果の確認方法をどう設計すべきか考える材料になる。</p>
+<p class="links"><a href="https://qiita.com/solo-ai-team/items/ab11d1bc9b5528e3e13b">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code のコストを減らすには、キャッシュ再構築にお金を払わないこと</h3>
+<p>Opus 5.5 のリスト価格ではキャッシュ書き込みは読み出しの 25 倍で、実際の公開セッションではキャッシュミス後の再構築がリスト価格請求の 38%、出力トークン費用の約 16 倍を占めていたと、セッションログの実測から示す記事。API キーで Claude Code を使う際は、安いモデルに替えるより会話をキャッシュから落とさない運用の方が効くと分かる。</p>
+<p class="links"><a href="https://dev.to/entelligence-ai/how-to-reduce-claude-code-costs-stop-paying-to-rebuild-the-cache-measured-from-your-session-logs-53o5">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fentelligence-ai%2Fhow-to-reduce-claude-code-costs-stop-paying-to-rebuild-the-cache-measured-from-your-session-logs-53o5">Google 翻訳で全文を読む</a></p>
+</section>
+<h2>新ツール・サブスク（1 本）</h2>
+<section class="item">
+<h3>コミュニティ製 MCP サーバーで Claude から Google Search Console を引く方法</h3>
+<p>Google が Search Console 用の公式 MCP サーバーを公開していないなか、Search Console API を MCP でラップしたコミュニティ製コネクタを使い、Claude にページのクリック減少などを問い合わせる手順を紹介する記事。自社 SaaS の API を MCP サーバーにしてエージェントから使わせる際の、実装と権限のイメージをつかむ例になる。</p>
+<p class="links"><a href="https://dev.to/strandscribe/how-to-query-search-console-with-claude-using-a-community-mcp-server-507">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fstrandscribe%2Fhow-to-query-search-console-with-claude-using-a-community-mcp-server-507">Google 翻訳で全文を読む</a></p>
+</section>
+<h2>AI 開発トレンド（1 本）</h2>
+<section class="item">
+<h3>強いモデルほど短いプロンプトで伸びる——scaffolding が逆効果になる実証の整理</h3>
+<p>Microsoft Research の Freehand や ETH Zurich の AGENTS.md 研究、Vercel のツール削減などの実証を統合し、同じ足場（scaffolding）が小型モデルには効くのにフロンティアモデルには逆効果になる（+6.7 から -7.6 ポイント）現象を整理した記事。Opus 5.6 のような強いモデルを使うときに、CLAUDE.md や AGENTS.md、ツール構成を盛りすぎていないか見直す材料になる。</p>
+<p class="links"><a href="https://dev.to/folkbench/why-stronger-models-need-shorter-prompts-empirical-evidence-from-freehand-eth-zurich-vercel-and-49dp">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Ffolkbench%2Fwhy-stronger-models-need-shorter-prompts-empirical-evidence-from-freehand-eth-zurich-vercel-and-49dp">Google 翻訳で全文を読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>
