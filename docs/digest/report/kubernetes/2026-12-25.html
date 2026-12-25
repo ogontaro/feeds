@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kubernetes 日次レポート 2026-12-25</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Kubernetes 日次レポート 2026-12-25</h1>
+<article class="report"><h2>今日の 2 本</h2>
+<section class="item">
+<h3>自前 DBaaS を作る: マネージド DB との比較から設計を考える</h3>
+<p>ハイパースケーラや MSP のフルマネージド DB が選ばれる理由（運用負荷の低減、自動バックアップ、組み込みの高可用性など）を整理したうえで、Kubernetes 上で自前の DBaaS を組む設計を CNCF ブログが解説している。自宅クラスタで CloudNativePG と Longhorn によるステートフル運用をしている読者にとって、マネージドに任せる部分と自前で持つ部分の線引きを考え直す材料になる。</p>
+<p class="links"><a href="https://www.cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F12%2F24%2Fhow-to-build-your-own-dbaas%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Kubernetes SIG-Scheduling が語る Workload-aware Scheduling</h3>
+<p>CloudNative Days Winter 2026 での SIG-Scheduling テックリード中田健誠氏のキーノートを扱ったレポート。従来の Pod 単位のスケジューリングでは、複数 Pod がそろって初めて動く分散学習などのワークロードに対応しづらく、Gang Scheduling・Topology-aware Scheduling・Workload-aware Preemption・CompositePodGroup という 4 機能と、Workload / PodGroup を基本リソースとする仕組みがアルファ版で実装されつつあるという。現時点ではアルファ・ベータ段階で環境によってすぐ使えるとは限らないが、Kubernetes 本体が AI・分散学習系ワークロードのスケーリングをどう扱おうとしているかを知る手がかりになる。</p>
+<ul>
+<li><a href="https://x.com/amsy810/status/2135901583670210927">amsy810 のポスト</a></li>
+<li><a href="https://thinkit.co.jp/article/39848">リンク先を読む</a></li>
+</ul>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

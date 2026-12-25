@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude 日次レポート 2026-12-25</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Claude 日次レポート 2026-12-25</h1>
+<article class="report"><h2>Claude / Claude Code（3 本）</h2>
+<section class="item">
+<h3>構造化出力が保証されなくなったとき：コーディングエージェント基盤での schema_enforcement_failed 対応</h3>
+<p>記事によると、Anthropic は Claude 5.6 以降のモデルで構造化出力のスキーマ適合が保証されなくなり、HTTP 200 のレスポンスでも JSON スキーマ違反が返り得るようになったとしています。ツール呼び出しや json.loads() を前提にしたエージェント基盤では、スキーマ違反時の検証・再試行・フォールバックを組み込む必要があり、既存のハーネスの前提を見直すきっかけになります。</p>
+<p class="links"><a href="https://dev.to/zlareb1/when-structured-outputs-stop-being-guaranteed-handling-schemaenforcementfailed-in-coding-agent-4b9k">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fzlareb1%2Fwhen-structured-outputs-stop-being-guaranteed-handling-schemaenforcementfailed-in-coding-agent-4b9k">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Codeの長い会話を30万で乗り換える：引き継ぎmd・宛先の本・前の会話を止める道具（46日・440回の記録）</h3>
+<p>会話の入力が 30 万トークンを超えたら新しい会話へ乗り換える運用を、46 日・440 回分の記録と実際の失敗・直しを含めてまとめた実践記です。乗り換えを支える「引き継ぎ md」「宛先の本」「前の会話を止める道具」の 3 つの部品が具体的に書かれており、長く使うセッションの文脈管理に効く内容です。</p>
+<p class="links"><a href="https://zenn.dev/nichishacho/articles/claude-code-session-handover-300k">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code のハーネスは、作り込んでも固執しない：自作から公式の Projects に寄せた話</h3>
+<p>Claude Code を作った Boris Cherny 氏が「作業の 95% は Projects」と投稿したのを受け、自作していたハーネスを公式の Projects に寄せていった経緯をまとめています。普段使いのワークフローをどこまで自作し、公式機能に合わせるかを判断する材料になります。</p>
+<p class="links"><a href="https://techblog.whitehealthcare.co.jp/entry/2026/12/24/234802">記事を読む</a></p>
+</section>
+<h2>新ツール・サブスク（2 本）</h2>
+<section class="item">
+<h3>Octomind：設定ファイル制御で承認待ちをなくし、席を離れても作業を続けられるAIコーディングエージェント</h3>
+<p>GIGAZINE が紹介する Octomind は、席を離れていても作業を続けられる AI コーディングエージェントで、設定ファイルによる制御で承認待ちをなくすとしています。エージェントを放置運転するときの承認待ちや権限設定をどう扱うかを比べる材料になります。</p>
+<p class="links"><a href="https://gigazine.net/gsc_news/en/20261224-octomind/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgigazine.net%2Fgsc_news%2Fen%2F20261224-octomind%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>カード情報ゼロ設計で世界2,393軒の高級ホテルと専用機を扱う「3TA Remote MCP」を公開</h3>
+<p>AI エージェントからラグジュアリーホテルやプライベートジェットの空室・レート・取消規定を検索し、予約の下書きまで作れる Remote MCP を公開したという記事です。Web 検索の推測で止まらず実データを引かせたい場面で、カード情報を持たせずに予約系 MCP サーバーを設計する具体例として読めます。</p>
+<p class="links"><a href="https://zenn.dev/3tainfo/articles/87bf134b8b667f">記事を読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

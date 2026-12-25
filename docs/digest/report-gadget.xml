@@ -4,11 +4,19 @@
         <title>ガジェット 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>ガジェット 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Thu, 24 Dec 2026 02:32:29 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 02:32:35 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[ガジェット 日次レポート 2026-12-25]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-12-25.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/gadget/2026-12-25.html</guid>
+            <pubDate>Fri, 25 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<p>本日の対象記事はありませんでした</p>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[ガジェット 日次レポート 2026-12-24]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-12-24.html</link>
@@ -350,19 +358,6 @@
             <guid>https://ogontaro.github.io/feeds/digest/report/gadget/2026-11-21.html</guid>
             <pubDate>Sat, 21 Nov 2026 22:00:00 GMT</pubDate>
             <content:encoded><![CDATA[<p>本日の対象記事はありませんでした</p>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[ガジェット 日次レポート 2026-11-20]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-11-20.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/gadget/2026-11-20.html</guid>
-            <pubDate>Fri, 20 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
-<section class="item">
-<h3>Meta Quest、3D映画のレンタル・購入に対応——150本以上を配信、2027年には数千本へ</h3>
-<p>Quest の TV アプリで3D映画のレンタル・購入が始まった。150本以上のラインナップと2027年の数千本への拡張計画からは、ヘッドセットを映像視聴のプラットフォームとして育てる Meta の方針がうかがえる。すでに持っている Quest が「何のためのデバイス」になるのか、その位置づけが変わる発表として読む価値がある。</p>
-<p class="links"><a href="https://variety.com/2026/digital/news/meta-3d-movies-rent-buy-quest-vr-headsets-1236953488/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fvariety.com%2F2026%2Fdigital%2Fnews%2Fmeta-3d-movies-rent-buy-quest-vr-headsets-1236953488%2F">Google 翻訳で全文を読む</a></p>
-</section>
 ]]></content:encoded>
         </item>
     </channel>

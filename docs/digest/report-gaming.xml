@@ -4,11 +4,29 @@
         <title>ゲーム環境 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>ゲーム環境 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Thu, 24 Dec 2026 02:39:50 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 02:40:19 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[ゲーム環境 日次レポート 2026-12-25]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-25.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-25.html</guid>
+            <pubDate>Fri, 25 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 2 本</h2>
+<section class="item">
+<h3>Steam Frame の価格は $1,059、Valve の他 3 製品にも言及</h3>
+<p>Steam Frame の価格を $1,059 とする記事で、Valve の他の 3 製品についても触れられています。仕様・価格・発売の確定は Steam Frame を購入判断するうえで最優先の情報なので、価格の妥当性を検討する材料として押さえておく価値があります。</p>
+<p class="links"><a href="https://shattered.io/valve-steam-hardware-2897-for-three-controller-sold-out-steam-frame-price-dec-25/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fshattered.io%2Fvalve-steam-hardware-2897-for-three-controller-sold-out-steam-frame-price-dec-25%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Sunshine v2026.1224.202052 リリース</h3>
+<p>ゲームストリーミングの Sunshine が新しいリリースを公開しました。Flatpak でコマンドの接頭辞を不要にする修正、Web UI のシングルページアプリケーション化、ペアリング時のクライアント証明書の重複修正などが含まれており、自宅のストリーミング環境を運用している人は Flatpak 環境や Web UI の挙動変化を確認しておく価値があります。</p>
+<p class="links"><a href="https://github.com/SunshineStream/Sunshine/releases/tag/v2026.1224.202052">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FSunshineStream%2FSunshine%2Freleases%2Ftag%2Fv2026.1224.202052">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[ゲーム環境 日次レポート 2026-12-24]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-24.html</link>
@@ -549,34 +567,6 @@
 <h3>Sunshine v2026.1120.223208 — Web UI の SPA 化とペアリング修正</h3>
 <p>自宅ゲームストリーミングの配信側である Sunshine の正式リリース。ペアリング時に重複したクライアント証明書を置き換える修正、Flatpak 版でコマンドの接頭辞を不要にする修正、Web UI のシングルページアプリケーション化が入っており、配信ホストを動かしている環境に直接効く。同日 22:03 のビルドと変更履歴の冒頭が同じため、新しいこちらの1本にまとめた。</p>
 <p class="links"><a href="https://github.com/SunshineStream/Sunshine/releases/tag/v2026.1120.223208">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FSunshineStream%2FSunshine%2Freleases%2Ftag%2Fv2026.1120.223208">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[ゲーム環境 日次レポート 2026-11-20]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-20.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-20.html</guid>
-            <pubDate>Fri, 20 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 4 本</h2>
-<section class="item">
-<h3>Steam Frame 向け SteamOS 0.5.10 ベータ公開、ストリーミング画質と表示シャープネス調整を追加</h3>
-<p>Steam Frame のベータチャンネル向けに SteamOS 0.5.10 が公開された。ストリーミングのデコード性能が改善されて既定のストリーミング解像度を高く取れるようになり、全体的な表示シャープネスの設定（既定は ON）も加わっている。PC からのストリーミング画質を詰めたい人は、設定 &gt; システム &gt; システムアップデートチャンネルからベータに切り替えて試す価値がある。</p>
-<p class="links"><a href="https://store.steampowered.com/news/app/4165890/view/694278269818634528">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fstore.steampowered.com%2Fnews%2Fapp%2F4165890%2Fview%2F694278269818634528">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Steam Frame の単体動作確認済みタイトルが 300 本を突破</h3>
-<p>Steam Frame が単体で動く Standalone Verified のタイトルが 300 本を超えた。PC を介さずヘッドセットだけで遊べる範囲が実用に近づいているかを測る材料になる。購入を検討しているなら、遊びたいタイトルが単体対応しているかをこの数字と照らして確認しておきたい。</p>
-<p class="links"><a href="https://www.gamingonlinux.com/2026/11/steam-frame-hits-over-300-standalone-verified-games/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.gamingonlinux.com%2F2026%2F11%2Fsteam-frame-hits-over-300-standalone-verified-games%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Steam Machine の 512GB が即時購入可能に、2TB はウェイトリストを閉鎖</h3>
-<p>Valve が Steam Machine の購入方法を見直し、512GB モデルは在庫がある間は待機列に並ばずそのまま買えるようになった。一方、2TB モデルは部品調達の問題でウェイトリストが閉じられている。リビングの SteamOS 環境を今季そろえるかどうかは、容量を取るか待ち時間を避けるかの選択になる。</p>
-<p class="links"><a href="https://www.gamingonlinux.com/2026/11/while-stock-lasts-you-can-now-just-buy-a-512gb-steam-machine/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.gamingonlinux.com%2F2026%2F11%2Fwhile-stock-lasts-you-can-now-just-buy-a-512gb-steam-machine%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>GeForce NOW がブラックフライデー施策、6 か月プランの初回が 30% オフ</h3>
-<p>GeForce NOW がブラックフライデーに合わせて 6 か月メンバーシップを期間限定で復活させ、Performance / Ultimate とも最初の 6 か月分を 30% オフで提供する。長期で使う前提なら、この機会に 6 か月プランへ切り替えるのが最も安い。割引が効くのは最初の 6 か月分だけなので、ティアを上げるかどうかはその前提で判断したい。</p>
-<p class="links"><a href="https://blogs.nvidia.com/blog/geforce-now-thursday-black-friday-2026/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fblogs.nvidia.com%2Fblog%2Fgeforce-now-thursday-black-friday-2026%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

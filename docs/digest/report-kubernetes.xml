@@ -4,11 +4,32 @@
         <title>Kubernetes 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Kubernetes 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Thu, 24 Dec 2026 02:25:55 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 02:25:17 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Kubernetes 日次レポート 2026-12-25]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-25.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-25.html</guid>
+            <pubDate>Fri, 25 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 2 本</h2>
+<section class="item">
+<h3>自前 DBaaS を作る: マネージド DB との比較から設計を考える</h3>
+<p>ハイパースケーラや MSP のフルマネージド DB が選ばれる理由（運用負荷の低減、自動バックアップ、組み込みの高可用性など）を整理したうえで、Kubernetes 上で自前の DBaaS を組む設計を CNCF ブログが解説している。自宅クラスタで CloudNativePG と Longhorn によるステートフル運用をしている読者にとって、マネージドに任せる部分と自前で持つ部分の線引きを考え直す材料になる。</p>
+<p class="links"><a href="https://www.cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F12%2F24%2Fhow-to-build-your-own-dbaas%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Kubernetes SIG-Scheduling が語る Workload-aware Scheduling</h3>
+<p>CloudNative Days Winter 2026 での SIG-Scheduling テックリード中田健誠氏のキーノートを扱ったレポート。従来の Pod 単位のスケジューリングでは、複数 Pod がそろって初めて動く分散学習などのワークロードに対応しづらく、Gang Scheduling・Topology-aware Scheduling・Workload-aware Preemption・CompositePodGroup という 4 機能と、Workload / PodGroup を基本リソースとする仕組みがアルファ版で実装されつつあるという。現時点ではアルファ・ベータ段階で環境によってすぐ使えるとは限らないが、Kubernetes 本体が AI・分散学習系ワークロードのスケーリングをどう扱おうとしているかを知る手がかりになる。</p>
+<ul>
+<li><a href="https://x.com/amsy810/status/2135901583670210927">amsy810 のポスト</a></li>
+<li><a href="https://thinkit.co.jp/article/39848">リンク先を読む</a></li>
+</ul>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Kubernetes 日次レポート 2026-12-24]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-24.html</link>
@@ -697,38 +718,6 @@
 <h3>規模に飲まれる前に: プロダクト思考でプラットフォームチームを立て直す</h3>
 <p>運用とスケールの間で止まるプラットフォームチームに、需要の把握・スコープの制御・価値の証明という3段階のレシピを当てる記事。IDP をプロダクトとして提供する進め方の言語化として、優先順位づけや利用者への説明に使える。</p>
 <p class="links"><a href="https://platformengineering.org/blog/overwhelmed-by-scale-how-product-thinking-fixes-platform-teams">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fplatformengineering.org%2Fblog%2Foverwhelmed-by-scale-how-product-thinking-fixes-platform-teams">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Kubernetes 日次レポート 2026-11-20]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-11-20.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-11-20.html</guid>
-            <pubDate>Fri, 20 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 4 本</h2>
-<section class="item">
-<h3>クラスタの下のOSこそ「誰も所有していない層」— ノードドリフトとイミュータブルOS</h3>
-<p>プラットフォームチームはクラスタ上のリソースは標準化しても、その下のOSは誰の担当でもなくなりがちで、ノードごとの構成ドリフトがオンコール作業を生み続ける。その構造と、API で管理するイミュータブルOSが何を解消するかを論じた記事。Talos Linux のようにOSを宣言的に管理している場合でも、ノード更新とドリフト検知の設計を見直す材料になる。</p>
-<p class="links"><a href="https://platformengineering.org/blog/the-layer-of-your-platform-nobody-owns">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fplatformengineering.org%2Fblog%2Fthe-layer-of-your-platform-nobody-owns">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>NGINX でコード実行から root 奪取に至る経路 — Field Effect の調査</h3>
-<p>NGINX にコード実行から root 奪取まで到達しうる経路があるとして、その攻撃経路を扱った調査。NGINX を ingress やリバースプロキシとして前段に置くクラスタは多く、前提条件・影響範囲・修正版の有無を自分の構成に照らして確認しておきたい。</p>
-<p class="links"><a href="https://fieldeffect.com/blog/nginx2root">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Ffieldeffect.com%2Fblog%2Fnginx2root">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>agentgateway と、MCP・A2A をまたぐ認可設計</h3>
-<p>CloudNative Days 2026 のキーノート「Agentic AIの本番適用で見えてくる認可の課題とagentgateway」のアーカイブが公開され、同じ題材を扱う AAIF のブログ（A2A と MCP をまたぐセキュアな認可の設計）も同時に公開された。エージェントをプラットフォームの利用者に含めるとき、認可の境界をどこに置くかを考える材料になる。</p>
-<ul>
-<li><a href="https://x.com/amsy810/status/2123607071723815168">@amsy810 のポスト</a></li>
-<li><a href="https://event.cloudnativedays.jp/cndw2026/talks/3276">キーノートのアーカイブを見る</a></li>
-<li><a href="https://aaif.io/blog/designing-secure-authorization-across-a2a-and-mcp">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faaif.io%2Fblog%2Fdesigning-secure-authorization-across-a2a-and-mcp">Google 翻訳で全文を読む</a></li>
-</ul>
-</section>
-<section class="item">
-<h3>AI エージェントは可観測性の「パワーユーザー」になる — groundcover CEO の見立て</h3>
-<p>エージェントは数分でパッチを書けるが、そのパッチが API エンドポイントを遅くしていないかは別に確かめる必要がある。groundcover の CEO が、エージェントを可観測性の主要な利用者と見なし、変更の影響をどう検証するかを語っている。AI に変更を任せる範囲を広げるほど、観測データをエージェントが読める形で揃える必要があるという論点は、AI SRE や可観測性の統合を進めるうえで効いてくる。</p>
-<p class="links"><a href="https://thenewstack.io/groundcover-coding-agents-observability/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Fgroundcover-coding-agents-observability%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

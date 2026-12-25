@@ -1276,3 +1276,10 @@
 {"date":"2026-12-24","domain":"aws","sourceName":"Amazon Bedrock | DevelopersIO"}
 {"date":"2026-12-24","domain":"gaming","sourceName":"Google News — Steam Frame"}
 {"date":"2026-12-24","domain":"gaming","sourceName":"GamingOnLinux"}
+{"date":"2026-12-25","domain":"claude","sourceName":"DEV Community — Claude"}
+{"date":"2026-12-25","domain":"claude","sourceName":"Zenn — Claude"}
+{"date":"2026-12-25","domain":"claude","sourceName":"はてなブックマーク — Claude Code (50users+)"}
+{"date":"2026-12-25","domain":"claude","sourceName":"Google News — コーディングエージェント新サービス・料金"}
+{"date":"2026-12-25","domain":"kubernetes","sourceName":"CNCF Blog"}
+{"date":"2026-12-25","domain":"gaming","sourceName":"Google News — Steam Frame"}
+{"date":"2026-12-25","domain":"gaming","sourceName":"Sunshine releases"}
