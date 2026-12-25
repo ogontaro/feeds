@@ -4,11 +4,39 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Thu, 24 Dec 2026 18:53:56 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 01:25:42 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[監視] Argo CD のシンボリックリンク検証不備で repo-server 上で任意コマンドを実行される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-159562.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-159562.html#2026-12-25T01:25:42.362Z</guid>
+            <pubDate>Fri, 25 Dec 2026 01:25:42 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Argo CD のシンボリックリンク検証不備で repo-server 上で任意コマンドを実行される</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.4 で、Argo CD は自宅クラスタで稼働している。CISA KEV には未追加で悪用の確認はまだ無いため「今週中」とした。EPSS は不明。</p>
+<p>追跡リポジトリへプッシュできる攻撃者が、kustomization.yaml、Helm の依存マーカー、Hydrate 出力ファイルを .git ディレクトリへのシンボリックリンクにして HEAD を上書きできる。次回の fetch 時に、コミットされた Git 設定が repo-server（Source Hydrator 有効時は commit-server も）のサーバーユーザー権限で任意コマンドを実行する。</p>
+<p><strong>自宅インフラへの該当:</strong> Argo CD<br><strong>推奨アクション:</strong> 3.4.19 以降（3.5 系は 3.5.13 以降、3.6 系は 3.6.7 以降）へ更新する。更新までは信頼できないユーザーに追跡リポジトリへのプッシュ権限を与えない。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159562">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Argo CD の Kustomize 引数インジェクションで repo-server のコマンドを実行される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-159564.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-159564.html#2026-12-25T01:25:42.362Z</guid>
+            <pubDate>Fri, 25 Dec 2026 01:25:42 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Argo CD の Kustomize 引数インジェクションで repo-server のコマンドを実行される</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.4 で、Argo CD は自宅クラスタで稼働している。CISA KEV には未追加で悪用の確認はまだ無いため「今週中」とした。EPSS は不明。</p>
+<p>applications,get 権限を持つ認証済みユーザーが、Kustomization の helmCharts の releaseName に --post-renderer=/bin/sh を指定してアップロードできる。GetManifestsWithFiles を通じて攻撃者が制御するレンダリング済み YAML がシェルに渡され、repo-server でコマンドが実行されリポジトリ内容や認証情報が漏えいする。</p>
+<p><strong>自宅インフラへの該当:</strong> Argo CD<br><strong>推奨アクション:</strong> 3.4.19 以降（3.5 系は 3.5.13 以降、3.6 系は 3.6.7 以降）へ更新する。更新までは applications,get 権限を必要最小限のユーザーに限定する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159564">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[監視] Six Apart Movable Type の OS コマンドインジェクションで認証なしに任意コマンドを実行される]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-125615.html</link>
@@ -818,34 +846,6 @@
 <p>Google Chrome の FileSystem コンポーネントに不適切な認可の脆弱性があり、リモートの攻撃者がこれを悪用できる可能性がある。158.0.8127.107 より前のバージョンが影響を受ける。入力の概要は途中で切れているため、具体的な攻撃条件と影響は不明。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome を 158.0.8127.107 以降へ更新する。</p>
 <p class="links"><a href="https://github.com/advisories/GHSA-g8v6-gxgv-x7hr">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Google Chrome の Dawn に領域外書き込みの脆弱性]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141803.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141803.html#2026-12-17T06:13:14.634Z</guid>
-            <pubDate>Thu, 17 Dec 2026 06:13:14 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Google Chrome の Dawn に領域外書き込みの脆弱性</h3>
-<p><strong>緊急度: 監視</strong> — ブラウザという広く使われる製品の Critical（CVSS 9.6）だが、CISA KEV には未追加で悪用の確認はない。EPSS は 0.004。</p>
-<p>Google Chrome の Dawn コンポーネントに領域外書き込みの脆弱性があり、リモートの攻撃者がこれを悪用できる可能性がある。158.0.8127.107 より前のバージョンが影響を受ける。入力の概要は途中で切れているため、攻撃条件の詳細は不明。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome を 158.0.8127.107 以降へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-rx3x-fm5p-6v63">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Android 版 Google Chrome の Selection に use-after-free の脆弱性]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141805.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141805.html#2026-12-17T06:13:14.634Z</guid>
-            <pubDate>Thu, 17 Dec 2026 06:13:14 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Android 版 Google Chrome の Selection に use-after-free の脆弱性</h3>
-<p><strong>緊急度: 監視</strong> — ブラウザという広く使われる製品の Critical（CVSS 9.6）だが、CISA KEV には未追加で悪用の確認はない。EPSS は 0.004。</p>
-<p>Android 版 Google Chrome の Selection コンポーネントに use-after-free の脆弱性があり、リモートの攻撃者がこれを悪用できる可能性がある。158.0.8127.107 より前のバージョンが影響を受ける。入力の概要は途中で切れているため、攻撃条件の詳細は不明。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Android 版 Google Chrome を 158.0.8127.107 以降へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-659w-pf8m-pxmm">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>

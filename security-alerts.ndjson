@@ -2887,3 +2887,7 @@
 {"date":"2026-12-24T18:53:56.304Z","id":"CVE-2026-159420","kev":false,"reported":false}
 {"date":"2026-12-24T18:53:56.304Z","id":"CVE-2026-159421","kev":false,"reported":false}
 {"date":"2026-12-24T18:53:56.304Z","id":"CVE-2026-155576","kev":false,"reported":false}
+{"date":"2026-12-25T01:25:42.362Z","id":"CVE-2026-159562","kev":false,"reported":true,"title":"Argo CD のシンボリックリンク検証不備で repo-server 上で任意コマンドを実行される","urgency":"watch"}
+{"date":"2026-12-25T01:25:42.362Z","id":"CVE-2026-159564","kev":false,"reported":true,"title":"Argo CD の Kustomize 引数インジェクションで repo-server のコマンドを実行される","urgency":"watch"}
+{"date":"2026-12-25T01:25:42.362Z","id":"CVE-2026-159568","kev":false,"reported":false}
+{"date":"2026-12-25T01:25:42.362Z","id":"CVE-2026-159580","kev":false,"reported":false}
