@@ -2891,3 +2891,7 @@
 {"date":"2026-12-25T01:25:42.362Z","id":"CVE-2026-159564","kev":false,"reported":true,"title":"Argo CD の Kustomize 引数インジェクションで repo-server のコマンドを実行される","urgency":"watch"}
 {"date":"2026-12-25T01:25:42.362Z","id":"CVE-2026-159568","kev":false,"reported":false}
 {"date":"2026-12-25T01:25:42.362Z","id":"CVE-2026-159580","kev":false,"reported":false}
+{"date":"2026-12-25T10:44:50.616Z","id":"CVE-2026-159640","kev":false,"reported":false}
+{"date":"2026-12-25T10:44:50.616Z","id":"CVE-2026-159629","kev":false,"reported":false}
+{"date":"2026-12-25T10:44:50.616Z","id":"CVE-2026-143802","kev":false,"reported":false}
+{"date":"2026-12-25T10:44:50.616Z","id":"CVE-2026-113346","kev":false,"reported":false}
