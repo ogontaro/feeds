@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude 日次レポート 2026-12-26</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Claude 日次レポート 2026-12-26</h1>
+<article class="report"><h2>Claude / Claude Code（3 本）</h2>
+<section class="item">
+<h3>Claude Code の「完了しました」120 件を結果と突き合わせた検証記録</h3>
+<p>Claude Code の「完了しました」という報告 120 件を実際の作業結果と突き合わせた検証記事。作業フォルダから作業が消えていたのは言い切った回だけ、証拠が示されていてもバグ直しは 30 回中 6 回が赤だったとまとめている。AI の完了報告をそのまま受け取って次の作業へ進む運用にどう検証を挟むか、判断材料になる。</p>
+<p class="links"><a href="https://qiita.com/solo-ai-team/items/2fc4d963906411222a0f">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code のトークン節約を 273 回検証した記録</h3>
+<p>タスク全体を軽くするトークン節約策を 273 回試した検証記事。使わないツール・スキル・MCP を起動時に読ませない設定は短いタスクで安くなった一方、ルールをスキルにだけ書いた課題はスキルを外すと 12 回すべて失敗し、確認できた 9 回では警告も出なかったという。節約設定を入れる前に「何を削ると静かに壊れるか」を確かめる実例として読む価値がある。</p>
+<p class="links"><a href="https://zenn.dev/mimet/articles/claude-code-token-benchmark">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Opus 5.6 移行で API の何が壊れるか</h3>
+<p>Claude Opus 5.6 への移行で、Opus 5.5 向けに動いていた連携が 400 エラーを返す可能性があるという互換性の注意点をまとめた記事。会話履歴の書き換え、ツールの変更、未対応のリクエスト設定が引き金になり、タスク途中でシステムプロンプトを更新するエージェントは初回が通っても次ターンで失敗し得る。2026 年 12 月 21 日の Claude Platform リリースノートを根拠に挙げており、移行前の確認に使える。</p>
+<p class="links"><a href="https://dev.to/jimclydegm/claude-opus-56-migration-what-breaks-in-the-api-2phe">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fjimclydegm%2Fclaude-opus-56-migration-what-breaks-in-the-api-2phe">Google 翻訳で全文を読む</a></p>
+</section>
+<h2>新ツール・サブスク（1 本）</h2>
+<section class="item">
+<h3>LLM を呼ばない決定的な MCP ツール 83 本と月額パス</h3>
+<p>LLM を呼ばない決定的な MCP ツール 83 本を、7 つの Streamable HTTP サーバーとして自前ホストで提供するという Creasework のサービス紹介。既存の MCP サーバーの多くが裏で LLM API を呼ぶ薄いラッパーで、非決定的な出力や想定外のトークン課金、キー漏洩を招くと指摘し、その対極を選んだと説明している。€23.20/月の Builder Pass も用意されており、新しい MCP サービスとサブスクの設計事例として押さえておきたい。</p>
+<p class="links"><a href="https://dev.to/creasework/building-83-zero-llm-oauth-21-mcp-tools-and-one-eu2320mo-builder-pass-2hb1">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fcreasework%2Fbuilding-83-zero-llm-oauth-21-mcp-tools-and-one-eu2320mo-builder-pass-2hb1">Google 翻訳で全文を読む</a></p>
+</section>
+<h2>AI 開発トレンド（1 本）</h2>
+<section class="item">
+<h3>ダークファクトリーを作るためのメンタルモデルと実装例</h3>
+<p>「ソフトウェアファクトリー」をめぐり、全自動で良いプロダクトができる銀の弾丸はないという Lauren Tan（poteto）氏の議論を出発点に、それでも自動化の夢をどう実装に落とすかを論じた記事。AI がゴミを出さないための決定論的な仕組みと検証ループが論点で、タイトルのとおりメンタルモデルと実装例が示されている。Claude Code を使った開発フローの組み立て方を考え直す材料になる。</p>
+<p class="links"><a href="https://zenn.dev/ito/articles/a1631a5b666a67">記事を読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

@@ -4,11 +4,24 @@
         <title>AWS 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>AWS 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Fri, 25 Dec 2026 02:30:32 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 02:17:26 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[AWS 日次レポート 2026-12-26]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-26.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-26.html</guid>
+            <pubDate>Sat, 26 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
+<section class="item">
+<h3>Amazon Bedrock Gateway と smart routing で生成 AI の利用者・モデル・コストを管理する</h3>
+<p>re:Invent 2026 のセッションをもとに、Bedrock Gateway と smart routing を解説した記事です。コードを変更せずに誰がどのモデルをいくら使ったかを管理でき、簡単な依頼は安価なモデルへ自動で振り分けられます。コストを最大71%削減した monday.com の検証結果も紹介されており、LLM ゲートウェイやモデルルーティングに関心がある読者にとって、マネージド機能でどこまで実運用のコスト管理を任せられるかを判断する材料になります。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/20261225-aws-reinvent-2026-aim2218/">記事を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[AWS 日次レポート 2026-12-25]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-25.html</link>
@@ -821,39 +834,6 @@
 <h3>AWS Quick がプラグインでエージェント・スキル・コネクタ・フローをまとめて配布可能に</h3>
 <p>AWS Quick で、エージェント・スキル・コネクタ・フローを 1 つのプラグインとして束ね、まとめて導入できるようになった。業務に必要な構成を人が一つずつ繋ぐのではなく、役割や用途の単位で配る考え方で、Claude Code のプラグインや MCP サーバーを束ねる動きと方向が近い。開発者向けツールではないが、エージェント構成を「配布する単位」として扱い始めた例として見ておく価値がある。</p>
 <p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-plugins-bundle-agents-skills-connectors-flows/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Faws-quick-plugins-bundle-agents-skills-connectors-flows%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[AWS 日次レポート 2026-11-21]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-21.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-21.html</guid>
-            <pubDate>Sat, 21 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 5 本</h2>
-<section class="item">
-<h3>SageMaker HyperPod Global Inference Gateway：1つのエンドポイントでリージョンとクラスタをまたぐ</h3>
-<p>HyperPod の推論リクエストを、単一のマネージドエンドポイントで同一リージョン内・複数リージョンにまたがるクラスタへ振り分けられるようになった。最も余力のあるクラスタを選び、障害時は自動でフェイルオーバーし、SigV4 と IAM による認証を PrivateLink 経由で行う。ルーティング層やヘルスチェック、リトライを自前で組んでクロスリージョン推論を実現していたチームほど、設計を置き換えられるか検討する価値がある。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/introducing-amazon-sagemaker-hyperpod-global-inference-gateway-one-endpoint-across-regions-and-clusters/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fintroducing-amazon-sagemaker-hyperpod-global-inference-gateway-one-endpoint-across-regions-and-clusters%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Bedrock の Web Search が5言語と国指定に対応、日本語でのグラウンディングが可能に</h3>
-<p>Amazon Bedrock AgentCore と Amazon Bedrock の Web Search が、スペイン語・フランス語・ドイツ語・イタリア語・日本語と非米国英語に対応し、これらの言語のエージェントはローカル言語のソースを参照した結果を得られるようになった。ISO 3166-1 alpha-2 の国コードを渡す任意フィールドも加わり、特定国のソースへ結果を寄せられる。日本語で応答するエージェントの出典の質に直結する変更で、根拠付き回答の設計に効く。</p>
-<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/web-search-amazon-bedrock/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Fweb-search-amazon-bedrock%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>STS GetScopedCredentials：既存セッションの権限をサブエージェント単位で絞る</h3>
-<p>起動元セッションの権限をそのまま継承させるのではなく、既存の一時資格情報から、そのエージェントやサブエージェントのタスクに必要な権限だけを持つ資格情報を作れる新しい AWS STS の API。エージェントの権限境界を実行時に狭められる点が要点で、過剰な権限を持ったエージェントの暴走や情報漏洩の面を減らせる。マルチエージェント構成のガードレールを IAM 側で設計する材料になる。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/security/scope-down-permissions-of-existing-sessions-using-aws-sts-getscopedcredentials/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fsecurity%2Fscope-down-permissions-of-existing-sessions-using-aws-sts-getscopedcredentials%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>SageMaker HyperPod の可観測性強化：EKS と Slurm の GPU 学習障害を切り分ける</h3>
-<p>GPU・ネットワーク・ホストの各層をまたいで、学習ワークロードの診断とプロファイリングをまとめて見られるようになった。EKS と Slurm の両オーケストレータに対応し、GPU 起因の学習失敗を追う手間が減る。EKS 上で GPU ワークロードを回し、障害時にノード・ネットワーク・ホストのどこを見るかで迷う場面が多いチームに向く。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/introducing-enhanced-observability-in-amazon-sagemaker-hyperpod-to-diagnose-gpu-training-issues/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fintroducing-enhanced-observability-in-amazon-sagemaker-hyperpod-to-diagnose-gpu-training-issues%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>AWS Network Firewall に「自動インターネットファイアウォール」、VPC の IGW で一括制御（パブリックプレビュー）</h3>
-<p>環境内すべての VPC のインターネットゲートウェイに、NAT 機能を備えた Network Firewall をまとめて適用し、境界のセキュリティルールを一元定義できるモードのパブリックプレビューが始まった。VPC ごとにファイアウォールや NAT ゲートウェイを並べていた構成を、IGW 側へ寄せられる可能性がある。まずは検証環境で、既存の egress 設計のどこまで置き換えられるかを見ておきたい。</p>
-<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/network-firewall-automated-internet/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Fnetwork-firewall-automated-internet%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

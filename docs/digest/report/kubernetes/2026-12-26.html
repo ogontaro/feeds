@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kubernetes 日次レポート 2026-12-26</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Kubernetes 日次レポート 2026-12-26</h1>
+<article class="report"><h2>今日の 3 本</h2>
+<section class="item">
+<h3>Argo CD の Repo Server に RCE 脆弱性、3.4.19 / 3.5.13 / 3.6.7 以上へのアップグレードが必要</h3>
+<p>リポジトリのシンボリックリンクと Kustomize / Helm の処理を経由して、Argo CD の Repo Server でリモートコード実行が可能になる脆弱性（CVE-2026-159562、CVE-2026-159564）が報告された。GitOps の同期を任せているクラスタでは、修正版への更新を優先的に確認すべき深刻な内容だ。</p>
+<p class="links"><a href="https://www.rescana.com/post/argo-cd-cve-2026-159562-cve-2026-159564-repo-server-remote-code-execution-upgrade-now">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.rescana.com%2Fpost%2Fargo-cd-cve-2026-159562-cve-2026-159564-repo-server-remote-code-execution-upgrade-now">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>メッセージブローカーをまたぐ OpenTelemetry のコンテキストが途切れるとき</h3>
+<p>HTTP で受けたリクエストが Kafka に発行されて別サービスで処理される構成で、両サービスはスパンを生成しているのに消費側のスパンが別のトレースとして現れる、という問題を扱う。非同期処理を含むシステムでトレースを正しくつなぐための実務的な知見になる。</p>
+<p class="links"><a href="https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F12%2F25%2Fwhen-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>SPIRE で考える署名アルゴリズムの引退と暗号アジリティ</h3>
+<p>ライブラリの脆弱性修正は出荷時期を把握しやすい一方、依存するアプリケーションがいつまでその署名アルゴリズムを使うかは分かりにくい。SPIRE を軸に、安全に署名アルゴリズムを退役させる道筋を論じた CNCF の記事で、ワークロード ID と暗号の移行計画を考える材料になる。</p>
+<p class="links"><a href="https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F12%2F25%2Fwhen-can-you-retire-a-signing-algorithm%2F">Google 翻訳で全文を読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

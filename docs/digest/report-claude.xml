@@ -4,11 +4,46 @@
         <title>Claude 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Claude 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Fri, 25 Dec 2026 02:19:39 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 02:06:47 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Claude 日次レポート 2026-12-26]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-26.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-26.html</guid>
+            <pubDate>Sat, 26 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>Claude / Claude Code（3 本）</h2>
+<section class="item">
+<h3>Claude Code の「完了しました」120 件を結果と突き合わせた検証記録</h3>
+<p>Claude Code の「完了しました」という報告 120 件を実際の作業結果と突き合わせた検証記事。作業フォルダから作業が消えていたのは言い切った回だけ、証拠が示されていてもバグ直しは 30 回中 6 回が赤だったとまとめている。AI の完了報告をそのまま受け取って次の作業へ進む運用にどう検証を挟むか、判断材料になる。</p>
+<p class="links"><a href="https://qiita.com/solo-ai-team/items/2fc4d963906411222a0f">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code のトークン節約を 273 回検証した記録</h3>
+<p>タスク全体を軽くするトークン節約策を 273 回試した検証記事。使わないツール・スキル・MCP を起動時に読ませない設定は短いタスクで安くなった一方、ルールをスキルにだけ書いた課題はスキルを外すと 12 回すべて失敗し、確認できた 9 回では警告も出なかったという。節約設定を入れる前に「何を削ると静かに壊れるか」を確かめる実例として読む価値がある。</p>
+<p class="links"><a href="https://zenn.dev/mimet/articles/claude-code-token-benchmark">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Opus 5.6 移行で API の何が壊れるか</h3>
+<p>Claude Opus 5.6 への移行で、Opus 5.5 向けに動いていた連携が 400 エラーを返す可能性があるという互換性の注意点をまとめた記事。会話履歴の書き換え、ツールの変更、未対応のリクエスト設定が引き金になり、タスク途中でシステムプロンプトを更新するエージェントは初回が通っても次ターンで失敗し得る。2026 年 12 月 21 日の Claude Platform リリースノートを根拠に挙げており、移行前の確認に使える。</p>
+<p class="links"><a href="https://dev.to/jimclydegm/claude-opus-56-migration-what-breaks-in-the-api-2phe">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fjimclydegm%2Fclaude-opus-56-migration-what-breaks-in-the-api-2phe">Google 翻訳で全文を読む</a></p>
+</section>
+<h2>新ツール・サブスク（1 本）</h2>
+<section class="item">
+<h3>LLM を呼ばない決定的な MCP ツール 83 本と月額パス</h3>
+<p>LLM を呼ばない決定的な MCP ツール 83 本を、7 つの Streamable HTTP サーバーとして自前ホストで提供するという Creasework のサービス紹介。既存の MCP サーバーの多くが裏で LLM API を呼ぶ薄いラッパーで、非決定的な出力や想定外のトークン課金、キー漏洩を招くと指摘し、その対極を選んだと説明している。€23.20/月の Builder Pass も用意されており、新しい MCP サービスとサブスクの設計事例として押さえておきたい。</p>
+<p class="links"><a href="https://dev.to/creasework/building-83-zero-llm-oauth-21-mcp-tools-and-one-eu2320mo-builder-pass-2hb1">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fcreasework%2Fbuilding-83-zero-llm-oauth-21-mcp-tools-and-one-eu2320mo-builder-pass-2hb1">Google 翻訳で全文を読む</a></p>
+</section>
+<h2>AI 開発トレンド（1 本）</h2>
+<section class="item">
+<h3>ダークファクトリーを作るためのメンタルモデルと実装例</h3>
+<p>「ソフトウェアファクトリー」をめぐり、全自動で良いプロダクトができる銀の弾丸はないという Lauren Tan（poteto）氏の議論を出発点に、それでも自動化の夢をどう実装に落とすかを論じた記事。AI がゴミを出さないための決定論的な仕組みと検証ループが論点で、タイトルのとおりメンタルモデルと実装例が示されている。Claude Code を使った開発フローの組み立て方を考え直す材料になる。</p>
+<p class="links"><a href="https://zenn.dev/ito/articles/a1631a5b666a67">記事を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Claude 日次レポート 2026-12-25]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-25.html</link>
@@ -1133,44 +1168,6 @@
 <h3>andon——エージェントが実装・レビュー・マージまで流す「一人用ソフトウェア工場」</h3>
 <p>台帳（ledger）の課題を AI コーディングエージェントが拾い、実装・レビュー・マージまで進め、人間は本人にしかできない判断のときだけ呼ばれる、という設計の一人用ソフトウェア工場。どこまでをエージェントに任せ、どこに人間の承認を残すかという権限境界の切り方が、GitHub で公開された実装として読める。自分のエージェント運用に組み込む前提で、工程の分け方と受け渡しを確認したい。</p>
 <p class="links"><a href="https://github.com/mitaku/andon">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fmitaku%2Fandon">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Claude 日次レポート 2026-11-21]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-21.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-21.html</guid>
-            <pubDate>Sat, 21 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>Claude / Claude Code（3 本）</h2>
-<section class="item">
-<h3>MCP設定に潜む4大セキュリティ罠と、0.05秒で静的監査するPython実装</h3>
-<p>Claude Code や Codex、Cursor で MCP サーバーを常用していると、<code>claude_desktop_config.json</code> / <code>.mcp.json</code> の設定そのものが攻撃面になる。未固定の npx 呼び出し・ルート権限・env に置いた秘密鍵といった見落としやすい罠を整理したうえで、静的監査の実装まで示しているので、MCP の権限境界を見直す材料になる。設定ファイルを一度棚卸ししたい人に向いている。</p>
-<p class="links"><a href="https://qiita.com/shiroi1229/items/8c3cdf72ffcb69746d2f">記事を読む</a></p>
-</section>
-<section class="item">
-<h3>Claude Code の自律ループは「レビュー」ではなく「検証」で完了させる</h3>
-<p>自律ループを回すと、レビューを繰り返しても終わらない・判定がぶれるという問題が出やすい。テストやビルドのような客観的な検証チェックを与えたときだけ判定根拠が明確に記録されたという実験結果は、モデルの外側に検証を置くハーネス設計に直結する。CI やソフトウェアファクトリーに組み込む前に読む価値がある。</p>
-<p class="links"><a href="https://dev.classmethod.jp/articles/claude-code-verification-loop/">記事を読む</a></p>
-</section>
-<section class="item">
-<h3>Claude Code の実務に効くアップデート5つ（v2.1.326〜v2.1.330）</h3>
-<p>変更点の網羅ではなく「なぜ注目に値するか」に絞った解説で、Bash サンドボックスなど権限・実行環境に関わる変更を追える。細かい changelog を全部読む代わりに、自分の運用に影響する差分だけ押さえたいときに効率的だ。バージョンを固定しているなら影響範囲の確認に使える。</p>
-<p class="links"><a href="https://qiita.com/NaokiIshimura/items/a75af610ec8c0d2ff699">記事を読む</a></p>
-</section>
-<h2>新ツール・サブスク（1 本）</h2>
-<section class="item">
-<h3>Orca Bots — イベント駆動で Claude Code / Codex を並列実行するエージェント運用基盤</h3>
-<p>GitHub の CI 失敗や Slack メンションなどを契機に、既存の Claude Code / Codex / MCP / Skills をそのまま使ってエージェントを自律起動し、独立した Git worktree で並列に作業させる運用基盤。作業中のエディタやターミナルを人間が引き継げる点は、複数エージェントの協調を実運用に載せるうえで参考になる。一方で公式のセキュリティ文書ではチャットの既定権限が「Full access」とされており、導入前に権限設計を確認したい。</p>
-<ul>
-<li><a href="https://x.com/connect24h/status/2123930261796823190">@connect24h のポスト</a></li>
-<li><a href="https://orca.dev/bots">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Forca.dev%2Fbots">Google 翻訳で全文を読む</a></li>
-</ul>
-</section>
-<h2>AI 開発トレンド（1 本）</h2>
-<section class="item">
-<h3>AI エージェント時代の評価駆動開発と、大規模開発への拡張</h3>
-<p>実装を AI エージェントが肩代わりすると作り直しのコストが下がる一方で、「何をもって正しいとするか」の設計が開発速度を左右する。ウォーターフォール、アジャイル、AWS の AI-DLC と並べて評価駆動開発の位置づけを整理し、大規模開発へ広げるときの論点をまとめている。仕様・レビューの組み立て方を見直すきっかけになる。</p>
-<p class="links"><a href="https://qiita.com/hisashi-ito/items/ea31d324ac02f3fa5e4e">記事を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

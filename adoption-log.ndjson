@@ -1283,3 +1283,11 @@
 {"date":"2026-12-25","domain":"kubernetes","sourceName":"CNCF Blog"}
 {"date":"2026-12-25","domain":"gaming","sourceName":"Google News — Steam Frame"}
 {"date":"2026-12-25","domain":"gaming","sourceName":"Sunshine releases"}
+{"date":"2026-12-26","domain":"claude","sourceName":"Qiita — Claude Code"}
+{"date":"2026-12-26","domain":"claude","sourceName":"DEV Community — Claude"}
+{"date":"2026-12-26","domain":"claude","sourceName":"Zenn — Claude"}
+{"date":"2026-12-26","domain":"kubernetes","sourceName":"CNCF Blog"}
+{"date":"2026-12-26","domain":"kubernetes","sourceName":"Google News — Kubernetes"}
+{"date":"2026-12-26","domain":"aws","sourceName":"Amazon Bedrock | DevelopersIO"}
+{"date":"2026-12-26","domain":"gaming","sourceName":"Google News — Steam Frame"}
+{"date":"2026-12-26","domain":"gaming","sourceName":"Sunshine releases"}
