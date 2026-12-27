@@ -214,6 +214,19 @@ feeds:
     domain: claude
     kind: content
     addedAt: "2026-12-20"
+  # 公式ブログの AI/ML カテゴリ。Copilot・コーディングエージェント・MCP の新機能/料金を
+  # 開発者向けに発信する（interests.yaml の「コーディングエージェント」「MCPサーバー」）。
+  - url: https://github.blog/ai-and-ml/feed/
+    name: GitHub Blog — AI & ML
+    domain: claude
+    kind: content
+    addedAt: "2026-12-27"
+  # MCP サーバー・プラグインの実装記事を開発者コミュニティから拾う（既存の Claude タグを補う）。
+  - url: https://dev.to/feed/tag/mcp
+    name: DEV Community — MCP
+    domain: claude
+    kind: content
+    addedAt: "2026-12-27"
 
   # ================= kubernetes / content =================
   - url: https://kubernetes.io/feed.xml
@@ -324,6 +337,12 @@ feeds:
     domain: kubernetes
     kind: content
     addedAt: "2026-12-20"
+  # コンテナ/Kubernetes 運用の業界メディア（CNCF Blog では拾わない実運用・ツール記事を補う）。
+  - url: https://containerjournal.com/feed/
+    name: Container Journal
+    domain: kubernetes
+    kind: content
+    addedAt: "2026-12-27"
 
   # ================= aws / content（EKS・AI/Bedrock を重点）=================
   - url: https://aws.amazon.com/blogs/aws/feed/
@@ -398,6 +417,12 @@ feeds:
     domain: aws
     kind: content
     addedAt: "2026-11-08"
+  # 公式のオープンソースブログ。EKS/Kubernetes 周辺の OSS 統合・オープンウェイトモデルを補う。
+  - url: https://aws.amazon.com/blogs/opensource/feed/
+    name: AWS Open Source Blog
+    domain: aws
+    kind: content
+    addedAt: "2026-12-27"
 
   # ================= devtools / content =================
   # devtools は release のみだったが、開発環境・コンテナ開発の一次情報（Docker Desktop / Engine の
@@ -428,6 +453,18 @@ feeds:
     domain: devtools
     kind: content
     addedAt: "2026-12-06"
+  # Podman 公式ブログ。コンテナ開発・開発環境の新機能を補う（interests.yaml の「コンテナ開発」）。
+  - url: https://blog.podman.io/feed/
+    name: Podman Blog
+    domain: devtools
+    kind: content
+    addedAt: "2026-12-27"
+  # NixOS 公式ブログ。宣言的な開発環境の話題を補う（interests.yaml の「開発環境」）。
+  - url: https://nixos.org/blog/feed.xml
+    name: NixOS Blog
+    domain: devtools
+    kind: content
+    addedAt: "2026-12-27"
 
   # ----- Hacker News（関心キーワード限定。事前フィルタ済み少数ソース）-----
   - url: https://hnrss.org/newest?q=Claude&points=50
@@ -935,3 +972,16 @@ feeds:
     domain: gaming
     kind: content
     addedAt: "2026-12-20"
+  # SteamOS の互換レイヤー Proton のコミュニティビルドのリリース。Windows ゲームの動作改善を追う
+  # （interests.yaml の「SteamOS ARM」「ゲームストリーミング」）。
+  - url: https://github.com/GloriousEggroll/proton-ge-custom/releases.atom
+    name: Proton-GE releases
+    domain: gaming
+    kind: content
+    addedAt: "2026-12-27"
+  # SteamOS ベースの Linux ゲーミングディストリビューション。SteamOS ARM 関連の動きを補う。
+  - url: https://github.com/ublue-os/bazzite/releases.atom
+    name: Bazzite releases
+    domain: gaming
+    kind: content
+    addedAt: "2026-12-27"
