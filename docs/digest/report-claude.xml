@@ -4,11 +4,45 @@
         <title>Claude 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Claude 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Sat, 26 Dec 2026 02:06:47 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 01:27:22 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Claude 日次レポート 2026-12-27]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-27.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-27.html</guid>
+            <pubDate>Sun, 27 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>Claude / Claude Code（4 本）</h2>
+<section class="item">
+<h3>Opus 5.6 に規則を足すな、事情を渡せ</h3>
+<p>Opus 5.6 がルールやガードレールに過剰に神経質になりがちな性質を整理し、規則を追加する代わりに事情を渡す使い方を提案する記事。CLAUDE.md や指示書を増やしすぎてモデルが意図しない制約に縛られる問題は実務で起きやすく、プロンプトやルール設計の見直しに直接役立つ。</p>
+<p class="links"><a href="https://zenn.dev/kongyokongyo/articles/18916fa5acde6a">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude レビューで「指摘なし」の 93% に、実際には指摘があった話</h3>
+<p>Claude Code の /code-review が「指摘なし」と返したケースの多くで、実際にはレビューログに重大な指摘が残っていたという検証記事。レビュー結果を実装エージェントが正しく扱わないと、静かに報告されなくなったバグを見逃すおそれがあり、AI レビューを開発フローに組み込む際の検証設計を考えさせられる。</p>
+<p class="links"><a href="https://zenn.dev/beyond/articles/0e6cf192db31a0">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code で着手は 14% 増、完成は増えず：960 人の RCT を一次情報から読む</h3>
+<p>Anthropic Institute のワーキングペーパーを一次情報から読み解き、コーディングエージェント導入で着手は増えたが完成は増えなかったという 960 人規模の RCT を紹介している。導入効果を体感や観察データだけで判断する落とし穴を整理しており、チームで定量的に効果を測るための材料になる。</p>
+<p class="links"><a href="https://zenn.dev/miyan/articles/coding-agents-rct-social-sciences">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code 設定ファイルの優先順位｜どのファイルに書けば効くかを公式ドキュメントで整理</h3>
+<p>settings.json をはじめとする Claude Code の設定ファイルが、どの場所に書けばどの優先順位で効くのかを公式ドキュメントベースで整理した記事。書いたはずの設定が効かないという日常的につまずきやすい問題の原因切り分けに、そのまま使える。</p>
+<p class="links"><a href="https://qiita.com/ai_lab_0358/items/c15b68ed5281e901611d">記事を読む</a></p>
+</section>
+<h2>新ツール・サブスク（1 本）</h2>
+<section class="item">
+<h3>AI エージェント向け高速 Web リーダー「Weblens」— まず HTTP、必要時のみ Chromium</h3>
+<p>AI エージェント向けの Web 取得は、常時ヘッドレスブラウザを立てる費用か、JS 依存サイトで壊れるかになりがち。Weblens は通常の HTTP 取得を優先し、必要なときだけ Chromium にフォールバックして本文を Markdown 化する軽量な読み取り専用リーダーで、CLI と Python ライブラリから使える。エージェントに Web 閲覧機能を持たせるときの取得設計の参考になる。</p>
+<p class="links"><a href="https://dev.to/weblens/keeping-an-ai-web-reader-fast-http-first-chromium-only-as-fallback-weblens-2ajk">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fweblens%2Fkeeping-an-ai-web-reader-fast-http-first-chromium-only-as-fallback-weblens-2ajk">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Claude 日次レポート 2026-12-26]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-26.html</link>
@@ -1129,45 +1163,6 @@
 <h3>150 行の Python で Agent Harness を自作して仕組みを理解する</h3>
 <p>ツール実行・簡易ガードレール・可観測性・コンテキスト保護に絞り、150 行程度の Python で Harness を自作する記事です。モデルを差し替えても動く外側の作りを自分で書くと、Claude Code が内部で何をしているかの見取り図になります。フレームワークを入れる前に、Harness のどの部品が効いているのかを確かめたい人向けです。</p>
 <p class="links"><a href="https://qiita.com/yamamoto_a_genee/items/76562c5c80032ad9e962">記事を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Claude 日次レポート 2026-11-22]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-22.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-22.html</guid>
-            <pubDate>Sun, 22 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>Claude / Claude Code（3 本）</h2>
-<section class="item">
-<h3>Claude Code v2.1.330 の主要アップデート——組み込みチャート mod「easel」の追加と deniedMcpServers の挙動変更</h3>
-<p>142 件の変更のうち、権限まわりでは deniedMcpServers と rm の承認対象が変わっており、MCP サーバーの許可・拒否の設計に直結する。あわせてコンパクト直後や WebFetch のフリーズが修正され、/loop が最大 30 日まで使えるようになった。日々の運用前提が変わる箇所だけを短時間で押さえられる。</p>
-<p class="links"><a href="https://dev.classmethod.jp/articles/20261121-cc-updates-v2-1-330/">記事を読む</a></p>
-</section>
-<section class="item">
-<h3>Claude Code・Codex・Cursor のメモリ、7 ツール比較（2026 年 11 月）</h3>
-<p>コーディングエージェントに記憶をどう持たせるかを、Claude と ChatGPT に 8 つの質問を投げて比べた記事。16 の回答で最も多く挙げられたのは Basic Memory（9 回）、Mem0（7）、Cognee（6）、Supermemory（6）、claude-mem（4）だった。著者自身が候補の一つ hippo の開発者なのでその点は割り引いて読む必要があるが、セッションをまたぐ記憶の MCP サーバー選びの出発点になる。</p>
-<p class="links"><a href="https://dev.to/kitfunso/memory-for-claude-code-codex-and-cursor-7-tools-compared-november-2026-50d4">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fkitfunso%2Fmemory-for-claude-code-codex-and-cursor-7-tools-compared-november-2026-50d4">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Claude Code を PM に据え、並列ペインで 3 日間——macOS 向け Markdown エディタ「Kalamos」を作った記録</h3>
-<p>左に Claude Code を PM、右に複数のペインを並べて並行にコードを書かせる進め方で、複雑な題材のプロダクトを 3 日で形にした Herdr の実践記録。単発の生成ではなく、役割分担と並列化を実際の開発にどう落とすかが具体的に書かれている。複数エージェントの並行実行を自分のワークフローに移植する際の参考になる。</p>
-<p class="links"><a href="https://dev.to/gde/herdr-hands-on-building-kalamos-a-typora-style-macos-markdown-editor-in-3-days-with-claude-code-9bn">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fgde%2Fherdr-hands-on-building-kalamos-a-typora-style-macos-markdown-editor-in-3-days-with-claude-code-9bn">Google 翻訳で全文を読む</a></p>
-</section>
-<h2>新ツール・サブスク（2 本）</h2>
-<section class="item">
-<h3>Orca Bots——イベントを契機に Claude Code / Codex を並列で走らせる運用基盤</h3>
-<p>CI 失敗や Slack メンション、Gmail 受信、スケジュールを契機にエージェントを自律起動し、独立した Git worktree で複数の Claude Code / Codex を並列に動かせる。既存のサブスク、MCP、Skills、認証・開発環境をそのまま使え、作業中のエディタやターミナル、Git の状態を人間が引き継げる点が特徴。ただし公式のセキュリティ文書ではチャットの既定権限が「Full access」で、その設定を引き継いだ Bot も同じ権限になるため、権限境界を決めてから試したい。</p>
-<ul>
-<li><a href="https://x.com/connect24h/status/2123930261796823190">@connect24h のポスト</a></li>
-<li><a href="https://x.com/SotaNakamura_/status/2124160607326974135">@SotaNakamura_ のポスト</a></li>
-<li><a href="https://orca.dev/bots">Orca Bots の紹介ページを読む</a></li>
-<li><a href="https://zenn.dev/kg_motors_mibot/articles/orca-bot-intro">Zenn の紹介記事を読む</a></li>
-</ul>
-</section>
-<section class="item">
-<h3>andon——エージェントが実装・レビュー・マージまで流す「一人用ソフトウェア工場」</h3>
-<p>台帳（ledger）の課題を AI コーディングエージェントが拾い、実装・レビュー・マージまで進め、人間は本人にしかできない判断のときだけ呼ばれる、という設計の一人用ソフトウェア工場。どこまでをエージェントに任せ、どこに人間の承認を残すかという権限境界の切り方が、GitHub で公開された実装として読める。自分のエージェント運用に組み込む前提で、工程の分け方と受け渡しを確認したい。</p>
-<p class="links"><a href="https://github.com/mitaku/andon">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fmitaku%2Fandon">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

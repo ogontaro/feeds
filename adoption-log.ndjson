@@ -1291,3 +1291,13 @@
 {"date":"2026-12-26","domain":"aws","sourceName":"Amazon Bedrock | DevelopersIO"}
 {"date":"2026-12-26","domain":"gaming","sourceName":"Google News — Steam Frame"}
 {"date":"2026-12-26","domain":"gaming","sourceName":"Sunshine releases"}
+{"date":"2026-12-27","domain":"claude","sourceName":"DEV Community — MCP"}
+{"date":"2026-12-27","domain":"claude","sourceName":"Qiita — Claude Code"}
+{"date":"2026-12-27","domain":"claude","sourceName":"Zenn — Claude"}
+{"date":"2026-12-27","domain":"kubernetes","sourceName":"Container Journal"}
+{"date":"2026-12-27","domain":"kubernetes","sourceName":"Google News — Kubernetes"}
+{"date":"2026-12-27","domain":"aws","sourceName":"Amazon Bedrock | DevelopersIO"}
+{"date":"2026-12-27","domain":"gadget","sourceName":"Google News — Meta グラス・XR"}
+{"date":"2026-12-27","domain":"gaming","sourceName":"Sunshine releases"}
+{"date":"2026-12-27","domain":"gaming","sourceName":"Proton-GE releases"}
+{"date":"2026-12-27","domain":"gaming","sourceName":"Google News — Steam Frame"}

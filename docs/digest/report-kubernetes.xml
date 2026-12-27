@@ -4,11 +4,34 @@
         <title>Kubernetes 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Kubernetes 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Sat, 26 Dec 2026 02:12:54 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 01:34:43 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Kubernetes 日次レポート 2026-12-27]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-27.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-27.html</guid>
+            <pubDate>Sun, 27 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 3 本</h2>
+<section class="item">
+<h3>Best of 2026: リリースプロモーションで GitOps をスケールさせる</h3>
+<p>数百クラスタ規模に広がると、同期の速さだけではリリースの正しさを担保できなくなり、段階的なプロモーションと検証ゲート、リリースの可視化が要になるという整理です。少クラスタの GitOps が前提にしている「main にマージすれば全クラスタへ」の考え方を見直すきっかけになります。自宅クラスタでもクラスタ数・環境が増えたときの設計判断に直結します。</p>
+<p class="links"><a href="https://cloudnativenow.com/features/best-of-2026-scaling-gitops-with-release-promotion/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fcloudnativenow.com%2Ffeatures%2Fbest-of-2026-scaling-gitops-with-release-promotion%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Best of 2026: 認証情報を露出させうる Docker Sandboxes の欠陥を修正</h3>
+<p>Docker Sandboxes の脆弱性で、開発者の API キーや認証情報が悪意あるサードパーティ製ソフトウェアに渡る可能性があったとして、修正版が出ています。エージェントをサンドボックスで走らせる運用では、隔離の境界とそこに置く認証情報の扱いがそのまま攻撃面になることを示す事例です。サンドボックス内にどの鍵を渡すかを点検する材料になります。</p>
+<p class="links"><a href="https://cloudnativenow.com/features/best-of-2026-docker-fixes-sandbox-flaw-that-could-expose-openai-anthropic-and-github-credentials/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fcloudnativenow.com%2Ffeatures%2Fbest-of-2026-docker-fixes-sandbox-flaw-that-could-expose-openai-anthropic-and-github-credentials%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>CAPZ の4件の Azure アイデンティティ欠陥、2件は CVSS 9.9</h3>
+<p>Cluster API Provider Azure（CAPZ）に Azure のアイデンティティ周りで4件の欠陥があり、うち2件が CVSS 9.9 とされています。Cluster API 経由で Azure を扱う構成では、管理クラスタの権限が侵害された場合の影響が大きいため、対象バージョンと修正状況の確認が要ります。Kubernetes 側のコントロールプレーン経由でクラウドの認証情報を扱うリスクを具体的に示す事例です。</p>
+<p class="links"><a href="https://shattered.io/capz-azureclusteridentity-four-flaws-two-cvss-9-9-dec-26/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fshattered.io%2Fcapz-azureclusteridentity-four-flaws-two-cvss-9-9-dec-26%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Kubernetes 日次レポート 2026-12-26]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-26.html</link>
@@ -701,19 +724,6 @@
             <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-11-23.html</guid>
             <pubDate>Mon, 23 Nov 2026 22:00:00 GMT</pubDate>
             <content:encoded><![CDATA[<p>本日の対象記事はありませんでした</p>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Kubernetes 日次レポート 2026-11-22]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-11-22.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-11-22.html</guid>
-            <pubDate>Sun, 22 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
-<section class="item">
-<h3>Kubernetes 1.37 へのアップグレードを kind で90分リハーサルする12ステップ</h3>
-<p>kind と kubectl だけで、1.37 へのバージョンアップ手順を90分・12ステップで一度通してみるリハーサル形式の実践記事。本番に手を入れる前に手順の順序と引っかかりを潰しておけるので、戻しづらい自宅クラスタほど、アップグレード前の型としてそのまま使える。GitOps で宣言的に管理していても、コントロールプレーン側の更新手順は別に握っておく必要があり、その練習台を安く用意する方法として読む価値がある。</p>
-<p class="links"><a href="https://shattered.io/kubernetes-version-upgrade-1-37-rehearsal-kind-kubectl-12-steps/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fshattered.io%2Fkubernetes-version-upgrade-1-37-rehearsal-kind-kubectl-12-steps%2F">Google 翻訳で全文を読む</a></p>
-</section>
 ]]></content:encoded>
         </item>
     </channel>

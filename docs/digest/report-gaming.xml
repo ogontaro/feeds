@@ -4,11 +4,34 @@
         <title>ゲーム環境 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>ゲーム環境 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Sat, 26 Dec 2026 02:26:22 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 01:48:13 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[ゲーム環境 日次レポート 2026-12-27]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-27.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-27.html</guid>
+            <pubDate>Sun, 27 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 3 本</h2>
+<section class="item">
+<h3>Sunshine v2026.1226.45032 がリリース</h3>
+<p>Web UI の単一ページアプリ化をはじめ、ペアリング時の重複クライアント証明書の修正や Flatpak のコマンド修正などが含まれるリリースです。自宅のゲームストリーミング配信元で Sunshine を使っているなら、更新前に変更点を確認しておく価値があります。</p>
+<p class="links"><a href="https://github.com/SunshineStream/Sunshine/releases/tag/v2026.1226.45032">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FSunshineStream%2FSunshine%2Freleases%2Ftag%2Fv2026.1226.45032">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Steam Frame、fpsVR でバッテリー温度・消費電力の確認と 96Hz/108Hz の切替に対応</h3>
+<p>Steam Frame 上で fpsVR を使い、バッテリーの温度や消費電力を確認できるようになり、96Hz と 108Hz のリフレッシュレートを切り替えられるようになったと報じられています。発熱や電池持ちの把握、リフレッシュレートの選択に役立つ実用的な更新です。</p>
+<p class="links"><a href="https://mixed-news.com/en/steam-frame-fpsvr-battery-temperature-power-draw-96hz-108hz/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fmixed-news.com%2Fen%2Fsteam-frame-fpsvr-battery-temperature-power-draw-96hz-108hz%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>GE-Proton 11-20 がリリース</h3>
+<p>Wine・DXVK・VKD3D-Proton・DXVK-NVAPI・D7VK・FEX を最新版に更新し、32bit の 2D DirectDraw ゲーム向けに cnc-ddraw が追加されました。Space Engineers 2 や The Finals 向けの修正も含まれており、Linux のゲーム環境で Proton を使っている場合の更新判断に使えます。</p>
+<p class="links"><a href="https://github.com/GloriousEggroll/proton-ge-custom/releases/tag/GE-Proton11-20">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FGloriousEggroll%2Fproton-ge-custom%2Freleases%2Ftag%2FGE-Proton11-20">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[ゲーム環境 日次レポート 2026-12-26]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-26.html</link>
@@ -544,19 +567,6 @@
 <h3>CachyOS 2026年11月リリース、Easy Anti-Cheat Linux v2 に対応</h3>
 <p>Epic Games の Epic Games Launcher Preview の Linux 対応と Easy Anti-Cheat Linux v2 の登場に合わせ、CachyOS がその動作に必要な対応を取り込んだ。EAC はこれまで Linux／Steam Deck で対戦系タイトルを動かす際の主要な障壁だったため、ディストリビューション側が対応を出したことは、自宅のゲーミング環境を Linux 前提で組み直すかの判断材料になる。ARM やストリーミングの話ではないが、Proton 互換の実効範囲が広がる方向の変化として押さえておきたい。</p>
 <p class="links"><a href="https://www.gamingonlinux.com/2026/11/cachyos-november-2026-release-brings-support-for-easy-anti-cheat-linux-v2/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.gamingonlinux.com%2F2026%2F11%2Fcachyos-november-2026-release-brings-support-for-easy-anti-cheat-linux-v2%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[ゲーム環境 日次レポート 2026-11-22]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-22.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-22.html</guid>
-            <pubDate>Sun, 22 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
-<section class="item">
-<h3>Sunshine v2026.1121.231041 — ペアリングの重複証明書と Flatpak の修正</h3>
-<p>自宅ゲームストリーミングの配信側である Sunshine の正式リリース。ペアリング時に重複したクライアント証明書を置き換える修正と、Flatpak 版でコマンドに接頭辞を付けなくて済む修正が入っており、配信ホストの接続が不安定だった環境や Flatpak で動かしている構成ほど更新の実利がある。Web UI のシングルページアプリケーション化も含めて管理画面の挙動が変わるため、上げる前に内容を確認しておきたい。同日 21:25 の v2026.1121.212520 と変更履歴が同一のため、新しいこちらの1本にまとめた。</p>
-<p class="links"><a href="https://github.com/SunshineStream/Sunshine/releases/tag/v2026.1121.231041">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FSunshineStream%2FSunshine%2Freleases%2Ftag%2Fv2026.1121.231041">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>
