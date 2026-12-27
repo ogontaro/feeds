@@ -4,11 +4,25 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Sun, 27 Dec 2026 13:33:05 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 19:51:44 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[監視] Linksys E5600 の mod_session で認証を回避される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-160180.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-160180.html#2026-12-27T19:51:44.743Z</guid>
+            <pubDate>Sun, 27 Dec 2026 19:51:44 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Linksys E5600 の mod_session で認証を回避される</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.3 の Critical で、広く使われるネットワーク機器に該当する。CISA KEV には未追加、EPSS は不明で、悪用の確認はまだ無い。</p>
+<p>Linksys E5600 1.1.0.26 の mod_session に不適切な認証の脆弱性があり、リモートからの攻撃で認証を回避される。公開されたエクスプロイトが存在し、悪用される可能性がある。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、Linksys E5600 を使っている場合は更新する。更新までは管理画面を外部に公開しない。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160180">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[監視] Argo CD のシンボリックリンク検証不備で repo-server 上で任意コマンドを実行される]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-159562.html</link>
@@ -832,20 +846,6 @@
 <p>Google Chrome の FileSystem コンポーネントに不適切な認可の脆弱性があり、リモートの攻撃者がこれを悪用できる可能性がある。158.0.8127.107 より前のバージョンが影響を受ける。入力の概要は途中で切れているため、具体的な攻撃条件と影響は不明。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome を 158.0.8127.107 以降へ更新する。</p>
 <p class="links"><a href="https://github.com/advisories/GHSA-29v9-fp6f-7qpq">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Google Chrome の FileSystem に認可の不備]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141806.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141806.html#2026-12-17T06:13:14.634Z</guid>
-            <pubDate>Thu, 17 Dec 2026 06:13:14 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Google Chrome の FileSystem に認可の不備</h3>
-<p><strong>緊急度: 監視</strong> — ブラウザという広く使われる製品の Critical（CVSS 9.6）だが、CISA KEV には未追加で悪用の確認はない。EPSS は 0.007。</p>
-<p>Google Chrome の FileSystem コンポーネントに不適切な認可の脆弱性があり、リモートの攻撃者がこれを悪用できる可能性がある。158.0.8127.107 より前のバージョンが影響を受ける。入力の概要は途中で切れているため、具体的な攻撃条件と影響は不明。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome を 158.0.8127.107 以降へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-g8v6-gxgv-x7hr">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>

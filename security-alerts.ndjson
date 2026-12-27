@@ -2926,3 +2926,12 @@
 {"date":"2026-12-27T05:57:14.003Z","id":"CVE-2026-160415","kev":false,"reported":false}
 {"date":"2026-12-27T05:57:14.003Z","id":"CVE-2026-160417","kev":false,"reported":false}
 {"date":"2026-12-27T13:33:05.283Z","id":"CVE-2026-160176","kev":false,"reported":false}
+{"date":"2026-12-27T19:51:44.743Z","id":"CVE-2026-160180","kev":false,"reported":true,"title":"Linksys E5600 の mod_session で認証を回避される","urgency":"watch"}
+{"date":"2026-12-27T19:51:44.743Z","id":"CVE-2026-160551","kev":false,"reported":false}
+{"date":"2026-12-27T19:51:44.743Z","id":"CVE-2026-160555","kev":false,"reported":false}
+{"date":"2026-12-27T19:51:44.743Z","id":"CVE-2026-160567","kev":false,"reported":false}
+{"date":"2026-12-27T19:51:44.743Z","id":"CVE-2026-160556","kev":false,"reported":false}
+{"date":"2026-12-27T19:51:44.743Z","id":"CVE-2026-160185","kev":false,"reported":false}
+{"date":"2026-12-27T19:51:44.743Z","id":"CVE-2026-160196","kev":false,"reported":false}
+{"date":"2026-12-27T19:51:44.743Z","id":"CVE-2026-160242","kev":false,"reported":false}
+{"date":"2026-12-27T19:51:44.743Z","id":"CVE-2026-160579","kev":false,"reported":false}
