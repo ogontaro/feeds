@@ -1311,3 +1311,25 @@
 {"date":"2026-12-28","domain":"gadget","sourceName":"Google News — Meta グラス・XR"}
 {"date":"2026-12-28","domain":"gaming","sourceName":"Google News — Steam Frame"}
 {"date":"2026-12-28","domain":"gaming","sourceName":"Sunshine releases"}
+{"date":"2026-12-28","domain":"claude","sourceName":"Claude Code releases"}
+{"date":"2026-12-28","domain":"aws","sourceName":"Karpenter (aws)"}
+{"date":"2026-12-28","domain":"aws","sourceName":"terraform-aws-eks"}
+{"date":"2026-12-28","domain":"kubernetes","sourceName":"Backstage"}
+{"date":"2026-12-28","domain":"kubernetes","sourceName":"cloudflare-tunnel-ingress-controller"}
+{"date":"2026-12-28","domain":"kubernetes","sourceName":"Grafana"}
+{"date":"2026-12-28","domain":"kubernetes","sourceName":"Headlamp"}
+{"date":"2026-12-28","domain":"kubernetes","sourceName":"HolmesGPT"}
+{"date":"2026-12-28","domain":"kubernetes","sourceName":"Loki"}
+{"date":"2026-12-28","domain":"kubernetes","sourceName":"Longhorn"}
+{"date":"2026-12-28","domain":"kubernetes","sourceName":"SeaweedFS"}
+{"date":"2026-12-28","domain":"kubernetes","sourceName":"Tailscale (operator)"}
+{"date":"2026-12-28","domain":"kubernetes","sourceName":"Talos Linux"}
+{"date":"2026-12-28","domain":"devtools","sourceName":"mise"}
+{"date":"2026-12-28","domain":"devtools","sourceName":"Devbox"}
+{"date":"2026-12-28","domain":"devtools","sourceName":"Deno"}
+{"date":"2026-12-28","domain":"devtools","sourceName":"Node.js"}
+{"date":"2026-12-28","domain":"devtools","sourceName":"Zellij"}
+{"date":"2026-12-28","domain":"devtools","sourceName":"Neovim"}
+{"date":"2026-12-28","domain":"devtools","sourceName":"fzf"}
+{"date":"2026-12-28","domain":"devtools","sourceName":"Yazi"}
+{"date":"2026-12-28","domain":"devtools","sourceName":"lazygit"}

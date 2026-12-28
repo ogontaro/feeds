@@ -4,11 +4,64 @@
         <title>開発ツール リリースレポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>開発ツール 系ツールの週次リリースまとめ（Claude が注目リリースを選定）</description>
-        <lastBuildDate>Mon, 21 Dec 2026 01:34:01 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 02:25:39 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各リリースノートの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[開発ツール リリースレポート 2026-12-28]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/release/devtools/2026-12-28.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/release/devtools/2026-12-28.html</guid>
+            <pubDate>Mon, 28 Dec 2026 22:30:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今週のリリース</h2>
+<section class="item">
+<h3>mise v2026.12.20 / コンポーネント v2026.12.23</h3>
+<p><strong>破壊的変更</strong>: なし（ただし <code>[completions]</code> に <code>file</code> / <code>files</code> を書いた <code>mise.toml</code> を古い mise が読むとエラーになるため、設定をコミットする前に全クライアントをこの版へ上げる必要がある）<br>コーディングエージェント連携プラグイン（OpenCode / Pi / Codex / GitHub Copilot CLI / Cursor）が追加され、プロジェクトのツールとタスクをエージェントから使えるようになった。実験的な補完では、ツールが同梱する補完スクリプトを読み込めるようになった。<code>mise upgrade</code> 後に置き換えた旧バージョンの遅延削除は安全になり、使用中・再インストール中・設定が読めないバージョンは消さなくなった。Nix のロック・タスクデーモン・タスク環境の修正もあり、ドキュメントサイトは刷新された。エージェント実行時のプロジェクト自動信頼は CI を含めて廃止され、<code>--require-trust</code> が必要になった。<br>コンポーネント（vfox / mise-util / mise-ui / mise-system / mise-system-packages / mise-sigstore / mise-settings / mise-oci / mise-daemons）は 2026.12.23 のバージョン更新のみ。宣言的な開発環境の固定（landscape「開発環境の宣言化」）で常用している mise が、エージェントの権限を明示的に要求する方向へ寄った点が注目。</p>
+<p class="links"><a href="https://github.com/jdx/mise/releases/tag/v2026.12.20">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fjdx%2Fmise%2Freleases%2Ftag%2Fv2026.12.20">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Devbox 0.23.2</h3>
+<p><strong>破壊的変更</strong>: なし<br>バグ修正と依存更新（nix dev 環境の <code>CONFIG_SHELL</code> を無視する修正、docs・Go モジュール・VSCode 拡張の更新）。devbox global の利用には影響しない。</p>
+<p class="links"><a href="https://github.com/jetify-com/devbox/releases/tag/0.23.2">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fjetify-com%2Fdevbox%2Freleases%2Ftag%2F0.23.2">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Deno v2.9.10</h3>
+<p><strong>破壊的変更</strong>: なし<br><code>deno publish</code> と <code>deno pack</code> が jsr CLI を使うようになり、<code>deno publish</code> の挙動が変わった。<code>ext/crypto</code> の生の EC 公開鍵の検証、HTTP ハンドルの GC 管理、<code>node:vm</code> のユーザー指定 <code>cachedData</code> の無視、パイプライン処理済みリクエストの修正など、セキュリティ寄りの修正が中心。url 2.5.9 をまたいでもキャッシュとロックファイルのキーが安定するようになった。</p>
+<p class="links"><a href="https://github.com/denoland/deno/releases/tag/v2.9.10">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fdenoland%2Fdeno%2Freleases%2Ftag%2Fv2.9.10">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Node.js v27.0.0-alpha.0.5.0 (Alpha)</h3>
+<p><strong>破壊的変更</strong>: <code>async_hooks.createHook()</code> と、<code>prependListener</code> なしで EventEmitter にパイプすることが非推奨になった<br><code>process.execve</code>・<code>util.getCallSites</code>・<code>util.diff</code> が安定 API になり、<code>fs</code> に <code>UTIME_NOW</code> / <code>UTIME_OMIT</code> 定数が追加された。<code>http</code> のパイプライン処理や HTTPS プロキシの SNI、<code>node:vm</code> の <code>cachedData</code> 扱いなど多数の修正が入る。アルファ版なので常用環境への投入は不要だが、次のメジャーで非推奨 API を避ける準備の参考になる。</p>
+<p class="links"><a href="https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.5.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fnodejs%2Fnode%2Freleases%2Ftag%2Fv27.0.0-alpha.0.5.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Zellij v0.46.2</h3>
+<p><strong>破壊的変更</strong>: <code>zellij-tile-utils</code> がソースから削除され、公開されなくなった（プラグインは 0.46.1 の既存版を使うか、組み込み UI コンポーネントや <code>ansi-term</code> 等を直接取り込む必要がある）。プラグイン作者は依存更新により <code>zellij-tile</code> でのビルドに小さな修正が要る場合があるが、既存のコンパイル済みプラグインは動作する。<br>修正と小さな調整のみのパッチリリース。tmux / Zellij の設定を常用している環境でも、利用中のプラグインが <code>zellij-tile-utils</code> に依存していなければそのまま更新してよい。</p>
+<p class="links"><a href="https://github.com/zellij-org/zellij/releases/tag/v0.46.2">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fzellij-org%2Fzellij%2Freleases%2Ftag%2Fv0.46.2">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Neovim nightly (v0.14.0-dev-119+gfccbf6028b)</h3>
+<p><strong>破壊的変更</strong>: なし（開発版ビルド）<br>nightly ビルドの更新。フィードのリリースノートには変更点の本文がないため、詳しい変更は同梱の changelog / <code>:help news</code> を参照。安定版を使うなら更新は不要。</p>
+<p class="links"><a href="https://github.com/neovim/neovim/releases/tag/nightly">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fneovim%2Fneovim%2Freleases%2Ftag%2Fnightly">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>fzf 0.77.0</h3>
+<p><strong>破壊的変更</strong>: なし（Bash 3 では履歴削除が無効化された）<br><code>--preview</code> と並べて第2のプレビューコマンドを実行する <code>--preview2</code> と <code>--preview2-window</code> が追加され、分割比率を指定できるようになった。<code>exclude</code> / <code>exclude-multi</code> で除外した項目を戻す <code>restore-excluded</code>、Ctrl-R 中の Ctrl-Z で保留中の削除をすべて取り消す機能（Bash 4+ / Fish）、ハイライト部分の背景色を指定する <code>hl-bg</code> 系の色設定も追加。検索中の <code>reload</code> / <code>reload-sync</code> / <code>change-with-nth</code> の競合による取りこぼしなど、多数の不具合が修正された。</p>
+<p class="links"><a href="https://github.com/junegunn/fzf/releases/tag/v0.77.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fjunegunn%2Ffzf%2Freleases%2Ftag%2Fv0.77.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Yazi Nightly Build</h3>
+<p><strong>破壊的変更</strong>: なし（nightly）<br>nightly ビルド（commit e6de697）の更新。個別の変更内容は feed 添付ではなく CHANGELOG の Unreleased 節を参照。</p>
+<p class="links"><a href="https://github.com/sxyazi/yazi/releases/tag/nightly">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fsxyazi%2Fyazi%2Freleases%2Ftag%2Fnightly">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>lazygit v0.69.0</h3>
+<p><strong>破壊的変更</strong>: なし（デフォルト挙動の変更: ファイルパネルが staged / unstaged の2セクションに分かれるようになり、<code>whole graph</code> の既定表示が「全ローカルブランチと upstream」に変わった。従来に戻す設定は <code>gui.separateStagedAndUnstagedFiles: false</code> と <code>git.log.wholeGraphBranches: all</code>）<br>外部の diff レンダラーなしで使える内蔵 diff レンダラー（delta 風）が追加された。staged / unstaged の分離表示と <code>&lt;</code> <code>&gt;</code> での移動、壊れていた whole graph 表示の修正とブランチ・タグの表示選択（<code>e</code> で永続的にトグル）が入る。ブランチパネルのログは commits パネルと同じグラフ描画になり、blame では追加行からそのまま履歴へ戻れるようになり、マージコンファレンスの ours / theirs も blame できるようになった。ターミナル中心の開発フローで常用している場合、設定なしで見た目が良くなるものが多い。</p>
+<p class="links"><a href="https://github.com/jesseduffield/lazygit/releases/tag/v0.69.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fjesseduffield%2Flazygit%2Freleases%2Ftag%2Fv0.69.0">Google 翻訳で読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[開発ツール リリースレポート 2026-12-21]]></title>
             <link>https://ogontaro.github.io/feeds/digest/release/devtools/2026-12-21.html</link>

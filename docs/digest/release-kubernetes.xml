@@ -4,11 +4,69 @@
         <title>Kubernetes リリースレポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Kubernetes 系ツールの週次リリースまとめ（Claude が注目リリースを選定）</description>
-        <lastBuildDate>Mon, 21 Dec 2026 01:32:40 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 02:24:46 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各リリースノートの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Kubernetes リリースレポート 2026-12-28]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/release/kubernetes/2026-12-28.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/release/kubernetes/2026-12-28.html</guid>
+            <pubDate>Mon, 28 Dec 2026 22:30:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今週のリリース</h2>
+<section class="item">
+<h3>Talos Linux v1.15.0 / v1.14.9 / v1.16.0-alpha.0</h3>
+<p><strong>破壊的変更</strong>: あり。CRI が TPM ロック完了を待ってから起動するようになり、TPM 鍵で暗号化したボリュームの設定に誤りがあると kubelet が起動しない（v1.14.9 にも同梱）。v1.15 で生成する新規 CA の鍵種は P-256/Ed25519 から ECDSA P-384 に強化され、<code>--with-pqc</code> で ML-DSA（要 TLS 1.3・Go 1.27 クライアント）も選べる。v1.16.0-alpha.0 では Talos 自身のイメージ取得に宛先ポリシーが既定で強制される（<code>ImagePullConfig</code> でログのみに変更可）。<br>自宅クラスタの OS そのものの更新。v1.15.0 は Kubernetes 1.38.0 / Linux 7.3.10 / etcd 3.7.5 / containerd 2.3.9 に更新。既存クラスタは CA を変えない限り影響しないが、P-384 は TLS ハンドシェイクが重くなるため API 負荷を見ておきたい。v1.14.9 は 1.14 系のバックポート（TPM ロック待ち、LUKS ヘッダ検証強化、秘密情報のエラーメッセージ非表示、etcd 3.7.5）。v1.16.0-alpha.0 は UKI 由来のディスク GUID 変化と <code>talosctl upgrade-k8s</code> のイメージ digest 固定対応も含む。</p>
+<p class="links"><a href="https://github.com/siderolabs/talos/releases/tag/v1.15.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https://github.com/siderolabs/talos/releases/tag/v1.15.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Grafana 13.4.1 / 13.3.4 / 13.2.9 / 13.1.13 / 13.0.16 / 12.4.18</h3>
+<p><strong>破壊的変更</strong>: なし（セキュリティ修正のため速やかな更新を推奨）<br>6 つのブランチで CVE-2026-110329 ほか計 8 件の脆弱性を修正。13.x 系は 13.4.1 で最新、12.4.18 まで 12 系にもバックポートされている。13.4.1 には Git Sync でユーザー注釈をファイルに残す改善や、ダッシュボードの自己参照変数によるクラッシュ修正、undo 後の行・タブ変数修正、v2 スペックの不正更新拒否も含む。</p>
+<p class="links"><a href="https://github.com/grafana/grafana/releases/tag/v13.4.1">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https://github.com/grafana/grafana/releases/tag/v13.4.1">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Headlamp 0.47.0（+ pluginctl 0.2.0）</h3>
+<p><strong>破壊的変更</strong>: あり。コンテナのルートファイルシステムが既定で読み取り専用に、旧 Cluster Inventory のプロバイダ設定サポート廃止、Helm リポジトリに 429 と 10 分タイムアウト、管理下 kubeconfig のパス重複・エイリアスを拒否。pluginctl 0.2.0 は Node.js 22 以上が必須。<br>過去最大のリリース（609 変更・177 貢献者）。Dynamic Resource Allocation（DRA）で Pod に割り当てられた GPU 等のデバイスと健全性を表示、プラグイン設定と管理者による組織既定値のプレビュー、署名付き Helm チャートと OpenSSF の自動チェック、初回描画時間 37% 短縮、アクセシビリティ改善 29 件。helm チャートも 0.47.0 で追従。</p>
+<p class="links"><a href="https://github.com/kubernetes-sigs/headlamp/releases/tag/v0.47.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https://github.com/kubernetes-sigs/headlamp/releases/tag/v0.47.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>SeaweedFS Seaweed Block v1.2.0 / 4.59</h3>
+<p><strong>破壊的変更</strong>: あり。Seaweed Block 1.2 は 1.1.x で作ったボリューム・レコード・ストアとの互換が検証されておらず、アップグレード経路も提供しない。1.1.x のストアには 1.2 バイナリを向けないこと。<br>Block 1.2 は「1 ボリューム＝1 ホスト上の 1 プロセス」を明確にした新系統で、VM ディスクを NVMe/TCP で提供し、変更された 4 MiB チャンクを 5 分間隔のチェックポイントで SeaweedFS に保存する。リストアは最後のコミット済みチェックポイント時点に戻り、それ以降の書き込みは失われる。NVMe/TCP とステータス用リスナーには認証がないため loopback かホスト専用ネットワークに限定する。本体 4.59 は S3 Vectors のインデックス名検証や iSCSI の FUA 書き込み修正、MQ のデータレース修正などが中心。</p>
+<p class="links"><a href="https://github.com/seaweedfs/seaweedfs/releases/tag/seaweed-block%2Fv1.2.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https://github.com/seaweedfs/seaweedfs/releases/tag/seaweed-block%2Fv1.2.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Loki v3.6.24（+ helm-loki 7.8.0）</h3>
+<p><strong>破壊的変更</strong>: なし<br>LBAC の各種修正を 3.6 系にバックポートし、go-openapi/swag/yamlutils の HIGH セキュリティ更新と golang.org/x/net の更新を実施。Helm チャート 7.8.0 も同時にリリースされている（ノートはコミットのみ）。</p>
+<p class="links"><a href="https://github.com/grafana/loki/releases/tag/v3.6.24">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https://github.com/grafana/loki/releases/tag/v3.6.24">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>HolmesGPT 0.51.0-alpha</h3>
+<p><strong>破壊的変更</strong>: なし<br>同梱の kubectl / argocd / helm を Go 1.26.12 で再ビルドし、CVE-2026-97044 ほかを修正。<code>helm_list</code> が全ネームスペースを対象にするようになり、Jira 検索の挙動や Kubernetes ツールセットが読むクラスタについてのドキュメントも整備された。</p>
+<p class="links"><a href="https://github.com/HolmesGPT/holmesgpt/releases/tag/0.51.0-alpha">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https://github.com/HolmesGPT/holmesgpt/releases/tag/0.51.0-alpha">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>cloudflare-tunnel-ingress-controller v0.1.1</h3>
+<p><strong>破壊的変更</strong>: なし（セキュリティパッチ）<br>管理する cloudflared の既定イメージを 2026.12.2 ベースに更新。侵害された eMudhra 中間 CA への信頼を削除し、メトリクスのデバッグエンドポイントの許可リスト（VULN-176088）を反映。空ボディの QUIC リクエスト修正と Kubernetes Prefix パスマッチングの維持も含む。</p>
+<p class="links"><a href="https://github.com/STRRL/cloudflare-tunnel-ingress-controller/releases/tag/v0.1.1">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https://github.com/STRRL/cloudflare-tunnel-ingress-controller/releases/tag/v0.1.1">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Backstage v1.59.0-next.0</h3>
+<p><strong>破壊的変更</strong>: なし<br>v1.59.0 系の最初のプレリリース。リリースノートはチェンジログへの参照のみ。</p>
+<p class="links"><a href="https://github.com/backstage/backstage/releases/tag/v1.59.0-next.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https://github.com/backstage/backstage/releases/tag/v1.59.0-next.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Longhorn v1.14.0-dev-20261227 / v1.13.2-dev-20261227</h3>
+<p><strong>破壊的変更</strong>: なし<br>開発版ビルドのみ。ネームセレクタの <code>key: value</code> 形式の空白を Helm テンプレート側でも正規化する修正と、1.13 系のチャート依存更新。</p>
+<p class="links"><a href="https://github.com/longhorn/longhorn/releases/tag/v1.14.0-dev-20261227">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https://github.com/longhorn/longhorn/releases/tag/v1.14.0-dev-20261227">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Tailscale (operator) v1.106.8</h3>
+<p><strong>破壊的変更</strong>: なし<br>バージョン表記のみでリリースノートに詳細の記載はない。</p>
+<p class="links"><a href="https://github.com/tailscale/tailscale/releases/tag/v1.106.8">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https://github.com/tailscale/tailscale/releases/tag/v1.106.8">Google 翻訳で読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Kubernetes リリースレポート 2026-12-21]]></title>
             <link>https://ogontaro.github.io/feeds/digest/release/kubernetes/2026-12-21.html</link>

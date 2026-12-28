@@ -4,11 +4,29 @@
         <title>AWS リリースレポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>AWS 系ツールの週次リリースまとめ（Claude が注目リリースを選定）</description>
-        <lastBuildDate>Mon, 21 Dec 2026 01:30:52 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 02:23:04 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各リリースノートの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[AWS リリースレポート 2026-12-28]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/release/aws/2026-12-28.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/release/aws/2026-12-28.html</guid>
+            <pubDate>Mon, 28 Dec 2026 22:30:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今週のリリース</h2>
+<section class="item">
+<h3>Karpenter (aws) v1.16.0</h3>
+<p><strong>破壊的変更</strong>: Kubernetes 1.32 以上が必須になり 1.26〜1.31 は廃止。NodePool の disruption budget で理由を指定しない場合の既定が Empty / Drifted / Underutilized になり Node Auto Repair を制限しなくなる。EC2NodeClass は io1 / io2 / io2a で iops 必須、空の tags・name・ssmParameter を含む selector term は拒否（既存分は無視）される。nvidia.com/gpu.present が well-known ラベル化、非推奨メトリクス削除、NodeRepair=true 時は EC2 ステータスチェックが Node Auto Repair 経由になる。Helm は <code>--reset-then-reuse-values</code> でアップグレードすること（<code>--reuse-values</code> では旧イメージが残る）。<br>EKS を Terraform で運用し Karpenter を使う構成（IaC / スケーリング）に直結する大型リリース。ルートボリュームの差し替えによる AMI ドリフトのインプレース解消、稼働中のオンデマンドノードをダウンタイムなしでキャパシティ予約へ移行、EBS Adaptive Volume（gp3a / io2a）対応、EBS CSI を使うステートフルワークロードのスケールアップ改善、<code>volumeSizeExpression</code> や Bottlerocket の memory QoS 設定などが入る。EKS のバージョンと CRD を先に更新してから移行する。</p>
+<p class="links"><a href="https://github.com/aws/karpenter-provider-aws/releases/tag/v1.16.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Faws%2Fkarpenter-provider-aws%2Freleases%2Ftag%2Fv1.16.0">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>terraform-aws-eks v21.31.0</h3>
+<p><strong>破壊的変更</strong>: なし<br>Karpenter コントローラーの IAM 権限を 1.15 以降のインスタンス再起動（node repair）向けに更新した機能追加のみ。Karpenter v1.16.0 の Node Auto Repair 対応と合わせて適用するとよい。Terraform で EKS と Karpenter を管理している構成（IaC）ではモジュール更新の対象になる。</p>
+<p class="links"><a href="https://github.com/terraform-aws-modules/terraform-aws-eks/releases/tag/v21.31.0">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fterraform-aws-modules%2Fterraform-aws-eks%2Freleases%2Ftag%2Fv21.31.0">Google 翻訳で読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[AWS リリースレポート 2026-12-21]]></title>
             <link>https://ogontaro.github.io/feeds/digest/release/aws/2026-12-21.html</link>

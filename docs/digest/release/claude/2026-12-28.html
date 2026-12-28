@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude リリースレポート 2026-12-28</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Claude リリースレポート 2026-12-28</h1>
+<article class="report"><h2>今週のリリース</h2>
+<section class="item">
+<h3>Claude Code releases v2.1.354–v2.1.358</h3>
+<p><strong>破壊的変更</strong>: あり。デフォルトモデルが Opus 5.6 / Sonnet 5.6(1M コンテキスト)に切り替わる。保存済みの 5.5 選択は 5.6 に移行し、effort は medium から再スタート(5.5 で保存した effort や auto-compact 設定は引き継がれない。<code>/effort</code>・<code>/autocompact</code> で再設定)。Enterprise では 5.6 が最初は無効で管理者が有効化するまで Opus 5.5 のまま。デフォルト Opus がデータ保持必須になったため、ZDR 契約が確認できない組織は 5.5 に留めるには <code>ANTHROPIC_DEFAULT_OPUS_MODEL</code> の指定が必要。Bedrock の EU・日本・オーストラリアは 5.6 プロファイル未提供のため旧モデルのまま、Microsoft Foundry は Sonnet 5.6 既定(未デプロイなら <code>ANTHROPIC_DEFAULT_SONNET_MODEL</code> を設定)。Claude apps gateway も 5.5 に留まる。<br>Opus 5.6($4/$20 per Mtok)と Sonnet 5.6($2/$10 per Mtok)を追加。Google Cloud(Vertex / Anthropic managed)で Opus 5.6 の fast mode に対応し、Shift+Up/Down で effort を切り替えられる。コネクタへのローカルファイル送信と、コネクタが提示したファイルの <code>~/.claude/projects</code> 配下への保存(terminal / VS Code / desktop のみ、Team・Enterprise は管理者が File transfers を有効化)、サンドボックスで未許可パスを確認つきで開く <code>sandbox.filesystem.ask</code> を追加。<br>auto モードは Windows の Git Bash で <code>cd out &amp;&amp; rm -rf *</code> のように対象が明記されない <code>rm</code> も判定するよう改善。MEMORY.md が 200 行/25KB の読み込み上限を超えた際の起動時警告、同一会話を別画面で再開した時の通知、フルスクリーンでの横スクロールや iTerm2 の画像サムネイル表示も追加。<br><code>claude -p --json-schema</code> とワークフローエージェントがコンテンツフィルタで停止された際に成功扱いになる 2.1.353 の回帰を修正。ホームディレクトリのパスに不具合がある環境での Linux/macOS の npm 経由更新失敗も修正(v2.1.355〜357 はバグ修正と信頼性改善が中心)。</p>
+<p class="links"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.354">リリースを見る</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fanthropics%2Fclaude-code%2Freleases%2Ftag%2Fv2.1.354">Google 翻訳で読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>
