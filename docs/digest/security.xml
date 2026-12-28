@@ -4,11 +4,53 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Mon, 28 Dec 2026 11:47:19 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 22:38:27 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[今週中] Movable Type のコードインジェクションで遠隔から任意の Perl コードを実行される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-139968.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-139968.html#2026-12-28T22:38:27.669Z</guid>
+            <pubDate>Mon, 28 Dec 2026 22:38:27 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Movable Type のコードインジェクションで遠隔から任意の Perl コードを実行される</h3>
+<p><strong>緊急度: 今週中</strong> — CISA KEV に追加済み。EPSS 0.022。CVSS は不明。自宅インフラの構成に該当する製品ではないが、新規 KEV のため通知する。</p>
+<p>Six Apart Movable Type にコードインジェクションの脆弱性があり、リモートの未認証攻撃者が任意の Perl コードを実行できる。CISA KEV に 2026-12-28 付で追加され、実際の悪用が確認された脆弱性として扱われている。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、KEV の推奨に従って緩和策を適用する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-139968">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[今週中] SonicWall SMA1000 の認証バイパスで管理コンソールへの未認証アクセスを許す]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-152654.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-152654.html#2026-12-28T22:38:27.669Z</guid>
+            <pubDate>Mon, 28 Dec 2026 22:38:27 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>SonicWall SMA1000 の認証バイパスで管理コンソールへの未認証アクセスを許す</h3>
+<p><strong>緊急度: 今週中</strong> — CISA KEV に追加済み。EPSS 0.020。CVSS は不明。自宅インフラの構成に該当する製品ではないが、新規 KEV のため通知する。</p>
+<p>SonicWall SMA1000 Appliances の管理コンソール REST API に認証バイパスの脆弱性がある。管理インターフェースに到達できるリモートの未認証攻撃者が設定を読み取ったりセキュリティ関連の設定を変更したりでき、SSH に到達可能な場合は OS の乗っ取りにつながる可能性がある。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、KEV の推奨に従って緩和策を適用する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152654">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[今週中] Rocket Terminal Emulator Web Edition の認証欠如で任意の TCP 接続の中継に使われる]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-155261.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-155261.html#2026-12-28T22:38:27.669Z</guid>
+            <pubDate>Mon, 28 Dec 2026 22:38:27 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Rocket Terminal Emulator Web Edition の認証欠如で任意の TCP 接続の中継に使われる</h3>
+<p><strong>緊急度: 今週中</strong> — CISA KEV に追加済み。EPSS 0.006。CVSS は不明。自宅インフラの構成に該当する製品ではないが、新規 KEV のため通知する。</p>
+<p>Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) に重要な機能の認証欠如の脆弱性がある。リモートの未認証攻撃者がこのアプリケーションをプロキシとして悪用し、アプリケーションから到達可能な任意のアドレス（通常は到達できないネットワークやホストを含む）へ WebSocket 経由の TCP 接続を確立できる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、KEV の推奨に従って緩和策を適用する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155261">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[監視] Linksys E5600 の mod_session で認証を回避される]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-160180.html</link>
@@ -104,20 +146,6 @@
 <p>Quantum CatDV Server に SQL コマンドの特殊要素の不適切な中立化（SQL インジェクション）の脆弱性がある。高い権限を持つ認証済みユーザーがネットワーク経由でアプリケーションの機密性と完全性に影響を与えられる。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、速やかに更新する。</p>
 <p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156442">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Movable Type のコードインジェクションで未認証のリモート攻撃者に悪用される可能性]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-139968.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-139968.html#2026-12-23T10:24:33.179Z</guid>
-            <pubDate>Wed, 23 Dec 2026 10:24:33 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Movable Type のコードインジェクションで未認証のリモート攻撃者に悪用される可能性</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.8 の Critical。CISA KEV への追加は無く、EPSS も入力に無い。Movable Type は広く使われる CMS で、未認証のリモート攻撃者を許す Critical のため「監視」とする。自宅インフラの構成には該当せず、影響バージョンは入力に無いため確認が必要。</p>
-<p>Movable Type にコードインジェクションの脆弱性があり、未認証のリモート攻撃者に悪用される可能性がある。入力の説明は途中で途切れており、攻撃条件や影響範囲の詳細は入力からは判明していない。CVSS は 9.8。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版と影響バージョンを確認し、該当する場合は更新する。使用していない場合は対応不要。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-m759-hc5f-gxw9">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>
@@ -818,34 +846,6 @@
 <p>VMware ESX、Workstation、Fusion に、ヒープの境界外メモリにアクセスする脆弱性がある。悪用の確認はまだ無い。</p>
 <p><strong>自宅インフラへの該当:</strong> VMware ESXi<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、ESXi が影響バージョンか確認する。</p>
 <p class="links"><a href="https://github.com/advisories/GHSA-54pm-gfpw-9q4v">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Google Chrome の Input に use-after-free の脆弱性]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141685.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141685.html#2026-12-17T06:13:14.634Z</guid>
-            <pubDate>Thu, 17 Dec 2026 06:13:14 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Google Chrome の Input に use-after-free の脆弱性</h3>
-<p><strong>緊急度: 監視</strong> — ブラウザという広く使われる製品の Critical（CVSS 9.6）だが、CISA KEV には未追加で悪用の確認はない。EPSS は 0.007。</p>
-<p>Google Chrome の Input コンポーネントに use-after-free の脆弱性があり、リモートの攻撃者がこれを悪用できる可能性がある。158.0.8127.107 より前のバージョンが影響を受ける。入力の概要は途中で切れているため、攻撃条件の詳細は不明。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome を 158.0.8127.107 以降へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-chhp-6p5j-cq98">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Google Chrome の FileSystem に認可の不備]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141800.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141800.html#2026-12-17T06:13:14.634Z</guid>
-            <pubDate>Thu, 17 Dec 2026 06:13:14 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Google Chrome の FileSystem に認可の不備</h3>
-<p><strong>緊急度: 監視</strong> — ブラウザという広く使われる製品の Critical（CVSS 9.6）だが、CISA KEV には未追加で悪用の確認はない。EPSS は 0.007。</p>
-<p>Google Chrome の FileSystem コンポーネントに不適切な認可の脆弱性があり、リモートの攻撃者がこれを悪用できる可能性がある。158.0.8127.107 より前のバージョンが影響を受ける。入力の概要は途中で切れているため、具体的な攻撃条件と影響は不明。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome を 158.0.8127.107 以降へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-29v9-fp6f-7qpq">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>

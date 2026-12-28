@@ -2957,3 +2957,31 @@
 {"date":"2026-12-28T11:47:19.668Z","id":"CVE-2026-160692","kev":false,"reported":false}
 {"date":"2026-12-28T11:47:19.668Z","id":"CVE-2026-160697","kev":false,"reported":false}
 {"date":"2026-12-28T11:47:19.668Z","id":"CVE-2026-157206","kev":false,"reported":false}
+{"date":"2026-12-28T22:38:27.669Z","id":"CVE-2026-139968","kev":true,"reported":true,"title":"Movable Type のコードインジェクションで遠隔から任意の Perl コードを実行される","urgency":"week"}
+{"date":"2026-12-28T22:38:27.669Z","id":"CVE-2026-152654","kev":true,"reported":true,"title":"SonicWall SMA1000 の認証バイパスで管理コンソールへの未認証アクセスを許す","urgency":"week"}
+{"date":"2026-12-28T22:38:27.669Z","id":"CVE-2026-155261","kev":true,"reported":true,"title":"Rocket Terminal Emulator Web Edition の認証欠如で任意の TCP 接続の中継に使われる","urgency":"week"}
+{"date":"2026-12-28T22:38:27.669Z","id":"CVE-2026-124824","kev":false,"reported":false}
+{"date":"2026-12-28T22:38:27.669Z","id":"CVE-2026-84255","kev":false,"reported":false}
+{"date":"2026-12-28T22:38:27.669Z","id":"CVE-2026-124821","kev":false,"reported":false}
+{"date":"2026-12-28T22:38:27.669Z","id":"CVE-2026-160913","kev":false,"reported":false}
+{"date":"2026-12-28T22:38:27.669Z","id":"CVE-2026-161211","kev":false,"reported":false}
+{"date":"2026-12-28T22:38:27.669Z","id":"CVE-2026-160872","kev":false,"reported":false}
+{"date":"2026-12-28T22:38:27.669Z","id":"CVE-2026-160873","kev":false,"reported":false}
+{"date":"2026-12-28T22:38:27.669Z","id":"CVE-2026-160887","kev":false,"reported":false}
+{"date":"2026-12-28T22:38:27.669Z","id":"CVE-2026-160954","kev":false,"reported":false}
+{"date":"2026-12-28T22:38:27.669Z","id":"CVE-2026-160777","kev":false,"reported":false}
+{"date":"2026-12-28T22:38:27.669Z","id":"CVE-2026-140889","kev":false,"reported":false}
+{"date":"2026-12-28T22:38:27.669Z","id":"CVE-2026-140888","kev":false,"reported":false}
+{"date":"2026-12-28T22:38:27.669Z","id":"CVE-2026-160960","kev":false,"reported":false}
+{"date":"2026-12-28T22:38:27.669Z","id":"CVE-2026-160829","kev":false,"reported":false}
+{"date":"2026-12-28T22:38:27.669Z","id":"CVE-2026-160861","kev":false,"reported":false}
+{"date":"2026-12-28T22:38:27.669Z","id":"CVE-2026-160850","kev":false,"reported":false}
+{"date":"2026-12-28T22:38:27.669Z","id":"CVE-2026-160897","kev":false,"reported":false}
+{"date":"2026-12-28T22:38:27.669Z","id":"CVE-2026-160891","kev":false,"reported":false}
+{"date":"2026-12-28T22:38:27.669Z","id":"CVE-2026-160826","kev":false,"reported":false}
+{"date":"2026-12-28T22:38:27.669Z","id":"CVE-2026-160357","kev":false,"reported":false}
+{"date":"2026-12-28T22:38:27.669Z","id":"CVE-2026-160967","kev":false,"reported":false}
+{"date":"2026-12-28T22:38:27.669Z","id":"CVE-2026-145722","kev":false,"reported":false}
+{"date":"2026-12-28T22:38:27.669Z","id":"CVE-2026-157948","kev":false,"reported":false}
+{"date":"2026-12-28T22:38:27.669Z","id":"CVE-2026-157923","kev":false,"reported":false}
+{"date":"2026-12-28T22:38:27.669Z","id":"CVE-2026-149663","kev":false,"reported":false}
