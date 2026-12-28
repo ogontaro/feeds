@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude 日次レポート 2026-12-28</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Claude 日次レポート 2026-12-28</h1>
+<article class="report"><h2>Claude / Claude Code（4 本）</h2>
+<section class="item">
+<h3>Claude Code の自作削除ガード、テスト107件が通っても対象12体のうち8体が判定から漏れていた</h3>
+<p>Claude Code のサブエージェントに削除や <code>git reset --hard</code> をさせないよう PreToolUse フックの guard.py を用意し、107件のテストがすべて通った状態でも、実際の対象12体のうち8体が名前の判定から漏れていたという検証記録。テストの成功をガードの安全性の根拠にしてしまう危うさが具体的に分かり、フックやサンドボックス設計のテスト観点をそのまま見直す材料になる。</p>
+<p class="links"><a href="https://qiita.com/mukai3/items/98d8b4dcb137d07d3515">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code の作者 Boris Cherny は実際にどう使う？ 今日から真似できる12の習慣から4つ</h3>
+<p>Claude Code の作者 Boris Cherny 氏が実践する12の習慣のうち、Anthropic のクラウドやチーム規模に依存せず、そのまま持ち帰れる4つ（検証用スキル、原則ドキュメント、メンテナンス手順、ゴールの形で書くプロンプト）に絞って紹介している。いずれもエージェントの出力を検証可能にするという共通点があり、Claude Code の運用ルールや指示ファイルを見直す参考になる。</p>
+<p class="links"><a href="https://dev.to/mkn939ai/how-does-claude-codes-creator-actually-use-it-4-of-boris-chernys-12-habits-you-can-copy-today-452a">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fmkn939ai%2Fhow-does-claude-codes-creator-actually-use-it-4-of-boris-chernys-12-habits-you-can-copy-today-452a">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Docker Sandboxes の Claude Code を LiteLLM Proxy 経由で使う</h3>
+<p>Docker Sandboxes 上で Claude Code を動かし、モデル呼び出しを LiteLLM Proxy 経由にまとめる構成の実践記事。実行環境をサンドボックスで隔離しつつ、認証・ルーティング・ログをゲートウェイ側に集約できるので、エージェントの権限境界とモデル利用の管理を両立させたいときの具体的な組み合わせとして参照しやすい。</p>
+<p class="links"><a href="https://blog.1q77.com/2026/12/docker-sandboxes-litellm/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>並行する Claude Code セッションの「誰が返事を待っているか」を Claude Desktop 内で見える化する</h3>
+<p>Claude Desktop のコードタブに、開いている複数の Claude Code セッションの状況を一覧表示し、待ち状態のセッションへそのまま返答できる mod を自作した記事。セッションを並行で回すと、どのセッションが自分の入力を待っているかの把握がボトルネックになるため、複数エージェント運用を続ける人にはすぐ効きそうな工夫。</p>
+<p class="links"><a href="https://zenn.dev/k_saiki/articles/9416484d8545c1">記事を読む</a></p>
+</section>
+<h2>新ツール・サブスク（1 本）</h2>
+<section class="item">
+<h3>Sakana Code、Fugu Max v2 を搭載したオープンなコーディングエージェントを発表</h3>
+<p>Sakana Code がオープンなコーディングエージェントと Fugu Max v2 を発表したというニュース。コーディングエージェントを選ぶ際の新しい選択肢なので、対応環境や利用条件、オープンソースとしての位置づけを早めに確認しておく価値がある。</p>
+<p class="links"><a href="https://opentools.ai/news/sakana-code-open-source-coding-agent-fugu-max-v2">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fopentools.ai%2Fnews%2Fsakana-code-open-source-coding-agent-fugu-max-v2">Google 翻訳で全文を読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

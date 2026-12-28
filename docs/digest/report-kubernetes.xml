@@ -4,11 +4,42 @@
         <title>Kubernetes 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Kubernetes 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Sun, 27 Dec 2026 01:34:43 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 02:07:56 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Kubernetes 日次レポート 2026-12-28]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-28.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-28.html</guid>
+            <pubDate>Mon, 28 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 4 本</h2>
+<section class="item">
+<h3>Admission 時のイメージ検証、何も読み取らずに通過するスキャンの盲点</h3>
+<p>Kubernetes の admission 時にコンテナイメージを検証・スキャンする仕組みが、実際には何も読み取らないまま通過してしまったケースを扱った記事。検証が「実行された」ことと「有効に機能した」ことを取り違えると、サプライチェーン対策が形骸化する。自クラスタの admission ポリシーとスキャン結果の扱いを見直すきっかけになる。</p>
+<p class="links"><a href="https://buttondown.com/TheVerdict/archive/image-verification-at-admission-a-scan-that-read/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fbuttondown.com%2FTheVerdict%2Farchive%2Fimage-verification-at-admission-a-scan-that-read%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Kata Containers 4、Rust 製デフォルトランタイムでエージェントのサンドボックス化を後押し</h3>
+<p>OpenInfra Foundation が Kata Containers のバージョン 4 を公開し、Rust ベースのランタイムをデフォルトにした。メモリ安全性と性能の向上が謳われており、AI エージェントを隔離して実行するサンドボックス用途でも注目されている。コンテナの分離境界を強めたいときの選択肢として押さえておきたい。</p>
+<p class="links"><a href="https://cloudnativenow.com/features/best-of-2026-rust-rewrite-readies-kata-containers-for-agent-sandboxing/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fcloudnativenow.com%2Ffeatures%2Fbest-of-2026-rust-rewrite-readies-kata-containers-for-agent-sandboxing%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>kubeconfig の exec プラグイン経由の RCE につながる CVE-2026-160639</h3>
+<p>kubeconfig の exec プラグインを経由したリモートコード実行につながる CVE-2026-160639 が報告された。kubeconfig は exec プラグインで認証情報を任意のコマンドから取得できるため、入力元や取り込み経路によっては強い実行権限になり得る。利用中のツールが影響を受けるか確認しておきたい。</p>
+<p class="links"><a href="https://www.orcarouter.ai/blog/cve-2026-160639-radar">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.orcarouter.ai%2Fblog%2Fcve-2026-160639-radar">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Tailscale の初期設定 ACL で自宅端末の全ポートが同一 Tailnet に開放される落とし穴</h3>
+<p>Tailscale を初期設定のまま使うと、デフォルト ACL が同一 Tailnet の全端末・全ポートを許可し、Windows の仮想 NIC も Private 扱いになるため、ファイル共有や RPC などの待受ポートが素通りになるという実測報告。Tailnet 内の 1 台が侵害されると自宅側へ直接到達できる。自宅クラスタへのゼロトラストアクセスを見直す際に、ACL と端末側のネットワーク分類を確認する価値がある。</p>
+<ul>
+<li><a href="https://x.com/ONANIDEVIL/status/2137002092904825322">@ONANIDEVIL のポスト</a></li>
+<li><a href="https://login.tailscale.com/admin/acls">リンク先を読む</a></li>
+</ul>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Kubernetes 日次レポート 2026-12-27]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-27.html</link>
@@ -716,14 +747,6 @@
 <p>AI SRE エージェントがドメインをまたぐ文脈を使って MTTR を下げ、インシデント対応をどこまで自動化できるかを整理した記事で、Ciroos を実際に試した評価も含む。機能紹介だけでなく、運用に組み込んだときに何が起きるかを見たいときに役立つ。HolmesGPT を自宅クラスタで使っている立場からは、エージェントにどこまでの権限と文脈を渡すかを考える材料になる。</p>
 <p class="links"><a href="https://platformengineering.org/blog/what-are-ai-sre-agents-agentic-engineering-platforms">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fplatformengineering.org%2Fblog%2Fwhat-are-ai-sre-agents-agentic-engineering-platforms">Google 翻訳で全文を読む</a></p>
 </section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Kubernetes 日次レポート 2026-11-23]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-11-23.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-11-23.html</guid>
-            <pubDate>Mon, 23 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p>本日の対象記事はありませんでした</p>
 ]]></content:encoded>
         </item>
     </channel>

@@ -4,11 +4,27 @@
         <title>ガジェット 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>ガジェット 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Sun, 27 Dec 2026 01:40:50 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 02:14:35 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[ガジェット 日次レポート 2026-12-28]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-12-28.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/gadget/2026-12-28.html</guid>
+            <pubDate>Mon, 28 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の深掘り: オランダ、Meta スマートグラスの販売停止命令</h2>
+<p>アムステルダム地方裁判所が、プライバシー上の懸念を理由に Meta のスマートグラスの販売を即時停止するよう命じた。複数の海外メディアが一斉に報じており、オランダは同製品の販売を禁止した最初の国になった。Meta のスマートグラス事業に対するプライバシー面の反発が、製品の展開そのものを左右する段階に入ったことを示す事例だ。日本での発売・利用可否を直接決めるものではないが、カメラ付きウェアラブルの規制が各国でどう動くかを測る材料になる。購入を検討している人は、今後の各国の販売条件や機能制限の変化を注視したほうがよい。裁判所の判断の詳細や今後の上訴・対応については続報を待つ必要がある。</p>
+<ul>
+<li><a href="https://www.pcmag.com/news/this-country-became-the-first-to-ban-metas-smart-glasses">PCMag の記事を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.pcmag.com%2Fnews%2Fthis-country-became-the-first-to-ban-metas-smart-glasses">Google 翻訳で全文を読む</a></li>
+<li><a href="https://www.tbsnews.net/tech/netherlands-court-orders-meta-stop-selling-smart-glasses-over-privacy-concerns-1643861">The Business Standard の記事を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.tbsnews.net%2Ftech%2Fnetherlands-court-orders-meta-stop-selling-smart-glasses-over-privacy-concerns-1643861">Google 翻訳で全文を読む</a></li>
+<li><a href="https://manilashaker.com/amsterdam-district-court-orders-immediate-ban-on-meta-smart-glasses-sales-over-privacy-concerns/">ManilaShaker の記事を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fmanilashaker.com%2Famsterdam-district-court-orders-immediate-ban-on-meta-smart-glasses-sales-over-privacy-concerns%2F">Google 翻訳で全文を読む</a></li>
+<li><a href="https://deultimominuto.com/en/technology/netherlands-bans-meta-smart-glasses-over-privacy-concerns/">De Último Minuto の記事を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdeultimominuto.com%2Fen%2Ftechnology%2Fnetherlands-bans-meta-smart-glasses-over-privacy-concerns%2F">Google 翻訳で全文を読む</a></li>
+<li><a href="https://tob.news/metas-smart-glasses-business-faces-privacy-backlash/">Daily Times Of Bangladesh の記事を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Ftob.news%2Fmetas-smart-glasses-business-faces-privacy-backlash%2F">Google 翻訳で全文を読む</a></li>
+</ul>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[ガジェット 日次レポート 2026-12-27]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-12-27.html</link>
@@ -354,14 +370,6 @@
             <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-11-24.html</link>
             <guid>https://ogontaro.github.io/feeds/digest/report/gadget/2026-11-24.html</guid>
             <pubDate>Tue, 24 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p>本日の対象記事はありませんでした</p>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[ガジェット 日次レポート 2026-11-23]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-11-23.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/gadget/2026-11-23.html</guid>
-            <pubDate>Mon, 23 Nov 2026 22:00:00 GMT</pubDate>
             <content:encoded><![CDATA[<p>本日の対象記事はありませんでした</p>
 ]]></content:encoded>
         </item>
