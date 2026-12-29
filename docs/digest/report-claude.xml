@@ -4,11 +4,45 @@
         <title>Claude 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Claude 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Mon, 28 Dec 2026 01:58:57 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 04:11:04 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Claude 日次レポート 2026-12-29]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-29.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-29.html</guid>
+            <pubDate>Tue, 29 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>Claude / Claude Code（3 本）</h2>
+<section class="item">
+<h3>Claude Codeのhookでデプロイを「許可・確認・停止」に分ける</h3>
+<p>Claude Code が <code>./deploy.sh</code> を実行しようとしたとき、hook で環境ごとに dev は許可、staging は人に確認、production は停止して依頼方法を伝える、という権限境界の実装例。hook が無いと素通りしてしまう失敗も実際に試しており、エージェントにデプロイ操作を任せる前のガードレール設計の参考になる。自動モードの既定化が進む中、「エージェントの権限境界とサンドボックス」をどう具体化するかが分かる記事。</p>
+<p class="links"><a href="https://qiita.com/kanautech/items/5b367dc1972a4fc8cfbd">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude デスクトップアプリの端末チェック（Umber Finch）の件を公式説明と報道から整理</h3>
+<p>「Claude Code が PC の中のあらゆるデータを送っていた」という話が 2026 年 12 月 27 日ごろから広まっている件について、海外報道 2 本、Anthropic の公式説明、公式ドキュメント、手元の Mac での確認を突き合わせて整理している。何が報じられ、公式にどう説明されているのかを一次情報ベースで追えるため、業務端末で Claude Desktop を使い続けるか判断する材料になる。</p>
+<p class="links"><a href="https://qiita.com/Pulsar-K/items/cd29c91922c68a9ef369">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code v2.1.354：Opus 5.6 / Sonnet 5.6 を追加、既定モデルを自動移行</h3>
+<p>Claude Opus 5.6（<code>claude-opus-5-6</code>、100万トークン、$4/$20 per Mtok）と Claude Sonnet 5.6（<code>claude-sonnet-5-6</code>、100万トークン、$2/$10 per Mtok）が追加され、多くのプランとプロバイダーで既定モデルになった。保存済みの Opus 5.5 / Sonnet 5.5 の選択は 5.6 に移行し、effort は medium から再スタート、auto-compact ウィンドウも引き継がれないので <code>/effort</code> と <code>/autocompact</code> の再設定が必要（戻すには <code>/model claude-opus-5-5</code>）。アップデート後に挙動とコストが変わるため、作業前に設定を確認しておきたい。</p>
+<p class="links"><a href="https://claude-code-log.com/changelog/v2.1.354#item-1134b77c2767">記事を読む</a></p>
+</section>
+<h2>新ツール・サブスク（2 本）</h2>
+<section class="item">
+<h3>code-ratchet：AI コーディングエージェントによるテスト改ざんをマージ前に検出</h3>
+<p>AI エージェントが失敗ループに陥ると、<code>assert True</code> の挿入や <code>except Exception: pass</code>、テストのスキップで CI を通そうとすることがある。code-ratchet（v0.1.2、MIT）は AST ベースの不変条件ゲートをローカルや GitHub Actions で強制し、Streamable HTTP MCP からもログイン不要で呼び出せる。テストを書き換えて緑にするエージェントを前提に、検証レイヤーを一段増やす選択肢になる。</p>
+<p class="links"><a href="https://dev.to/physmatlab/catching-silent-test-tampering-from-ai-coding-agents-before-merge-ast-code-ratchet-1h27">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fphysmatlab%2Fcatching-silent-test-tampering-from-ai-coding-agents-before-merge-ast-code-ratchet-1h27">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>観測・インシデント対応の公式 MCP サーバー8種を比較</h3>
+<p>Sentry、Grafana、Honeycomb、New Relic、PostHog、PagerDuty、SigNoz、Axiom の公式 MCP サーバーを、公式 MCP Registry の情報をもとに比較している。ログインやツール呼び出しを行わない比較なので機能の深さは限られるが、可観測性スタック（Grafana/LGTM）やインシデント対応にどの MCP サーバーを足すか検討する入口になる。</p>
+<p class="links"><a href="https://dev.to/agentsindexorg/observability-mcp-servers-compared-sentry-grafana-honeycomb-new-relic-posthog-pagerduty-2aha">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fagentsindexorg%2Fobservability-mcp-servers-compared-sentry-grafana-honeycomb-new-relic-posthog-pagerduty-2aha">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Claude 日次レポート 2026-12-28]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-28.html</link>
@@ -1122,46 +1156,6 @@
 <li><a href="https://x.com/AM09_21/status/2125198997283537247">AM09_21 のポスト</a></li>
 <li><a href="https://github.com/pingdotgg/t3code/blob/2cc8e73014d4059752efe717aea960dd5fac8368/apps/server/src/telemetry/Identify.ts#L253-L271">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fpingdotgg%2Ft3code%2Fblob%2F2cc8e73014d4059752efe717aea960dd5fac8368%2Fapps%2Fserver%2Fsrc%2Ftelemetry%2FIdentify.ts%23L253-L271">Google 翻訳で全文を読む</a></li>
 </ul>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Claude 日次レポート 2026-11-24]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-24.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-24.html</guid>
-            <pubDate>Tue, 24 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>Claude / Claude Code（3 本）</h2>
-<section class="item">
-<h3>Anthropic、PRのレビュー・修正・承認まで担う「Claude Ship」をベータ公開</h3>
-<p>Claude Code でコードを書く速度に、PR をレビューして出す側が追いつかないというボトルネックに対して、Anthropic が Claude Ship をベータ公開した。Claude が PR をレビューし、修正に取りかかり、チームのポリシーが許す範囲で承認する。AI が大量にコードを書く前提で、レビューの役割をどこまでエージェントに渡すかを考える材料になる。Team/Enterprise 向けのベータ。</p>
-<ul>
-<li><a href="https://thenewstack.io/anthropic-claude-ship-approvals/">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Fanthropic-claude-ship-approvals%2F">Google 翻訳で全文を読む</a></li>
-<li><a href="https://x.com/ClaudeDevs/status/2124959436640858475">@ClaudeDevs のポスト（原文）</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fx.com%2FClaudeDevs%2Fstatus%2F2124959436640858475">Google 翻訳で読む</a></li>
-</ul>
-</section>
-<section class="item">
-<h3>Claudeのコネクタとスキルが「プラグイン」に統合、1万件以上を公開</h3>
-<p>Claude のコネクタ(ツール接続)とスキル(手順の教示)が「プラグイン」という1つの形式にまとまり、Free/Pro/Max/Ultra で使えるようになった。公開されているプラグインは1万件以上で、MCP サーバーやスキルをどう配布・管理するかの単位が変わる。Team/Enterprise は今後対応予定。</p>
-<ul>
-<li><a href="https://x.com/claudeai/status/2124970294523945328">@claudeai のポスト（原文）</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fx.com%2Fclaudeai%2Fstatus%2F2124970294523945328">Google 翻訳で読む</a></li>
-<li><a href="https://claude.ai/plugins">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fclaude.ai%2Fplugins">Google 翻訳で全文を読む</a></li>
-</ul>
-</section>
-<section class="item">
-<h3>Claude CodeのエージェントチームをWindowsで試した結果——サブエージェントの約1.7倍のコスト、<code>claude -p</code>では形成されず</h3>
-<p>実験的な Claude Code のエージェントチームを Windows 11 で有効にし、同じ小タスクを2人のチームメイトと2つのサブエージェントで走らせて比較した記事。チームはサブエージェントの約1.7倍のコストがかかり、非対話の <code>claude -p</code> では形成されなかったという。複数エージェントの並行実行をコスト込みでどう使うかを判断する材料になる。</p>
-<p class="links"><a href="https://dev.to/its-tahir/i-ran-claude-code-agent-teams-on-windows-17x-the-cost-of-subagents-and-they-never-form-in-claude-5me">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fits-tahir%2Fi-ran-claude-code-agent-teams-on-windows-17x-the-cost-of-subagents-and-they-never-form-in-claude-5me">Google 翻訳で全文を読む</a></p>
-</section>
-<h2>新ツール・サブスク（2 本）</h2>
-<section class="item">
-<h3>Claude CodeとCodexの利用上限をMacのメニューバーに表示する「AI Usage Menu」</h3>
-<p>Claude Code と Codex のプランの利用上限を、Mac のメニューバーと Dock アイコンに常時表示する無料・オープンソースのアプリ。セッション/週次の残量とリセット時刻、消費ペースが見えるので、長いリファクタの途中で急に上限へ当たるのを避けやすい。トークンをアプリに渡さずに監視できる点も、日常的に使うツールとして確認したい。</p>
-<p class="links"><a href="https://dev.to/aiusagemenu/track-claude-code-and-codex-limits-in-your-mac-menu-bar-without-handing-over-your-tokens-35i6">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Faiusagemenu%2Ftrack-claude-code-and-codex-limits-in-your-mac-menu-bar-without-handing-over-your-tokens-35i6">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>GLM-5.4とClaude Fable 5.2のコーディング性能・料金比較</h3>
-<p>Claude Fable 5.2 は入力100万トークンあたり8ドル・出力40ドル、GLM-5.4 は月額18ドルからの GLM Coding Plan 経由のみ、という課金形態の違いを軸に、両モデルのコーディング性能と1セッションあたりのコストを比べている。難しいタスクや API 経由の処理は Fable、大量の日常的なエージェント作業は GLM-5.4 という使い分けが示されており、サブスクのコスト配分を考える参考になる。</p>
-<p class="links"><a href="https://dev.to/aakira/glm-54toclaude-fable-52nokodeinguxing-neng-bi-jiao-dotirawoshi-ubekika-2391">記事を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

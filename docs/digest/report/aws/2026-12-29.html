@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AWS 日次レポート 2026-12-29</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>AWS 日次レポート 2026-12-29</h1>
+<article class="report"><h2>今日の 4 本</h2>
+<section class="item">
+<h3>Amazon Bedrock Managed Agents for OpenAI がプレビュー公開</h3>
+<p>OpenAI の Codex エージェントループを Bedrock のマネージド機能として動かせるようになるプレビュー。推論とセッション状態を Bedrock 側に置いたまま、ツール実行は自分で管理するコンピュートに残せるため、長時間動くエージェントを自前でホストする労力と権限管理の線引きをどう設計するかの参考になる。Claude Code などのコーディングエージェントを業務に組み込む際、実行基盤をどこに置くかという設計判断に直結する。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fintroducing-amazon-bedrock-managed-agents-for-openai-preview%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>WEX が Amazon Bedrock AgentCore で構築した、人とエージェント共用の ID 対応 MCP ゲートウェイ</h3>
+<p>約 6,500 人が使う社内システム(Jira・GitHub・Splunk など)へのアクセスを、Okta 認証つきで人と AI エージェントの両方に共通提供する MCP ゲートウェイの実装事例。すべての操作を実在の ID に紐づける設計で、エージェントに社内ツールを開放するときの認証・監査・権限境界の実務的な形が具体的に分かる。MCP を自宅クラスタや業務に広げる際のガードレール設計としてそのまま参考になる。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fhow-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>AgentCore harness でデータ取り込みの失敗調査を自動化してみた</h3>
+<p>データパイプライン障害の調査を Amazon Bedrock AgentCore harness で自動化した実装例。売上データ本体を読ませず、実行履歴やファイル一覧だけから障害の重大度を判定させる構成で、機密データをモデルに渡さず切り分けを任せる境界の作り方が分かる。AI SRE 的な「調査だけをエージェントにやらせる」運用を自宅クラスタや社内パイプラインに取り入れる場合の具体的な叩き台になる。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/agentcore-harness-data-pipeline-failure-triage/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>変化の速いモデルに備える: Amazon Bedrock での基盤モデル EOL 管理</h3>
+<p>Bedrock の基盤モデルは Active / Legacy / EOL のライフサイクルで入れ替わっていくのに、チームは永久に使える前提で Legacy 通知で慌てがちだという問題を、設計時に備える方法として整理した記事。リージョン別モデル棚卸し、モデル ID の設定化、常設の評価ハーネス、事前検証済みのフォールバックモデルという4点を挙げており、モデル切り替えを前提にした構成は設計判断とコスト見積もりに効く。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fdesign-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock%2F">Google 翻訳で全文を読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>
