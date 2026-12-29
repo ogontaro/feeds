@@ -4,11 +4,81 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Tue, 29 Dec 2026 17:22:47 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 23:46:26 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[今週中] Teclib GLPI の .htaccess 削除による管理者セッション窃取]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2020-15175.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2020-15175.html#2026-12-29T23:46:26.362Z</guid>
+            <pubDate>Tue, 29 Dec 2026 23:46:26 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Teclib GLPI の .htaccess 削除による管理者セッション窃取</h3>
+<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-12-29 追加済みで実際の悪用が確認されている。EPSS 0.699。GLPI は自宅インフラの構成に該当しないため「今週中」。</p>
+<p>GLPI の pluginimage.send.php エンドポイントで、未認証のリモート攻撃者が細工したパラメータを送信してファイルディレクトリを保護する .htaccess を削除できる。これによりログやユーザーセッションを含む機密ファイルが露出し、管理者のセッション認証情報が窃取される可能性がある。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、KEV の推奨に従い緩和策を適用する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2020-15175">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[今週中] Nu.Validator のチェッカーサービスで未認証リモート実行]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-161211.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-161211.html#2026-12-29T23:46:26.362Z</guid>
+            <pubDate>Tue, 29 Dec 2026 23:46:26 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Nu.Validator のチェッカーサービスで未認証リモート実行</h3>
+<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-12-29 追加済み。CVSS 9.8、EPSS 0.030。Nu.Validator は自宅インフラの構成に該当しないため「今週中」。</p>
+<p>Nu.Validator のチェッカー Web サービスで、未認証のリモート攻撃者が悪意あるスキーマを送信すると、チェッカーサービスを実行しているユーザーの権限で任意のコマンドが実行される。影響パッケージは nu.validator:validator と vnu-jar。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、KEV の推奨に従い緩和策を適用する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-h42g-x9f9-rgvr">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[今週中] pluginsGLPI GenericObject で PHP コード実行]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-52728.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-52728.html#2026-12-29T23:46:26.362Z</guid>
+            <pubDate>Tue, 29 Dec 2026 23:46:26 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>pluginsGLPI GenericObject で PHP コード実行</h3>
+<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-12-29 追加済み。EPSS 0.007。pluginsGLPI は自宅インフラの構成に該当しないため「今週中」。</p>
+<p>pluginsGLPI の GenericObject で、オブジェクトタイプ名の処理に不備があり、GenericObject のオブジェクトタイプを更新する権限を持つ認証済みユーザーが生成されるロケールファイルに PHP コードを注入できる。注入されたコードは Web サーバーの権限で実行され、別の認可の弱さと連鎖して未認証のリモートコード実行に至った事例が確認されている。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、KEV の推奨に従い緩和策を適用する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-52728">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[今週中] CAREL boss 監視装置の脆弱な認証情報による管理権限取得]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-149358.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-149358.html#2026-12-29T23:46:26.362Z</guid>
+            <pubDate>Tue, 29 Dec 2026 23:46:26 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>CAREL boss 監視装置の脆弱な認証情報による管理権限取得</h3>
+<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-12-29 追加済み。CVSS・EPSS は入力に記載なし。CAREL boss は自宅インフラの構成に該当しないため「今週中」。</p>
+<p>CAREL boss シリーズの監視装置に、組み込みの特権アカウントで予測可能な認証情報が使われる脆弱性がある。Web 管理インターフェースに到達できるリモート攻撃者がこの認証情報で管理権限を得て、監視データの露出や設定値・スケジュール・アラームの変更を行い、冷凍・空調監視を妨害できる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、KEV の推奨に従い緩和策を適用する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149358">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] DrayTek VigorAP の管理画面で未認証の OS コマンド注入]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-89014.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-89014.html#2026-12-29T23:46:26.362Z</guid>
+            <pubDate>Tue, 29 Dec 2026 23:46:26 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>DrayTek VigorAP の管理画面で未認証の OS コマンド注入</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.3、EPSS は入力に記載なし、CISA KEV なしで悪用の確認はまだ無い。ネットワーク機器の Critical だが自宅インフラの構成には該当しないため「監視」。</p>
+<p>DrayOS5 5.1.2 より前の DrayTek VigorAP 805・905・962C で、libseeds.so の Web 管理ライブラリの json_proc ハンドラが pid リクエストフィールドから cp シェルコマンドを検証なしに組み立て popen() で実行する。/cgi-bin/webproc.cgi の operation 552 はセッションチェックを免除されるため、リモートの未認証攻撃者が単一の細工したリクエストで root 権限の任意コマンドを実行できる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> DrayOS5 5.1.2 以降へ更新する。管理画面を外部に公開しない。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-89014">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[今週中] Movable Type のコードインジェクションで遠隔から任意の Perl コードを実行される]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-139968.html</link>
@@ -776,76 +846,6 @@
 <p>Google Chrome 159.0.8154.112 未満の FileAPI に use-after-free の脆弱性があり、リモートの攻撃者が悪用できるとされている。入力の説明はここで途切れており、具体的な攻撃条件と利用者の影響までは示されていない。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome を 159.0.8154.112 以降に更新する。</p>
 <p class="links"><a href="https://github.com/advisories/GHSA-8vvp-349f-4432">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Barracuda Email Security Gateway の OS コマンドインジェクションで root 権限を取得される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-151754.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-151754.html#2026-12-17T19:48:34.758Z</guid>
-            <pubDate>Thu, 17 Dec 2026 19:48:34 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Barracuda Email Security Gateway の OS コマンドインジェクションで root 権限を取得される</h3>
-<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-17 に追加されており、実際の悪用が確認されている。EPSS は 0.011、CVSS は不明。自宅インフラの構成には該当しないため「今週中」とした。</p>
-<p>Barracuda Email Security Gateway (ESG) に OS コマンドインジェクションの脆弱性があり、Web インターフェースにアクセスできる未認証のリモート攻撃者が任意の OS コマンドを実行できる。攻撃が成功すると、アプライアンスの root 権限を取得される可能性がある。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、軽減策を適用する。Web インターフェースを外部に公開しない。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-8xmx-7x96-g4qg">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Drupal Core の JSON:API で認可不備により未認証の情報漏えい]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-154269.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-154269.html#2026-12-17T19:48:34.758Z</guid>
-            <pubDate>Thu, 17 Dec 2026 19:48:34 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Drupal Core の JSON:API で認可不備により未認証の情報漏えい</h3>
-<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-17 に追加されている。CVSS と EPSS は入力に無い。自宅インフラの構成には該当しないため「今週中」とした。</p>
-<p>Drupal Core の JSON:API コンポーネントに認可不備の脆弱性があり、特定のデータや値に対するアクセス制限が十分に強制されない。未認証のリモート攻撃者がこれを悪用し、本来制限されるべき情報を取得・開示できる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認して更新する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154269">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Google Chrome の ANGLE で境界外書き込みにより攻撃を受ける]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141692.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141692.html#2026-12-17T19:48:34.758Z</guid>
-            <pubDate>Thu, 17 Dec 2026 19:48:34 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Google Chrome の ANGLE で境界外書き込みにより攻撃を受ける</h3>
-<p><strong>緊急度: 監視</strong> — 広く使われるブラウザの CVSS 9.6 の Critical だが、KEV 未追加で悪用の確認は無く、EPSS も 0.004 と低いため「監視」とした。</p>
-<p>Google Chrome 158.0.8127.107 より前のバージョンに、ANGLE コンポーネントでの境界外書き込みの脆弱性がある。リモートの攻撃者がこれを悪用できるとされる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome を 158.0.8127.107 以降へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-5w97-5gwc-gjh6">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Google Chrome の Navigation で use-after-free により攻撃を受ける]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141711.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141711.html#2026-12-17T19:48:34.758Z</guid>
-            <pubDate>Thu, 17 Dec 2026 19:48:34 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Google Chrome の Navigation で use-after-free により攻撃を受ける</h3>
-<p><strong>緊急度: 監視</strong> — 広く使われるブラウザの CVSS 9.6 の Critical だが、KEV 未追加で悪用の確認は無く、EPSS も 0.004 と低いため「監視」とした。</p>
-<p>Google Chrome 158.0.8127.107 より前のバージョンに、Navigation での use-after-free の脆弱性がある。リモートの攻撃者がこれを悪用できるとされる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome を 158.0.8127.107 以降へ更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-fvhw-3hh6-wjrg">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] VMware ESX などのヒープ境界外アクセスにより悪用される可能性]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-149556.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-149556.html#2026-12-17T19:48:34.758Z</guid>
-            <pubDate>Thu, 17 Dec 2026 19:48:34 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>VMware ESX などのヒープ境界外アクセスにより悪用される可能性</h3>
-<p><strong>緊急度: 監視</strong> — 自宅インフラの VMware ESXi に該当し得るが、影響バージョンかは入力に無いため確認が必要。CVSS 9.3 で 9.0 以上、KEV 未追加・悪用の確認なし、EPSS は不明のため「今週中」とした。</p>
-<p>VMware ESX、Workstation、Fusion に、ヒープの境界外メモリにアクセスする脆弱性がある。悪用の確認はまだ無い。</p>
-<p><strong>自宅インフラへの該当:</strong> VMware ESXi<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、ESXi が影響バージョンか確認する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-54pm-gfpw-9q4v">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>

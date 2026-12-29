@@ -3006,3 +3006,49 @@
 {"date":"2026-12-29T17:22:47.705Z","id":"CVE-2026-160368","kev":false,"reported":false}
 {"date":"2026-12-29T17:22:47.705Z","id":"CVE-2026-113588","kev":false,"reported":false}
 {"date":"2026-12-29T17:22:47.705Z","id":"CVE-2026-133670","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2020-15175","kev":true,"reported":true,"title":"Teclib GLPI の .htaccess 削除による管理者セッション窃取","urgency":"week"}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-161211","kev":true,"reported":true,"title":"Nu.Validator のチェッカーサービスで未認証リモート実行","urgency":"week"}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-52728","kev":true,"reported":true,"title":"pluginsGLPI GenericObject で PHP コード実行","urgency":"week"}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-149358","kev":true,"reported":true,"title":"CAREL boss 監視装置の脆弱な認証情報による管理権限取得","urgency":"week"}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-154397","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-155563","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-155567","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-159183","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-151086","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-155619","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-155610","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-155603","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-155601","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-136273","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-155617","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-155611","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-155605","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-155606","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-110271","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-135274","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-156475","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-155614","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-61395","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-135460","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-128840","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-89015","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-65691","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-162051","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-162065","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-162078","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-61522","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-89014","kev":false,"reported":true,"title":"DrayTek VigorAP の管理画面で未認証の OS コマンド注入","urgency":"watch"}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-162163","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-161531","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-161499","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-161295","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-162076","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-162081","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-162058","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-162050","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-161950","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"GHSA-764j-84wf-2r33","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"GHSA-x524-jrqf-vwq6","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-126502","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-155580","kev":false,"reported":false}
+{"date":"2026-12-29T23:46:26.362Z","id":"CVE-2026-155583","kev":false,"reported":false}
