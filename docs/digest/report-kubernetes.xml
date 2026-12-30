@@ -4,11 +4,29 @@
         <title>Kubernetes 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Kubernetes 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Tue, 29 Dec 2026 04:18:15 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 02:38:53 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Kubernetes 日次レポート 2026-12-30]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-30.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-30.html</guid>
+            <pubDate>Wed, 30 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 2 本</h2>
+<section class="item">
+<h3>Kubernetes v1.38: アロケーション削減で API サーバーの書き込みスループットを引き上げる</h3>
+<p>これまで大規模クラスタの遅延は etcd のせいにされがちでしたが、etcd 側の余力がある今は kube-apiserver が Go の GC にぶつかる場面がボトルネックになっている、という整理が実務に効きます。オブジェクト更新時に発生するデコード・変換・マージ・エンコードのアロケーションをどう削ったかという話は、自宅クラスタを含む Kubernetes 運用の性能限界を理解し、リソース要求の適正化やキャパシティ計画を考える材料になります。</p>
+<p class="links"><a href="https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fkubernetes.io%2Fblog%2F2026%2F12%2F29%2Fkubernetes-v1-38-api-server-write-throughput%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Kubernetes 上でコーディングエージェント向け共有 MCP メモリを動かす構成</h3>
+<p>コーディングエージェント向けの MCP メモリを Kubernetes 上で共有する際に、ステートレスなレプリカ、リースによる協調、ガードレールという構成で組む話です。MCP やエージェントを「利用者」としてプラットフォームに載せる設計は関心の中心であり、ステートフルになりがちな共有メモリをスケールさせつつ権限境界をどう引くかを具体的に学べる点で読む価値があります。</p>
+<p class="links"><a href="https://www.cncf.io/blog/2026/12/29/running-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F12%2F29%2Frunning-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Kubernetes 日次レポート 2026-12-29]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-12-29.html</link>
@@ -728,24 +746,6 @@
 <h3>KubeCon NA 2026 基調講演「Drone 2」の舞台裏 — Kubernetes と kagent で AI エージェントにドローンを飛ばさせる</h3>
 <p>CNCF ブログに、KubeCon + CloudNativeCon North America 2026 のクロージング基調講演「Cloud Native Without Limits」の舞台裏が本人の言葉で書かれています。Kubernetes、agent-substrate、kagent、AI エージェント、ドローンを組み合わせたオープンソースの試みで、AI エージェントをクラスタ上で動かす構成がどのような形でデモに落ちたのかを追えます。エージェントを基盤の利用者として扱う Platform Engineering 2.0 的な設計や、AI SRE の延長にある「エージェントに運用させる」感覚をつかむ材料として読む価値があります。</p>
 <p class="links"><a href="https://www.cncf.io/blog/2026/11/25/%f0%9f%9a%80-the-story-behind-drone-2-my-kubecon-cloudnativecon-north-america-2026-keynote/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.cncf.io%2Fblog%2F2026%2F11%2F25%2F%25f0%259f%259a%2580-the-story-behind-drone-2-my-kubecon-cloudnativecon-north-america-2026-keynote%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Kubernetes 日次レポート 2026-11-25]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-11-25.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-11-25.html</guid>
-            <pubDate>Wed, 25 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 2 本</h2>
-<section class="item">
-<h3>URL パーサーの解釈差が Kyverno の namespace 分離を破った事例</h3>
-<p>Kyverno による namespace 分離が、URL の解釈差（パーサー・ダイバーシファル）を突かれて破られたという Akamai の研究。マルチテナントの境界をポリシーエンジンに委ねる構成では、同じ入力がコンポーネントごとに違う意味へ解釈されると防御そのものが成立しない、という設計側の問題として読める。Kyverno を使っていなくても、ポリシーでテナント境界を作る設計全般に効く話なので、隔離の前提をどこに置いているかを点検する材料になる。</p>
-<p class="links"><a href="https://www.akamai.com/content/akamai/en/blog/security-research/2026/nov/url-parser-differential-broke-kyvernos-namespace-isolation">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.akamai.com%2Fcontent%2Fakamai%2Fen%2Fblog%2Fsecurity-research%2F2026%2Fnov%2Furl-parser-differential-broke-kyvernos-namespace-isolation">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>AI エージェントに SSH 鍵を渡さない——委任 ID でインフラの権限を絞る</h3>
-<p>開発者が AI エージェントに「Kubernetes の Pod が落ちる理由を調べさせると、エージェントにはログを読む権限が要る」という場面から、エージェントへ恒久的な鍵や広い権限を渡す危険を扱う記事。Teleport の委任 ID（delegated identity）による解決を軸に、人間の権限を短命に引き継がせる設計を論じている。エージェントを基盤の利用者に含めるなら認証・認可の境界をどう引くかが論点になり、手元のクラスタでエージェントに kubectl を渡す場面が増えている今、権限の粒度を決める参考になる。</p>
-<p class="links"><a href="https://thenewstack.io/teleport-agent-delegated-identity/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Fteleport-agent-delegated-identity%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

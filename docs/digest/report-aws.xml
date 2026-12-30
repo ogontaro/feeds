@@ -4,11 +4,44 @@
         <title>AWS 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>AWS 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Tue, 29 Dec 2026 04:22:48 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 02:43:19 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[AWS 日次レポート 2026-12-30]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-30.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-30.html</guid>
+            <pubDate>Wed, 30 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 5 本</h2>
+<section class="item">
+<h3>Amazon Bedrock AgentCore で AI エージェントを本番運用するベストプラクティスと Nasdaq の事例</h3>
+<p>本番運用で必ず突き当たる共通基盤・権限の制限・ツール管理・コンテキストの受け渡し・評価の5点を、AgentCore の機能と対応付けて整理しており、エージェントを PoC から本番へ移す際の設計の拠り所になる。約1万人が使い約9,000のエージェントが作られた Nasdaq の実例が付いている点も、社内展開の規模感を測る材料として読む価値がある。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/20261230-aws-reinvent-2026-aim212/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>人がいない環境でも Bedrock AgentCore でモデルアクセスを統制する</h3>
+<p>回路として自律的に動くコーディングエージェントに、ブラウザでログインする人間がいない前提で、エージェントごとに短命で失効可能なマシン ID を発行し、AgentCore ゲートウェイの推論ターゲットへ OAuth 2.0 のクライアントクレデンシャルで認可する構成を解説している。エージェントの権限境界とサンドボックスを詰めるときに、長命な API キーを避ける具体的な型としてそのまま参考になる。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fno-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>AgentCore Evaluations のオンライン評価で自作エージェントの回答を評価してみた</h3>
+<p>組み込みの評価器6つを使い、会話後に自動採点されるか、点数と理由がどう出るか、規程にない質問で点数が変わるかを実際に検証しており、設定手順と結果まで公開されている。エージェントの改善を勘頼みではなく計測に基づいて回すための、評価機能の実際の挙動を先に把握できる。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/agentcore-evaluations-online-evaluation/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Amazon EC2 の Allowed AMIs が Organizations と OU に対応</h3>
+<p>AMI に組織パスを刻印し、Allowed AMIs で組織や OU 単位で許可できるようになり、個別アカウントのリスト管理から単一設定での大規模な AMI ガバナンスへ移れる。マルチアカウント構成で許可 AMI の運用負荷と取りこぼしを減らす設計変更として効く。</p>
+<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F12%2Fec2-allowed-ami-org%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Amazon RDS Blue/Green Deployments で最小ダウンタイムのまま暗号化を変更可能に</h3>
+<p>Blue/Green デプロイで、green 環境を blue と異なる KMS キーで暗号化できるようになり、未暗号化 DB の暗号化や既存 DB の KMS キー変更を、スナップショット取得と復元による長時間の停止なしで行える。本番 DB の暗号化要件への対応やキーローテーションを、メンテナンス窓を大幅に広げずに進められる点が実務に効く。</p>
+<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F12%2Famazon-rds-blue-green-encryption-changes%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[AWS 日次レポート 2026-12-29]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-29.html</link>
@@ -768,39 +801,6 @@
 <h3>CloudWatch Omni のアラートが PagerDuty のインシデントを自動起票</h3>
 <p>CloudWatch Omni のアラートから PagerDuty のインシデントを直接作れるようになり、手作業の通知ステップを挟まずに既存のインシデント管理フローへ流せるようになりました。AI エージェント・アプリ・インフラをまとめて見る可観測性の入口と、一次対応の自動化をつなぐ配線として、監視スタックの統合を進めるときの検討点になります。</p>
 <p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-omni-pagerduty/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Famazon-cloudwatch-omni-pagerduty%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[AWS 日次レポート 2026-11-25]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-25.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-25.html</guid>
-            <pubDate>Wed, 25 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 5 本</h2>
-<section class="item">
-<h3>Amazon Bedrock Trusted Access API と Claude 向け Enterprise Frontier Safeguards／Enterprise Data Controls が公開プレビューに</h3>
-<p>Bedrock 上でモデル提供元のプログラムを探し、申請し、登録する手続きが 1 つの API にまとまり、第 1 弾として Anthropic の EFS と EDC がプレビュー提供されます。Claude Fable 系を本番で使うときのデータ統制とセーフガードの合意を、都度の個別調整ではなく手続きとして扱えるようになる点が実務上のポイントです。フロンティアモデルの社内導入を審査に通すための説明材料として読む価値があります。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fintroducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>OpenAI Daybreak Red（GPT-5.6 Cyber）が Bedrock の bedrock-runtime で GovCloud (US) から利用可能に</h3>
-<p>サイバーセキュリティ向けの特化モデルが、Bedrock の bedrock-runtime エンドポイント経由で GovCloud (US) に拡大しました。拒否しきい値を下げる代わりに本人確認・監視・アクセス制御を強める設計で、汎用モデルでは断られがちな脆弱性調査や再現、緩和策の開発を対象にしています。Bedrock がモデルごとに安全側の設定を変えて提供する形が具体的に見える事例で、規制環境での生成 AI 利用の設計を考える材料になります。</p>
-<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/gpt-daybreak-red-runtime-govcloud/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Fgpt-daybreak-red-runtime-govcloud%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>AWS Network Firewall の次世代ポリシー——アプリ単位の許可と脅威検査を同時に</h3>
-<p>アプリケーションに必要な通信だけを許可しつつ、許可した接続を既知の脅威について検査する、という 2 つを 1 つのポリシーモデルで扱えるようになりました。同日には、IP ではなく VPC・サブネット・セキュリティグループ・TGW アタッチメントで一致させる context-aware ルールと、IGW で集中ルールを適用し NAT も内蔵する自動インターネットファイアウォールモード（プレビュー）も発表されており、ファイアウォールの書き方がまとめて変わる節目です。IP 管理を前提にした既存のルール設計を見直すきっかけになります。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/security/introducing-aws-network-firewall-next-generation-policy/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fsecurity%2Fintroducing-aws-network-firewall-next-generation-policy%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Claude Code v2.1.331、Code Mode が Amazon Bedrock と Claude Platform on AWS に対応</h3>
-<p>ターミナルセッションの Code Mode が Bedrock 経由で動くようになり、東京リージョンの Bedrock で実行して CloudWatch で呼び出しを確認するまでの手順がまとまっています。135 件の変更の要点も整理されており、社内の Bedrock 統制下で Claude Code を使いたい場合の現実的な構成を知るのに向いています。</p>
-<p class="links"><a href="https://dev.classmethod.jp/articles/20261124-cc-updates-v2-1-331/">記事を読む</a></p>
-</section>
-<section class="item">
-<h3>Amazon Cognito のトークン交換で AI エージェントに利用者本人の権限を委譲する</h3>
-<p>OAuth 2.0 のトークン交換を使い、利用者が同意したスコープの範囲で AI エージェントに代理アクセスさせる構成を解説しています。エージェントに固定の強い権限を渡すのではなく、利用者本人の権限とスコープに縛る設計で、エージェントの権限境界をどう引くかを考える材料になります。自前のエージェント基盤に ID と認可を組み込むときの参照実装として読めます。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/security/delegate-user-access-to-ai-agents-with-amazon-cognito-token-exchange/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fsecurity%2Fdelegate-user-access-to-ai-agents-with-amazon-cognito-token-exchange%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

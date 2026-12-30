@@ -4,11 +4,45 @@
         <title>Claude 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Claude 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Tue, 29 Dec 2026 04:11:04 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 02:31:33 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Claude 日次レポート 2026-12-30]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-30.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-30.html</guid>
+            <pubDate>Wed, 30 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>Claude / Claude Code（3 本）</h2>
+<section class="item">
+<h3>Claude Code に「作る前に質問して」と1文足すと、36回とも質問してから止まった【288回検証】</h3>
+<p>仕様の決まっていない依頼を Claude Code に与えたとき、依頼文に1文を足すだけで「質問して止まるか、そのまま作るか」がどう変わるかを、条件ごとに36回・合計288回試した検証。何も足さなければ36回とも質問せずに作り始めたという結果は、手戻りを減らすための指示の書き方を考える材料になる。</p>
+<p class="links"><a href="https://qiita.com/itlicense/items/50790f17205396c78d95">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code マルチエージェント深掘り(6): worktree から共有トークン予算へ</h3>
+<p>Claude Code で複数エージェントを並行に動かす際の、編集の衝突と利用枠という2つの論点を扱った連載の第6回。同じ checkout を2つのエージェントが触ると未コミットの変更を上書きし得るため worktree で分ける話と、トークン予算をどう共有するかが整理されている。並行実行を運用に取り入れる前の設計チェックに使える。</p>
+<p class="links"><a href="https://dev.to/_94be737e156beb4d74df2/claude-code-multi-agent-deep-dive-6-from-worktrees-to-a-shared-token-budget-4chl">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2F_94be737e156beb4d74df2%2Fclaude-code-multi-agent-deep-dive-6-from-worktrees-to-a-shared-token-budget-4chl">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code v2.1.354 で Opus 5.6 / Sonnet 5.6 が既定モデルに、100万トークンコンテキストと新価格</h3>
+<p>Claude Code v2.1.354 で Opus 5.6 と Sonnet 5.6 が追加され、多くのプランとプロバイダーで既定の Opus / Sonnet モデルになった。100万トークンのコンテキストと Opus $4/$20・Sonnet $2/$10 per Mtok が示され、アカウントに保存された 5.5 の選択は 5.6 へ移行する。effort が medium から始まり旧設定や auto-compact ウィンドウは引き継がれないため、更新後に <code>/effort</code> と <code>/autocompact</code> を確認する価値がある。</p>
+<p class="links"><a href="https://claude-code-log.com/changelog/v2.1.354#item-1134b77c2767">記事を読む</a></p>
+</section>
+<h2>新ツール・サブスク（2 本）</h2>
+<section class="item">
+<h3>OpenCode 2.0、AI サブエージェントをバックグラウンドで実行</h3>
+<p>opencode 2.0 が、AI サブエージェントをバックグラウンドで走らせる機能を備えたリリースとして報じられている。待ち時間の長いコーディングエージェントを並行タスクに使う選択肢になるか、opencode を CI の AI 呼び出しに使っている環境でも動向を追う価値がある。</p>
+<p class="links"><a href="https://www.geeky-gadgets.com/opencode-2-0-rust-app/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.geeky-gadgets.com%2Fopencode-2-0-rust-app%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code に実機スマホを渡す Manina CLI / MCP と locate・act API</h3>
+<p>Claude Code はコードを書き、テストを回し、ログも読めるが、実機の iPhone や Android で画面が本当にその通り動くかの確認は人が手で触る必要があった。Manina CLI（manina）と MCP、locate・act API を組み合わせて、その実機確認を Claude Code 側から扱えるようにするツールの紹介。実機での動作確認までエージェントに任せたいときの MCP サーバー選定の参考になる。</p>
+<p class="links"><a href="https://qiita.com/manina_ai/items/90bbaca802615eebf869">記事を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Claude 日次レポート 2026-12-29]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-29.html</link>
@@ -1114,48 +1148,6 @@
 <h3>複数の Claude Code をフックで見張り、離席中は LINE に知らせる自作ツール「cc-monitor」</h3>
 <p>3つ5つとセッションを並べると「どれが自分の返事待ちか」「許可待ちで止まっていないか」を見失う、という並行実行で誰でも踏む問題への自作ツール。フックで全セッションの状態を拾い、離席中は LINE に流す構成なので、常駐の監視を自分で作るときの最小形として読める。並行して走らせる本数が増えるほど効いてくる。</p>
 <p class="links"><a href="https://qiita.com/kataru_kotonoha/items/32c07a5b9b5e8dadef12">記事を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Claude 日次レポート 2026-11-25]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-25.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-25.html</guid>
-            <pubDate>Wed, 25 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>Claude / Claude Code（3 本）</h2>
-<section class="item">
-<h3>Claude のアーティファクトが Mac/Windows のデスクトップアプリに——「Install as app」ベータ開始</h3>
-<p>Anthropic が 11/24 に、Claude のアーティファクトを Mac/Windows の独立したデスクトップアプリとしてインストールできる「Install as app」のベータ提供を開始した。Dock のアイコン、独自ウィンドウ、通知、メニューバー項目を持ち、パッケージングも署名もコードもなしに、チャットで作った道具をそのまま手元のアプリにできる。ちょっとした内製ツールのために Electron などで作り直すかどうか、判断が変わる。</p>
-<p class="links"><a href="https://dev.to/paullovelace/claude-artifacts-can-now-become-real-desktop-apps-on-mac-and-windows-2jn5">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fpaullovelace%2Fclaude-artifacts-can-now-become-real-desktop-apps-on-mac-and-windows-2jn5">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>MCP 2周年、Claude に「Skills over MCP」と長時間タスク対応</h3>
-<p>MCP の2周年に合わせて、Claude が Skills over MCP と長時間タスク（Tasks）に対応した。MCP サーバーがツールと一緒に Skills を配布でき、サーバー側の更新に追随するため、自前サーバーで手順まで配る設計が現実になる。Pro/Max/Ultra は既定で有効、Team は管理者の有効化後、Enterprise は近日対応で、MCP を「ツール接続」から「エージェントの作業手順の配布」へ広げる転換点として押さえたい。</p>
-<ul>
-<li><a href="https://thenewstack.io/mcp-skills-tasks-claude/">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthenewstack.io%2Fmcp-skills-tasks-claude%2F">Google 翻訳で全文を読む</a></li>
-<li><a href="https://x.com/oikon48/status/2125409875144704083">oikon48 のポスト</a></li>
-</ul>
-</section>
-<section class="item">
-<h3>タスクと意思決定ログを LLM の外に置き、Claude 障害時も Codex へ引き継ぐ</h3>
-<p>タスク・メモリー・意思決定ログを Beads に保管し、Claude Code と Codex の両方から同じ状態を読ませる運用。Claude の障害時に、Codex へ進捗の整理を頼むだけで作業を引き継げたという。特定の LLM に記憶を依存させない置き方は、モデルやツールを乗り換える前提のエージェント設計として参考になる。</p>
-<p class="links"><a href="https://dev.classmethod.jp/articles/beads-handoff-claude-code-to-codex/">記事を読む</a></p>
-</section>
-<h2>新ツール・サブスク（1 本）</h2>
-<section class="item">
-<h3>Versine——会話で送金・請求できる MCP サーバー（Launch HN）</h3>
-<p>財布の残高の前に立つ MCP で、エージェントが passkey による承認を挟みながら送金や請求を行える。決済のように取り返しがつかない操作をエージェントに持たせるとき、人間の承認をどの工程に残すかという権限境界の設計例として読める。MCP サーバーに危険な操作を載せるときの切り方の参考になる。</p>
-<p class="links"><a href="https://news.ycombinator.com/item?id=50634426">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fnews.ycombinator.com%2Fitem%3Fid%3D50634426">Google 翻訳で全文を読む</a></p>
-</section>
-<h2>AI 開発トレンド（1 本）</h2>
-<section class="item">
-<h3>T3 Code、API キーを平文保存——同じ OS ユーザーの AI エージェントから読める状態だったと指摘</h3>
-<p>オープンソースの AI コーディングツール T3 Code について、API キーやトークンを OS キーチェーンではなく平文の .bin ファイルで保存しており、同じ OS ユーザーで動く AI エージェント CLI から読める状態だったという指摘が出ている。ソースを確認した利用者は、テレメトリ側で認証ファイルを読む処理があることも指摘し、該当コードを示している。エージェントと同じマシンで動く開発ツールが認証情報をどこに置くかは、自分で確認しないと見落とすという実例になる。</p>
-<ul>
-<li><a href="https://x.com/taiyop/status/2125341723874521277">taiyop のポスト</a></li>
-<li><a href="https://x.com/AM09_21/status/2125198997283537247">AM09_21 のポスト</a></li>
-<li><a href="https://github.com/pingdotgg/t3code/blob/2cc8e73014d4059752efe717aea960dd5fac8368/apps/server/src/telemetry/Identify.ts#L253-L271">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2Fpingdotgg%2Ft3code%2Fblob%2F2cc8e73014d4059752efe717aea960dd5fac8368%2Fapps%2Fserver%2Fsrc%2Ftelemetry%2FIdentify.ts%23L253-L271">Google 翻訳で全文を読む</a></li>
-</ul>
 </section>
 ]]></content:encoded>
         </item>

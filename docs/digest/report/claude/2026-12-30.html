@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude 日次レポート 2026-12-30</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Claude 日次レポート 2026-12-30</h1>
+<article class="report"><h2>Claude / Claude Code（3 本）</h2>
+<section class="item">
+<h3>Claude Code に「作る前に質問して」と1文足すと、36回とも質問してから止まった【288回検証】</h3>
+<p>仕様の決まっていない依頼を Claude Code に与えたとき、依頼文に1文を足すだけで「質問して止まるか、そのまま作るか」がどう変わるかを、条件ごとに36回・合計288回試した検証。何も足さなければ36回とも質問せずに作り始めたという結果は、手戻りを減らすための指示の書き方を考える材料になる。</p>
+<p class="links"><a href="https://qiita.com/itlicense/items/50790f17205396c78d95">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code マルチエージェント深掘り(6): worktree から共有トークン予算へ</h3>
+<p>Claude Code で複数エージェントを並行に動かす際の、編集の衝突と利用枠という2つの論点を扱った連載の第6回。同じ checkout を2つのエージェントが触ると未コミットの変更を上書きし得るため worktree で分ける話と、トークン予算をどう共有するかが整理されている。並行実行を運用に取り入れる前の設計チェックに使える。</p>
+<p class="links"><a href="https://dev.to/_94be737e156beb4d74df2/claude-code-multi-agent-deep-dive-6-from-worktrees-to-a-shared-token-budget-4chl">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2F_94be737e156beb4d74df2%2Fclaude-code-multi-agent-deep-dive-6-from-worktrees-to-a-shared-token-budget-4chl">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code v2.1.354 で Opus 5.6 / Sonnet 5.6 が既定モデルに、100万トークンコンテキストと新価格</h3>
+<p>Claude Code v2.1.354 で Opus 5.6 と Sonnet 5.6 が追加され、多くのプランとプロバイダーで既定の Opus / Sonnet モデルになった。100万トークンのコンテキストと Opus $4/$20・Sonnet $2/$10 per Mtok が示され、アカウントに保存された 5.5 の選択は 5.6 へ移行する。effort が medium から始まり旧設定や auto-compact ウィンドウは引き継がれないため、更新後に <code>/effort</code> と <code>/autocompact</code> を確認する価値がある。</p>
+<p class="links"><a href="https://claude-code-log.com/changelog/v2.1.354#item-1134b77c2767">記事を読む</a></p>
+</section>
+<h2>新ツール・サブスク（2 本）</h2>
+<section class="item">
+<h3>OpenCode 2.0、AI サブエージェントをバックグラウンドで実行</h3>
+<p>opencode 2.0 が、AI サブエージェントをバックグラウンドで走らせる機能を備えたリリースとして報じられている。待ち時間の長いコーディングエージェントを並行タスクに使う選択肢になるか、opencode を CI の AI 呼び出しに使っている環境でも動向を追う価値がある。</p>
+<p class="links"><a href="https://www.geeky-gadgets.com/opencode-2-0-rust-app/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.geeky-gadgets.com%2Fopencode-2-0-rust-app%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code に実機スマホを渡す Manina CLI / MCP と locate・act API</h3>
+<p>Claude Code はコードを書き、テストを回し、ログも読めるが、実機の iPhone や Android で画面が本当にその通り動くかの確認は人が手で触る必要があった。Manina CLI（manina）と MCP、locate・act API を組み合わせて、その実機確認を Claude Code 側から扱えるようにするツールの紹介。実機での動作確認までエージェントに任せたいときの MCP サーバー選定の参考になる。</p>
+<p class="links"><a href="https://qiita.com/manina_ai/items/90bbaca802615eebf869">記事を読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>
