@@ -4,11 +4,123 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Wed, 30 Dec 2026 06:44:58 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 17:07:05 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[監視] PaperCut MF のデシリアライズ脆弱性で任意コードを実行される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-160619.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-160619.html#2026-12-30T17:07:05.178Z</guid>
+            <pubDate>Wed, 30 Dec 2026 17:07:05 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>PaperCut MF のデシリアライズ脆弱性で任意コードを実行される</h3>
+<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-30 に追加された（実際の悪用が確認されている）。EPSS 0.015、CVSS は入力になし。PaperCut MF は自宅インフラの構成に該当しないため「今週中」と判定。</p>
+<p>PaperCut MF は信頼できないデータをデシリアライズする脆弱性を持っており、機微な場所に細工したファイルを置ける攻撃者が、Application Server の権限で任意のコードを実行できる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認する。利用中の場合は KEV 推奨の緩和策を適用する。</p>
+<p class="links"><a href="https://github.com/advisories/GHSA-pwc6-rh3c-5mx7">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] VMware vCenter の sendmail ワークフローで OS コマンドを注入される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-149566.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-149566.html#2026-12-30T17:07:05.178Z</guid>
+            <pubDate>Wed, 30 Dec 2026 17:07:05 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>VMware vCenter の sendmail ワークフローで OS コマンドを注入される</h3>
+<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-30 に追加された。EPSS 0.013、CVSS は入力になし。自宅インフラの構成には VMware ESXi はあるが vCenter は含まれないため「今週中」と判定。</p>
+<p>Broadcom VMware vCenter の sendmail ワークフローに OS コマンドインジェクションの脆弱性がある。管理者権限とネットワークアクセスを持つ認証済みの攻撃者が、vCenter 上で任意のコマンドを実行できる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認する。利用中の場合は KEV 推奨の緩和策を適用する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149566">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Trellix HX Console の Host ヘッダ検証不備で認証をバイパスされる]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-107101.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-107101.html#2026-12-30T17:07:05.178Z</guid>
+            <pubDate>Wed, 30 Dec 2026 17:07:05 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Trellix HX Console の Host ヘッダ検証不備で認証をバイパスされる</h3>
+<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-30 に追加された。EPSS 0.008、CVSS は入力になし。Trellix HX Console は自宅インフラの構成に該当しないため「今週中」と判定。</p>
+<p>Trellix HX Console は Host ヘッダの検証が不適切なため、細工した Host ヘッダを送る未認証のリモート攻撃者が認証を回避し、保護された情報にアクセスできる。CVE-2026-107105 および CVE-2026-13403 と連鎖して悪用され得る。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認する。利用中の場合は KEV 推奨の緩和策を適用する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-107101">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Trellix HX Console の別パス経由の認証バイパスで任意ファイルをアップロードされる]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-107105.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-107105.html#2026-12-30T17:07:05.178Z</guid>
+            <pubDate>Wed, 30 Dec 2026 17:07:05 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Trellix HX Console の別パス経由の認証バイパスで任意ファイルをアップロードされる</h3>
+<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-30 に追加された。EPSS 0.008、CVSS は入力になし。Trellix HX Console は自宅インフラの構成に該当しないため「今週中」と判定。</p>
+<p>Trellix HX Console には別パスやチャネルを使った認証バイパスの脆弱性がある。ネットワークアクセスを持つ未認証のリモート攻撃者が細工したデータを送信し、認可制御を回避してセキュリティコンテンツ更新ディレクトリへ任意のファイルをアップロードできる。CVE-2026-107101 および CVE-2026-13403 と連鎖して悪用され得る。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認する。利用中の場合は KEV 推奨の緩和策を適用する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-107105">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] PaperCut NG/MF の弱い認証で有効な認証トークンを取得される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-94182.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-94182.html#2026-12-30T17:07:05.178Z</guid>
+            <pubDate>Wed, 30 Dec 2026 17:07:05 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>PaperCut NG/MF の弱い認証で有効な認証トークンを取得される</h3>
+<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-30 に追加された。EPSS 0.008、CVSS は入力になし。PaperCut NG/MF は自宅インフラの構成に該当しないため「今週中」と判定。</p>
+<p>PaperCut NG/MF の Release Station XML-RPC 機能に認証の脆弱性がある。未認証のリモート攻撃者が有効な認証トークンを取得し、保護されたアプリケーション機能にアクセスできる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認する。利用中の場合は KEV 推奨の緩和策を適用する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-94182">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] Trellix HX Console の未認証 PDF 生成エンドポイントで任意コマンドを実行される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-13403.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-13403.html#2026-12-30T17:07:05.178Z</guid>
+            <pubDate>Wed, 30 Dec 2026 17:07:05 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Trellix HX Console の未認証 PDF 生成エンドポイントで任意コマンドを実行される</h3>
+<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-30 に追加された。EPSS 0.007、CVSS は入力になし。Trellix HX Console は自宅インフラの構成に該当しないため「今週中」と判定。</p>
+<p>Trellix HX Console の未認証 PDF 生成エンドポイントに SSRF の脆弱性がある。未認証のリモート攻撃者が任意のコードを指定するクエリパラメータを渡すことでサーバー側にリクエストを発生させ、任意のコマンドを実行できる。CVE-2026-107101 および CVE-2026-107105 と連鎖して悪用され得る。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認する。利用中の場合は KEV 推奨の緩和策を適用する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-13403">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] PaperCut MF のパス制御不備で任意のファイルを書き込まれる]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-160618.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-160618.html#2026-12-30T17:07:05.178Z</guid>
+            <pubDate>Wed, 30 Dec 2026 17:07:05 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>PaperCut MF のパス制御不備で任意のファイルを書き込まれる</h3>
+<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-30 に追加された。EPSS 0.006、CVSS は入力になし。PaperCut MF は自宅インフラの構成に該当しないため「今週中」と判定。</p>
+<p>PaperCut MF にはファイル名やパスの外部制御による脆弱性がある。特権を持つ攻撃者が、Application Server アカウントで書き込み可能な場所へ攻撃者が制御する内容を書き込める。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認する。利用中の場合は KEV 推奨の緩和策を適用する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160618">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[監視] PaperCut NG/MF の外部 API のアクセス制御不備で制限された設定を変更される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-160616.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-160616.html#2026-12-30T17:07:05.178Z</guid>
+            <pubDate>Wed, 30 Dec 2026 17:07:05 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>PaperCut NG/MF の外部 API のアクセス制御不備で制限された設定を変更される</h3>
+<p><strong>緊急度: 監視</strong> — CISA KEV に 2026-12-30 に追加された。EPSS 0.005、CVSS は入力になし。PaperCut NG/MF は自宅インフラの構成に該当しないため「今週中」と判定。</p>
+<p>PaperCut NG/MF の外部 API にアクセス制御の粒度が不十分な脆弱性がある。権限のない認証済み攻撃者が、制限された設定やセキュリティ設定を変更できる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認する。利用中の場合は KEV 推奨の緩和策を適用する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160616">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[今週中] Teclib GLPI の .htaccess 削除による管理者セッション窃取]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2020-15175.html</link>
@@ -734,118 +846,6 @@
 <p>Mitel MiCollab の NuPoint Unified Messaging (NPM) コンポーネントに信頼されない検索パスの脆弱性がある。外部から供給された設定ファイルの検証不備により、認証済みローカル攻撃者が昇格した権限で任意のコマンドを実行できる。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、該当する MiCollab を更新する。</p>
 <p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155117">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] Mitel MiCollab の AWV コンポーネントで安全でない既定設定により未認証で任意コード実行]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-155111.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-155111.html#2026-12-18T22:09:15.821Z</guid>
-            <pubDate>Fri, 18 Dec 2026 22:09:15 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Mitel MiCollab の AWV コンポーネントで安全でない既定設定により未認証で任意コード実行</h3>
-<p><strong>緊急度: 今週中</strong> — CISA KEV に追加済み（2026-12-18）で実際の悪用が確認されている。自宅インフラの構成には該当しない。</p>
-<p>Mitel MiCollab の AWV コンポーネントに、安全でない Web サーバー設定に起因する脆弱性がある。認証なしの攻撃者が事前に用意された悪意あるコンテンツを実行できるようになり、Web サーバーの権限で任意コード実行や機密情報の取得、設定・データの改ざん、サービス停止につながる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、該当する MiCollab を更新する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155111">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] Mitel MiCollab の AWV コンポーネントで OS コマンドインジェクションにより任意コマンド実行]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-155112.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-155112.html#2026-12-18T22:09:15.821Z</guid>
-            <pubDate>Fri, 18 Dec 2026 22:09:15 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Mitel MiCollab の AWV コンポーネントで OS コマンドインジェクションにより任意コマンド実行</h3>
-<p><strong>緊急度: 今週中</strong> — CISA KEV に追加済み（2026-12-18）で実際の悪用が確認されている。自宅インフラの構成には該当しない。</p>
-<p>Mitel MiCollab の AWV コンポーネントでパラメータのサニタイズ不足による OS コマンドインジェクションの脆弱性がある。認証済み攻撃者が任意のコマンドを実行できる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、該当する MiCollab を更新する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155112">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Tenda HG9/HG10 ルーターの OS コマンドインジェクションで遠隔から任意コマンドを実行される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-155217.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-155217.html#2026-12-18T09:48:54.600Z</guid>
-            <pubDate>Fri, 18 Dec 2026 09:48:54 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Tenda HG9/HG10 ルーターの OS コマンドインジェクションで遠隔から任意コマンドを実行される</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.3 の Critical で、リモートからの OS コマンド注入でありエクスプロイトが公開されている。CISA KEV への追加はなく EPSS は不明。家庭向けネットワーク機器の Critical として監視する。</p>
-<p>Tenda HG9 および HG10 のファームウェア 3.3.0-250113 で、/bin/ate の ATE Factory Service コンポーネントにある generic_ate 関数に OS コマンドインジェクションの脆弱性がある。リモートから攻撃可能で、公開されたエクスプロイトが使用されるおそれがある。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、ファームウェアを更新する。更新までは管理画面を外部に公開しない。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155217">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] PingAM で予約済み ID と一致するユーザー名を登録され、一時的に権限を昇格される]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-133146.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-133146.html#2026-12-18T00:45:06.953Z</guid>
-            <pubDate>Fri, 18 Dec 2026 00:45:06 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>PingAM で予約済み ID と一致するユーザー名を登録され、一時的に権限を昇格される</h3>
-<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-12-17 に追加された。自宅インフラで使っているコンポーネントには該当しないため、今週中の対応とする。</p>
-<p>Ping Identity PingAM に、禁止入力リストの不完全さによる脆弱性がある。攻撃者が予約済み ID と一致するユーザー名を登録すると、一時的かつ意図しない昇格したアクセスを得られる。デフォルト設定の未強化セルフホスト環境で、トップレベルレルムのセルフサービス登録が公開されている場合に影響する。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認する。自宅環境では該当しないが、必要ならセルフサービス登録の公開範囲を見直す。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-7v3v-cq43-xpw8">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Google Chrome の ANGLE でバッファオーバーフローにより遠隔攻撃者に影響が及ぶ]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141885.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141885.html#2026-12-18T00:45:06.953Z</guid>
-            <pubDate>Fri, 18 Dec 2026 00:45:06 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Google Chrome の ANGLE でバッファオーバーフローにより遠隔攻撃者に影響が及ぶ</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical で、広く使われるブラウザの脆弱性だが、CISA KEV への追加はなく EPSS 0.005 と低いため監視とする。</p>
-<p>Google Chrome 158.0.8127.107 未満の ANGLE にバッファオーバーフローの脆弱性があり、リモートの攻撃者が悪用できるとされている。入力の説明はここで途切れており、具体的な攻撃条件と利用者の影響までは示されていない。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome を 158.0.8127.107 以降に更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-5685-9m6q-r5mj">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Google Chrome の FedCM の use-after-free により遠隔攻撃者に影響が及ぶ]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141884.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-141884.html#2026-12-18T00:45:06.953Z</guid>
-            <pubDate>Fri, 18 Dec 2026 00:45:06 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Google Chrome の FedCM の use-after-free により遠隔攻撃者に影響が及ぶ</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical で、広く使われるブラウザの脆弱性だが、CISA KEV への追加はなく EPSS 0.004 と低いため監視とする。</p>
-<p>Google Chrome 158.0.8127.107 未満の FedCM に use-after-free の脆弱性があり、リモートの攻撃者が悪用できるとされている。入力の説明はここで途切れており、具体的な攻撃条件と利用者の影響までは示されていない。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome を 158.0.8127.107 以降に更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-qqfc-j4q9-phvv">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Node.js 同梱の V8 の JSON パーサーの use-after-free により遠隔から影響が及ぶ]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-143945.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-143945.html#2026-12-18T00:45:06.953Z</guid>
-            <pubDate>Fri, 18 Dec 2026 00:45:06 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Node.js 同梱の V8 の JSON パーサーの use-after-free により遠隔から影響が及ぶ</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.8 の Critical で、広く使われる Node.js の脆弱性だが、CISA KEV への追加はなく EPSS も不明のため監視とする。</p>
-<p>Node.js に同梱される JavaScript エンジン V8 の JSON パーサーに use-after-free の脆弱性がある。入力の説明はここで途切れており、攻撃条件や影響の詳細までは示されていない。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-x786-6gw9-p85p">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[監視] Google Chrome の FileAPI の use-after-free により遠隔攻撃者に影響が及ぶ]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-155242.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-155242.html#2026-12-18T00:45:06.953Z</guid>
-            <pubDate>Fri, 18 Dec 2026 00:45:06 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Google Chrome の FileAPI の use-after-free により遠隔攻撃者に影響が及ぶ</h3>
-<p><strong>緊急度: 監視</strong> — CVSS 9.6 の Critical で、広く使われるブラウザの脆弱性だが、CISA KEV への追加はなく EPSS も不明のため監視とする。</p>
-<p>Google Chrome 159.0.8154.112 未満の FileAPI に use-after-free の脆弱性があり、リモートの攻撃者が悪用できるとされている。入力の説明はここで途切れており、具体的な攻撃条件と利用者の影響までは示されていない。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> Google Chrome を 159.0.8154.112 以降に更新する。</p>
-<p class="links"><a href="https://github.com/advisories/GHSA-8vvp-349f-4432">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>

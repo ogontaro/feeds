@@ -3071,3 +3071,52 @@
 {"date":"2026-12-30T06:44:58.590Z","id":"CVE-2026-162164","kev":false,"reported":false}
 {"date":"2026-12-30T06:44:58.590Z","id":"CVE-2026-162152","kev":false,"reported":false}
 {"date":"2026-12-30T06:44:58.590Z","id":"CVE-2026-162148","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-160619","kev":true,"reported":true,"title":"PaperCut MF のデシリアライズ脆弱性で任意コードを実行される","urgency":"watch"}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-149566","kev":true,"reported":true,"title":"VMware vCenter の sendmail ワークフローで OS コマンドを注入される","urgency":"watch"}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-107101","kev":true,"reported":true,"title":"Trellix HX Console の Host ヘッダ検証不備で認証をバイパスされる","urgency":"watch"}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-107105","kev":true,"reported":true,"title":"Trellix HX Console の別パス経由の認証バイパスで任意ファイルをアップロードされる","urgency":"watch"}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-94182","kev":true,"reported":true,"title":"PaperCut NG/MF の弱い認証で有効な認証トークンを取得される","urgency":"watch"}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-13403","kev":true,"reported":true,"title":"Trellix HX Console の未認証 PDF 生成エンドポイントで任意コマンドを実行される","urgency":"watch"}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-160618","kev":true,"reported":true,"title":"PaperCut MF のパス制御不備で任意のファイルを書き込まれる","urgency":"watch"}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-160616","kev":true,"reported":true,"title":"PaperCut NG/MF の外部 API のアクセス制御不備で制限された設定を変更される","urgency":"watch"}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-162121","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-162122","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-162399","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-160458","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-157840","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-159389","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-158502","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-159748","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-159725","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-159678","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-159305","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-162357","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-158972","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-157155","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-162355","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-162356","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-159722","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-159752","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-159735","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-157129","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-159673","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-159675","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-157741","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-162124","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-159755","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-159730","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-160019","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-147485","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-162487","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-162484","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-162129","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-162432","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-162566","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-162574","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-162577","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-162585","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-159746","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-162579","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-162178","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-162435","kev":false,"reported":false}
+{"date":"2026-12-30T17:07:05.178Z","id":"CVE-2026-156502","kev":false,"reported":false}
