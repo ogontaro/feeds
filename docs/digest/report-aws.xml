@@ -4,11 +4,34 @@
         <title>AWS 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>AWS 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Wed, 30 Dec 2026 02:43:19 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 02:27:42 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[AWS 日次レポート 2026-12-31]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-31.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-31.html</guid>
+            <pubDate>Thu, 31 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 3 本</h2>
+<section class="item">
+<h3>SageMaker HyperPod クラスタで生成 AI 推論の最適化レコメンデーションが利用可能に</h3>
+<p>推論レコメンデーションのジョブが自分のトラフィックに対して候補の配信構成をベンチマークし、順位付きのデプロイ可能な Kubernetes マニフェストを返すようになりました。インスタンスや並列度の勘所を実測で決められるため、Kubernetes 上の推論ワークロードの性能とコスト最適化を検討する読者には直接効くアップデートです。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Famazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Amazon Bedrock AgentCore 上に物流向け MCP サーバーを構築した Senpex の事例</h3>
+<p>米加でラストマイル配送を手がける Senpex が、AgentCore を使ったセルフサービス型の物流エージェントを構築した事例です。配車担当者が自然言語で運用データを照会し、ドライバー実績レポートも自動生成されるとのことで、普段 MCP サーバーとエージェント基盤を運用している読者にとって実装の参考になります。</p>
+<p class="links"><a href="https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fmachine-learning%2Fhow-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>AgentCore Evaluations のオンデマンド評価で自作エージェントの誤答を採点する</h3>
+<p>Amazon Bedrock AgentCore Evaluations のオンデマンド評価で、社内規程に答えるエージェントの正解・誤答を採点した検証記事です。正解を渡すかどうかで点数と理由がどう変わるか、言い回しの違いだけの回答を減点しないかを確認しており、自前のエージェントの品質評価の設計を考える材料になります。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/agentcore-evaluations-on-demand-evaluation/">記事を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[AWS 日次レポート 2026-12-30]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-12-30.html</link>
@@ -769,39 +792,6 @@
             <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-27.html</guid>
             <pubDate>Fri, 27 Nov 2026 22:00:00 GMT</pubDate>
             <content:encoded><![CDATA[<p>本日の対象記事はありませんでした</p>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[AWS 日次レポート 2026-11-26]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-26.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-26.html</guid>
-            <pubDate>Thu, 26 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 5 本</h2>
-<section class="item">
-<h3>Bedrock AgentCore Memory の記憶がユーザーごとに分離されるかを検証した記事</h3>
-<p>AgentCore Memory の短期記憶と長期記憶の違いを整理したうえで、Gateway のインターセプターで呼び出し元を決める構成にして、他ユーザーの記憶を読めたり消せたりしないかを実際に試しています。マルチテナントのエージェントを作るときに最初に突き当たる「記憶の境界は誰が保証するのか」という論点を、設計と検証の両面から確認できるのが価値です。</p>
-<p class="links"><a href="https://dev.classmethod.jp/articles/agentcore-gateway-memory-per-user/">記事を読む</a></p>
-</section>
-<section class="item">
-<h3>Lambda durable functions で MicroVM を編成できる開発プレビュー</h3>
-<p>durable functions の新しい拡張として、MicroVM 上での作業実行とライフサイクル管理を durable な操作として扱えるようになりました。信頼できないコードやエージェントが生成したコードを分離サンドボックスで走らせる用途が想定されており、エージェント実行の隔離層をどこに置くかを考える材料になります。</p>
-<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/lambda-durable-microvm/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Flambda-durable-microvm%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Enterprise-Managed Authorization で AI エージェントの AWS アクセスを IdP 側で統制</h3>
-<p>AWS Sign-In が ID-JAG を使った Enterprise-Managed Authorization に対応し、Okta などの既存 IdP から AI エージェントに AWS MCP Server へのアクセスを許可できるようになりました。エージェントごとに IAM 資格情報を配るのではなく、企業の ID 基盤で「どのアプリに何を許すか」を一元管理できる方向性は、エージェントを正規の利用者として扱う基盤設計の参照点になります。</p>
-<p class="links"><a href="https://aws.amazon.com/blogs/security/secure-agentic-access-to-aws-with-enterprise-managed-authorization/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fblogs%2Fsecurity%2Fsecure-agentic-access-to-aws-with-enterprise-managed-authorization%2F">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Elastic Load Balancing for Envoy が GA</h3>
-<p>Envoy をセルフ運用しているプラットフォームチームが負っていたアップグレード・セキュリティパッチ・AZ 間のキャパシティ管理を、ELB 側が引き受ける新しいロードバランサ種別が一般提供になりました。プロキシは Nitro System でハードウェア分離された専用 EC2 上で動くため、Envoy のゼロデイがホストに波及しにくいという説明もあり、Envoy ベースの ingress/edge をマネージドに寄せる判断の比較対象になります。</p>
-<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/elastic-load-balancing-for-envoy-generally-available">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Felastic-load-balancing-for-envoy-generally-available">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>CloudWatch Omni のアラートが PagerDuty のインシデントを自動起票</h3>
-<p>CloudWatch Omni のアラートから PagerDuty のインシデントを直接作れるようになり、手作業の通知ステップを挟まずに既存のインシデント管理フローへ流せるようになりました。AI エージェント・アプリ・インフラをまとめて見る可観測性の入口と、一次対応の自動化をつなぐ配線として、監視スタックの統合を進めるときの検討点になります。</p>
-<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-omni-pagerduty/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Famazon-cloudwatch-omni-pagerduty%2F">Google 翻訳で全文を読む</a></p>
-</section>
 ]]></content:encoded>
         </item>
     </channel>

@@ -4,11 +4,34 @@
         <title>ゲーム環境 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>ゲーム環境 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Wed, 30 Dec 2026 02:52:35 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 02:37:01 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[ゲーム環境 日次レポート 2026-12-31]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-31.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-31.html</guid>
+            <pubDate>Thu, 31 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 3 本</h2>
+<section class="item">
+<h3>Steam Frame、PC なしで 8K VR 動画を 60fps 再生可能に</h3>
+<p>Steam Frame が PC なしの単体で 8K の VR 動画を 60fps で再生できることが、ImmerGallery での VR180 再生の検証で分かった。ヘッドセット単体でどれだけ高解像度の VR コンテンツを扱えるかは、購入判断の材料になる。VR 動画視聴を想定している読者は対応アプリの実力とあわせて確認しておきたい。</p>
+<p class="links"><a href="https://space4games.com/en/virtual-reality-en/steam-frame-8k-vr180-immergallery/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fspace4games.com%2Fen%2Fvirtual-reality-en%2Fsteam-frame-8k-vr180-immergallery%2F">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Box64 0.4.6 リリース、スケーラビリティ修正と非 4K ページサイズ対応を改善</h3>
+<p>ARM64 などの Linux 上で x86_64 のゲームを動かす代表的選択肢のひとつである Box64 の年末リリース。スケーラビリティ修正と 4K 以外のページサイズの扱い改善が入っており、ARM 環境でのゲーム実行を左右する互換レイヤーの地力が上がる変化として押さえておきたい。ARM 上の Linux でゲームを試している読者には更新の判断材料になる。</p>
+<p class="links"><a href="https://www.phoronix.com/news/Box64-0.4.6-Released">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.phoronix.com%2Fnews%2FBox64-0.4.6-Released">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>Sunshine v2026.1230.190632 リリース、Web UI の SPA 化とペアリング修正</h3>
+<p>自宅ゲームストリーミングのサーバー側を担う Sunshine の更新。Web UI が単一ページアプリケーションにリファクタリングされたほか、ペアリングで重複したクライアント証明書を置き換える修正、Flatpak 版でコマンドの接頭辞を不要にする修正が入っている。自宅のストリーミング環境を組んでいる読者は更新内容を確認しておきたい。</p>
+<p class="links"><a href="https://github.com/SunshineStream/Sunshine/releases/tag/v2026.1230.190632">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FSunshineStream%2FSunshine%2Freleases%2Ftag%2Fv2026.1230.190632">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[ゲーム環境 日次レポート 2026-12-30]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-12-30.html</link>
@@ -549,24 +572,6 @@
 <h3>Sunshine v2026.1127.15710 リリース、Web UI を SPA に刷新</h3>
 <p>自宅でゲームストリーミングの配信側を動かしているなら、Flatpak でコマンドの接頭辞が不要になる修正と、Web UI のシングルページアプリケーション化は管理画面の使い勝手に直結する。ペアリング時に重複したクライアント証明書を置き換える修正も入っており、クライアントの再ペアリングまわりで不具合を踏んでいる場合は更新する価値がある。</p>
 <p class="links"><a href="https://github.com/SunshineStream/Sunshine/releases/tag/v2026.1127.15710">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FSunshineStream%2FSunshine%2Freleases%2Ftag%2Fv2026.1127.15710">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[ゲーム環境 日次レポート 2026-11-26]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-26.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/gaming/2026-11-26.html</guid>
-            <pubDate>Thu, 26 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 2 本</h2>
-<section class="item">
-<h3>Steam Frame 向け SteamOS 0.5.11 ベータ、正式版リリースの候補に</h3>
-<p>Steam Frame のベータチャンネル向けに SteamOS 0.5.11 が配信された。まだ試験中の新機能を含む一方で、正式版リリースの候補となるビルドだと案内されている点が重要で、Steam Frame 側の OS が安定版にどこまで近づいているかを判断する材料になる。導入は設定の「システム &gt; システムアップデートチャンネル」から選べ、不具合はアナウンスへの返信ではなく Steam Frame の Bug Report フォーラムへ報告する運用になっている。</p>
-<p class="links"><a href="https://store.steampowered.com/news/app/4165890/view/694278269818635351">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fstore.steampowered.com%2Fnews%2Fapp%2F4165890%2Fview%2F694278269818635351">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Sunshine v2026.1126.5025、Web UI をシングルページアプリケーションに刷新</h3>
-<p>自宅ゲームストリーミングのホスト側として使われる Sunshine の正式リリース。Flatpak でコマンドに接頭辞を付ける必要がなくなったほか、Web UI がシングルページアプリケーションに作り直され、テストとカバレッジの追加、ペアリング時に重複したクライアント証明書を置き換える修正も入っている。Web UI の構成が変わるリリースなので、更新後に設定画面やペアリングの挙動が従来どおりかを確認しておきたい。</p>
-<p class="links"><a href="https://github.com/SunshineStream/Sunshine/releases/tag/v2026.1126.5025">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgithub.com%2FSunshineStream%2FSunshine%2Freleases%2Ftag%2Fv2026.1126.5025">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

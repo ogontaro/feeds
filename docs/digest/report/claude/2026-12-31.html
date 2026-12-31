@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude 日次レポート 2026-12-31</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Claude 日次レポート 2026-12-31</h1>
+<article class="report"><h2>Claude / Claude Code（3 本）</h2>
+<section class="item">
+<h3>Claude Codeのコネクタで書き込み先を事前に宣言させるフックを作ってみた</h3>
+<p>Claude Codeのコネクタは承認が必要な設定でも確認画面に書き込み先が表示されず、意図しない場所へ書き込むリスクが残ります。書き込む前にClaude自身へ書き込み先を宣言させ、フックで照合してmacOSのダイアログで見せる仕組みをGoogle Driveの例で実装しており、エージェントに書き込み権限を渡すときのガードレール設計の参考になります。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/claude-code-write-intent-hook/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Skills over MCPを試してみた：Azureに置いたスキルをclaude.aiから使う</h3>
+<p>claude.ai（個人向けProプラン）から、Azure Container Appsに置いたMCPサーバ経由でClaudeのスキルを読み込ませた検証記録です。ローカルPCにスキルファイルを置かずに、Claudeが依頼内容から自分でスキルを選び、手順書と参照ファイルを取得する流れが確認でき、Skills over MCPの実運用イメージが掴めます。</p>
+<p class="links"><a href="https://zenn.dev/seiuchi3939/articles/claude-skills-over-mcp-azure-4b7d">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Opus 5.6がZDR対象外に、30日間のデータ保持設定が必要との指摘</h3>
+<p>2026年12月21日以降、Claude Opus 5.6はZDR（ゼロデータ保持）の対象外になり、30日間のデータ保持設定にしておかないとエラーで使えなくなる、というサポート記事の共有です。最新モデルほど保持要件が厳しくなるため、企業でClaude APIやClaude Codeを使う際に、モデル選定とデータ保持ポリシーをどう分けるかを考える材料になります。</p>
+<ul>
+<li><a href="https://x.com/takanorisuzaki/status/2138252750458929262">takanorisuzaki のポスト</a></li>
+<li><a href="https://support.claude.com/en/articles/15425695-covered-models">リンク先を読む</a></li>
+</ul>
+</section>
+<h2>新ツール・サブスク（1 本）</h2>
+<section class="item">
+<h3>Agent Skills・MCPゲートウェイ・Genkanを組み合わせたセルフホストAIワークスペース</h3>
+<p>複数のMCPサーバーをそのままエージェントにつなぐと全ツールのスキーマが初期プロンプトに載って動作が重くなる問題を、MCP2Skillによる統合MCPゲートウェイとセルフホストの入口Genkanで解消する構成の紹介です。ブックマークの散乱とコンテキスト消費の両方を外部クラウドなしで抑えたいときの実装例として読めます。</p>
+<p class="links"><a href="https://dev.to/baboon/combining-agent-skills-mcp-gateways-and-genkan-for-a-self-hosted-ai-workspace-o0o">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fbaboon%2Fcombining-agent-skills-mcp-gateways-and-genkan-for-a-self-hosted-ai-workspace-o0o">Google 翻訳で全文を読む</a></p>
+</section>
+<h2>AI 開発トレンド（1 本）</h2>
+<section class="item">
+<h3>AI コードレビューを 2 回流すなら、どのモデルの組み合わせがよいか実測で比較</h3>
+<p>バグが12件あると分かっている過去のPythonのPR 5本を使い、同じモデルで2回レビューする場合と別モデルで1回ずつ回す場合を実測比較しています。どの組み合わせが良いかはモデルによって結果が変わったという点が、AIコードレビューをパイプラインに組み込むときの設計判断に直結します。</p>
+<p class="links"><a href="https://qiita.com/istb16/items/e116228a6f2bf195b59c">記事を読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

@@ -1354,3 +1354,17 @@
 {"date":"2026-12-30","domain":"aws","sourceName":"AWS AI Blog"}
 {"date":"2026-12-30","domain":"gaming","sourceName":"Sunshine releases"}
 {"date":"2026-12-30","domain":"gaming","sourceName":"GamingOnLinux"}
+{"date":"2026-12-31","domain":"claude","sourceName":"DEV Community — MCP"}
+{"date":"2026-12-31","domain":"claude","sourceName":"Qiita — Claude Code"}
+{"date":"2026-12-31","domain":"claude","sourceName":"Claude | DevelopersIO"}
+{"date":"2026-12-31","domain":"claude","sourceName":"Anthropic | DevelopersIO"}
+{"date":"2026-12-31","domain":"claude","sourceName":"Zenn — Claude"}
+{"date":"2026-12-31","domain":"kubernetes","sourceName":"CNCF Blog"}
+{"date":"2026-12-31","domain":"kubernetes","sourceName":"Container Journal"}
+{"date":"2026-12-31","domain":"kubernetes","sourceName":"Google News — Kubernetes"}
+{"date":"2026-12-31","domain":"aws","sourceName":"Amazon Bedrock | DevelopersIO"}
+{"date":"2026-12-31","domain":"aws","sourceName":"AWS Machine Learning Blog"}
+{"date":"2026-12-31","domain":"aws","sourceName":"AWS AI Blog"}
+{"date":"2026-12-31","domain":"gaming","sourceName":"Phoronix"}
+{"date":"2026-12-31","domain":"gaming","sourceName":"Sunshine releases"}
+{"date":"2026-12-31","domain":"gaming","sourceName":"Google News — Steam Frame"}

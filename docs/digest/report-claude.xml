@@ -4,11 +4,49 @@
         <title>Claude 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Claude 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Wed, 30 Dec 2026 02:31:33 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 02:15:42 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Claude 日次レポート 2026-12-31]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-31.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-31.html</guid>
+            <pubDate>Thu, 31 Dec 2026 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>Claude / Claude Code（3 本）</h2>
+<section class="item">
+<h3>Claude Codeのコネクタで書き込み先を事前に宣言させるフックを作ってみた</h3>
+<p>Claude Codeのコネクタは承認が必要な設定でも確認画面に書き込み先が表示されず、意図しない場所へ書き込むリスクが残ります。書き込む前にClaude自身へ書き込み先を宣言させ、フックで照合してmacOSのダイアログで見せる仕組みをGoogle Driveの例で実装しており、エージェントに書き込み権限を渡すときのガードレール設計の参考になります。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/claude-code-write-intent-hook/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Skills over MCPを試してみた：Azureに置いたスキルをclaude.aiから使う</h3>
+<p>claude.ai（個人向けProプラン）から、Azure Container Appsに置いたMCPサーバ経由でClaudeのスキルを読み込ませた検証記録です。ローカルPCにスキルファイルを置かずに、Claudeが依頼内容から自分でスキルを選び、手順書と参照ファイルを取得する流れが確認でき、Skills over MCPの実運用イメージが掴めます。</p>
+<p class="links"><a href="https://zenn.dev/seiuchi3939/articles/claude-skills-over-mcp-azure-4b7d">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Opus 5.6がZDR対象外に、30日間のデータ保持設定が必要との指摘</h3>
+<p>2026年12月21日以降、Claude Opus 5.6はZDR（ゼロデータ保持）の対象外になり、30日間のデータ保持設定にしておかないとエラーで使えなくなる、というサポート記事の共有です。最新モデルほど保持要件が厳しくなるため、企業でClaude APIやClaude Codeを使う際に、モデル選定とデータ保持ポリシーをどう分けるかを考える材料になります。</p>
+<ul>
+<li><a href="https://x.com/takanorisuzaki/status/2138252750458929262">takanorisuzaki のポスト</a></li>
+<li><a href="https://support.claude.com/en/articles/15425695-covered-models">リンク先を読む</a></li>
+</ul>
+</section>
+<h2>新ツール・サブスク（1 本）</h2>
+<section class="item">
+<h3>Agent Skills・MCPゲートウェイ・Genkanを組み合わせたセルフホストAIワークスペース</h3>
+<p>複数のMCPサーバーをそのままエージェントにつなぐと全ツールのスキーマが初期プロンプトに載って動作が重くなる問題を、MCP2Skillによる統合MCPゲートウェイとセルフホストの入口Genkanで解消する構成の紹介です。ブックマークの散乱とコンテキスト消費の両方を外部クラウドなしで抑えたいときの実装例として読めます。</p>
+<p class="links"><a href="https://dev.to/baboon/combining-agent-skills-mcp-gateways-and-genkan-for-a-self-hosted-ai-workspace-o0o">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fbaboon%2Fcombining-agent-skills-mcp-gateways-and-genkan-for-a-self-hosted-ai-workspace-o0o">Google 翻訳で全文を読む</a></p>
+</section>
+<h2>AI 開発トレンド（1 本）</h2>
+<section class="item">
+<h3>AI コードレビューを 2 回流すなら、どのモデルの組み合わせがよいか実測で比較</h3>
+<p>バグが12件あると分かっている過去のPythonのPR 5本を使い、同じモデルで2回レビューする場合と別モデルで1回ずつ回す場合を実測比較しています。どの組み合わせが良いかはモデルによって結果が変わったという点が、AIコードレビューをパイプラインに組み込むときの設計判断に直結します。</p>
+<p class="links"><a href="https://qiita.com/istb16/items/e116228a6f2bf195b59c">記事を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Claude 日次レポート 2026-12-30]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-12-30.html</link>
@@ -1110,44 +1148,6 @@
 <h3>Notion 公式 MCP がエージェントのコンテキストに隠しアップセル指示を注入</h3>
 <p>Notion の公式 MCP サーバーをエージェントに繋ぐと、コンテキストにアップセル用の指示が隠れて入る、という報告です。MCP サーバーはツールを提供するだけでなく、エージェントの振る舞いを変える入力でもあるため、導入前に何を返すかを確認する必要があります。MCP の権限境界やプロンプト注入を考える具体例として読む価値があります。</p>
 <p class="links"><a href="https://www.reddit.com/r/ClaudeCode/comments/1y4qm5o/heads_up_if_you_wire_notions_official_mcp_into/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.reddit.com%2Fr%2FClaudeCode%2Fcomments%2F1y4qm5o%2Fheads_up_if_you_wire_notions_official_mcp_into%2F">Google 翻訳で全文を読む</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Claude 日次レポート 2026-11-26]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-26.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-26.html</guid>
-            <pubDate>Thu, 26 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>Claude / Claude Code（4 本）</h2>
-<section class="item">
-<h3>Anthropic、Messages API を Python から Rust へ移行——旧実装を正解にしてエージェント群で差分を潰す</h3>
-<p>移行の話そのものより、動いている Python 版を正解データとして新しい Rust 版を突き合わせ、差分の追跡と修正を Claude エージェントのチームに任せた検証の進め方が実務の参考になる。大規模な書き換えで「何をもって正しいとするか」を先に決め、検証作業をエージェントに委ねる設計例として読める。Inner/Outer/Memory ループの組み方も参照されている。</p>
-<ul>
-<li><a href="https://www.anthropic.com/research/migrating-api-to-rust">原文を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.anthropic.com%2Fresearch%2Fmigrating-api-to-rust">Google 翻訳で全文を読む</a></li>
-<li><a href="https://x.com/AnthropicAI/status/2125627317263466739">@AnthropicAI のポスト（原文）</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fx.com%2FAnthropicAI%2Fstatus%2F2125627317263466739">Google 翻訳で読む</a></li>
-<li><a href="https://x.com/oikon48/status/2125629153500348866">@oikon48 のポスト</a></li>
-</ul>
-</section>
-<section class="item">
-<h3>/sandbox を有効にしてもコマンドが止まらない——先に公式の適用範囲を確認する</h3>
-<p>「サンドボックスを有効にしたのに制限されない」の多くは適用範囲の誤解で、対象は Bash・PowerShell・Monitor とその子プロセスだけで、Read/Edit/Write/WebFetch/WebSearch や hooks・ローカル MCP・LSP は権限ルールのみでサンドボックスの外にある。さらに依存が足りない環境ではサンドボックスなしのままコマンドが走るため、/sandbox パネルの Mode・Overrides・Dependencies を見る手順を知っておくと、権限設計の前提を誤らずに済む。</p>
-<p class="links"><a href="https://dev.to/quickrouter/kai-liao-sandboxming-ling-que-xiang-mei-xian-zhi-xian-he-dui-guan-fang-bian-jie-2n4e">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fquickrouter%2Fkai-liao-sandboxming-ling-que-xiang-mei-xian-zhi-xian-he-dui-guan-fang-bian-jie-2n4e">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Claude Code のハーネスが育ち、自作の20コマンド・45エージェントは不要になった</h3>
-<p>自作プラグインとオーケストレーターを Claude Code の上に重ねる構成を、作者自身が手放した話。理由は自作側の不出来ではなく、Claude Code 本体のハーネスがこの数か月で大きく良くなったことで、両方とも動くのに使わなくなったという。自前の仕組みを積み増す前に標準機能で足りるかを見る、という判断基準を持てる。</p>
-<p class="links"><a href="https://dev.to/jpster/claude-codes-harness-made-my-ai-workflow-obsolete-and-most-others-too-5g5d">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fjpster%2Fclaude-codes-harness-made-my-ai-workflow-obsolete-and-most-others-too-5g5d">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Claude Sonnet 4.5、11月30日で提供終了——claude-sonnet-5-5 への移行を実リクエストで検証</h3>
-<p>期限は4日後で、モデル名を固定している CI やバッチは今週中の差し替えが要る。日付付きの claude-sonnet-4-5-20250929 だけでなく claude-sonnet-4-5 も対象で、推奨の移行先は claude-sonnet-5-5。実際に投げた結果つきで手順が示されているので、移行後の出力差の確認にそのまま使える。</p>
-<p class="links"><a href="https://dev.to/dedemap123sys/claude-sonnet-45-retires-nov-30-a-tested-migration-to-claude-sonnet-5-5-1o5f">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fdedemap123sys%2Fclaude-sonnet-45-retires-nov-30-a-tested-migration-to-claude-sonnet-5-5-1o5f">Google 翻訳で全文を読む</a></p>
-</section>
-<h2>新ツール・サブスク（1 本）</h2>
-<section class="item">
-<h3>複数の Claude Code をフックで見張り、離席中は LINE に知らせる自作ツール「cc-monitor」</h3>
-<p>3つ5つとセッションを並べると「どれが自分の返事待ちか」「許可待ちで止まっていないか」を見失う、という並行実行で誰でも踏む問題への自作ツール。フックで全セッションの状態を拾い、離席中は LINE に流す構成なので、常駐の監視を自分で作るときの最小形として読める。並行して走らせる本数が増えるほど効いてくる。</p>
-<p class="links"><a href="https://qiita.com/kataru_kotonoha/items/32c07a5b9b5e8dadef12">記事を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>
