@@ -4,11 +4,25 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Thu, 31 Dec 2026 06:42:34 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 17:18:59 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[今週中] HaloPSA の認証バイパスで管理者権限の API アプリケーションを作成される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-160777.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-160777.html#2026-12-31T17:18:59.585Z</guid>
+            <pubDate>Thu, 31 Dec 2026 17:18:59 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>HaloPSA の認証バイパスで管理者権限の API アプリケーションを作成される</h3>
+<p><strong>緊急度: 今週中</strong> — CISA KEV に 2026-12-31 追加済みで実際の悪用が確認されている。EPSS 0.014。HaloPSA は自宅インフラの構成には該当しないが、KEV 登録のため通知対象。</p>
+<p>HaloPSA の /api/Tickets エンドポイントに認証バイパスがあり、未認証の攻撃者がチケットインポート機能に到達して HaloPSA のデータベースログイン権限で任意の SQL 操作を実行できる。これにより管理者用 API アプリケーションの作成、管理者パスワードのリセット、チケットの削除が可能になる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版と緩和策を確認する。自宅インフラでは使用していない想定だが、利用している場合は直ちに更新する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160777">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[監視] OAuth2 Proxy の認証バイパスで保護リソースに無認証で到達される]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-162896.html</link>
@@ -832,20 +846,6 @@
 <p>Mitel MiCollab の Audio, Web and Video Conferencing (AWV) コンポーネントに OS コマンドインジェクションの脆弱性がある。管理者権限を持つ認証済みリモート攻撃者が、ユーザー制御入力の不適切な扱いにより任意のコマンドを実行できる。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、該当する MiCollab を更新する。</p>
 <p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146859">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] Mitel MiCollab の AWV コンポーネントで SQL インジェクションにより OS コマンド実行の恐れ]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-146857.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-146857.html#2026-12-18T22:09:15.821Z</guid>
-            <pubDate>Fri, 18 Dec 2026 22:09:15 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Mitel MiCollab の AWV コンポーネントで SQL インジェクションにより OS コマンド実行の恐れ</h3>
-<p><strong>緊急度: 今週中</strong> — CISA KEV に追加済み（2026-12-18）で実際の悪用が確認されている。自宅インフラの構成には該当しない。</p>
-<p>Mitel MiCollab の AWV コンポーネントで入力検証不足による SQL インジェクションが可能。管理者権限を持つ認証済みリモート攻撃者が任意の OS コマンドを実行できる恐れがある。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、該当する MiCollab を更新する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146857">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>
