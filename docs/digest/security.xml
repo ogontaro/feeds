@@ -4,11 +4,25 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Thu, 31 Dec 2026 17:18:59 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 23:42:05 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[監視] Linksys RE6700 の ping 設定で OS コマンドインジェクションにより遠隔から任意のコマンドを実行される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-162960.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-162960.html#2026-12-31T23:42:05.408Z</guid>
+            <pubDate>Thu, 31 Dec 2026 23:42:05 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>Linksys RE6700 の ping 設定で OS コマンドインジェクションにより遠隔から任意のコマンドを実行される</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.3 の Critical で、家庭で使われることの多いネットワーク機器（Wi-Fi リピーター）のため監視対象とした。CISA KEV には未追加、EPSS は不明で、悪用が確認された旨の記載はない。自宅インフラの構成には該当しない。</p>
+<p>Linksys RE6700 ファームウェア 1.2.07.001 の mod_form.so 内 systemCommand/pingstart で、command/ping_times/ping_size 引数の扱いに問題があり OS コマンドインジェクションにつながる。遠隔から攻撃可能で、公開済みのエクスプロイトが使用される可能性があるとされている。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版ファームウェアを確認し、更新する。更新までは管理画面をインターネットに公開しない。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162960">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[今週中] HaloPSA の認証バイパスで管理者権限の API アプリケーションを作成される]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-160777.html</link>
@@ -832,20 +846,6 @@
 <p>Mitel MiCollab の AWV コンポーネントにサービスアカウントの認証情報が埋め込まれている。認証なしのリモート攻撃者が会議の作成・予約や会議メタデータへのアクセスが可能になる。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、該当する MiCollab を更新する。</p>
 <p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146879">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] Mitel MiCollab の AWV コンポーネントで OS コマンドインジェクションにより任意コマンド実行]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-146859.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-146859.html#2026-12-18T22:09:15.821Z</guid>
-            <pubDate>Fri, 18 Dec 2026 22:09:15 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Mitel MiCollab の AWV コンポーネントで OS コマンドインジェクションにより任意コマンド実行</h3>
-<p><strong>緊急度: 今週中</strong> — CISA KEV に追加済み（2026-12-18）で実際の悪用が確認されている。自宅インフラの構成には該当しない。</p>
-<p>Mitel MiCollab の Audio, Web and Video Conferencing (AWV) コンポーネントに OS コマンドインジェクションの脆弱性がある。管理者権限を持つ認証済みリモート攻撃者が、ユーザー制御入力の不適切な扱いにより任意のコマンドを実行できる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、該当する MiCollab を更新する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146859">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>

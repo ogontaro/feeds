@@ -3199,3 +3199,10 @@
 {"date":"2026-12-31T17:18:59.585Z","id":"CVE-2026-163495","kev":false,"reported":false}
 {"date":"2026-12-31T17:18:59.585Z","id":"CVE-2026-163527","kev":false,"reported":false}
 {"date":"2026-12-31T17:18:59.585Z","id":"CVE-2026-162750","kev":false,"reported":false}
+{"date":"2026-12-31T23:42:05.408Z","id":"CVE-2026-163672","kev":false,"reported":false}
+{"date":"2026-12-31T23:42:05.408Z","id":"CVE-2026-163604","kev":false,"reported":false}
+{"date":"2026-12-31T23:42:05.408Z","id":"CVE-2026-163630","kev":false,"reported":false}
+{"date":"2026-12-31T23:42:05.408Z","id":"CVE-2026-162960","kev":false,"reported":true,"title":"Linksys RE6700 の ping 設定で OS コマンドインジェクションにより遠隔から任意のコマンドを実行される","urgency":"watch"}
+{"date":"2026-12-31T23:42:05.408Z","id":"CVE-2026-162950","kev":false,"reported":false}
+{"date":"2026-12-31T23:42:05.408Z","id":"CVE-2026-162952","kev":false,"reported":false}
+{"date":"2026-12-31T23:42:05.408Z","id":"CVE-2026-160909","kev":false,"reported":false}
