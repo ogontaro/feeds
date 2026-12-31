@@ -4,11 +4,25 @@
         <title>セキュリティアラート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>3時間ごとの Critical CVE・悪用確認済み(KEV)・自宅インフラ関連アドバイザリの判定。緊急度と推奨アクション付き。</description>
-        <lastBuildDate>Wed, 30 Dec 2026 23:43:43 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 06:42:34 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各アドバイザリの著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[[監視] OAuth2 Proxy の認証バイパスで保護リソースに無認証で到達される]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-162896.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-162896.html#2026-12-31T06:42:34.558Z</guid>
+            <pubDate>Thu, 31 Dec 2026 06:42:34 GMT</pubDate>
+            <content:encoded><![CDATA[<section class="item">
+<h3>OAuth2 Proxy の認証バイパスで保護リソースに無認証で到達される</h3>
+<p><strong>緊急度: 監視</strong> — CVSS 9.3 の Critical だが、CISA KEV への追加はなく EPSS も不明で悪用の兆候は確認されていない。自宅インフラの構成リストには該当しないが、Kubernetes 環境で広く使われる認証プロキシのため監視とする。</p>
+<p>OAuth2 Proxy 7.5.1〜7.15.5 未満の isAllowedPath() と GetRequestPath() が skip-auth パスの解釈で食い違う。攻撃者はエンコードされたドットセグメントや先頭の二重スラッシュ、servlet の matrix パラメータを含むパスを送ることで --skip-auth-route や --skip-auth-regex の除外対象と判定させつつ、下流では保護されたリソースに解決させられる。結果として未認証のまま保護されたリソースへ到達できる。</p>
+<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> 7.15.5 以降へ更新する。更新までは skip-auth 設定が攻撃対象にならないかベンダーのアドバイザリで確認する。</p>
+<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162896">元情報</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[[監視] PaperCut MF のデシリアライズ脆弱性で任意コードを実行される]]></title>
             <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-160619.html</link>
@@ -832,20 +846,6 @@
 <p>Mitel MiCollab の AWV コンポーネントで入力検証不足による SQL インジェクションが可能。管理者権限を持つ認証済みリモート攻撃者が任意の OS コマンドを実行できる恐れがある。</p>
 <p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、該当する MiCollab を更新する。</p>
 <p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146857">元情報</a></p>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[[今週中] Mitel MiCollab の NuPoint で信頼されない検索パスにより権限昇格]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/security/CVE-2026-155117.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/security/CVE-2026-155117.html#2026-12-18T22:09:15.821Z</guid>
-            <pubDate>Fri, 18 Dec 2026 22:09:15 GMT</pubDate>
-            <content:encoded><![CDATA[<section class="item">
-<h3>Mitel MiCollab の NuPoint で信頼されない検索パスにより権限昇格</h3>
-<p><strong>緊急度: 今週中</strong> — CISA KEV に追加済み（2026-12-18）で実際の悪用が確認されている。自宅インフラの構成には該当しない。</p>
-<p>Mitel MiCollab の NuPoint Unified Messaging (NPM) コンポーネントに信頼されない検索パスの脆弱性がある。外部から供給された設定ファイルの検証不備により、認証済みローカル攻撃者が昇格した権限で任意のコマンドを実行できる。</p>
-<p><strong>自宅インフラへの該当:</strong> 該当なし（広く使われる製品）<br><strong>推奨アクション:</strong> ベンダーのアドバイザリで修正版を確認し、該当する MiCollab を更新する。</p>
-<p class="links"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155117">元情報</a></p>
 </section>
 ]]></content:encoded>
         </item>

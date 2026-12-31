@@ -3153,3 +3153,21 @@
 {"date":"2026-12-30T23:43:43.433Z","id":"CVE-2026-160789","kev":false,"reported":false}
 {"date":"2026-12-30T23:43:43.433Z","id":"CVE-2026-68774","kev":false,"reported":false}
 {"date":"2026-12-30T23:43:43.433Z","id":"CVE-2026-82030","kev":false,"reported":false}
+{"date":"2026-12-31T06:42:34.558Z","id":"CVE-2026-162920","kev":false,"reported":false}
+{"date":"2026-12-31T06:42:34.558Z","id":"CVE-2026-162910","kev":false,"reported":false}
+{"date":"2026-12-31T06:42:34.558Z","id":"CVE-2026-162819","kev":false,"reported":false}
+{"date":"2026-12-31T06:42:34.558Z","id":"CVE-2026-162826","kev":false,"reported":false}
+{"date":"2026-12-31T06:42:34.558Z","id":"CVE-2022-51038","kev":false,"reported":false}
+{"date":"2026-12-31T06:42:34.558Z","id":"CVE-2026-162879","kev":false,"reported":false}
+{"date":"2026-12-31T06:42:34.558Z","id":"CVE-2026-162891","kev":false,"reported":false}
+{"date":"2026-12-31T06:42:34.558Z","id":"CVE-2026-162896","kev":false,"reported":true,"title":"OAuth2 Proxy の認証バイパスで保護リソースに無認証で到達される","urgency":"watch"}
+{"date":"2026-12-31T06:42:34.558Z","id":"CVE-2026-162911","kev":false,"reported":false}
+{"date":"2026-12-31T06:42:34.558Z","id":"CVE-2026-162635","kev":false,"reported":false}
+{"date":"2026-12-31T06:42:34.558Z","id":"CVE-2026-52351","kev":false,"reported":false}
+{"date":"2026-12-31T06:42:34.558Z","id":"CVE-2026-162901","kev":false,"reported":false}
+{"date":"2026-12-31T06:42:34.558Z","id":"CVE-2026-162900","kev":false,"reported":false}
+{"date":"2026-12-31T06:42:34.558Z","id":"CVE-2026-162808","kev":false,"reported":false}
+{"date":"2026-12-31T06:42:34.558Z","id":"CVE-2026-162888","kev":false,"reported":false}
+{"date":"2026-12-31T06:42:34.558Z","id":"CVE-2026-162892","kev":false,"reported":false}
+{"date":"2026-12-31T06:42:34.558Z","id":"CVE-2026-162809","kev":false,"reported":false}
+{"date":"2026-12-31T06:42:34.558Z","id":"CVE-2026-162918","kev":false,"reported":false}
