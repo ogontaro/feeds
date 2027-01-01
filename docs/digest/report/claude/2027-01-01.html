@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude 日次レポート 2027-01-01</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<header><a href="../../../">ogontaro / rss</a></header>
+<main>
+<h1>Claude 日次レポート 2027-01-01</h1>
+<article class="report"><h2>Claude / Claude Code（3 本）</h2>
+<section class="item">
+<h3>APIキーを保存せずにGitHub ActionsからClaude APIを呼び出せる？Workload Identity Federationで検証してみた</h3>
+<p>GitHub ActionsからClaude APIを呼ぶ際、APIキーをSecretsに置かずにWorkload Identity Federationで認証できるかを検証した記事です。条件に合わないブランチから実行した場合や、APIキーの環境変数が残っている場合の挙動まで確認しており、CIに長期的なキーを置きたくないチームの設計判断にそのまま使えます。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/github-actions-claude-api-workload-identity-federation/">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>Claude Code Max の週間制限1%で、返事は約190回。Opus 5.6 では約110回だった</h3>
+<p>Claude Code Maxの週間制限1%でどれだけ使えるかを実測した記事で、返事は約190回、Opus 5.6では約110回だったと報告しています。画面上は使用率しか分からないため、並行で多数のセッションを回す使い方のコスト感や上限設計を考える材料になります。</p>
+<p class="links"><a href="https://zenn.dev/xblacktea/articles/24784d376b67d6">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>スマホのClaudeでレシートを撮って家計簿に登録したいので、自宅k3sのMCPサーバーをOAuthに対応させた</h3>
+<p>自宅k3sで動かす家計簿アプリを、スマホやWebのClaudeから使えるようにするため、MCPサーバーをHTTP化してOpenIddictでOAuth対応させた手順です。レシート撮影から大量データ登録まで実際に試したハマりどころが書かれており、自宅クラスタのサービスをリモートMCP化して安全に外から使いたい場合の具体例になります。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/k3s-remote-mcp-server-oauth-openiddict/">記事を読む</a></p>
+</section>
+<h2>新ツール・サブスク（1 本）</h2>
+<section class="item">
+<h3>ClaudeからMCP経由で動画を生成する</h3>
+<p>Claude自身は動画を生成できないため、リモートMCPサーバー経由で動画生成モデルを呼び出す手順を、HaryAIのMCPサーバーを使ってclaude.aiとClaude Codeの両方で解説しています。URL追加・OAuthサインイン・承認という接続手順は他のリモートMCPサーバーにも共通するので、外部ツールをClaudeにつなぐ際の実例として読めます（執筆者はHaryAIの運営者と開示しています）。</p>
+<p class="links"><a href="https://dev.to/sunsiyuan/generate-video-from-claude-over-mcp-2jmp">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fsunsiyuan%2Fgenerate-video-from-claude-over-mcp-2jmp">Google 翻訳で全文を読む</a></p>
+</section>
+<h2>AI 開発トレンド（1 本）</h2>
+<section class="item">
+<h3>216個のMCPツールがコンテキストをどれだけ占めるか</h3>
+<p>エージェントに有効化した216個のMCPツールのJSONスキーマが61,810トークンになることを計測し、その分布も分析した記事です。1つのマーケットデータサーバーだけで133ツール・36,012トークンと全体の58%を占めるなど、MCPサーバーの取捨選択やツールの絞り込みがコンテキスト設計に直結することが分かります。</p>
+<p class="links"><a href="https://dev.to/ikkun1222/what-216-mcp-tools-cost-in-context-1d8g">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fikkun1222%2Fwhat-216-mcp-tools-cost-in-context-1d8g">Google 翻訳で全文を読む</a></p>
+</section>
+</article>
+</main>
+<footer>概要・コメントは AI が生成しています。記事本文の著作権は各原著者に帰属します。</footer>
+</body>
+</html>

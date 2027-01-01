@@ -1368,3 +1368,15 @@
 {"date":"2026-12-31","domain":"gaming","sourceName":"Phoronix"}
 {"date":"2026-12-31","domain":"gaming","sourceName":"Sunshine releases"}
 {"date":"2026-12-31","domain":"gaming","sourceName":"Google News — Steam Frame"}
+{"date":"2027-01-01","domain":"claude","sourceName":"DEV Community — Claude"}
+{"date":"2027-01-01","domain":"claude","sourceName":"DEV Community — MCP"}
+{"date":"2027-01-01","domain":"claude","sourceName":"Claude | DevelopersIO"}
+{"date":"2027-01-01","domain":"claude","sourceName":"Anthropic | DevelopersIO"}
+{"date":"2027-01-01","domain":"claude","sourceName":"Zenn — Claude"}
+{"date":"2027-01-01","domain":"kubernetes","sourceName":"Kubernetes Blog"}
+{"date":"2027-01-01","domain":"aws","sourceName":"AWS Machine Learning Blog"}
+{"date":"2027-01-01","domain":"aws","sourceName":"AWS AI Blog"}
+{"date":"2027-01-01","domain":"aws","sourceName":"Amazon Bedrock | DevelopersIO"}
+{"date":"2027-01-01","domain":"gadget","sourceName":"Google News — Meta グラス・XR"}
+{"date":"2027-01-01","domain":"gaming","sourceName":"Google News — Steam Frame"}
+{"date":"2027-01-01","domain":"gaming","sourceName":"GamingOnLinux"}

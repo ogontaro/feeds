@@ -4,11 +4,24 @@
         <title>ガジェット 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>ガジェット 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Thu, 31 Dec 2026 02:29:24 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 02:47:25 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[ガジェット 日次レポート 2027-01-01]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/gadget/2027-01-01.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/gadget/2027-01-01.html</guid>
+            <pubDate>Fri, 01 Jan 2027 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
+<section class="item">
+<h3>Meta のスマートグラスに AI エージェント「Meta Muse」が米国ベータ版で展開開始</h3>
+<p>Meta のスマートグラス向けに AI エージェント「Meta Muse」が米国のベータ版で配信開始となった。スマートグラス本体に AI エージェントが載る新しい体験の実装例で、Meta グラスの今後の使い方を占う更新として優先度が高い。</p>
+<p class="links"><a href="https://gadgetstripe.com/meta-muse-ai-agent-rolling-out-to-meta-smart-glasses/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fgadgetstripe.com%2Fmeta-muse-ai-agent-rolling-out-to-meta-smart-glasses%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[ガジェット 日次レポート 2026-12-31]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-12-31.html</link>
@@ -357,14 +370,6 @@
             <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-11-28.html</link>
             <guid>https://ogontaro.github.io/feeds/digest/report/gadget/2026-11-28.html</guid>
             <pubDate>Sat, 28 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p>本日の対象記事はありませんでした</p>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[ガジェット 日次レポート 2026-11-27]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/gadget/2026-11-27.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/gadget/2026-11-27.html</guid>
-            <pubDate>Fri, 27 Nov 2026 22:00:00 GMT</pubDate>
             <content:encoded><![CDATA[<p>本日の対象記事はありませんでした</p>
 ]]></content:encoded>
         </item>
