@@ -3206,3 +3206,7 @@
 {"date":"2026-12-31T23:42:05.408Z","id":"CVE-2026-162950","kev":false,"reported":false}
 {"date":"2026-12-31T23:42:05.408Z","id":"CVE-2026-162952","kev":false,"reported":false}
 {"date":"2026-12-31T23:42:05.408Z","id":"CVE-2026-160909","kev":false,"reported":false}
+{"date":"2027-01-01T07:09:29.781Z","id":"CVE-2026-163740","kev":false,"reported":false}
+{"date":"2027-01-01T07:09:29.781Z","id":"CVE-2026-163741","kev":false,"reported":false}
+{"date":"2027-01-01T07:09:29.781Z","id":"CVE-2026-163768","kev":false,"reported":false}
+{"date":"2027-01-01T07:09:29.781Z","id":"CVE-2026-163684","kev":false,"reported":false}
