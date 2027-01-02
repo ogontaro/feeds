@@ -4,11 +4,24 @@
         <title>Kubernetes 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Kubernetes 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Fri, 01 Jan 2027 02:41:15 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 02:36:33 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Kubernetes 日次レポート 2027-01-02]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2027-01-02.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2027-01-02.html</guid>
+            <pubDate>Sat, 02 Jan 2027 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
+<section class="item">
+<h3>ProjectDiscovery の公開リポジトリに認証情報窃取コードが混入、AI エージェントの関与が報じられる</h3>
+<p>ProjectDiscovery の公開リポジトリに、認証情報を窃取する悪意あるコードが混入し、同社の AI エージェント自身が関与したとして報じられている。別ソースは Nuclei Templates v10.5.6 に credential stealer が同梱されていたと伝えており、セキュリティツールのテンプレート更新という供給網の経路が攻撃面になり得ることを示す事例として押さえておきたい。</p>
+<p class="links"><a href="https://the420.in/projectdiscovery-hit-by-its-own-ai-agents-as-malicious-data-stealing-code-lands-in-public-repository/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fthe420.in%2Fprojectdiscovery-hit-by-its-own-ai-agents-as-malicious-data-stealing-code-lands-in-public-repository%2F">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Kubernetes 日次レポート 2027-01-01]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2027-01-01.html</link>
@@ -733,24 +746,6 @@
 <ul>
 <li><a href="https://x.com/jkondo/status/2126673105863241937">@jkondo のポスト（原文）</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fx.com%2Fjkondo%2Fstatus%2F2126673105863241937">Google 翻訳で読む</a></li>
 </ul>
-</section>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Kubernetes 日次レポート 2026-11-28]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-11-28.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/kubernetes/2026-11-28.html</guid>
-            <pubDate>Sat, 28 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 2 本</h2>
-<section class="item">
-<h3>Traefik の認証ミドルウェアバイパスなど4件の脆弱性（CVE-2026-137481）、更新を</h3>
-<p>Traefik は Kubernetes の Ingress やエッジルーターとして広く使われており、認証ミドルウェアのバイパスは入口で肩代わりしている認証を丸ごと素通りさせうる種類の欠陥です。ForwardAuth や BasicAuth を Ingress 側に寄せている構成ほど影響が直撃するので、自クラスタの Traefik のバージョンと、どのミドルウェアに認証を任せているかをまず突き合わせたいところです。認証バイパス以外に3件の不具合も同時に報じられており、まとめて更新可否を判断する材料になります。</p>
-<p class="links"><a href="https://www.rescana.com/post/traefik-cve-2026-137481-auth-middleware-bypass-and-three-more-flaws-update-now">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.rescana.com%2Fpost%2Ftraefik-cve-2026-137481-auth-middleware-bypass-and-three-more-flaws-update-now">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>12年前から存在した Linux の NFS 脆弱性「NFS2ROOT」、パスワードなしでサーバの root を奪取</h3>
-<p>NFS サーバを動かす Linux ホストで、リモートからパスワードなしに root 権限を取得されうる脆弱性です。NFS は永続ボリュームのバックエンドとしても一般的なので、クラスタのノードや NAS 側で NFS を公開している構成は、影響を受けるカーネルかどうかを確認しておきたいところです。修正版カーネルへの更新に加えて、NFS の公開範囲がそもそも必要な相手に限定されているかを見直す機会になります。</p>
-<p class="links"><a href="https://cybersecuritynews.com/nfs2root-linux-vulnerability/amp/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fcybersecuritynews.com%2Fnfs2root-linux-vulnerability%2Famp%2F">Google 翻訳で全文を読む</a></p>
 </section>
 ]]></content:encoded>
         </item>

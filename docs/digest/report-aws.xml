@@ -4,11 +4,24 @@
         <title>AWS 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>AWS 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Fri, 01 Jan 2027 02:45:44 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 02:40:55 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[AWS 日次レポート 2027-01-02]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/aws/2027-01-02.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2027-01-02.html</guid>
+            <pubDate>Sat, 02 Jan 2027 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>今日の 1 本</h2>
+<section class="item">
+<h3>独自の回答ルールは採点できる？AgentCore Evaluationsのカスタム評価器で検証してみた</h3>
+<p>Amazon Bedrock AgentCore Evaluations のカスタム評価器で、エージェントの回答が自社独自の回答ルールを守っているかを採点した検証記事です。組み込み評価器では測れない「自社ルール準拠」をルール遵守・違反の回答で点数が分かれるかまで確かめており、エージェントの評価設計を自作評価軸に寄せたい人にとって具体的な実装の参考になります。</p>
+<p class="links"><a href="https://dev.classmethod.jp/articles/agentcore-evaluations-custom-evaluator-answer-rules/">記事を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[AWS 日次レポート 2027-01-01]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/aws/2027-01-01.html</link>
@@ -789,24 +802,6 @@
             <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-29.html</guid>
             <pubDate>Sun, 29 Nov 2026 22:00:00 GMT</pubDate>
             <content:encoded><![CDATA[<p>本日の対象記事はありませんでした。</p>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[AWS 日次レポート 2026-11-28]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-28.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/aws/2026-11-28.html</guid>
-            <pubDate>Sat, 28 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>今日の 2 本</h2>
-<section class="item">
-<h3>Amazon Neptune Graph Sessions が登場、アイドル時にゼロへスケールするエージェント向けグラフ</h3>
-<p>GraphRAG や AI エージェントのように「ユーザー・タスクごとに 1 つのグラフ」を持たせたい用途を狙った、アイドル時にメモリと CPU をゼロへ落とすコンピュートモードが GA になった。プロビジョンドグラフの 16 m-NCU 最低課金を避けて 4 s-NCU(セッション容量単位)から始められるため、多数のエージェントを並行して動かす構成のコスト設計が変わる。エージェントごとにナレッジグラフを分ける設計を検討しているなら、費用対効果の見積もり直しに効く。</p>
-<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-neptune-graph-sessions-generally-available">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Famazon-neptune-graph-sessions-generally-available">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>CloudWatch が AWS サービスメトリクスの OpenTelemetry 基本エンリッチメントを追加コストなしで提供</h3>
-<p>AWS サービスが CloudWatch に出すメトリクスを、PromQL で引ける OpenTelemetry のデータポイントへ変換する機能が無料で使えるようになった。ARN・クラウドプロバイダー・リージョン・アカウント ID といったリソース属性が付くので、CloudWatch 側のメトリクスを OTel ベースの可観測性スタックへ寄せるときに、変換層を自前で作り込む手間が減る。メトリクス基盤を OpenTelemetry に統一しつつあるなら、取り込み経路の見直し材料になる。</p>
-<p class="links"><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-opentelemetry-enrichment/">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faws.amazon.com%2Fabout-aws%2Fwhats-new%2F2026%2F11%2Famazon-cloudwatch-opentelemetry-enrichment%2F">Google 翻訳で全文を読む</a></p>
-</section>
 ]]></content:encoded>
         </item>
     </channel>

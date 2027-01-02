@@ -4,11 +4,50 @@
         <title>Claude 日次レポート — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>Claude 系の新着から重要な記事を Claude が選定した日次レポート</description>
-        <lastBuildDate>Fri, 01 Jan 2027 02:34:05 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 02:29:22 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>各記事の著作権は原著者に帰属します。</copyright>
+        <item>
+            <title><![CDATA[Claude 日次レポート 2027-01-02]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/report/claude/2027-01-02.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2027-01-02.html</guid>
+            <pubDate>Sat, 02 Jan 2027 22:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>Claude / Claude Code（3 本）</h2>
+<section class="item">
+<h3>Claude Codeの権限モードを作業の種類で選ぶ：確認が残る操作の比較表</h3>
+<p>操作ごとに確認が残るかを権限モード別に比較し、作業の種類に応じた選び方を示した記事です。2026年12月時点の公式ドキュメントに基づき、v2.1.283以降は対話型ターミナルとVS Codeの新規セッションが特に指定がなければ auto から始まるとされています。auto が既定になるなかで、ファイル編集やコマンド実行のどこで人間の確認が入るのかを把握しておくために読む価値があります。</p>
+<p class="links"><a href="https://zenn.dev/ryo_papa_eng/articles/6b90c0d56b7f06">記事を読む</a></p>
+</section>
+<section class="item">
+<h3>AIレビューで93→17→4件と減った648ファイル変更でも、要件変更後の再レビューで32件（うち重大1件）が見つかった話</h3>
+<p>648ファイルの変更をAIレビューに通すと指摘が93件→17件→4件と減りましたが、新要件で81ファイルが変わった次のパスでは32件（重大1件を含む）が見つかったという報告です。指摘の数はレビュー回数ではなく直前に変えた量に追随した、とまとめられています。TypeScriptのリポジトリをClaude Codeエージェント主体で開発し、サブエージェントのレビュー前にコミットしない運用をしているチームの実例で、AI時代のコードレビューの再定義を考える材料になります。</p>
+<p class="links"><a href="https://dev.to/rulestack/our-ai-reviewers-found-93-17-then-4-problems-in-one-648-file-change-the-next-pass-found-32-one-1i9k">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Frulestack%2Four-ai-reviewers-found-93-17-then-4-problems-in-one-648-file-change-the-next-pass-found-32-one-1i9k">Google 翻訳で全文を読む</a></p>
+</section>
+<section class="item">
+<h3>AnthropicがClaude Desktopの不正防止テストと位置情報の誤共有を報告</h3>
+<p>Anthropicが最近の2件のインシデントについて謝罪と報告を出しています。1件はClaude Desktopの一部プラン（Free/Pro/Max/Ultraの10%未満）で2026年12月15日〜27日頃に実施した不正防止テストで、マシンIDやハードウェア構成、VPN利用、タイムゾーンなどが必要以上に広く収集され、チャット内容や入力テキストは収集していないと説明しつつテスト終了・データ削除・コード削除を行ったもの。もう1件はチャットタイトルと位置データが不正防止の委託先に誤って共有されたものです。Claude Desktopを業務で使う場合に、影響範囲とデータの扱いを確認するための一次情報になります。</p>
+<ul>
+<li><a href="https://x.com/oikon48/status/2138832451611029776">@oikon48 のポスト</a></li>
+<li><a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">リンク先を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fsupport.claude.com%2Fen%2Farticles%2F19289096-removing-a-fraud-prevention-test-from-claude">Google 翻訳で全文を読む</a></li>
+<li><a href="https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider">リンク先を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fsupport.claude.com%2Fen%2Farticles%2F19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider">Google 翻訳で全文を読む</a></li>
+</ul>
+</section>
+<h2>新ツール・サブスク（1 本）</h2>
+<section class="item">
+<h3>スマホから Claude Code を使う：Antigravity をスマホで遠隔操作する TaroBird</h3>
+<p>自宅のPCで動かしているClaude Codeを、スマートフォンからチャットのように指示して使うための構成を解説した記事です。筆者が開発しているTaroBirdでは、Claude Codeに加えてCodexやAntigravityも遠隔操作できると説明されています。コーディングエージェントを机の前にいない時間も動かしたい人にとって、新しい選択肢になります。</p>
+<p class="links"><a href="https://qiita.com/devEric_ai/items/a205b238f805e99778de">記事を読む</a></p>
+</section>
+<h2>AI 開発トレンド（1 本）</h2>
+<section class="item">
+<h3>Spring AI 2.1とステートレスMCP：今移行すべきか</h3>
+<p>Spring AI 2.1は spring.ai.mcp.server.protocol に4つ目の値 MODERN を追加し、セッションを廃止した MCP の 2026-07-28 改訂版を選択できるようにしました。リリース記事は一行の変更に見えますが、どのクライアントが動かなくなるかは説明しておらず、移行判断には事前の確認が必要だと指摘しています。MCPサーバーを運用・自作する立場では、プロトコルのステートレス化がクライアント互換性に与える影響を知る手がかりになります。</p>
+<p class="links"><a href="https://dev.to/hobbiespark/spring-ai-21-and-stateless-mcp-should-you-migrate-now-3cee">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fhobbiespark%2Fspring-ai-21-and-stateless-mcp-should-you-migrate-now-3cee">Google 翻訳で全文を読む</a></p>
+</section>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Claude 日次レポート 2027-01-01]]></title>
             <link>https://ogontaro.github.io/feeds/digest/report/claude/2027-01-01.html</link>
@@ -1115,40 +1154,6 @@
 <li><a href="https://dev.to/jamilxt/claude-code-sabotage-claims-what-the-first-study-measured-and-how-to-run-your-own-framing-test-4k8m">「何が測れて何が測れなかったか、自前の枠付けテストのやり方」を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fjamilxt%2Fclaude-code-sabotage-claims-what-the-first-study-measured-and-how-to-run-your-own-framing-test-4k8m">Google 翻訳で全文を読む</a></li>
 <li><a href="https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/">Anthropic の否定を報じた TechCrunch の記事を読む</a> / <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F28%2Fanthropic-denies-that-claude-is-trained-to-sabotage-work%2F">Google 翻訳で全文を読む</a></li>
 </ul>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Claude 日次レポート 2026-11-28]]></title>
-            <link>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-28.html</link>
-            <guid>https://ogontaro.github.io/feeds/digest/report/claude/2026-11-28.html</guid>
-            <pubDate>Sat, 28 Nov 2026 22:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<h2>Claude / Claude Code（4 本）</h2>
-<section class="item">
-<h3>CLAUDE.md を圧縮したら 21 個のルールのうち 6 個が「逆の意味」に変わっていた</h3>
-<p>CLAUDE.md を短くすると失われるのは長い文のルールで、しかも「〜しない」が「〜する」に反転する形で壊れる、という指摘が実務的です。指示ファイルを手で、あるいはモデルに要約させる運用をしているなら、削減後の差分を人間が読み直す工程を入れるべき理由がここにあります。短い文が残ったかではなく、長い文が残ったかで検証する、という基準がそのまま使えます。</p>
-<p class="links"><a href="https://dev.to/sungwoo_lee_e0f26be4a29fd/we-compressed-our-claude-code-rules-and-6-of-21-losses-flipped-10nm">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fsungwoo_lee_e0f26be4a29fd%2Fwe-compressed-our-claude-code-rules-and-6-of-21-losses-flipped-10nm">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Claude Fable 5.2 をコーディングで使う：料金・effort レベル・使いどころ</h3>
-<p>Fable 5.2 は Fable 5.1 よりトークン単価が 2 割安い一方、effort を上げたエージェント実行は予算を速く食う、という数字を整理した記事です。モデル選びを「賢さ」ではなく 1 タスクあたりのコストで判断したいときに、そのまま判断材料になります。どの effort でどこまで粘らせるかの線引きを決めるのに向いています。</p>
-<p class="links"><a href="https://dev.to/agentic_architect/claude-fable-52-for-coding-price-effort-levels-when-to-use-40im">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fagentic_architect%2Fclaude-fable-52-for-coding-price-effort-levels-when-to-use-40im">Google 翻訳で全文を読む</a></p>
-</section>
-<section class="item">
-<h3>Claude Code v2.1.331〜v2.1.332、実務に効く 5 つの変更</h3>
-<p>MCP サーバーからスキルを読み込む機能（beta）と、スキル内のインラインシェルコマンドを検査する PreSkillShellCommand フックが入りました。後者はスキル経由のシェル実行に対するガードレールなので、スキルを配布・共有している場合は権限境界の設計を見直すきっかけになります。網羅的な差分ではなく「なぜ効くか」で 5 点に絞ってあるので、追いかけやすいです。</p>
-<p class="links"><a href="https://qiita.com/NaokiIshimura/items/9d75f973a26bdb4f1965">記事を読む</a></p>
-</section>
-<section class="item">
-<h3>LLM ルーター経由で Claude Code を使うとサブエージェントが壊れる理由と回避策</h3>
-<p>ANTHROPIC_BASE_URL だけを設定すると本体ループは動くのに、バックグラウンド処理とサブエージェントがゲートウェイの知らないモデル名を要求して &quot;model not found&quot; で落ちます。ゲートウェイ側にモデル名のマッピングを用意する、という設定の勘所を 1 行ずつ説明しています。ルーターを挟む構成を試す前に読むと、無人実行だけが静かに失敗する事故を避けられます。</p>
-<p class="links"><a href="https://dev.to/airllm/how-to-route-claude-code-through-an-llm-router-without-breaking-subagents-3lki">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fairllm%2Fhow-to-route-claude-code-through-an-llm-router-without-breaking-subagents-3lki">Google 翻訳で全文を読む</a></p>
-</section>
-<h2>新ツール・サブスク（1 本）</h2>
-<section class="item">
-<h3>Sandscale: Claude / ChatGPT から Firecracker microVM 上でコードを実行するリモート MCP コネクタ</h3>
-<p>エージェントにコードを走らせたいがローカル環境は渡したくない、という課題に対して、サンドボックスを remote MCP サーバーとして繋ぐ形を採っています。各サンドボックスは Firecracker microVM で、Vault の値は読めず、他人として振る舞えず、記録されずに終わることもない、という前提が明示されているのが良いところです。権限境界とサンドボックスの設計を考えるときの比較対象になります。</p>
-<p class="links"><a href="https://dev.to/sandscale/run-code-from-claude-or-chatgpt-in-a-microvm-with-a-remote-mcp-connector-9k0">原文を読む</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdev.to%2Fsandscale%2Frun-code-from-claude-or-chatgpt-in-a-microvm-with-a-remote-mcp-connector-9k0">Google 翻訳で全文を読む</a></p>
-</section>
 ]]></content:encoded>
         </item>
     </channel>
