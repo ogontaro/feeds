@@ -4,11 +4,78 @@
         <title>月次イベント — ogontaro/feeds</title>
         <link>https://ogontaro.github.io/feeds/</link>
         <description>国内・海外の主要なテックカンファレンスの開催予定と CFP 締切を月次でまとめるレポート</description>
-        <lastBuildDate>Mon, 02 Nov 2026 01:49:54 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 02:56:02 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>イベント情報は各主催者・developers.events に帰属します。</copyright>
+        <item>
+            <title><![CDATA[月次イベント 2027-01]]></title>
+            <link>https://ogontaro.github.io/feeds/digest/events/2027-01.html</link>
+            <guid>https://ogontaro.github.io/feeds/digest/events/2027-01.html</guid>
+            <pubDate>Fri, 01 Jan 2027 22:45:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>開催予定</h2>
+<section class="item">
+<h3>Microsoft Ignite //localhost:Bangkok</h3>
+<p><strong>1/23 · バンコク（タイ）</strong><br>Microsoft のクラウド・AI を学ぶ地域コミュニティイベント、バンコク開催。</p>
+<p class="links"><a href="https://globalai.community/e/pbze8brc">公式</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fglobalai.community%2Fe%2Fpbze8brc">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>FOSDEM 2027</h3>
+<p><strong>1/30–31 · ブリュッセル（ベルギー）</strong><br>欧州最大級のフリー・オープンソースソフトウェアカンファレンス。OSS 開発者・愛好家向け。</p>
+<p class="links"><a href="https://fosdem.org/2027/">公式</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Ffosdem.org%2F2027%2F">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>GopherCon Japan 2027</h3>
+<p><strong>2/13–14 · 東京（日本）</strong><br>Go 言語の国内カンファレンス。Go 開発者・オープンソース愛好家向け。</p>
+<p class="links"><a href="https://gophercon.jp/2027/">公式</a></p>
+</section>
+<section class="item">
+<h3>Devoxx France 2027</h3>
+<p><strong>4/7–9 · パリ（フランス）</strong><br>Java・クラウド・DevOps を扱うフランスの大規模開発者カンファレンス。</p>
+<p class="links"><a href="https://www.devoxx.fr/">公式</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.devoxx.fr%2F">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>AI Coding Summit Asia</h3>
+<p><strong>4/15–19 · シンガポール（シンガポール）</strong><br>AI コーディングに特化したアジア開催のカンファレンス。AI 開発ツールに関心のあるエンジニア向け。</p>
+<p class="links"><a href="https://aicodingsummit.com/asia">公式</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Faicodingsummit.com%2Fasia">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>AGNTCon + MCPCon 2027</h3>
+<p><strong>4/28–29 · サンフランシスコ（米国）</strong><br>AI エージェントと MCP に特化した北米カンファレンス。エージェント・LLM 開発者向け。</p>
+<p class="links"><a href="https://events.linuxfoundation.org/agntcon-mcpcon-north-america/">公式</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fevents.linuxfoundation.org%2Fagntcon-mcpcon-north-america%2F">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Open Nexus China Featuring: AGNTSummit + KubeCon + CloudNativeCon + PyTorch Conference</h3>
+<p><strong>5/12–13 · 上海（中国）</strong><br>KubeCon + CloudNativeCon・PyTorch Conference・AGNTSummit を上海で開催。Kubernetes・クラウドネイティブ・AI の開発者向け。</p>
+<p class="links"><a href="https://www.lfopensource.cn/open-nexus-china/">公式</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fwww.lfopensource.cn%2Fopen-nexus-china%2F">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Embedded Open Source Summit North America</h3>
+<p><strong>5/17–19 · バンクーバー（カナダ）</strong><br>組み込み Linux・オープンソースを扱う北米サミット。組み込み系エンジニア向け。</p>
+<p class="links"><a href="https://events.linuxfoundation.org/embedded-open-source-summit-north-america/">公式</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fevents.linuxfoundation.org%2Fembedded-open-source-summit-north-america%2F">Google 翻訳で読む</a></p>
+</section>
+<section class="item">
+<h3>Devoxx Poland 2027</h3>
+<p><strong>6/16–18 · クラクフ（ポーランド）</strong><br>Java・JVM 開発者向けのポーランド大型カンファレンス。</p>
+<p class="links"><a href="https://devoxx.pl/">公式</a> <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https%3A%2F%2Fdevoxx.pl%2F">Google 翻訳で読む</a></p>
+</section>
+<h2>CFP 締切</h2>
+<ul>
+<li><strong>1/3 Global Power Platform &amp; Agent Bootcamp Polish Edition Online 2027</strong> — パワープラットフォーム・AI エージェント入門のオンライン登壇募集 <a href="https://sessionize.com/gppb2027pl/">CFP</a></li>
+<li><strong>1/3 Cloud Native Rejekts</strong> — Kubernetes・クラウドネイティブの登壇募集 <a href="https://sessionize.com/cloud-native-rejekts-eu-2027/">CFP</a></li>
+<li><strong>1/4 Global Power Platform &amp; Agent Bootcamp 2027</strong> — ソフィア開催のパワープラットフォーム・AI 登壇募集 <a href="https://sessionize.com/global-power-platform-agent-bootcamp/">CFP</a></li>
+<li><strong>1/4 AI Context New York 2027</strong> — AI・機械学習の実践登壇募集 <a href="https://sessionize.com/ai-context-ny-co/">CFP</a></li>
+<li><strong>1/8 Nashville Microsoft AI Community Day 2027</strong> — Microsoft AI コミュニティイベントの登壇募集 <a href="https://sessionize.com/nashville2027">CFP</a></li>
+<li><strong>1/10 Salon Data &amp; IA Lyon 2027</strong> — リヨン開催のデータ・AI イベントの登壇募集 <a href="https://sessionize.com/salon-data-lyon-2027">CFP</a></li>
+<li><strong>1/10 Devoxx France 2027</strong> — Java・クラウド・DevOps の欧州大型カンファレンス登壇募集 <a href="https://www.devoxx.fr/presenter">CFP</a></li>
+<li><strong>1/10 Open Nexus China Featuring: AGNTSummit + KubeCon + CloudNativeCon + PyTorch Conference</strong> — KubeCon 中国・PyTorch の登壇募集 <a href="https://sessionize.com/open-nexus-china-2027/">CFP</a></li>
+<li><strong>1/12 AI Coding Summit Asia</strong> — AI コーディング特化カンファレンスの登壇募集 <a href="https://gitnation.com/events/ai-coding-summit-singapore-2027/cfp">CFP</a></li>
+<li><strong>1/15 Experience Global Power Platform &amp; Agent Bootcamp 2027</strong> — コペンハーゲン開催のパワープラットフォーム・AI 登壇募集 <a href="https://sessionize.com/GPPB-2027-Copenhagen-Denmark/">CFP</a></li>
+</ul>
+<p><em>出典: <a href="https://developers.events/">developers.events</a></em></p>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[月次イベント 2026-11]]></title>
             <link>https://ogontaro.github.io/feeds/digest/events/2026-11.html</link>
